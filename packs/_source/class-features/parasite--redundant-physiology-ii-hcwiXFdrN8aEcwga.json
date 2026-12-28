@@ -1,0 +1,55 @@
+{
+  "_id": "hcwiXFdrN8aEcwga",
+  "_key": "!items!hcwiXFdrN8aEcwga",
+  "name": "Redundant Physiology II",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "X96OD09ELoWLiaVp",
+  "sort": 6106000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "contextNotes": {
+      "YjFNdOsefrTrUj9R": {
+        "target": "ac",
+        "text": "50% (instead of 25%) chance to negate a critical hit or sneak attack."
+      }
+    },
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The parasite gains additional organs which insulate their physiology against vicious injury. When a critical hit or sneak attack is scored on the parasite, there is a 25% chance that the critical hit or sneak attack is negated and damage is instead rolled normally. This does not stack with the fortification ability or similar effects .This ability can be selected a second time starting at 8th level and a third time starting at 14th level, each time increasing the negation chance by 25% (to a maximum of 75%)</p>"
+    },
+    "tag": "redundantPhysiologyIi",
+    "tags": [
+      "Mutation"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 8,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.class-features.Item.PYoli93pdx9gSj7p"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "_id": "h34FIqxQiS3uEvXH",
+  "_key": "!items!h34FIqxQiS3uEvXH",
+  "name": "No Escape",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "MqX9J6X0ARzAkfTU",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "fools-errand",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [
+      "Lock"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Fool's Errand (Counter) [Lock]</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Fool's Errand maneuvers</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>You swiftly react to your opponent's movements, redoubling your grip or following their path. You have even learned the techniques needed to ride along with a target fleeing through magical methods. You can initiate this counter in response to a creature you're locking succeeding on their saving throw to escape your lock or otherwise taking movement that would cause them to escape your lock (including by teleportation or other effects that would normally escape a lock, but not if they used freedom of movement or a similar effect to outright become immune to your lock). Choose one of the following effects:</p>\n<ul><li>Their movement is canceled and they remain locked (their action is still spent).</li><li>They succeed on their roll to escape, and at the end of their movement, you may move to any unoccupied space adjacent to the creature (or the nearest unoccupied space, if there are none adjacent to them), regardless of how far they moved or how they moved. Then, you may make a lock attempt against that creature. In the case of movement by teleportation, you are also considered to have teleported.</li></ul>",
+      "summary": "You stop a creature from escaping your lock, or follow their retreat."
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Fool's Errand",
+        "pages": "9-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "sZdk5AcW9CRVLmcT": {
+        "_id": "sZdk5AcW9CRVLmcT",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/No_Escape"
+    }
+  }
+}

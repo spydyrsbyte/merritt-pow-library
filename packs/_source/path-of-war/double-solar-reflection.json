@@ -1,0 +1,73 @@
+{
+  "_id": "rl3XCcRQFd3dSDGi",
+  "_key": "!items!rl3XCcRQFd3dSDGi",
+  "name": "Double Solar Reflection",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "O59Ch05sdgm30CsX",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "solar-wind",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Solar Wind (Strike)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Solar Wind maneuvers</p>\n<p><strong>Initiation Action</strong> 1 full round action</p>\n<p><strong>Range</strong> Ranged attack</p>\n<p><strong>Target</strong> Up to three creatures, see description</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>The disciple of the Solar Wind may bend and reflect his missile weapons as an illusionist may bend and reflect light with mirrors. The initiator makes a single ranged attack roll and if this roll is successful, he may apply this same attack roll against another opponent within 20-ft. of the first, and if this is also successful, he may use the same attack roll to strike a third target no farther than 20-ft. away (but not the original target). This strike inflicts an additional +4d6 points to the first target, +2d6 points of damage to the second, and normal damage to the third target. Each reflection attack is considered a separate attack for the purposes of determining the effectiveness of single attack boosting abilities, such as boosts that affect one attack or spells like true strike. If the ammunition had special properties, the ammunition retains its properties on each attack until the strike ends.</p>",
+      "summary": "Shot strikes three targets with one attack roll. First target takes +4d6 damage, second takes +2d6 damage, third just takes weapon damage. No two targets can be more than 20 ft. apart."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "99",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "ranged",
+      "attackBonus": "",
+      "damage": "4d6",
+      "damageTypes": [],
+      "activation": "full",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "HoFOSQw0": {
+        "text": "The same roll strikes a second target (@Damage[2d6]{+2d6}) and a third for normal damage.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Double_Solar_Reflection"
+    }
+  }
+}

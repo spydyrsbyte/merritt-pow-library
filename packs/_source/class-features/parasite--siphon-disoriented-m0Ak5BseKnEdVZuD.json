@@ -1,0 +1,40 @@
+{
+  "_id": "m0Ak5BseKnEdVZuD",
+  "_key": "!items!m0Ak5BseKnEdVZuD",
+  "name": "Siphon: Disoriented",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "rvhJENF9fQMsvqM9",
+  "sort": 6014000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "changes": {
+      "NAzzBrDY": {
+        "_id": "NAzzBrDY",
+        "formula": "-@item.level",
+        "target": "cl",
+        "type": "untyped"
+      }
+    },
+    "contextNotes": {
+      "JMjbVD507Lh1BNq6": {
+        "target": "concentration",
+        "text": "Manifester level checks also take the penalty."
+      }
+    },
+    "tag": "siphonDisoriented",
+    "description": {
+      "value": "<p>The target takes a penalty to caster and manifester level checks</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,185 @@
+{
+  "_id": "M8sYfKIDitgAVP7s",
+  "_key": "!items!M8sYfKIDitgAVP7s",
+  "name": "Elemental Vortex",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "LQ3e0BGYAyYJO70w",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "elemental-flux",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Elemental Flux (Strike)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Elemental Flux maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee or ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>A whirling vortex of elemental energy engulfs your foe just as your blade lands. Make an attack. If it hits, it deals weapon damage as normal plus an additional 8d6 points of damage of your active element's associated energy type.</p>\n<p>This strike also has one of the following effects, based on your active element:</p>\n<ul><li><strong>Air:</strong> If the target is wearing metal armor, wielding a metal shield, or wielding a weapon mostly composed of metal, you and your allies gain a +4 bonus on attack rolls against the target until the start of your next turn, regardless of whether or not your attack hits.</li><li><strong>Earth:</strong> If your attack hits, you may make a free trip attempt that does not provoke attacks of opportunity, with a bonus on the attempt equal to your initiation modifier.</li><li><strong>Fire:</strong> If your attack hits, the target must succeed at a Reflex save or catch on fire for 2d4 rounds, and become sickened from the pain for as long as they are burning.</li><li><strong>Water:</strong> If your attack hits, the target must succeed at a Fortitude save or become entangled for a number of rounds equal to your initiation modifier.</li></ul>\n<p>Saving throws against this strike are DC 15 + your initiation modifier.</p>\n<p><strong>Animus augmentation:</strong> You may spend points of animus up (up to your maximum for augmenting Elemental Flux maneuvers) to increase the additional damage of this strike by 1d6 per point of animus spent and increase the save DC of this strike by +1 per point of animus spent.</p>",
+      "summary": "Your attack deals +8d6 energy damage, plus an additional effect based on your active element."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "119",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "8d6",
+      "damageTypes": [
+        "activeElement"
+      ],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "@animusCap",
+      "damage": "(@animus)d6",
+      "dc": "@animus"
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "hfejMIU1": {
+        "name": "Air: +4 against the metal-clad target",
+        "to": "allies",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Air: +4 against the metal-clad target",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "turnStart"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "WWF9mJ4m": {
+                  "weaponOnly": true,
+                  "label": "Target of Elemental Vortex",
+                  "attack": "4",
+                  "checked": true
+                }
+              }
+            }
+          }
+        }
+      },
+      "yBJIz3nd": {
+        "name": "Burning and Sickened, 2d4 rounds",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Burning and Sickened (Elemental Vortex)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "2d4",
+              "end": "initiative"
+            },
+            "conditions": [
+              "burning",
+              "sickened"
+            ]
+          },
+          "flags": {}
+        }
+      },
+      "tpUiGumy": {
+        "name": "Entangled, rounds",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Entangled (Elemental Vortex)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiation",
+              "end": "initiative"
+            },
+            "conditions": [
+              "entangled"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Elemental_Vortex",
+      "attackOptions": {
+        "BolFTa1X": {
+          "always": true,
+          "any": true,
+          "label": "Earth",
+          "element": "earth",
+          "note": "free trip attempt with a bonus of [[@initiation]]"
+        },
+        "PPOlYHWV": {
+          "always": true,
+          "any": true,
+          "label": "Fire",
+          "element": "fire",
+          "save": {
+            "type": "ref",
+            "dc": "10+5+@initiation",
+            "description": "negates burning and sickened"
+          }
+        },
+        "h6pRuW4T": {
+          "always": true,
+          "any": true,
+          "label": "Water",
+          "element": "water",
+          "save": {
+            "type": "fort",
+            "dc": "10+5+@initiation",
+            "description": "negates entangled"
+          }
+        }
+      }
+    }
+  }
+}

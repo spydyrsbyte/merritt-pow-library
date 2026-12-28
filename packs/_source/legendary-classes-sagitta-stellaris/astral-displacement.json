@@ -1,0 +1,92 @@
+{
+  "_id": "JQJx27gpSLq5TVGI",
+  "_key": "!items!JQJx27gpSLq5TVGI",
+  "name": "Astral Displacement",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "YDJlZSE7HncZnmpV",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "sagitta-stellaris",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [
+      "Teleportation"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sagitta Stellaris (Counter) [Teleportation]</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> Self</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>Your insight of the heavens tells you how to be where you need to be, and how to not be where you shouldn't. You can initiate this counter in response to a melee or ranged attack being made against you. Make a Knowledge (geography) check, using your opponent's attack roll as the DC . If you succeed, the attack is negated. Additionally, if successful and you have an active trail, you may teleport to any space in it within 20 ft. at the end of that turn.</p>",
+      "summary": "You make a Knowledge (Geography) check to avoid an attack and can teleport to an active trail."
+    },
+    "sources": [
+      {
+        "title": "Legendary Classes: Sagitta Stellaris",
+        "pages": "6",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "CBnlV45eJfui2zmy": {
+        "_id": "CBnlV45eJfui2zmy",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "Self"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "knowledge.geography",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Astral_Displacement"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "_id": "9Cf15WY4bjw7juh8",
+  "_key": "!items!9Cf15WY4bjw7juh8",
+  "name": "Extended Reach",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "X96OD09ELoWLiaVp",
+  "sort": 6053000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "changes": {
+      "PUTAGFAT": {
+        "_id": "PUTAGFAT",
+        "formula": "5",
+        "target": "reach",
+        "type": "untyped"
+      }
+    },
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The parasite's reach increases by 5 feet. The parasite must be at least 8th level to select this mutation.</p>"
+    },
+    "tag": "extendedReach",
+    "tags": [
+      "Mutation"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 8,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

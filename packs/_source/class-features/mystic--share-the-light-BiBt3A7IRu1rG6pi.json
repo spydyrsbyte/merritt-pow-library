@@ -1,0 +1,68 @@
+{
+  "_id": "BiBt3A7IRu1rG6pi",
+  "_key": "!items!BiBt3A7IRu1rG6pi",
+  "name": "Share the Light",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 5234000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "tag": "shareTheLight",
+    "description": {
+      "value": "<p>Starting at 9th level, the knight-chandler can share the fierce light that wells up from deep within her soul, bestowing it upon her allies. As a swift action, she can select an ally within 15 feet. That ally chooses a single boost or counter that the knight-chandler has readied and unexpended. Until the beginning of the knight-chandler's next turn, that ally can initiate that maneuver as if they had readied it normally, using the knight-chandler's initiator level or their own, whichever is higher. If the ally chooses to initiate the maneuver, the knight-chandler expends that boost or counter (even if it isn't currently granted to her; if it wasn't granted to her, treat it as though it had been granted, then expended).</p><p><em>This ability replaces quell magic.</em></p>"
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "28-30",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "DE3MbPpvIAgGkiDB": {
+        "_id": "DE3MbPpvIAgGkiDB",
+        "sort": 0,
+        "name": "Share the Light",
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "ft",
+          "value": "15"
+        },
+        "target": {
+          "value": "one ally"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "pAqSlHnB": {
+        "_id": "pAqSlHnB",
+        "name": "Share readied maneuvers",
+        "value": "const { alliesWithin, applyAid } = game.modules.get(\"merritt-pow\").api;\nconst text = (key, data = {}) => game.i18n.format(`MERRITT_POW.Candle.${key}`, data);\nconst stop = (message) => {\n  ui.notifications.warn(message);\n  shared.reject = true;\n};\nconst initiator = item.$meta.initiator;\nif (!initiator) return stop(game.i18n.localize(\"MERRITT_POW.Mystic.NoInitiator\"));\nconst allies = alliesWithin(actor, [...game.user.targets], 15);\nif (allies.length !== 1) return stop(text(\"Ally\", { feet: 15 }));\nconst { readied, expended } = initiator._source.system.maneuvers;\nconst sharedManeuvers = readied.filter((id) => !expended.includes(id) && [\"boost\", \"counter\"].includes(actor.items.get(id)?.system.subType));\nif (!sharedManeuvers.length) return stop(text(\"NoShared\"));\nconst [{ actor: target, name }] = allies;\nawait applyAid({ source: item, target, aid: { buffs: [{ buff: item.getFlag(\"merritt-pow\", \"buffs\").shared, flags: { sharedManeuvers } }] } });\n(shared.templateData.footnotes ??= []).push({ text: text(\"Shared\", { name }) });",
+        "category": "use"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "buffs": {
+        "shared": "Compendium.merritt-pow-library.class-features.Item.EMpJKlywYbJ5RJS2"
+      }
+    }
+  }
+}

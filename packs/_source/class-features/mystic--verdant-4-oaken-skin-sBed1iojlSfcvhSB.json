@@ -1,0 +1,60 @@
+{
+  "_id": "sBed1iojlSfcvhSB",
+  "_key": "!items!sBed1iojlSfcvhSB",
+  "name": "Oaken Skin",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5023000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 4th level, when entering a bloodrage, your skin thickens like bark and you gain a +2 enhancement bonus to your natural armor.</p>\n<p>At 8th level and every 4 levels thereafter, this bonus increases by 1.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "changes": {
+      "gGLtWiw3": {
+        "_id": "gGLtWiw3",
+        "formula": "2 + max(0, floor((@class.unlevel - 4) / 4))",
+        "target": "nac",
+        "type": "enh"
+      }
+    },
+    "tags": [
+      "4th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.atxECsyE73ji6VRy"
+        ],
+        "not": []
+      }
+    }
+  }
+}

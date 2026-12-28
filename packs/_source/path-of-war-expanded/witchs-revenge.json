@@ -1,0 +1,275 @@
+{
+  "_id": "zBgvTNSDIgRvza5d",
+  "_key": "!items!zBgvTNSDIgRvza5d",
+  "name": "Witch's Revenge",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "d19tJnpWcrM9RzC3",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "cursed-razor",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [
+      "Curse"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Cursed Razor (Strike) [Curse]</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Cursed Razor maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>This ancient strike utterly cripples a foe's abilities. Make a melee attack. If it hits, it deals weapon damage as normal, and the target must succeed at a Fortitude save (DC 15 + your initiation modifier) or take a –4 penalty to an ability score of your choice. If the target is Cursed, you can choose to either increase this penalty to –6, or cause the target to take a second –4 penalty to another ability score of your choice. These penalties last for a number of rounds equal to your initiator level.In addition, a struck target becomes cursed for a number of rounds equal to your initiator level, regardless of whether or not it succeeded on its save.</p>",
+      "summary": "Your melee attack curses the target, and they must succeed at a Fortitude save or take a –4 penalty to an ability score. A cursed target takes either a worse penalty or a second penalty."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "111",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "fort",
+        "dc": "",
+        "description": "negates the penalty"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "aKBvQdrg": {
+        "name": "Cursed",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Cursed",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiator",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Cursed.</p>"
+            }
+          },
+          "flags": {}
+        }
+      },
+      "O6aEIJ8x": {
+        "name": "Strength -4",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Strength -4",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiator",
+              "end": "initiative"
+            },
+            "changes": {
+              "TYLGrTLN": {
+                "_id": "TYLGrTLN",
+                "formula": "-4",
+                "target": "str",
+                "type": "untyped"
+              }
+            }
+          },
+          "flags": {}
+        }
+      },
+      "0wVYJIZx": {
+        "name": "Dexterity -4",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Dexterity -4",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiator",
+              "end": "initiative"
+            },
+            "changes": {
+              "3DJuHZPG": {
+                "_id": "3DJuHZPG",
+                "formula": "-4",
+                "target": "dex",
+                "type": "untyped"
+              }
+            }
+          },
+          "flags": {}
+        }
+      },
+      "0Ik7rd7b": {
+        "name": "Constitution -4",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Constitution -4",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiator",
+              "end": "initiative"
+            },
+            "changes": {
+              "oZKhWiuR": {
+                "_id": "oZKhWiuR",
+                "formula": "-4",
+                "target": "con",
+                "type": "untyped"
+              }
+            }
+          },
+          "flags": {}
+        }
+      },
+      "IlAF7FKY": {
+        "name": "Intelligence -4",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Intelligence -4",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiator",
+              "end": "initiative"
+            },
+            "changes": {
+              "fKKATTt9": {
+                "_id": "fKKATTt9",
+                "formula": "-4",
+                "target": "skill.intimidate",
+                "type": "untyped"
+              }
+            }
+          },
+          "flags": {}
+        }
+      },
+      "sCdia0LG": {
+        "name": "Wisdom -4",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Wisdom -4",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiator",
+              "end": "initiative"
+            },
+            "changes": {
+              "971MTmy7": {
+                "_id": "971MTmy7",
+                "formula": "-4",
+                "target": "wis",
+                "type": "untyped"
+              }
+            }
+          },
+          "flags": {}
+        }
+      },
+      "QSKymQf1": {
+        "name": "Charisma -4",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Charisma -4",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiator",
+              "end": "initiative"
+            },
+            "changes": {
+              "MXQkQDBW": {
+                "_id": "MXQkQDBW",
+                "formula": "-4",
+                "target": "cha",
+                "type": "untyped"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Witch's_Revenge"
+    }
+  }
+}

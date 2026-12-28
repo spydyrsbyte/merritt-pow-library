@@ -1,0 +1,91 @@
+{
+  "_id": "lJjqvChvzyBf6IwC",
+  "_key": "!items!lJjqvChvzyBf6IwC",
+  "name": "Ensnare",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "SaRA8kMa0cUEmcoG",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "brutal-crocodile",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Brutal Crocodile (Boost)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Melee</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>As you strike, you seize the opportunity and grab hold of your foe. When you hit a target with a melee attack using a discipline weapon, you may activate this boost to immediately initiate a grapple against the target.</p>",
+      "summary": "Immediately initiate grapple on target upon hitting them with a melee attack."
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "59",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "Mp41PYOot57jvi1e": {
+        "_id": "Mp41PYOot57jvi1e",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "mcman",
+        "maneuverType": "grapple",
+        "range": {
+          "units": "melee"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Ensnare"
+    }
+  }
+}

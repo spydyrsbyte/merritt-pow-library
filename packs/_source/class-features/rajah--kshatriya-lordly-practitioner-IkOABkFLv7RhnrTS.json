@@ -1,0 +1,33 @@
+{
+  "_id": "IkOABkFLv7RhnrTS",
+  "_key": "!items!IkOABkFLv7RhnrTS",
+  "name": "Lordly Practitioner",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "CtEIjRe1nM9a8SgA",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "lordlyPractitioner",
+    "description": {
+      "value": "<p>Whenever one of the kshatriya's class features refers to their initiation modifier, the kshatriya uses their practitioner modifier instead.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,141 @@
+{
+  "_id": "2gqCceEKQPRgVQOE",
+  "_key": "!items!2gqCceEKQPRgVQOE",
+  "name": "Path of Dedication, Improved",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "z4eLKBTafVyh2Pyd",
+  "sort": 6013000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "HC4uF2PEpiQ36OGX": {
+        "_id": "HC4uF2PEpiQ36OGX",
+        "name": "Path of Dedication (free)",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "unlimited"
+        },
+        "target": {
+          "value": "one member of your collective"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "1",
+            "per": "round"
+          }
+        }
+      },
+      "tCAs3mUYfZFXECFC": {
+        "_id": "tCAs3mUYfZFXECFC",
+        "name": "Path of Dedication (all)",
+        "sort": 100000,
+        "activation": {
+          "type": "move"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "your collective and you"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "1",
+            "per": "round"
+          }
+        }
+      }
+    },
+    "scriptCalls": {
+      "h9ds0yPx": {
+        "_id": "h9ds0yPx",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>Whenever the zealot initiates a boost or counter, the zealot can pay 3 power points to activate his Path of Dedication conviction as a free action, even if it isn't his turn. This is not considered an augment and does not count against the maximum amount of power points the zealot can spend on the maneuver. In addition, he can expend his psionic focus when using the Path of Dedication conviction to grant its effects to all willing members of his collective, including himself. The zealot may still only use this ability once per round. A zealot must be at least 10th level and possess the Path of Dedication conviction before selecting this conviction.</p>"
+    },
+    "tag": "pathOfDedicationImproved",
+    "tags": [
+      "Conviction"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "HC4uF2PEpiQ36OGX": {
+          "to": "bearer",
+          "tag": "collectiveMember",
+          "tagName": "Collective",
+          "spend": {
+            "tag": "powerPoints",
+            "cost": 3
+          },
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.Iv3RN0b4IpIUyggS"
+            }
+          ]
+        },
+        "tCAs3mUYfZFXECFC": {
+          "to": "bearers",
+          "tag": "collectiveMember",
+          "selfToo": true,
+          "needs": {
+            "tag": "psionicFocus",
+            "name": "Psionic Focus"
+          },
+          "ends": "psionicFocus",
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.Iv3RN0b4IpIUyggS"
+            }
+          ]
+        }
+      }
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 10,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.class-features.Item.uTLdKfGEPNlYcruQ"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

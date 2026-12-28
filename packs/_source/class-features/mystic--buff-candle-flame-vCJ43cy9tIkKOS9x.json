@@ -1,0 +1,32 @@
+{
+  "_id": "vCJ43cy9tIkKOS9x",
+  "_key": "!items!vCJ43cy9tIkKOS9x",
+  "name": "Votive Flame",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 5221000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "tag": "candleFlame",
+    "description": {
+      "value": "<p>Melee and ranged attacks deal more damage of the active element's energy type.</p>"
+    },
+    "duration": {
+      "units": "perm"
+    },
+    "scriptCalls": {
+      "EgQAiloO": {
+        "_id": "EgQAiloO",
+        "name": "Energy damage",
+        "value": "const energy = item.getFlag(\"merritt-pow\", \"fromCandle\")?.energy;\nconst bonus = item.system.flags?.dictionary?.level ?? 0;\nif (!actionUse.action.hasAttack || rollData.critCount > 0 || !energy || bonus < 1) return;\nparts.push({ base: `${bonus}[${item.name}]`, extra: [], damageType: [energy], type: \"normal\" });",
+        "category": "merritt-qol-damage"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

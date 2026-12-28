@@ -1,0 +1,67 @@
+{
+  "_id": "LEsvodKWCVxkGAB5",
+  "_key": "!items!LEsvodKWCVxkGAB5",
+  "name": "Wyrmling's Fang",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "CxgX2S63C5iu5kxU",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "thrashing-dragon",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Thrashing Dragon (Strike)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Thrown</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>With a quick flick of his wrist, the disciple hurls a blade deeply into his foe with blinding speed. The initiator must make a ranged attack against a target by throwing a light weapon with a range increment (such as a dagger) or a weapon from an associated Thrashing Dragon weapon group (improvised weapon penalties apply if applicable). If this attack is successful, the attack inflicts an additional 1d6 points of damage.</p>",
+      "summary": "Thrown weapon inflicts an additional 1d6 points of damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "110",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "ranged",
+      "attackBonus": "",
+      "damage": "1d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Wyrmling's_Fang"
+    }
+  }
+}

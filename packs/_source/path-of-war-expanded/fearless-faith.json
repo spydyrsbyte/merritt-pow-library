@@ -1,0 +1,90 @@
+{
+  "_id": "cGrMBVPcJNnyCBlM",
+  "_key": "!items!cGrMBVPcJNnyCBlM",
+  "name": "Fearless Faith",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "tJX3JozhJy3RlEeE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "sleeping-goddess",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sleeping Goddess (Counter)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal or 60 ft. (see text)</p>\n<p><strong>Target</strong> You or one ally (see text)</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>You know that fear is as great an enemy as the foes in front of you, and through this knowledge and your faith in yourself, you can power through even the most terrifying situations. You can initiate this counter when you would become shaken, frightened, or panicked. You reduce the fear by one step (from panicked to frightened, frightened to shaken, or shaken to unafraid), and are treated as having successfully saved against the effect for the purposes of determining if you can be affected again.</p>\n<p><strong>Augment:</strong> You can augment this maneuver in one or more of the following ways:</p>\n<ul><li>For every 2 power points you spend, the fear is reduced by an additional step.</li><li>If you expend your psionic focus while initiating this counter, you can use it in response to an ally within 60 feet becoming shaken, frightened, or panicked. If you do, you apply the effects of this counter to that ally rather than yourself.</li></ul>",
+      "summary": "You reduce the effects of a fear effect as it happens."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "156-157",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "GcN9JgbNFMHIqgGA": {
+        "_id": "GcN9JgbNFMHIqgGA",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You or one ally (see text)"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Fearless_Faith"
+    }
+  }
+}

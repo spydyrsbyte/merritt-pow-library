@@ -1,0 +1,93 @@
+{
+  "_id": "F0dQxeR11dKxuVsc",
+  "_key": "!items!F0dQxeR11dKxuVsc",
+  "name": "Smashing Shell",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "NYv2Jy0frkHmyirj",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "iron-tortoise",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Iron Tortoise (Strike)</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> 1 Iron Tortoise Maneuver</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Saving Throw</strong> Fortitude partial</p>\n<hr>\n<p>The Iron Tortoise disciple is a master of using his shield both for offense and defense. By bringing his shield to bear and stepping in to meet a foe with a powerful and unexpected shield bash, the disciple may daze his foe into defeat. The initiator makes a shield bash attempt against his opponent, if successful this strike inflicts an additional 4d6 points of damage and has a chance to daze the target on a failed Fortitude save (DC 14 + initiation modifier).</p>",
+      "summary": "Make a shield bash that catches an opponent flat-footed, inflicts shield bash damage plus an additional 4d6 damage, chance to daze."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "72-73",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "4d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "fort",
+        "dc": "",
+        "description": "negates dazed"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "8Tn5M7Sb": {
+        "name": "Dazed, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Dazed (Smashing Shell)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "dazed"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Smashing_Shell"
+    }
+  }
+}

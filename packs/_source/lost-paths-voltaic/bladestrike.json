@@ -1,0 +1,91 @@
+{
+  "_id": "awpSrncf5vn6VGXd",
+  "_key": "!items!awpSrncf5vn6VGXd",
+  "name": "Bladestrike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "wbzsktBCZItAZ9aH",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "spark-of-battle",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Spark of Battle (Counter)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> See text</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>When an enemy's melee attack with a manufactured weapon would successfully strike the initiator, the initiator can make a free sunder attempt that does not provoke attacks of opportunity against the enemy's weapon, using any weapon they are currently wielding (including an unarmed strike or natural attack). If this attack reduces the weapon to the broken condition and the penalties for the weapon being broken would cause the original attack roll to miss, or if the enemy's weapon is destroyed, the triggering attack is treated as a miss.</p>\n<p><strong>Special: </strong>If the initiator has the Spark of Inspiration feat, they may spend an additional stamina point when activating this maneuver to ignore an amount of the targeted weapon's hardness equal to their initiator level.</p>",
+      "summary": "You deflect an opponent's weapon, damaging it in the process."
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "13",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "hC3EXjv3XXKsTvP5": {
+        "_id": "hC3EXjv3XXKsTvP5",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "mcman",
+        "maneuverType": "sunder",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "See text"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Bladestrike"
+    }
+  }
+}

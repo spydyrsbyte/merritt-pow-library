@@ -1,0 +1,75 @@
+{
+  "_id": "GUvBjgodB3N2hJaw",
+  "_key": "!items!GUvBjgodB3N2hJaw",
+  "name": "Elemental Form (Earth)",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5111000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p>The form of a Huge earth elemental.</p>"
+    },
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "hxJp3Qgi": {
+        "_id": "hxJp3Qgi",
+        "formula": "2",
+        "target": "size",
+        "type": "untyped"
+      },
+      "AQpomxWH": {
+        "_id": "AQpomxWH",
+        "formula": "8",
+        "target": "str",
+        "type": "size"
+      },
+      "c9s1IP8E": {
+        "_id": "c9s1IP8E",
+        "formula": "-2",
+        "target": "dex",
+        "type": "size"
+      },
+      "keQJ2wHq": {
+        "_id": "keQJ2wHq",
+        "formula": "4",
+        "target": "con",
+        "type": "size"
+      },
+      "HZOgnSoo": {
+        "_id": "HZOgnSoo",
+        "formula": "6",
+        "target": "nac",
+        "type": "untyped"
+      },
+      "dRlGG1u0": {
+        "_id": "dRlGG1u0",
+        "formula": "max(60, @traits.senses.dv.total)",
+        "target": "sensedv",
+        "type": "untyped",
+        "operator": "set",
+        "priority": -1
+      }
+    },
+    "contextNotes": {
+      "6ouXgD6bp0oasEGO": {
+        "target": "ac",
+        "text": "Immune to bleed, critical hits and sneak attacks."
+      }
+    },
+    "dr": [
+      {
+        "formula": "5",
+        "types": []
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

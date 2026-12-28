@@ -1,0 +1,82 @@
+{
+  "_id": "1Qmax1h6iUS1a3Fl",
+  "_key": "!items!1Qmax1h6iUS1a3Fl",
+  "name": "Bloodline Haste",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5064000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p>The effects of <em>haste</em> while bloodraging.</p>"
+    },
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "O3PJET2P": {
+        "_id": "O3PJET2P",
+        "formula": "1",
+        "target": "attack",
+        "type": "haste"
+      },
+      "b7LGso1q": {
+        "_id": "b7LGso1q",
+        "formula": "1",
+        "target": "ac",
+        "type": "haste"
+      },
+      "n4DzL1cs": {
+        "_id": "n4DzL1cs",
+        "formula": "1",
+        "target": "ref",
+        "type": "dodge"
+      },
+      "5dHauppd": {
+        "_id": "5dHauppd",
+        "formula": "min(@movement.land.base, 30)",
+        "target": "landSpeed",
+        "type": "enh"
+      },
+      "LlWAUgGP": {
+        "_id": "LlWAUgGP",
+        "formula": "min(@movement.climb.base, 30)",
+        "target": "climbSpeed",
+        "type": "enh"
+      },
+      "kgbwcXyC": {
+        "_id": "kgbwcXyC",
+        "formula": "min(@movement.swim.base, 30)",
+        "target": "swimSpeed",
+        "type": "enh"
+      },
+      "5SOLBgAw": {
+        "_id": "5SOLBgAw",
+        "formula": "min(@movement.burrow.base, 30)",
+        "target": "burrowSpeed",
+        "type": "enh"
+      },
+      "4QCu6Rco": {
+        "_id": "4QCu6Rco",
+        "formula": "min(@movement.fly.base, 30)",
+        "target": "flySpeed",
+        "type": "enh"
+      }
+    },
+    "contextNotes": {
+      "QH92zKgcNsPtgwu2": {
+        "target": "attack",
+        "text": "One extra attack at the highest base attack bonus on a full attack."
+      }
+    },
+    "changeFlags": [
+      "haste"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

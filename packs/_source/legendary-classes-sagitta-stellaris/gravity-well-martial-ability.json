@@ -1,0 +1,99 @@
+{
+  "_id": "JnUv6CA6VDHCwos7",
+  "_key": "!items!JnUv6CA6VDHCwos7",
+  "name": "Gravity Well (martial ability)",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "YDJlZSE7HncZnmpV",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "sagitta-stellaris",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sagitta Stellaris (Counter)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Sagitta Stellaris maneuvers</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous, and 1 round</p>\n<hr>\n<p>You fire a sudden shot that drastically increases the target's gravity towards selective objects. You can initiate this counter in response to an attack being made against you or an ally by a creature you can see. Make a ranged attack against that creature. If it hits, it deals weapon damage as normal, the creature is pushed 20 feet. in any direction you choose except directly towards you, and for 1 round, whenever an enemy within 100 feet. of the struck creature makes a ranged attack (including attacks made by the creature itself ), there is a 50% chance that the ranged attack is instead redirected and resolved against the affected creature, using the same attack roll without any modifications (such as from cover or range increments). Whenever an attack is redirected towards the affected creature, subtract 10% from the redirection chance - the effect ends early if the chance reaches 0%.</p>\n<p>This effect is obvious to all creatures in range while it is active. If you successfully used this counter in response to an enemy ranged attack, the triggering attack is also subject to the redirection chance. Enemy [Trail] strikes ignore this redirection chance.</p>",
+      "summary": "Knock away an attacking enemy and make enemy ranged attacks attracted to them for 1 round."
+    },
+    "sources": [
+      {
+        "title": "Legendary Classes: Sagitta Stellaris",
+        "pages": "12",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "strike": {
+      "weapon": "ranged",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "hq9qM8yo": {
+        "name": "Gravity well",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Gravity well",
+          "img": "icons/skills/melee/shield-block-gray-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>50% chance that ranged attacks within 100 ft. are redirected to this creature, -10% per redirected attack.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "Anqz7Qm5": {
+        "text": "The creature is pushed 20 ft.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Gravity_Well_(martial_ability)"
+    }
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "_id": "nxF3pn0QemUBhJu2",
+  "_key": "!items!nxF3pn0QemUBhJu2",
+  "name": "Corpse Strength",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "RFhNkREHvhUuppkG",
+  "sort": 6045000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Animus Adept"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "64-67",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "SoteB2xP9DtlTDLN": {
+        "_id": "SoteB2xP9DtlTDLN",
+        "name": "Cast",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "duration": {
+          "value": "max(1, 1 + @initiation)",
+          "units": "round"
+        }
+      },
+      "fjyfVQ8RJRTFzezj": {
+        "_id": "fjyfVQ8RJRTFzezj",
+        "name": "Cast on a Strike",
+        "sort": 100000,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "1",
+            "per": "round"
+          }
+        },
+        "duration": {
+          "value": "max(1, 1 + @initiation)",
+          "units": "round"
+        }
+      },
+      "MCCsI54IqTCjVc6h": {
+        "_id": "MCCsI54IqTCjVc6h",
+        "name": "Cast on Allies",
+        "sort": 200000,
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "allies within 30 ft."
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "duration": {
+          "value": "max(1, 1 + @initiation)",
+          "units": "round"
+        }
+      }
+    },
+    "scriptCalls": {
+      "HXYNX6mo": {
+        "_id": "HXYNX6mo",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The affected ally gains a +4 profane bonus to Strength and a +2 bonus on saving throws made to resist spells and effects that utilize negative energy, inflict negative levels, deal ability damage or ability drain, or inflict ability penalties. In addition, the affected ally heals from negative energy damage and takes damage from cure spells or similar effects, as if they were an undead creature.</p>"
+    },
+    "tag": "corpseStrength",
+    "tags": [
+      "Martial Glyph"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "SoteB2xP9DtlTDLN": {
+          "animus": 1,
+          "to": "target",
+          "feet": "25 + 5 * floor(@initiator / 2)",
+          "selfToo": true,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.8zopKGJ4DE8mf1qd",
+              "level": "@initiator",
+              "duration": "max(1, 1 + @initiation)",
+              "unique": true
+            }
+          ]
+        },
+        "fjyfVQ8RJRTFzezj": {
+          "animus": 1,
+          "to": "target",
+          "feet": "25 + 5 * floor(@initiator / 2)",
+          "selfToo": true,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.8zopKGJ4DE8mf1qd",
+              "level": "@initiator",
+              "duration": "max(1, 1 + @initiation)",
+              "unique": true
+            }
+          ]
+        },
+        "MCCsI54IqTCjVc6h": {
+          "animus": 1,
+          "to": "targets",
+          "feet": "30",
+          "selfToo": true,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.8zopKGJ4DE8mf1qd",
+              "level": "@initiator",
+              "duration": "max(1, 1 + @initiation)",
+              "unique": true
+            }
+          ],
+          "level": 4,
+          "max": "max(1, @initiation)"
+        }
+      }
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 3,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

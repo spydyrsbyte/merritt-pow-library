@@ -1,0 +1,36 @@
+{
+  "_id": "IAoLkCA6rdAlZlVC",
+  "_key": "!items!IAoLkCA6rdAlZlVC",
+  "name": "Stances (Animus Adept)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "7DcpxXI1BsH1NCwk",
+  "sort": 101000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>At 4th level, an animus adept learns a new stance from any of the disciplines available to him as an animus adept. He must meet the stance’s prerequisites to learn it, as normal.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Animus Adept"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "64-67",
+        "publisher": "Dreamscarred Press"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Animus_Adept"
+    }
+  }
+}

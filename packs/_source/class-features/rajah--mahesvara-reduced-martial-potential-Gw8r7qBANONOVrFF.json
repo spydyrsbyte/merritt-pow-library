@@ -1,0 +1,33 @@
+{
+  "_id": "Gw8r7qBANONOVrFF",
+  "_key": "!items!Gw8r7qBANONOVrFF",
+  "name": "Reduced Martial Potential",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "KD1zXhaRzf4BGSqX",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "reducedMartialPotential",
+    "description": {
+      "value": "<p>A mahesvara gains the ability to call upon powerful champions and bound equipment, but sacrifices much of their ability as combatants in return. A mahesvara uses the Table: Archetype Maneuver Progression to determine their maneuvers known, readied, stances known, and maximum maneuver level.</p><p><em>This ability modifies Maneuvers, Maneuvers Readied, and Stances Known abilities.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

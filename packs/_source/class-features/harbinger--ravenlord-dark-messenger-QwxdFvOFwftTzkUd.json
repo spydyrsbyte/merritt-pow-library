@@ -1,0 +1,39 @@
+{
+  "_id": "QwxdFvOFwftTzkUd",
+  "_key": "!items!QwxdFvOFwftTzkUd",
+  "name": "Dark Messenger",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "XMO8dbtnaJHqCbxq",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "darkMessenger",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>A ravenlord is served by a raven-like bird, known as his dark messenger. The dark messenger functions as a bird animal companion (using the ravenlord's level as his effective druid level) with the following exceptions:</p><ul><li>The dark messenger's Intelligence score is equal to the ravenlord's. The ravenlord does not need to use the Handle Animal skill to handle or direct it; it can act normally for a creature of its intelligence.</li><li>The dark messenger always acts on the same initiative count as the ravenlord.</li><li>The ravenlord may communicate telepathically with his dark messenger provided the two are within one mile of each other. The dark messenger always obeys the ravenlord's orders to the best of its ability, and will exercise its own initiative to promote the ravenlord's interests and safety.</li><li>When slain, the dark messenger deals 1d6 points of Constitution damage to the ravenlord, then re-forms 24 hours later, reappearing on its master's shoulder with full hit points.</li><li>The dark messenger does not gain bonus tricks or the share spells ability.</li></ul><p><em>This ability replaces ill tidings.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

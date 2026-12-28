@@ -1,0 +1,33 @@
+{
+  "_id": "Y3IhKcRt18SvZ11F",
+  "_key": "!items!Y3IhKcRt18SvZ11F",
+  "name": "No Gods",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "fMg2I5jnlya7ViFW",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "tag": "noGods",
+    "description": {
+      "value": "<p>The populist has renounced divinity. They lose access to all supernatural Disciplines granted by epilektoi levels, but gain access to Roaring Mouse, if they did not have it already. They may replace any maneuvers from the lost disciplines with those from their remaining disciplines. They additionally lose access to all supernatural implacabilities. If they knew a supernatural implacability, they may replace it with another they meet the prerequisites for.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

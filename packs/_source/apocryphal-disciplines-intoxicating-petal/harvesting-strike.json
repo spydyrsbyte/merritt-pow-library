@@ -1,0 +1,112 @@
+{
+  "_id": "IrJ54XPoPP707Ftq",
+  "_key": "!items!IrJ54XPoPP707Ftq",
+  "name": "Harvesting Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "TYvJAsSnSLiEsJ5K",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "intoxicating-petal",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [
+      "Sprout"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Intoxicating Petal (Strike) [Sprout]</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Intoxicating Petal maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee or ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>With the harvest done, the work begins anew. Make an attack. If it hits, the target is inflicted with [sprout 8] and takes an additional 12d6 damage. If it is already sprouted, this additional damage increases to 16d6 and you may tear off up to 4 stacks of sprout from the target (before the sprout from this strike is inflicted).</p>",
+      "summary": ""
+    },
+    "sources": [
+      {
+        "title": "Apocryphal Disciplines — Intoxicating Petal",
+        "pages": "7",
+        "publisher": "Studio M—"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "tJxVZwJC": {
+        "name": "Sprout 8",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Sprout 8",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "description": {
+              "value": "<p>Sprout: [[8]] stacks.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Harvesting_Strike",
+      "attackOptions": {
+        "7jyPnw8X": {
+          "any": true,
+          "label": "Target not sprouted",
+          "dice": {
+            "count": "12",
+            "size": "6"
+          },
+          "checked": true
+        },
+        "oxhw8oKa": {
+          "any": true,
+          "label": "Target sprouted",
+          "dice": {
+            "count": "16",
+            "size": "6"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "_id": "QiJGBX8mTMvm2AGv",
+  "_key": "!items!QiJGBX8mTMvm2AGv",
+  "name": "Storm of Steel",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "nstySrj5J6Qd9QHH",
+  "sort": 6038000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The zealot's attacks strain and crack the bounds of reality, allowing him to strike once to cause a whole wave of foes to fall. At 8th level, the zealot gains the ability to augment his strikes in one or more of the following ways:</p><ul><li>For every power point the zealot spends, this strike deals an additional 1d8 points of damage of the zealot's active energy type. For every 2d8 he increases the damage by, the save DC of this strike increases by +1. If the strike deals damage multiple times (such as by multiple attacks or a longer duration than one attack), this additional damage is only added to the first instance of damage (though it is dealt to each target in the case of area of effect strikes).</li><li>If the zealot spends power points equal to the maximum number of power points he can spend to augment a maneuver (3 at 8th level, 4 at 12th level, and so on), his strike affects all opponents within a 15-foot cone or 20-foot line originating from the zealot. The zealot makes a single attack roll and compares it to the AC of each creature within the area. If the strike allows a saving throw, each target may make one. Only strikes with an initiation action of 1 standard action may be augmented in this fashion, and this augment replaces the strike's normal targets and affected area.</li></ul>"
+    },
+    "tag": "stormOfSteel",
+    "tags": [
+      "Mission"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "attackOptions": {
+        "damage": {
+          "label": "Storm of Steel (power points, 1d8 each)",
+          "maneuver": "strike",
+          "own": true,
+          "amount": "1 + floor(@initiator / 4)",
+          "first": true,
+          "spend": {
+            "tag": "powerPoints"
+          },
+          "dice": {
+            "count": "@amount",
+            "size": 8
+          },
+          "dc": "floor(@amount / 2)",
+          "note": "damage of your active energy type"
+        },
+        "area": {
+          "label": "Storm of Steel (15-foot cone or 20-foot line)",
+          "maneuver": "strike",
+          "own": true,
+          "spend": {
+            "tag": "powerPoints",
+            "cost": "1 + floor(@initiator / 4)"
+          },
+          "note": "affects all opponents in a 15-foot cone or 20-foot line"
+        }
+      }
+    }
+  }
+}

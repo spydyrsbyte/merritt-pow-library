@@ -1,0 +1,34 @@
+{
+  "_id": "Lu77qVtmBn8vzmk4",
+  "_key": "!items!Lu77qVtmBn8vzmk4",
+  "name": "Mount",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "B1NZPkixknzdJGcp",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ],
+    "tag": "mount",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 1st level, an ambu-lancer gains the service of a loyal and trusty steed to carry her into battle. This mount functions as a druid's Animal Companion, using the ambu-lancer's level as her effective druid level. The creature must be one that she is capable of riding and is suitable as a mount. A Medium-sized ambu-lancer can select a camel or a horse. A Small-sized ambu-lancer can select a pony or wolf, but can also select a boar or a dog if she is at least 4th level. At the GM's option, other animals may be suitable mounts for an ambu-lancer to select.</p><p>An ambu-lancer's bond with her mount is strong, with the pair learning to anticipate each other's moods and moves. An ambu-lancer does not take an armor check penalty on Ride checks while riding her mount. The mount is always considered combat trained and begins play with Light Armor Proficiency as a bonus feat.</p><p>Should an ambu-lancer's mount die, she may find another mount to serve her after 1 week of mourning.</p><p><em>This ability replaces one of the medic's expertises gained at 1st level.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

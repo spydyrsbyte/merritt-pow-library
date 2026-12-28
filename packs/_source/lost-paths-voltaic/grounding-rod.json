@@ -1,0 +1,90 @@
+{
+  "_id": "3IGxR0StrjrnNQE5",
+  "_key": "!items!3IGxR0StrjrnNQE5",
+  "name": "Grounding Rod",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "wbzsktBCZItAZ9aH",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "spark-of-battle",
+    "level": 3,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Spark of Battle (Counter)</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> see text</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>When the initiator would be the target of a spell, power, or ability that deals electricity damage and grants a saving throw, they may make an Acrobatics check in place of the saving throw. If successful, they are not damaged by the effect and may redirect it, either making a free melee attack against an adjacent opponent and adding the electricity damage they would have taken to the damage dealt by the attack, or choosing a new target within 30 feet. If there  is no valid target for the initiator to attack or redirect the effect to, they cannot activate this counter and must save against the effect as normal. If the initiator chooses a new target for the effect, they are treated in all ways as though they were original target of the spell, making their own saving throw against its effects.</p>\n<p><strong>Special: </strong>If the initiator has the Spark of Inspiration feat, they may spend an additional stamina point when activating this maneuver to activate it even if there is no valid target to redirect the ability to, instead thrusting their weapon into the ground and letting the energy disperse. By spending 3 additional points of stamina, they may use this ability to redirect a cold, fire, negative energy, or sonic spell, power, or ability that grants a saving throw.</p>",
+      "summary": "Your successful Acrobatics check allows you to absorb and redirect an electrical attack."
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "15-16",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "Onc4QXHzyhhV3I6g": {
+        "_id": "Onc4QXHzyhhV3I6g",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "see text"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "acrobatics",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Grounding_Rod"
+    }
+  }
+}

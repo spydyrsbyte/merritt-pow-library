@@ -1,0 +1,82 @@
+{
+  "_id": "C6d14MFF2QAkaEbJ",
+  "_key": "!items!C6d14MFF2QAkaEbJ",
+  "name": "Ill Intentions",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FAwVhvMnE2conGzA",
+  "sort": 811000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>Those cornered by the harbinger and her allies feel the weight of her malice pressing down against them. Starting at 8th level, whenever a harbinger and one or more of her allies flank a creature, that creature suffers a –2 penalty on saving throws and skill checks.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "cYxv17kQHF1XEIxc": {
+        "_id": "cYxv17kQHF1XEIxc",
+        "name": "Ill Intentions",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "target": {
+          "value": "creatures flanked by the harbinger and an ally"
+        }
+      }
+    },
+    "scriptCalls": {
+      "S9ExBvHh": {
+        "_id": "S9ExBvHh",
+        "name": "Penalize the targets",
+        "value": "const { placeBuff } = game.modules.get(\"merritt-pow\").api;\nconst targets = [...game.user.targets].filter((target) => target.actor && target.actor !== actor);\nif (!targets.length) {\n  ui.notifications.warn(\"MERRITT_POW.Harbinger.NoTargets\", { localize: true });\n  shared.reject = true;\n  return;\n}\nfor (const target of targets) {\n  if (!await placeBuff({ source: item, target: target.actor, buff: item.getFlag(\"merritt-pow\", \"buff\") })) shared.reject = true;\n}",
+        "category": "use"
+      },
+      "dL6vAhxM": {
+        "_id": "dL6vAhxM",
+        "name": "Penalize flanked targets",
+        "value": "const [actionUse] = args;\nif (!actionUse.shared.config.flanking || !actionUse.action.hasAttack) return;\nconst { placeBuff } = game.modules.get(\"merritt-pow\").api;\nfor (const target of [...game.user.targets]) {\n  if (target.actor && target.actor !== actor) await placeBuff({ source: item, target: target.actor, buff: item.getFlag(\"merritt-pow\", \"buff\") });\n}",
+        "category": "merritt-qol-custom"
+      }
+    },
+    "tag": "illIntentions"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Harbinger",
+      "buff": "Compendium.merritt-pow-library.class-features.Item.A9P9cz34eXgoFd9S"
+    },
+    "merritt-qol": {
+      "scriptHooks": {
+        "dL6vAhxM": {
+          "hook": "pf1.action.prepared",
+          "runOn": "user"
+        }
+      }
+    }
+  }
+}

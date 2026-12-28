@@ -1,0 +1,72 @@
+{
+  "_id": "2rhJXQtANMl2Gr2j",
+  "_key": "!items!2rhJXQtANMl2Gr2j",
+  "name": "Dispelling Strikes",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5164000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 1st level, when you confirm a critical hit against a target, you can also attempt to dispel the target as if you had cast @UUID[Compendium.pf1.spells.gmgwyjfpeuuc4t4o]{Dispel Magic} as a bloodrager spell and used the targeted dispel function. You can dispel only a single magical effect per use of this ability, and you can use this ability against a particular creature only once per day.</p>\n<p>At 8th level, you gain a +2 bonus on your dispel check when using this ability.</p>\n<p>At 20th level, you can attempt to dispel all magical effects on your target when using this ability.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "actions": {
+      "NZIPFKcv9zRb3ioy": {
+        "_id": "NZIPFKcv9zRb3ioy",
+        "sort": 0,
+        "name": "Dispel the Target",
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "spec"
+        },
+        "target": {
+          "value": "creature critically hit, once per day"
+        },
+        "actionType": "other"
+      }
+    },
+    "contextNotes": {
+      "Qw0n1SG97m9TWnsF": {
+        "target": "critical",
+        "text": "The target can be dispelled with Dispelling Strikes."
+      }
+    },
+    "scriptCalls": {
+      "t7E2EpLV": {
+        "_id": "t7E2EpLV",
+        "name": "Dispel check",
+        "value": "const level = item.$meta.class?.system.level ?? 0;\nconst roll = await new Roll.defaultImplementation(`1d20 + ${level}${level >= 8 ? \" + 2\" : \"\"}`).evaluate({ allowInteractive: false });\n(shared.templateData.footnotes ??= []).push({ text: game.i18n.format(\"MERRITT_POW.Mystic.CasterLevel\", { total: roll.total }) + ` (${roll.formula})` });",
+        "category": "use"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    }
+  }
+}

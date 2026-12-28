@@ -1,0 +1,90 @@
+{
+  "_id": "ageP8n6I29GIoswL",
+  "_key": "!items!ageP8n6I29GIoswL",
+  "name": "Chronal Fission",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "uhzMCCIjgOj0H18D",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "riven-hourglass",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Riven Hourglass (Stance)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Riven Hourglass maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>You enter a meditative trance, manipulating your personal time to react faster than you otherwise would be able to. While you maintain this stance, you may initiate a single counter each round without using an immediate action. This expends the counter as normal. You can use this stance's effect to initiate a counter even if you have already used an immediate action this round.</p>",
+      "summary": "You can initiate one counter per round without using an immediate action."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "145",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "cxNQmpvC7DgqObnm": {
+        "_id": "cxNQmpvC7DgqObnm",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Chronal_Fission"
+    }
+  }
+}

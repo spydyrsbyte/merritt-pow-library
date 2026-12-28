@@ -1,0 +1,93 @@
+{
+  "_id": "zGpQkqhXHzUoNAf2",
+  "_key": "!items!zGpQkqhXHzUoNAf2",
+  "name": "Lockdown Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "hkqz3Yhqfmk1d5cT",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "mangled-gear",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Mangled Gear (Strike)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Mangled Gear Maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> melee or ranged attack</p>\n<p><strong>Target</strong> one creature or object</p>\n<p><strong>Duration</strong> 1 round/level</p>\n<p><strong>Saving Throw</strong> Fortitude Partial, see text</p>\n<hr>\n<p>You channel a disruptive burst of energy through your attack, either rendering a piece of equipment or a creature's body nonfunctional. Make an attack or sunder attempt which does not provoke an attack of opportunity. Either way, it deals 6d6 additional points of damage. If an object is targeted, it is rendered nonfunctional for the duration of this maneuver. If a creature is struck, it must succeed on a fortitude save or be paralyzed for the duration of this maneuver. This affects creatures which are normally immune to paralysis, but creatures are allowed a new save every round to escape paralysis.</p>",
+      "summary": "Attack deals 6d6 additional points of damage, shuts down machines, can paralyze creatures."
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "78-79",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "6d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "fort",
+        "dc": "",
+        "description": "negates paralyzed; new save every round"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "DaO2RgXQ": {
+        "name": "Paralyzed, rounds",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Paralyzed (Lockdown Strike)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiator",
+              "end": "initiative"
+            },
+            "conditions": [
+              "paralyzed"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Lockdown_Strike"
+    }
+  }
+}

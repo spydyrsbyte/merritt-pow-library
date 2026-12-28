@@ -1,0 +1,128 @@
+{
+  "_id": "1gU2aZDf8FgrhiWT",
+  "_key": "!items!1gU2aZDf8FgrhiWT",
+  "name": "Charge of Dismay",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "TbWeWUeS1PJpvqJe",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "eternal-guardian",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [
+      "Fear"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Eternal Guardian (Strike) [Fear]</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Eternal Guardian maneuvers</p>\n<p><strong>Initiation Action</strong> 1 full-round action</p>\n<p><strong>Range</strong> Melee attack and 30 ft. (see text)</p>\n<p><strong>Target</strong> One creature (see text)</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>The disciple barrels through the enemy lines, terrifying his foes. Make a charge attack that does not provoke attacks of opportunity. If it hits, it deals weapon damage as normal plus an additional 6d6 points of damage, and all opponents (including the target) within 30 feet must succeed at a Will save (DC 16 + your initiation modifier) or become frightened for 1d4 rounds and shaken for one minute after. Creatures with more hit dice than your initiator level cannot become frightened by this strike, although they still become shaken on a failed save. Any creature that starts its turn without line of sight to you can make another saving throw to end this effect.</p>",
+      "summary": "Charge attack that deals +6d6 damage, does not provoke attacks of opportunity, and may frighten nearby enemies."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "127",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "6d6",
+      "damageTypes": [],
+      "activation": "full",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "negates"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "UOF1FIaq": {
+        "name": "Frightened, 1d4 rounds",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Frightened (Charge of Dismay)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1d4",
+              "end": "initiative"
+            },
+            "conditions": [
+              "frightened"
+            ]
+          },
+          "flags": {}
+        }
+      },
+      "2dSNDcqE": {
+        "name": "Shaken, 1 minute",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Shaken (Charge of Dismay)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "minute",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "shaken"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Charge_of_Dismay",
+      "attackOptions": {
+        "Q5Ch7RN7": {
+          "any": true,
+          "label": "Charge",
+          "attack": "2",
+          "checked": true
+        }
+      }
+    }
+  }
+}

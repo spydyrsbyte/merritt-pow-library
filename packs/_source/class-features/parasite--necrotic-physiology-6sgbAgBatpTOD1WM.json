@@ -1,0 +1,87 @@
+{
+  "_id": "6sgbAgBatpTOD1WM",
+  "_key": "!items!6sgbAgBatpTOD1WM",
+  "name": "Necrotic Physiology",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "X96OD09ELoWLiaVp",
+  "sort": 6097000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "contextNotes": {
+      "RbINNsfYKUjCat3D": {
+        "target": "effect",
+        "text": "Healed by negative energy and harmed by positive energy."
+      }
+    },
+    "actions": {
+      "TzdgBbNdZ0lBODys": {
+        "_id": "TzdgBbNdZ0lBODys",
+        "name": "Choose",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "GMxI1lcA": {
+        "_id": "GMxI1lcA",
+        "name": "Choose",
+        "value": "if (action.name !== \"Choose\") return;\nshared.reject = true;\ngame.modules.get(\"merritt-pow\").api.openChoices(item);",
+        "category": "use"
+      }
+    },
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The parasite is healed by negative energy as if they were undead. If they take this mutation a second time, the parasite becomes immune to death effects and energy drain. Upon selecting this mutation they may trade access to one martial discipline for Unquiet Grave instead. The parasite must be at least 8th level before selecting this mutation a second time.</p>"
+    },
+    "tag": "necroticPhysiology",
+    "tags": [
+      "Mutation"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "disciplines": {
+        "choice": [
+          {
+            "count": 1,
+            "options": [
+              "unquiet-grave"
+            ],
+            "alignment": ""
+          }
+        ]
+      }
+    }
+  }
+}

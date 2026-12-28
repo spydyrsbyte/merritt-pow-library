@@ -1,0 +1,44 @@
+{
+  "_id": "vQI9HWcCMvkaJiCb",
+  "_key": "!items!vQI9HWcCMvkaJiCb",
+  "name": "Ascendant Abomination",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "rvhJENF9fQMsvqM9",
+  "sort": 2011000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 20th level, the parasite transforms into a potent and nigh-invulnerable entity capable of adapting to most any circumstance. Whenever the parasite meditates to change their readied maneuvers, they may exchange one of their mutations for another which they meet the prerequisites for. In addition, if the parasite is slain, they are automatically restored to life after 24 hours as per <em>true resurrection</em> unless a <em>wish</em>, <em>miracle</em>, or similar effect is used on their corpse to terminate their existence.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "contextNotes": {
+      "RCPdV2SpMdlA3rxM": {
+        "target": "effect",
+        "text": "If slain, you return to life after 24 hours."
+      }
+    },
+    "tag": "ascendantAbomination"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Parasite"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "_id": "WLvJp50pCCuMjuTT",
+  "_key": "!items!WLvJp50pCCuMjuTT",
+  "name": "Thieving Gambit",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U0EWqhojOpVLboqG",
+  "sort": 6014000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "changes": {
+      "xrpy2uCC": {
+        "_id": "xrpy2uCC",
+        "formula": "-@item.level",
+        "target": "ac",
+        "type": "untyped"
+      }
+    },
+    "contextNotes": {
+      "R3AktABtoo5G0t6u": {
+        "target": "effect",
+        "text": "+2 damage against the warlord."
+      }
+    },
+    "tag": "thievingRewardBuff",
+    "description": {
+      "value": "<p>Penalty to Armor Class, and +2 on damage rolls against the warlord.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

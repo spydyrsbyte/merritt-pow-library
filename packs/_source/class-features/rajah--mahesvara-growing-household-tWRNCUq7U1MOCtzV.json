@@ -1,0 +1,33 @@
+{
+  "_id": "tWRNCUq7U1MOCtzV",
+  "_key": "!items!tWRNCUq7U1MOCtzV",
+  "name": "Growing Household",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "KD1zXhaRzf4BGSqX",
+  "sort": 6009000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "growingHousehold",
+    "description": {
+      "value": "<p>At 14th level the mahesvara's ability to draw upon their chosen legends increases, granting them an additional lesser servant. At the beginning of each day they may choose a second constellation with a champion form with a burn cost of 5 or lower (before abilities that would reduce the cost). They may summon that champion (at normal cost) following the normal limitations and exceptions for their servants and treating this lesser servant as a servant for the purpose of their other class abilities.</p><p>At 16th level and every 2 rajah levels thereafter, the maximum essence burn cost of constellations that they can select as their lesser servant increases by 1.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,82 @@
+{
+  "_id": "zuQ4Te0lOuMiHhFx",
+  "_key": "!items!zuQ4Te0lOuMiHhFx",
+  "name": "Demonic Aura",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5042000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 16th level, when entering a bloodrage you can choose to exude an aura of fire. The aura is a 5-foot burst centered on you, and deals 2d6 + your Constitution modifier points of fire damage to creatures that end their turns within it.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "actions": {
+      "ubnI6jXrNXfw6ddF": {
+        "_id": "ubnI6jXrNXfw6ddF",
+        "sort": 0,
+        "name": "Demonic Aura",
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "spec"
+        },
+        "target": {
+          "value": "creatures ending their turn within 5 feet"
+        },
+        "actionType": "other",
+        "damage": {
+          "parts": [
+            {
+              "formula": "2d6 + @abilities.con.mod",
+              "types": [
+                "fire"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "tags": [
+      "16th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.VfKAXUWZSUfap6l8"
+        ],
+        "not": []
+      }
+    }
+  }
+}

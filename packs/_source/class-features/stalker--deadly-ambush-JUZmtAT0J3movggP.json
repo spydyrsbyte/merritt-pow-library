@@ -1,0 +1,43 @@
+{
+  "_id": "JUZmtAT0J3movggP",
+  "_key": "!items!JUZmtAT0J3movggP",
+  "name": "Deadly Ambush",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "F74dANMyfMAOHfjW",
+  "sort": 6016000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "w8laaGAdBlcsUADK": {
+        "target": "attack",
+        "text": "Deadly strike also applies against flat-footed targets and targets denied their Dexterity bonus."
+      }
+    },
+    "tag": "deadlyAmbush",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The stalker with this art may now use his deadly strike class feature against flat- footed targets and targets that are being denied the Dexterity modifier to their AC as well as on critical hits and when focusing his <em>ki</em> to read his opponent.</p>"
+    },
+    "tags": [
+      "Stalker Art"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

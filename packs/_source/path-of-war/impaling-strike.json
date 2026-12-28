@@ -1,0 +1,73 @@
+{
+  "_id": "cAkICxpmoxwVNEwV",
+  "_key": "!items!cAkICxpmoxwVNEwV",
+  "name": "Impaling Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "mHv9O2b6nkbBb5Fk",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "primal-fury",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Primal Fury (Strike)</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> One Primal Fury maneuver</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<p><strong>Saving Throw</strong> Fortitude partial</p>\n<hr>\n<p>The disciple who has reached this level of mastery in the art of Primal Fury has learned that by striking to a foe's heart and center with a singular but powerful blow, it causes the foe's ability to withstand punishment to falter. The initiator makes an attack against his target and if successful, inflicts an additional 4d6 points of damage to this attack which ignores damage reduction. The target must make a Fortitude save (DC 14 + primary initiation modifier) or suffer an additional 1d4 points of Constitution damage from being hit in a vital area. Targets immune to critical hits are not subject to this Constitution damage.</p>",
+      "summary": "Melee attack adds +4d6 damage and ignores damage reduction and hardness and inflicts 1d4 points of Constitution damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "79",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "4d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "fort",
+        "dc": "",
+        "description": "negates [[1d4]] Constitution damage"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "KznIiArH": {
+        "text": "Ignores damage reduction.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Impaling_Strike"
+    }
+  }
+}

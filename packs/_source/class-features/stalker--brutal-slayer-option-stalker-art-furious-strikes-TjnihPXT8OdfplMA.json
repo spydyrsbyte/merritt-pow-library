@@ -1,0 +1,49 @@
+{
+  "_id": "TjnihPXT8OdfplMA",
+  "_key": "!items!TjnihPXT8OdfplMA",
+  "name": "Furious Strikes",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "leAKKl0854ktMsQu",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "furiousStrikes",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The Strength bonus granted by the brutal slayer's brutal strikes ability increases by +2. In addition, he treats his class level as his base attack bonus for the purposes of qualifying for critical feats. If the brutal slayer possesses fighter levels, he also adds his brutal slayer level to his fighter level for the purposes of qualifying for critical feats.</p>"
+    },
+    "tags": [
+      "Stalker Art"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.archetypes.Item.uHxWkAfjFvoijm52"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

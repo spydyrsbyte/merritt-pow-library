@@ -1,0 +1,99 @@
+{
+  "_id": "G4Q8UeRPSkYSsuyg",
+  "_key": "!items!G4Q8UeRPSkYSsuyg",
+  "name": "Feasting Wraith Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "eVTOhEgrbvD6VYpE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "unquiet-grave",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Unquiet Grave (Strike)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> 2 Unquiet Grave maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> Creature struck</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>Sickly gray tar clings to your blade as you initiate this dread strike. Make a melee attack. If it hits, it deals weapon damage as normal plus 2d4 points of Constitution damage, and your victim becomes shaken for a number of rounds equal to your initiation modifier. A successful Will save halves the Constitution damage and prevents the shaken condition.</p>",
+      "summary": "Make a melee attack, deal an additional 2d4 Constitution damage and your victim becomes shaken."
+    },
+    "sources": [
+      {
+        "title": "Lords of the Night",
+        "pages": "45",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "half and negates shaken"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "IHrhLsF2": {
+        "name": "Shaken, rounds",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Shaken (Feasting Wraith Strike)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiation",
+              "end": "initiative"
+            },
+            "conditions": [
+              "shaken"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "2FMp0TVx": {
+        "text": "[[2d4]] Constitution damage",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Feasting_Wraith_Strike"
+    }
+  }
+}

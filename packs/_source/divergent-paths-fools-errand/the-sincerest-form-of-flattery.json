@@ -1,0 +1,90 @@
+{
+  "_id": "qXm08YNm3JWXDFWR",
+  "_key": "!items!qXm08YNm3JWXDFWR",
+  "name": "The Sincerest Form of Flattery",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "MqX9J6X0ARzAkfTU",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "fools-errand",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Fool's Errand (Counter)</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> One Fool's Errand maneuver</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>You can initiate this counter in response to a maneuver (not a stance) being initiated by another creature you can see. You gain that maneuver as a readied maneuver, regardless of your available disciplines and initiator level. You can initiate that maneuver once before losing the knowledge needed to use it. If you recover or initiate this counter (such as with the warder's extended defense ability) or ready new maneuvers before you initiate the copied maneuver, it is expended immediately and lost. In effect, you \"trade\" this maneuver for the copied one. You can only copy a maneuver of up to one level higher than the maximum maneuver level a character of your initiator level could learn (for example, if you are initiator level 9th, you can use this counter to copy a maneuver of up to 6th level).</p>",
+      "summary": "Copy a maneuver you just observed."
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Fool's Errand",
+        "pages": "7-8",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "dPPkFu7NAuw6MtHI": {
+        "_id": "dPPkFu7NAuw6MtHI",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/The_Sincerest_Form_of_Flattery"
+    }
+  }
+}

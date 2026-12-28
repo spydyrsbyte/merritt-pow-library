@@ -1,0 +1,32 @@
+{
+  "_id": "2PDAtC4Hzdkm5Nle",
+  "_key": "!items!2PDAtC4Hzdkm5Nle",
+  "name": "Glyph: Evasive Armor",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "7DcpxXI1BsH1NCwk",
+  "sort": 6012000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "contextNotes": {
+      "pPO6a7qqoyMRHKlp": {
+        "target": "ref",
+        "text": "Evasive Armor: a success avoids a partial effect entirely; the glyph ends."
+      }
+    },
+    "tag": "glyphEvasiveArmor",
+    "description": {
+      "value": "<p>The next successful Reflex save against a partial effect avoids it entirely. The glyph ends then.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

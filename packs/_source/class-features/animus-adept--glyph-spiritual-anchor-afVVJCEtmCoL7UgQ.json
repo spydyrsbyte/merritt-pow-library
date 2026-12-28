@@ -1,0 +1,32 @@
+{
+  "_id": "afVVJCEtmCoL7UgQ",
+  "_key": "!items!afVVJCEtmCoL7UgQ",
+  "name": "Glyph: Spiritual Anchor",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "7DcpxXI1BsH1NCwk",
+  "sort": 6027000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "contextNotes": {
+      "RTvwzbzvUljToR1U": {
+        "target": "effect",
+        "text": "No extradimensional travel."
+      }
+    },
+    "tag": "glyphSpiritualAnchor",
+    "description": {
+      "value": "<p>Cannot travel between dimensions, as with dimensional anchor.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

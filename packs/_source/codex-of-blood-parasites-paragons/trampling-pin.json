@@ -1,0 +1,126 @@
+{
+  "_id": "yspks0g9z7rT1lVq",
+  "_key": "!items!yspks0g9z7rT1lVq",
+  "name": "Trampling Pin",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "SaRA8kMa0cUEmcoG",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "brutal-crocodile",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [
+      "G"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Brutal Crocodile (Strike) [G]</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 standard action or [G]</p>\n<p><strong>Range</strong> Grappled</p>\n<p><strong>Target</strong> One creature grappled by you</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>You slam your foe into the ground with excessive force and hold them down. This maneuver causes the target to gain the pinned condition and deals 2d8 points of damage. You still keep the grappled condition so long as you continue to pin the opponent.</p>",
+      "summary": "Pins foe and deals 2d8 damage"
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "60-61",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "03Vsvp3gHrJjyFFA": {
+        "_id": "03Vsvp3gHrJjyFFA",
+        "name": "Initiate",
+        "activation": {
+          "type": "standard",
+          "cost": 1,
+          "unchained": {
+            "type": "action",
+            "cost": 2
+          }
+        },
+        "actionType": "other",
+        "damage": {
+          "parts": [
+            {
+              "formula": "2d8",
+              "types": [
+                "untyped"
+              ]
+            }
+          ]
+        },
+        "range": {
+          "units": "spec"
+        },
+        "target": {
+          "value": "One creature grappled by you"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "Bxkw7IUO": {
+        "name": "Pinned",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Pinned (Trampling Pin)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "conditions": [
+              "pinned"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Trampling_Pin"
+    }
+  }
+}

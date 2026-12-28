@@ -1,0 +1,90 @@
+{
+  "_id": "ZNkNf3NBhALWhcNO",
+  "_key": "!items!ZNkNf3NBhALWhcNO",
+  "name": "Invulnerable Shell of the Iron Tortoise",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "NYv2Jy0frkHmyirj",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "iron-tortoise",
+    "level": 9,
+    "prerequisite": 4,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Iron Tortoise (Counter)</p>\n<p><strong>Level</strong> 9</p>\n<p><strong>Prerequisites</strong> 4 Iron Tortoise Maneuvers</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You, plus any adjacent allies</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>The ultimate technique of the Iron Tortoise discipline, the master of this discipline learns to use his unbreakable will to bolster his shield to defend himself and his allies from any attack. He plants his feet, holds his shield aloft against the oncoming attacks, and weathers the storm, unbreakable. By initiating this counter, any and all damaging or harmful effects that could effect the initiator and any of his adjacent allies are instantly negated as he and his wards take shelter under his shield and unshakable will. The initiator of this maneuver must be aware of the attack to be able to counter it, thus he must not be caught flat-footed by it. This is a supernatural maneuver.</p>",
+      "summary": "Negates any and all damage, spells, or harmful effects that would effect the initiator and his adjacent allies."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "76",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "33UUjRB0ceV2PtI1": {
+        "_id": "33UUjRB0ceV2PtI1",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You, plus any adjacent allies"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Invulnerable_Shell_of_the_Iron_Tortoise"
+    }
+  }
+}

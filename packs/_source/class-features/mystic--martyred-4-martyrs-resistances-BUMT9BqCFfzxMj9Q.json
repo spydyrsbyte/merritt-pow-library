@@ -1,0 +1,66 @@
+{
+  "_id": "BUMT9BqCFfzxMj9Q",
+  "_key": "!items!BUMT9BqCFfzxMj9Q",
+  "name": "Martyr's Resistances",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5143000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 4th level, you gain fire resistance 5 and you gain a +2 bonus on saving throws against fear and pain effects.</p>\n<p>At 8th level, your fire resistance increases to 10, and the bonus on saving throws against fear and pain effects increases to +4.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "contextNotes": {
+      "VqWiG1AXwDYowi3j": {
+        "target": "allSavingThrows",
+        "text": "+[[ifelse(gte(@class.unlevel, 8), 4, 2)]] against fear and pain effects."
+      }
+    },
+    "eres": [
+      {
+        "formula": "ifelse(gte(@class.unlevel, 8), 10, 5)",
+        "types": [
+          "fire"
+        ]
+      }
+    ],
+    "tags": [
+      "4th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.JOfWhF6JX7CwoOcd"
+        ],
+        "not": []
+      }
+    }
+  }
+}

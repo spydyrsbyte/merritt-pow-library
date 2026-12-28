@@ -1,0 +1,77 @@
+{
+  "_id": "zB40sDqOuy3TtfwR",
+  "_key": "!items!zB40sDqOuy3TtfwR",
+  "name": "Time-Thief's Talons",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "uhzMCCIjgOj0H18D",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "riven-hourglass",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Riven Hourglass (Strike)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Riven Hourglass maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee or ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>Every being holds within its Hourglass sands of time that mark how long they will reside in this world, and you have learned to steal another's grains to replenish your own. Make an attack. If it hits, it deals weapon damage as normal plus additional points of damage equal to twice your initiator level, and you regain a number of hit points equal to twice your initiator level.</p>",
+      "summary": "Your attack deals an additional 2 points of damage per initiator level and heals you for the same amount."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "146",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "2*@initiator.level",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "OkCGiGV8": {
+        "name": "Heal",
+        "to": "self",
+        "feet": "",
+        "auto": false,
+        "healing": "2*@initiator",
+        "temporary": "",
+        "buff": {}
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Time-Thief's_Talons"
+    }
+  }
+}

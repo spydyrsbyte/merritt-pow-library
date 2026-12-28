@@ -1,0 +1,127 @@
+{
+  "_id": "cX2qdEkFl7viB97B",
+  "_key": "!items!cX2qdEkFl7viB97B",
+  "name": "Aggravated Wounds",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "NYv2Jy0frkHmyirj",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "iron-tortoise",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Iron Tortoise (Boost)</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> 1 Iron Tortoise Maneuver</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> 1 round</p>\n<hr>\n<p>By making aggravating wounds and aggressive, intimidating postures, the disciple's attacks possess an unusual amount of threatening power. Each successful melee attack the initiator makes causes those hit by those attacks to suffer a -4 cumulative penalty on attack rolls against any target except the initiator himself.</p>",
+      "summary": "All successful melee attacks this round incite a cumulative -4 penalty on attacks to attack any target other than you for the target's turn."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "72",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "1K5VoUHnLihzlbBw": {
+        "_id": "1K5VoUHnLihzlbBw",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "nkFArkeI": {
+        "name": "Aggravated Wounds, 1 round",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Aggravated Wounds",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "4BBMEokH": {
+                  "always": true,
+                  "types": [
+                    "mwak"
+                  ],
+                  "note": "the target takes a cumulative -4 on attack rolls against anyone but you",
+                  "label": "Aggravated Wounds"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Aggravated_Wounds"
+    }
+  }
+}

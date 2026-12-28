@@ -1,0 +1,97 @@
+{
+  "_id": "txXooxBhVaTV0xkH",
+  "_key": "!items!txXooxBhVaTV0xkH",
+  "name": "Unending Nightmare Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "d19tJnpWcrM9RzC3",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "cursed-razor",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Cursed Razor (Strike)</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Cursed Razor maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>This cruel and unusual strike traps its victims in a waking nightmare. Make a melee attack. If it hits, it deals weapon damage as normal plus 4 points of damage to the target's Intelligence, Wisdom, and Charisma scores. At the beginning of each of your turns thereafter, the target must succeed at a Will save (DC 18 + your initiation modifier) or take an additional 4 points of damage to its Intelligence, Wisdom, and Charisma scores. A successful save or the creature's death ends this effect.</p>",
+      "summary": "Your melee attack causes the target to take repeated damage to each of its mental ability scores."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "113",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "each round: ends the effect"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "vnKi9Tfa": {
+        "name": "Waking nightmare",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Waking nightmare",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "description": {
+              "value": "<p>Will save each round or 4 points of Intelligence, Wisdom and Charisma damage.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "FfaE8Ifs": {
+        "text": "[[4]] Intelligence, Wisdom and Charisma damage",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Unending_Nightmare_Strike"
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "_id": "CEJrBOm4zmLoD9Vb",
+  "_key": "!items!CEJrBOm4zmLoD9Vb",
+  "name": "Fear Eating Technique",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "QG3cbad7TCgy4C7Q",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "black-seraph",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [
+      "Evil"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Black Seraph (Boost) [Evil]</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>The disciple's soul hungers for the fear it inspires on the battlefield, and rewards can be gained by inspiring it with greater vigor. Upon successful demoralization of an enemy, initiating this boost restores 2d6 hit points to the disciple, plus an additional +1 hit point per initiator level. This is a supernatural maneuver.</p>",
+      "summary": "Successful demoralization restores 2d6 +1/initiator level in hit points."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "50",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "MAM8wjlRhPkHWcqC": {
+        "_id": "MAM8wjlRhPkHWcqC",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "ISULCyXO": {
+        "name": "Heal",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "2d6+@initiator",
+        "temporary": "",
+        "buff": {}
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Fear_Eating_Technique"
+    }
+  }
+}

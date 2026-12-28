@@ -1,0 +1,47 @@
+{
+  "_id": "8WDle1z4cCde3iWj",
+  "_key": "!items!8WDle1z4cCde3iWj",
+  "name": "Dual Tactical Presence",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U0EWqhojOpVLboqG",
+  "sort": 1112000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 11th level, the sight of the warlord on a field of combat inspires multiple feelings in those around him. He may select and use two presences, activating them together as a free action.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Warlord"
+    }
+  }
+}

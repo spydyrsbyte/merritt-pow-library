@@ -1,0 +1,118 @@
+{
+  "_id": "i00lZUiVgE4O0281",
+  "_key": "!items!i00lZUiVgE4O0281",
+  "name": "Festival of Shadows",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "d19tJnpWcrM9RzC3",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "cursed-razor",
+    "level": 9,
+    "prerequisite": 4,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Cursed Razor (Strike)</p>\n<p><strong>Level</strong> 9</p>\n<p><strong>Prerequisites</strong> Four Cursed Razor maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Close (25 ft. + 5ft./2 levels)</p>\n<p><strong>Target</strong> Opponents within range</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>The ultimate expression of your grim power, you wrap your enemies in shadow, plunge your blade into the darkness, striking them down with tenebrous copies of your weapon. When you initiate this strike, all opponents within range must succeed at a Reflex save (DC 19 + your initiation modifier) or become immobilized by shadows; all their movement speeds are reduced to 0 for a number of rounds equal to your initiation modifier. Creatures in flight drop to the ground and take falling damage as normal if they cannot hover.</p>\n<p>In addition, make a melee attack roll as part of this maneuver and compare it to the AC of all creatures within range. Each creature hit by the attack roll takes weapon damage as normal plus an additional 10d6 points of damage. If a target is Cursed, this strike's additional damage increases to 12d8.</p>",
+      "summary": "Opponents within close range must make a Reflex save or become immobilized by shadows, then you attack each creature within range. Your attack deals +10d6 damage, or +12d8 against cursed opponents."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "114",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "ref",
+        "dc": "",
+        "description": "negates speed 0"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "MajKTLuc": {
+        "name": "Speed 0",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Speed 0",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiation",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>All movement speeds are 0.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "cAi1NOIi": {
+        "text": "Compare the attack roll with all creatures within close range.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Festival_of_Shadows",
+      "attackOptions": {
+        "9IW7ciXV": {
+          "any": true,
+          "label": "Target not Cursed",
+          "dice": {
+            "count": "10",
+            "size": "6"
+          },
+          "checked": true
+        },
+        "B1ZiHBNi": {
+          "any": true,
+          "label": "Target Cursed",
+          "dice": {
+            "count": "12",
+            "size": "8"
+          }
+        }
+      }
+    }
+  }
+}

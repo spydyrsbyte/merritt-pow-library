@@ -1,0 +1,63 @@
+{
+  "_id": "6ZwiGrnDxhRWgGYi",
+  "_key": "!items!6ZwiGrnDxhRWgGYi",
+  "name": "Siren",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "B1NZPkixknzdJGcp",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ],
+    "contextNotes": {
+      "HcrWIbPsN7yDIwma": {
+        "target": "skill.stealth",
+        "text": "Siren: While the siren is active, the ambu-lancer takes a -30 penalty to her Stealth checks as the wailing siren gives away her position."
+      }
+    },
+    "actions": {
+      "V1zBaLasUFcayGHQ": {
+        "_id": "V1zBaLasUFcayGHQ",
+        "name": "Siren",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "tag": "siren",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 4th level, an ambu-lancer gains a glowing magical siren that announces her presence whenever she rides her mount. The siren emits an ear piercing wail and sheds light like a torch while active, though the ambu-lancer may choose to suppress this effect for one round as a free action. While the siren is active, the ambu-lancer takes a -30 penalty to her Stealth checks as the wailing siren gives away her position. When she uses her triage ability with her siren active, her mount gains the benefits of the Improved Overrun feat and creatures she overruns must choose to avoid the ambu-lancer and cannot make attacks of opportunity against her for her movement, as creatures dive out of the way to avoid an oncoming ambu-lancer.</p><p><em>This ability replaces the additional use of triage gained at 4th level.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

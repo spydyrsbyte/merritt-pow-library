@@ -1,0 +1,48 @@
+{
+  "_id": "kU2BD5VofVriBOfx",
+  "_key": "!items!kU2BD5VofVriBOfx",
+  "name": "Veilweaving (Rajah)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Zyiy3QcxumEX7dNr",
+  "sort": 103000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>A rajah's presence on the battlefield is marked not only by her martial skill, but also by her ability to shape the magical essence known as akasha into powerful veils and bindings. The rajah knows and can shape any veil from the Rajah Veil List. The DC for a saving throw against a veil's abilities is 10 + the number of points of essence invested in the veil + the rajah's initiation modifier. The rajah can only shape a limited number of veils per day, as listed on Table 1-1: Rajah. Veils are constructs of pure magic and, as such are suppressed while in the area of an <em>antimagic field </em>or similar effect. Title veils are described in full detail on page 10.</p>\n<p>At 1st level, the rajah also gains access to a personal pool of essence, which can be invested into veils to increase their power. The amount of available essence is listed in the table above; the rajah's character level determines the maximum quantity of essence she can invest in any single veil or other receptacle. As a swift action, the rajah can allocate or reallocate her essence, allowing her to invest it into and reclaim it from her receptacles as she chooses. A rajah who wishes to shape veils must have at least 8 hours of rest or meditation to achieve a clear and focused state, and must meditate for one hour to shape her veils for the day. During this time, she unshapes any previously formed veils and constructs her new selection of veils. At the end of the hour, all effects of unshaped veils end and the veilweaver's new selection of veils takes effect.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "026tApSzRrtIQfJX": {
+        "target": "effect",
+        "text": "Veils: [[lookup(@class.unlevel, 0, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 6, 6, 6, 6, 7, 7, 7)]]. Save DC [[10 + @abilities.cha.mod]] + invested essence."
+      }
+    },
+    "uses": {
+      "per": "day",
+      "value": 3,
+      "maxFormula": "@class.unlevel + ifelse(gte(@class.unlevel, 10), 0, 0)"
+    },
+    "tag": "essencePool"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Rajah"
+    }
+  }
+}

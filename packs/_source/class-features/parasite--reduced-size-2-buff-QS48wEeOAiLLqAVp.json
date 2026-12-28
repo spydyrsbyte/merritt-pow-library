@@ -1,0 +1,44 @@
+{
+  "_id": "QS48wEeOAiLLqAVp",
+  "_key": "!items!QS48wEeOAiLLqAVp",
+  "name": "Reduced Size II",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "rvhJENF9fQMsvqM9",
+  "sort": 6035000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "9MZhUAHK": {
+        "_id": "9MZhUAHK",
+        "formula": "-2",
+        "target": "size",
+        "type": "untyped"
+      },
+      "dnyLhZvc": {
+        "_id": "dnyLhZvc",
+        "formula": "-4",
+        "target": "str",
+        "type": "size"
+      },
+      "r5vwxvAf": {
+        "_id": "r5vwxvAf",
+        "formula": "4",
+        "target": "dex",
+        "type": "size"
+      }
+    },
+    "tag": "reducedSize2Buff",
+    "description": {
+      "value": "<p>Size category -2.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

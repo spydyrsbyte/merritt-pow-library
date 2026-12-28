@@ -1,0 +1,53 @@
+{
+  "_id": "ztXZQ2FaUjITTJgj",
+  "_key": "!items!ztXZQ2FaUjITTJgj",
+  "name": "Superior Senses",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "X96OD09ELoWLiaVp",
+  "sort": 6090000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "changes": {
+      "YsiuUqTo": {
+        "_id": "YsiuUqTo",
+        "formula": "max(60, @traits.senses.dv.total)",
+        "target": "sensedv",
+        "type": "untyped",
+        "operator": "set",
+        "priority": -1
+      }
+    },
+    "contextNotes": {
+      "1c48bHqFxYrObLM9": {
+        "target": "skill.perception",
+        "text": "Low-light vision."
+      }
+    },
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The parasite gains low-light vision and darkvision out to 60 feet. If they already possesses darkvision, they gain blindsense out to 30 feet. If they already possesses darkvision and blindsense, the blindsense becomes blindsight. This mutation can be selected a second time starting at 6th level and a third starting at 12th level.</p>"
+    },
+    "tag": "superiorSenses",
+    "tags": [
+      "Mutation"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

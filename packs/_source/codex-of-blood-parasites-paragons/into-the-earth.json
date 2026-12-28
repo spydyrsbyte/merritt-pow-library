@@ -1,0 +1,126 @@
+{
+  "_id": "M6uYe6NHuRFak9Tn",
+  "_key": "!items!M6uYe6NHuRFak9Tn",
+  "name": "Into the Earth",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "SaRA8kMa0cUEmcoG",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "brutal-crocodile",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [
+      "G"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Brutal Crocodile (Strike) [G]</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> One Brutal Crocodile Maneuver</p>\n<p><strong>Initiation Action</strong> 1 standard action or [G]</p>\n<p><strong>Range</strong> Melee</p>\n<p><strong>Target</strong> Creature you are Grappling</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>You slam your prey down at your feet, dealing substantial injury from the force of your throw. The target is released from the grapple, but is immediately knocked prone and takes 2d10 points of damage.</p>",
+      "summary": "Throw opponent to ground for 2d10 damage, opponent knocked prone but released from grapple."
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "61-62",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "s54oVpduNZIPcrji": {
+        "_id": "s54oVpduNZIPcrji",
+        "name": "Initiate",
+        "activation": {
+          "type": "standard",
+          "cost": 1,
+          "unchained": {
+            "type": "action",
+            "cost": 2
+          }
+        },
+        "actionType": "other",
+        "damage": {
+          "parts": [
+            {
+              "formula": "2d10",
+              "types": [
+                "untyped"
+              ]
+            }
+          ]
+        },
+        "range": {
+          "units": "melee"
+        },
+        "target": {
+          "value": "Creature you are Grappling"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "deaHGKAh": {
+        "name": "Prone",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Prone (Into the Earth)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "conditions": [
+              "prone"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Into_the_Earth"
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "_id": "i8mXSvMOtlC1o6Ba",
+  "_key": "!items!i8mXSvMOtlC1o6Ba",
+  "name": "Murderous Insight",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "F74dANMyfMAOHfjW",
+  "sort": 6023000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "nhgfXLD3fDvoKdh3": {
+        "_id": "nhgfXLD3fDvoKdh3",
+        "name": "Murderous Insight",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "duration": {
+          "value": "max(1, 1 + @abilities.wis.mod)",
+          "units": "round"
+        }
+      }
+    },
+    "scriptCalls": {
+      "uC6PPv46": {
+        "_id": "uC6PPv46",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The stalker designates his combat senses towards ending the lives of his opponents and gains momentary flashes of insight in how to best accomplish this. The stalker can activate this ability by spending one point of <em>ki</em> as a swift action; for a number of rounds equal to 1 + his stalker initiation modifier, he can roll twice on a single attack roll each round and take the higher value.</p>"
+    },
+    "tag": "murderousInsight",
+    "tags": [
+      "Stalker Art"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "nhgfXLD3fDvoKdh3": {
+          "spend": {
+            "tag": "kiPool",
+            "cost": 1
+          },
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.dfoiWEx746x7Anrp",
+              "duration": "1 + @initiation"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

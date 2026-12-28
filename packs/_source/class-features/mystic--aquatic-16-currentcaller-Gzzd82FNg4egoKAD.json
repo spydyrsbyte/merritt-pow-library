@@ -1,0 +1,73 @@
+{
+  "_id": "Gzzd82FNg4egoKAD",
+  "_key": "!items!Gzzd82FNg4egoKAD",
+  "name": "Currentcaller",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5050000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 16th level, as a swift action up to three times per day when underwater, at the start of your turn you can call up a current with a speed up to 20 feet in the direction of your choice in your space (moving with you) that lasts until the end of your turn.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "uses": {
+      "per": "day",
+      "value": 3,
+      "maxFormula": "3"
+    },
+    "actions": {
+      "VZnNd1JjwXRsdmNm": {
+        "_id": "VZnNd1JjwXRsdmNm",
+        "sort": 0,
+        "name": "Call a Current",
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    },
+    "tags": [
+      "16th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.XK60jy0NQCQhGcf8"
+        ],
+        "not": []
+      }
+    }
+  }
+}

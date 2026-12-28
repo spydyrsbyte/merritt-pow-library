@@ -1,0 +1,33 @@
+{
+  "_id": "8oJkLZP4yIQN0EMN",
+  "_key": "!items!8oJkLZP4yIQN0EMN",
+  "name": "Spell Casting",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Vke3t8aBofE2Fw4h",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "spellCasting",
+    "description": {
+      "value": "<p>The acharya casts divine spells and orisons as a Warpriest of their rajah level, using Wisdom as their casting ability score. They also gain the warpriest's ability to spontaneously cast cure or inflict spells. Any rajah class feature or ability that references their initiation modifier or their Charisma, instead uses their casting ability score.</p><p><em>This replaces the rajah's maneuvers, maneuvers readied, and stances known class features.</em></p><p>Aura: An acharya of a chaotic, evil, good, or lawful deity has a particularly powerful aura (as a cleric) corresponding to the deity's alignment (see detect evil).</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,34 @@
+{
+  "_id": "f56SLNHJl6nymLFx",
+  "_key": "!items!f56SLNHJl6nymLFx",
+  "name": "Privateer Ploys",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "iN560S1AlZZdkRi0",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "privateerPloys",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>As a privateer levels, he learns several tricks, tactics, maneuvers and dirty deeds that he uses in combat to aid his crew and strike fear into the hearts of his foes. Unless otherwise specified, each ploy can only be taken once.</p><p><em>A warlord privateer may choose to take a ploy in place of a warlord bonus feat or gambit. A stalker privateer may choose to take a ploy in place of a stalker art.</em></p><p><em>This ability does not cause the privateer class template to be incompatible with other archetypes that alter the warlord's bonus feats or gambit class features, or the stalker's stalker arts class feature.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

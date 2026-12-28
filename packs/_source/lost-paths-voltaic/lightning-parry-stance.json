@@ -1,0 +1,96 @@
+{
+  "_id": "fZLZDeLt3zwOW0F6",
+  "_key": "!items!fZLZDeLt3zwOW0F6",
+  "name": "Lightning Parry Stance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "wbzsktBCZItAZ9aH",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "spark-of-battle",
+    "level": 5,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Spark of Battle (Stance)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>The initiator’s skill allows them to instinctively sense and react to incoming attacks. While in this stance, the initiator can attempt to parry an attack against themself or an adjacent ally as an immediate action. To parry the attack, the initiator makes an Acrobatics check with a DC equal to the attack roll of the attacking creature. If successful, the attack automatically misses. For each size category that the attacking creature is larger than the initiator, the initiator takes a –2 penalty on their attack roll. The initiator also takes a –2 penalty when attempting to parry an attack made against an adjacent ally.</p>\n<p><strong>Special: </strong>If the initiator has the Spark of Inspiration feat, they may spend a stamina point when activating this ability to activate it as a free action that can be taken at any time,  even if it is not their turn.</p>",
+      "summary": "Once per round you may make an Acrobatics check to deflect a melee or ranged attack."
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "16",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "OYRFwmBl7BXEN73j": {
+        "_id": "OYRFwmBl7BXEN73j",
+        "name": "Parry",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "acrobatics",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "gJ8zBKBH": {
+        "text": "Acrobatics against the attack roll: @Skill[acr]",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Lightning_Parry_Stance"
+    }
+  }
+}

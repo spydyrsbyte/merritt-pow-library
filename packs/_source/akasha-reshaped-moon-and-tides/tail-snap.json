@@ -1,0 +1,96 @@
+{
+  "_id": "oKJKICPv5IqBSJp6",
+  "_key": "!items!oKJKICPv5IqBSJp6",
+  "name": "Tail Snap",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "Qu0StDAIZmUkOrPW",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "surging-shark",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Surging Shark (Counter)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>With a swift movement, you knock your foe away. You may initiate this counter in response to a melee attack. Make a Swim check against your attacker's CMD. If you succeed, their attack is negated and they are pushed back as though you had bull rushed them, using your Swim check as the bull rush result.</p>\n<p><strong>Call of the Deep:</strong> You may also initiate this counter in response to a ranged attack.</p>",
+      "summary": "Make a Swim check to negate an attack and bull rush your foe."
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Moon and Tides",
+        "pages": "6-7",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "J8nVGHK5K67CUWTH": {
+        "_id": "J8nVGHK5K67CUWTH",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "swim",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "mgACMFZs": {
+        "text": "Success: pushed back as by a bull rush with this result.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Tail_Snap"
+    }
+  }
+}

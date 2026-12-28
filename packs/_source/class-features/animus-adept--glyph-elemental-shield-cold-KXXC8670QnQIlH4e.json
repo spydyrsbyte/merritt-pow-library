@@ -1,0 +1,34 @@
+{
+  "_id": "KXXC8670QnQIlH4e",
+  "_key": "!items!KXXC8670QnQIlH4e",
+  "name": "Glyph: Elemental Shield (Cold)",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "7DcpxXI1BsH1NCwk",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "eres": [
+      {
+        "formula": "@item.level",
+        "types": [
+          "cold"
+        ]
+      }
+    ],
+    "tag": "glyphElementalShieldCold",
+    "description": {
+      "value": "<p>Energy resistance equal to the animus adept's initiator level.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

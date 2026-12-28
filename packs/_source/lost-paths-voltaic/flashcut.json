@@ -1,0 +1,99 @@
+{
+  "_id": "u8W67E15rEKuhT4Y",
+  "_key": "!items!u8W67E15rEKuhT4Y",
+  "name": "Flashcut",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "wbzsktBCZItAZ9aH",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "spark-of-battle",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Spark of Battle (Strike)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>Flourishing their weapon with expert skill, the initiator's successful melee attack dazzles the opponent for 2 rounds and the initiator treats the target as flat-footed against the initiator's first attack each round for the duration of the dazzled effect.</p>\n<p><strong>Special: </strong>If the initiator has the Spark of Inspiration feat, they may spend an additional stamina point when activating this ability to increase the duration of the dazzled effect by 1d4 rounds.</p>",
+      "summary": "The speed of your attack dazzles your opponent."
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "15",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "249JFD6S": {
+        "name": "Dazzled and flat-footed against your first attack each round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Dazzled and flat-footed against your first attack each round",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "2",
+              "end": "initiative"
+            },
+            "conditions": [
+              "dazzled"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "aaHwV384": {
+        "text": "Stamina: +1d4 rounds.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Flashcut"
+    }
+  }
+}

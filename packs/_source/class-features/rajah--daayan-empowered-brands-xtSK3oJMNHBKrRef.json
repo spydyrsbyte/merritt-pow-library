@@ -1,0 +1,33 @@
+{
+  "_id": "xtSK3oJMNHBKrRef",
+  "_key": "!items!xtSK3oJMNHBKrRef",
+  "name": "Empowered Brands",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "P0eHkmSKPiO0qTwE",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "empoweredBrands",
+    "description": {
+      "value": "<p>At 4th level, the daayan‘s mastery over their brands allows them to bind their brands for greater effects. When the daayan shapes their veils for the day, they can bind one of their [brand] veils shaped using their daayan veil slots. If a brand has multiple chakras it can be shaped to, the daayan chooses which chakra slot they treat it as bound to when they shape the brand. At 8th, 12th, 16th, and 20th level the daayan can bind an additional one of their [brand] veils shaped using their daayan veil slots.</p><p><em>This replaces the rajah's empowered titles class feature.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

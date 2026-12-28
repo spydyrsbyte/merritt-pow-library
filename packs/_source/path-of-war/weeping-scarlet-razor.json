@@ -1,0 +1,94 @@
+{
+  "_id": "RrwYrFK9CFzSNhGw",
+  "_key": "!items!RrwYrFK9CFzSNhGw",
+  "name": "Weeping Scarlet Razor",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "Kagt8jFaGOAhhcA4",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "scarlet-throne",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Scarlet Throne (Strike)</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> One Scarlet Throne maneuver</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Special</p>\n<hr>\n<p>Even the basest common soldier knows that there are places on a man’s body where if he were to be stabbed, then he would bleed out in minutes. The Scarlet Throne disciple takes this knowledge and arms himself with his superior skill to utilize this arterial strike against his foes. The initiator makes a melee attack against a target creature, and if successful, this attack inflicts an additional 4d6 points of damage and the target begins to bleed profusely, inflicting 4 points of bleed damage per round until a successful Heal check (DC 20) or a spell or effect that cures hit point damage has been administered to the target.</p>",
+      "summary": "Arterial strike that inflicts an additional 4d6 points of damage and grants the bleeding condition on the target."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "86",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "4d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "QehXTcsD": {
+        "name": "Bleed 4",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Bleed 4",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "description": {
+              "value": "<p>Bleeds 4 points of damage each round. DC 20 Heal ends it.</p>"
+            },
+            "conditions": [
+              "bleed"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Weeping_Scarlet_Razor"
+    }
+  }
+}

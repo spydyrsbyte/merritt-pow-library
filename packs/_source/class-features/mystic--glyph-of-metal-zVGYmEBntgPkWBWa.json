@@ -1,0 +1,69 @@
+{
+  "_id": "zVGYmEBntgPkWBWa",
+  "_key": "!items!zVGYmEBntgPkWBWa",
+  "name": "Glyph of Metal",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 4006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "tag": "glyphOfMetal",
+    "description": {
+      "value": "<p>Sturdy and unyielding like the forged iron from which it takes its name, the glyph of metal imparts resolute strength to the mystic's allies.</p><p><strong>At 3rd level:</strong> affected allies increase their natural armor bonus to AC by an amount equal to 1/4 the mystic's class level (minimum +1).</p><p><strong>At 8th level:</strong> affected allies gain a circumstance bonus on Fortitude saves equal to 1/4 the mystic's class level (minimum +1).</p><p><strong>At 13th level:</strong> affected allies' attacks ignore a number of points of damage reduction and hardness equal to the mystic's initiation modifier.</p><p><strong>At 19th level:</strong> affected allies gain damage reduction/– equal to the mystic's initiation modifier and gain spell resistance equal to 15 + the mystic's class level.</p>"
+    },
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "changes": {
+      "5KcuWK5t": {
+        "_id": "5KcuWK5t",
+        "formula": "max(1, floor(@item.level / 4))",
+        "target": "nac",
+        "type": "untyped"
+      },
+      "hEIHJz2X": {
+        "_id": "hEIHJz2X",
+        "formula": "max(1, floor(@item.level / 4))",
+        "target": "fort",
+        "type": "circumstance"
+      },
+      "DwHtOhVB": {
+        "_id": "DwHtOhVB",
+        "formula": "max(15 + @item.level, @attributes.sr.total)",
+        "target": "spellResist",
+        "type": "untyped",
+        "operator": "set",
+        "priority": -1
+      }
+    },
+    "contextNotes": {
+      "nVR6k0A9Ym4smv5N": {
+        "target": "attack",
+        "text": "Ignores [[@item.dFlags.modifier]] points of damage reduction and hardness."
+      }
+    },
+    "dr": [
+      {
+        "formula": "@dFlags.glyphOfMetal.modifier",
+        "types": []
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "levelNeeded": {
+        "hEIHJz2X": 8,
+        "DwHtOhVB": 19,
+        "nVR6k0A9Ym4smv5N": 13,
+        "dr": 19
+      }
+    }
+  }
+}

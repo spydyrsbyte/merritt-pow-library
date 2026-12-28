@@ -1,0 +1,73 @@
+{
+  "_id": "6ap8daronIFqm3Du",
+  "_key": "!items!6ap8daronIFqm3Du",
+  "name": "Headstone Breaking Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "eVTOhEgrbvD6VYpE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "unquiet-grave",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Unquiet Grave (Strike)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> Creature struck</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>You mimic the savage fury of the undying, breaking the bodies of your foes. Make a melee attack. If it hits, it deals weapon damage as normal, plus an additional 1d4 points of damage to a physical ability score of your choice. This ability damage ignores the normal immunity to physical ability damage enjoyed by undead creatures, though they still cannot suffer Constitution damage.</p>",
+      "summary": "Make a melee attack; the victim suffers 4 points of damage to a physical ability score. This ignores undead immunity."
+    },
+    "sources": [
+      {
+        "title": "Lords of the Night",
+        "pages": "42",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "U5DZEaH4": {
+        "text": "[[1d4]] damage to a physical ability score",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Headstone_Breaking_Strike"
+    }
+  }
+}

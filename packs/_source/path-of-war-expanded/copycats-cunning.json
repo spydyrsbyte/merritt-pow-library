@@ -1,0 +1,90 @@
+{
+  "_id": "a1jGFNKUBsgb25EA",
+  "_key": "!items!a1jGFNKUBsgb25EA",
+  "name": "Copycat's Cunning",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "5NmXHJgPMtFpEE5C",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "shattered-mirror",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Shattered Mirror (Boost)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Shattered Mirror maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Close (25 ft. + 5 ft./2 levels)</p>\n<p><strong>Target</strong> Armor, shield, or weapon worn or wielded by an\nopponent within range</p>\n<p><strong>Duration</strong> See text</p>\n<hr>\n<p>Your supernatural mimicry permits you to ape the tools used by your friends and foes. When you initiate this boost, choose another creature's armor, shield, or weapon within close range (25 feet + 5 feet per 2 initiator levels. A single piece of equipment wielded or worn by you of the same type as the targeted item may use the enhancement bonus of that item for a number of rounds equal to your initiation modifier. In addition, for the same duration, that piece of equipment gains the properties and special abilities on the chosen item in addition to its own, unless those properties or special abilities could not be applied to your equipment (for example, if you targeted a +2 distant longbow with this boost while wielding a +1 greatsword, your greatsword's enhancement bonus would increase to +2, but it would not gain the distant weapon special ability).</p>",
+      "summary": "You copy armor, shield, or weapon special abilities of items wielded by an opponent."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "152",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "7JtHAWRziVs90nLV": {
+        "_id": "7JtHAWRziVs90nLV",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "Armor, shield, or weapon worn or wielded by an opponent within range"
+        },
+        "duration": {
+          "units": "seeText"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Copycat's_Cunning"
+    }
+  }
+}

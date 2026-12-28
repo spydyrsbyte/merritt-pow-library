@@ -1,0 +1,68 @@
+{
+  "_id": "F5V25zU2A2m8NGvs",
+  "_key": "!items!F5V25zU2A2m8NGvs",
+  "name": "Molten Wings",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5168000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 12th level, when entering a bloodrage you can choose to have wings of flame sprout from your back, giving you a fly speed of 60 feet with average maneuverability.</p>\n<p>At 16th level, your fly speed increases to 80 feet with good maneuverability.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "changes": {
+      "Xcdhf5cG": {
+        "_id": "Xcdhf5cG",
+        "formula": "ifelse(gte(@class.unlevel, 16), 80, 60)",
+        "target": "flySpeed",
+        "type": "base"
+      },
+      "HDwBQKFo": {
+        "_id": "HDwBQKFo",
+        "formula": "max(ifelse(gte(@class.unlevel, 16), 1, 0), @movement.fly.maneuverability)",
+        "target": "flyManeuverability",
+        "type": "untyped",
+        "operator": "set",
+        "priority": -1
+      }
+    },
+    "tags": [
+      "12th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.OevK84qABFMPk4o1"
+        ],
+        "not": []
+      }
+    }
+  }
+}

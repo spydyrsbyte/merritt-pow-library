@@ -1,0 +1,32 @@
+{
+  "_id": "E97hfA2yDnXtsvtP",
+  "_key": "!items!E97hfA2yDnXtsvtP",
+  "name": "Bonus Feats (Bloodstained Scion)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 5213000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 7th level and every five levels thereafter, a bloodstained scion gains a bonus combat feat. She may select any of her bloodline feats as bonus feats, but cannot select Item Creation feats. She must meet the prerequisites for these feats as normal.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

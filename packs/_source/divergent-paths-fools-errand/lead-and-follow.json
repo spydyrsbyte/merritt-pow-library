@@ -1,0 +1,114 @@
+{
+  "_id": "aP7Uk0JS3Pk5tu5s",
+  "_key": "!items!aP7Uk0JS3Pk5tu5s",
+  "name": "Lead and Follow",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "MqX9J6X0ARzAkfTU",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "fools-errand",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Fool's Errand (Counter)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>Battle is a dance, and you happen to know all the steps. Your opponents tend to not. You can initiate this counter when you hit a creature with an attack of opportunity. Make a lock attempt against that creature. If you succeed, their movement is also halted (they do not move, but still spend their action).</p>",
+      "summary": "Lock a creature you hit with an attack of opportunity."
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Fool's Errand",
+        "pages": "6",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "1aPc8YsXSlTNVYt4": {
+        "_id": "1aPc8YsXSlTNVYt4",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "melee"
+        },
+        "target": {
+          "value": "One creature"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "2lXue978": {
+        "name": "Locked",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Locked",
+          "img": "icons/skills/melee/shield-block-gray-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "description": {
+              "value": "<p>Locked.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Lead_and_Follow"
+    }
+  }
+}

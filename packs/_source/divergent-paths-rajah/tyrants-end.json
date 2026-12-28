@@ -1,0 +1,99 @@
+{
+  "_id": "gViFZRdidoH4uj29",
+  "_key": "!items!gViFZRdidoH4uj29",
+  "name": "Tyrant's End",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "dpmL6rIAEca3V1xs",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "radiant-dawn",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Radiant Dawn (Strike)</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Radiant Dawn maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee or Ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>This powerful blow brings the end to tyrant’s reigns. Make an attack. If it hits, you deal weapon damage as normal plus an additional 6d6 points of damage, and the target has their spell resistance, power resistance, damage reduction, energy resistance, and immunities suppressed for one round, becoming Vulnerable to all damage for 1 round. A successful Will save (DC 18 + initiation modifier) negates the Vulnerability.</p>\n<p><strong>Essence:</strong> Each point of essence invested into this strike reduces the target’s AC by 4 for 1 round.</p>",
+      "summary": "A blow that crushes all defenses."
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "30",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "6d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "negates vulnerability"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "xKxXH67z": {
+        "name": "Defenses suppressed and vulnerable",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Defenses suppressed and vulnerable",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Resistances, damage reduction and immunities are suppressed; vulnerable to all damage.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "nCkNunDK": {
+        "text": "Essence: armor class -4 per point.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Tyrant's_End"
+    }
+  }
+}

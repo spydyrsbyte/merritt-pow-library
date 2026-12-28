@@ -1,0 +1,102 @@
+{
+  "_id": "GrBJoKFSGv461SGN",
+  "_key": "!items!GrBJoKFSGv461SGN",
+  "name": "Solar Meteor Blow",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "O59Ch05sdgm30CsX",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "solar-wind",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Solar Wind (Strike)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Solar Wind maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Ranged attack</p>\n<p><strong>Target</strong> One creature or space, then a 15-ft. radius for the air blast</p>\n<p><strong>Duration</strong> Instant</p>\n<p><strong>Saving Throw</strong> Fortitude (partial, negates)</p>\n<hr>\n<p>The disciple of the Solar Wind wraps the force of a hurricane around his weapon before launching it high into the air to have it crash down amongst his enemies, scattering them to the ground. The initiator makes an attack against either a target creature inflicting an additional 6d6 damage to the target or at the ground at a target creature's feet. The 5-ft. square that the target occupies or the targeted 5-ft. space itself immediately sets of a powerful wave of air that potentially knocks enemies prone within a 15-ft. radius of the target on a failed Fortitude saving throw (DC 16 + initiation modifier; this including the target, who suffers a -4 penalty to this saving throw). This is a supernatural ability.</p>",
+      "summary": "High fired shot that when it lands on target inflicting +6d6 points of damage and creates a massive gust of wind capable of knocking surrounding foes down."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "100",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "ranged",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "fort",
+        "dc": "",
+        "description": "15-ft. radius: negates prone (the target takes -4)"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "BXSZxyav": {
+        "name": "Prone",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Prone (Solar Meteor Blow)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "conditions": [
+              "prone"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Solar_Meteor_Blow",
+      "attackOptions": {
+        "2FwBJjP6": {
+          "any": true,
+          "label": "Aimed at a creature",
+          "dice": {
+            "count": "6",
+            "size": "6"
+          },
+          "checked": true
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "_id": "5WFgkfVVf6P2oMw0",
+  "_key": "!items!5WFgkfVVf6P2oMw0",
+  "name": "Bite the Mongoose",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "k5IZFUDCtGhbNcQK",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "steel-serpent",
+    "level": 7,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Steel Serpent (Counter)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Two Steel Serpent Maneuvers</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One attacker</p>\n<p><strong>Duration</strong> One attack</p>\n<p><strong>Saving Throw</strong> Fortitude half</p>\n<hr>\n<p>Inevitably, the disciple of Steel Serpent will be struck in combat and through the use of this technique; he learns to make his foe regret its actions. Just as the cobra often poisons the foolish mongoose, so does the disciple of Steel Serpent poison his foe. Upon being struck in combat, the disciple takes advantage of the opening that his injury makes available and strikes out once with poisoned, life sapping <em>ki</em> energies. Make an immediate attack at full base attack bonus against the opponent that has successfully attacked you; if this attack hits it inflicts an additional 6d6 points of damage and 1d6 Constitution damage (Fortitude save DC 17 + initiation modifier halves this Constitution damage). This is a supernatural ability.</p>",
+      "summary": "Make a counter attack which inflicts 6d6 points of damage and 1d6 Constitution damage when struck in combat."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "107-108",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "6d6",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "fort",
+        "dc": "",
+        "description": "half Constitution damage"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "bsZo8JTZ": {
+        "text": "[[1d6]] Constitution damage",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Bite_the_Mongoose"
+    }
+  }
+}

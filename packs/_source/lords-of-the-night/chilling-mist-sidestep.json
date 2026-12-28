@@ -1,0 +1,126 @@
+{
+  "_id": "5toDFlmS1sgBHwGg",
+  "_key": "!items!5toDFlmS1sgBHwGg",
+  "name": "Chilling Mist Sidestep",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "eVTOhEgrbvD6VYpE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "unquiet-grave",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Unquiet Grave (Counter)</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> 3 Unquiet Grave maneuvers</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Special (see text)</p>\n<hr>\n<p>You turn into dark mist that crackles with negative energy. You may initiate this counter in response to a melee or ranged attack being made against you. Until the beginning of your next turn, you are immune to weapon damage, and spells targeted against you have a 50% miss chance. If you initiated this counter in response to a melee attack, the creature attacking you suffers 7d8 points of negative energy damage.</p>",
+      "summary": "Assume a misty form in response to an attack and the attacker suffers 7d8 negative energy damage."
+    },
+    "sources": [
+      {
+        "title": "Lords of the Night",
+        "pages": "46-47",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "iH97Z0Gkz8xQJNG0": {
+        "_id": "iH97Z0Gkz8xQJNG0",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "damage": {
+          "parts": [
+            {
+              "formula": "7d8",
+              "types": [
+                "negative"
+              ]
+            }
+          ]
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "seeText"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "aCVdABCb": {
+        "name": "Chilling Mist Sidestep, until the start of your turn",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Chilling Mist Sidestep",
+          "img": "icons/skills/melee/shield-block-gray-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "turnStart"
+            },
+            "description": {
+              "value": "<p>Immune to weapon damage; spells targeting you have a 50% miss chance.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Chilling_Mist_Sidestep"
+    }
+  }
+}

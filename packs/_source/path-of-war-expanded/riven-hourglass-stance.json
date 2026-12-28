@@ -1,0 +1,110 @@
+{
+  "_id": "jtVRvVcGDN6DQCSx",
+  "_key": "!items!jtVRvVcGDN6DQCSx",
+  "name": "Riven Hourglass Stance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "uhzMCCIjgOj0H18D",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "riven-hourglass",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Riven Hourglass (Stance)</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> One Riven Hourglass maneuver</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>By altering the flow of time around yourself, you flicker between potential time paths, slipping quietly between the grains that fall within your Hourglass. While you maintain this stance, you gain a +4 dodge bonus to your AC and a +4 bonus on Initiative checks. In addition, you become immune to the <em>slow</em> spell, and any power, psi-like ability, spell, or spell-like ability that targets only you suffers a 20% miss chance.</p>",
+      "summary": "You gain a +4 dodge bonus to your AC, a +4 on initiative checks, immunity to slow, and a 20% miss chance against magical effects that target you."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "144",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "7x2UQWDwoHxvvuP1": {
+        "_id": "7x2UQWDwoHxvvuP1",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "contextNotes": {
+      "zpjlO6Yq": {
+        "target": "ac",
+        "text": "20% miss chance for spells and powers that target only you"
+      }
+    },
+    "changes": {
+      "49qP3RCV": {
+        "_id": "49qP3RCV",
+        "formula": "4",
+        "target": "ac",
+        "type": "dodge"
+      },
+      "BaAbxZ1C": {
+        "_id": "BaAbxZ1C",
+        "formula": "4",
+        "target": "init",
+        "type": "untyped"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Riven_Hourglass_Stance"
+    }
+  }
+}

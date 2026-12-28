@@ -1,0 +1,24 @@
+{
+  "_id": "0VpcRwtEjgdgFX6r",
+  "_key": "!items!0VpcRwtEjgdgFX6r",
+  "name": "Mage Harrier Hit Points",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "sIksUoPKsmq6r5br",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "combat"
+    },
+    "tag": "mageHarrierHitPointsBuff",
+    "description": {
+      "value": "<p>Temporary hit points from a spell that failed.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

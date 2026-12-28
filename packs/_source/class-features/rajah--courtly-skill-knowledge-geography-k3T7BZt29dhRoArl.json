@@ -1,0 +1,44 @@
+{
+  "_id": "k3T7BZt29dhRoArl",
+  "_key": "!items!k3T7BZt29dhRoArl",
+  "name": "Courtly Skill (Knowledge (Geography))",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "cEoaeS15ykH0fPvp",
+  "sort": 6040000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "T38DAV7j": {
+        "_id": "T38DAV7j",
+        "formula": "ifelse(gte(@class.unlevel, 12), 3, 2)",
+        "target": "skill.knowledge.geography",
+        "type": "untyped"
+      }
+    },
+    "tag": "courtlySkillKnowledgeGeography",
+    "description": {
+      "value": "<p>Bonus on Knowledge (Geography) checks from Warrior of the Court.</p>"
+    },
+    "tags": [
+      "Warrior of the Court"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

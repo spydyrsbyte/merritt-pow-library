@@ -1,0 +1,55 @@
+{
+  "_id": "CUq8mJ0wcg6ldXDz",
+  "_key": "!items!CUq8mJ0wcg6ldXDz",
+  "name": "Cleansing Biology (Will)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "X96OD09ELoWLiaVp",
+  "sort": 6083000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "contextNotes": {
+      "6waDGEhaQ1Cf6dwO": {
+        "target": "will",
+        "text": "A successful save against a partial effect avoids it entirely."
+      }
+    },
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>Choose one type of saving throw that the parasite has already chosen to improve with Enhanced Biology. if the parasite is conscious and their saving throw of this type is successful against an ability which would have partial effect on a failed save, they are completely unaffected, taking no damage and suffering no ill effects. This ability can be selected up to three times, selecting a new type of saving throw each time. The parasite must be at least 10th level to select this mutation.</p>"
+    },
+    "tag": "cleansingBiologyWill",
+    "tags": [
+      "Mutation"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 10,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.class-features.Item.wGqz8xsUKEtZRamw"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

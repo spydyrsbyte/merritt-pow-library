@@ -1,0 +1,107 @@
+{
+  "_id": "aWiyU3CT3bA7XdOV",
+  "_key": "!items!aWiyU3CT3bA7XdOV",
+  "name": "Forked Lightning",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "wbzsktBCZItAZ9aH",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "spark-of-battle",
+    "level": 3,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Spark of Battle (Strike)</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>Using the fast-twitch muscles in their arms, the initiator is able to strike and then make a second attack in the same instant without withdrawing their arm. The initiator makes two attacks, one at their full attack bonus and one with a -2 penalty against an opponent within reach. The initiator may choose to target a foe that is adjacent to the first and also within reach with the second attack instead of targeting a single foe with both attacks; if they do so, the second attack does not take a -2 penalty.</p>\n<p><strong>Special: </strong>If the initiator has the Spark of Inspiration feat, they may spend an additional stamina point when activating this maneuver to cause the target(s) of the attacks to be dazzled for 1d4 rounds on a successful hit.</p>",
+      "summary": "Your attacks move with such speed that you strike twice before a foe can blink."
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "15",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "2",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "s4D0jMEs": {
+        "name": "Dazzled, 1d4 rounds",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Dazzled (Forked Lightning)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1d4",
+              "end": "initiative"
+            },
+            "conditions": [
+              "dazzled"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "7juCh7x4": {
+        "text": "Stamina: dazzled.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Forked_Lightning",
+      "attackOptions": {
+        "soEZDGPl": {
+          "any": true,
+          "label": "Both attacks against one foe",
+          "attack": "-2*min(1,@attackCount)",
+          "checked": true
+        }
+      }
+    }
+  }
+}

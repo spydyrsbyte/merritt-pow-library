@@ -1,0 +1,132 @@
+{
+  "_id": "j2K4bcCELC1BPaSA",
+  "_key": "!items!j2K4bcCELC1BPaSA",
+  "name": "Horizon Wind Lancet",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "O59Ch05sdgm30CsX",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "solar-wind",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Solar Wind (Boost)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>The tenets of the Solar Wind have taught the disciple how to place more force behind his attacks. The initiator inflicts an additional 1d6 points of damage on a single ranged attack he makes this round. If the initiator is making multiple attacks in this round, this bonus applies to the first attack the initiator makes.</p>",
+      "summary": "Give a single ranged attack a +1d6 damage bonus."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "96",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "2Ap6yzmZaFA6Sj7c": {
+        "_id": "2Ap6yzmZaFA6Sj7c",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "9kCjou65": {
+        "name": "Horizon Wind Lancet, 1 round",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Horizon Wind Lancet",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "WfIAAxkP": {
+                  "always": true,
+                  "first": true,
+                  "once": true,
+                  "dice": {
+                    "count": "1",
+                    "size": "6"
+                  },
+                  "types": [
+                    "rwak",
+                    "twak"
+                  ],
+                  "label": "Horizon Wind Lancet"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Horizon_Wind_Lancet"
+    }
+  }
+}

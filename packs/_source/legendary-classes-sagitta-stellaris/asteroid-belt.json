@@ -1,0 +1,90 @@
+{
+  "_id": "SjY4KYmSrSEniEPo",
+  "_key": "!items!SjY4KYmSrSEniEPo",
+  "name": "Asteroid Belt",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "YDJlZSE7HncZnmpV",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "sagitta-stellaris",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sagitta Stellaris (Stance)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>Attuning yourself to the cosmos, you emulate a special gravitational field around your body that lets your possessions orbit around you. When you enter this stance, you may draw out any number of objects in your possession that you can carry in one hand (to a maximum of 10 lbs. each) and have them start to circle around your body. Despite their lazy drifting, they are unexpectedly secure: these objects move with you when you do, and still count as attended and fastened for targeting or steal combat maneuvers, and count towards your encumbrance.</p>\n<p>You may retrieve any item in orbit around you as a free action, and any ammunition or weapon (including thrown weapons) you make ranged attacks with returns to your orbit at the start of your next turn. Pulling an unattended object within your natural reach into your orbit is a free action and does not need any free limbs. At 6th initiator level, weapons and fired ammunition instead return immediately after the attack resolves, and you gain the benefits of the Deflect Arrow feat, adding the projectiles of negated attacks to your orbit unless there is an effect that would say otherwise.</p>\n<p>Ammunition used while this stance is active is not destroyed as part of the attack, but if it would have been destroyed, it still loses any magical properties it had. Objects automatically stow themselves into containers on your person however you choose whenever you willingly leave this stance. In addition, while in this stance you may use <em>mage hand</em> as a spell-like ability at will, with caster level equal to your initiator level.</p>",
+      "summary": "Maintain an orbit of small objects and ammunition around yourself, retrieve fired projectiles, later deflect arrows."
+    },
+    "sources": [
+      {
+        "title": "Legendary Classes: Sagitta Stellaris",
+        "pages": "4-5",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "7pxBc5sATIQsdFUP": {
+        "_id": "7pxBc5sATIQsdFUP",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Asteroid_Belt"
+    }
+  }
+}

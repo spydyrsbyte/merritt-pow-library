@@ -1,0 +1,64 @@
+{
+  "_id": "mTXzELEEJAnCiBLd",
+  "_key": "!items!mTXzELEEJAnCiBLd",
+  "name": "Naga Thoughts",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5162000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "sp",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 20th level, when entering a bloodrage, you become immune to charm effects and all forms of mind reading, you gain a +2 bonus on saving throws against other mind-affecting effects, you gain the effects of the spell @UUID[Compendium.pf1.spells.nokru6mxk9p3r513]{See Invisibility}, and you can use @UUID[Compendium.pf1.spells.xllxylvvqr82o2d5]{Detect Thoughts} at will.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "actions": {
+      "x4a6AMvBJLhoDLiY": {
+        "_id": "x4a6AMvBJLhoDLiY",
+        "sort": 0,
+        "name": "Detect Thoughts",
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "ft",
+          "value": "60"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    },
+    "contextNotes": {
+      "j02X7U195v3RLS1W": {
+        "target": "will",
+        "text": "Immune to charm effects and mind reading. +2 against other mind-affecting effects."
+      }
+    },
+    "changeFlags": [
+      "seeInvisibility"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    }
+  }
+}

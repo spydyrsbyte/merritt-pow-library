@@ -1,0 +1,63 @@
+{
+  "_id": "hOvXlCFZMKW79IbQ",
+  "_key": "!items!hOvXlCFZMKW79IbQ",
+  "name": "Martyred Bloodline (Good)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "tag": "martyredBloodlineGood",
+    "tags": [
+      "Ancestral Strikes Alignment"
+    ],
+    "description": {
+      "value": "<p>The ancestral strikes are good-aligned.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "links": {
+      "supplements": [
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.h1PTf1pCkPizUG6C",
+          "level": 2,
+          "name": "Ancestral Strikes"
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "tokens": [
+        {
+          "token": "%alignment%",
+          "text": "good"
+        }
+      ],
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.JOfWhF6JX7CwoOcd"
+        ],
+        "not": []
+      }
+    }
+  }
+}

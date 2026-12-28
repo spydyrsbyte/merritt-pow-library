@@ -1,0 +1,66 @@
+{
+  "_id": "aCYcXzwniQrYGH5a",
+  "_key": "!items!aCYcXzwniQrYGH5a",
+  "name": "Glyph of Water",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 4007000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "tag": "glyphOfWater",
+    "description": {
+      "value": "<p>Fluid and changeable, the glyph of water grants allies flexibility in both their movement and their thinking.</p><p><strong>At 3rd level:</strong> affected allies gain a circumstance bonus to their CMB and on Swim checks equal to the mystic's initiation modifier.</p><p><strong>At 8th level:</strong> affected allies ignore difficult terrain when they move.</p><p><strong>At 13th level:</strong> affected allies gain the effects of a freedom of movement spell.</p><p><strong>At 19th level:</strong> affected allies gain fast healing 10.</p>"
+    },
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "changes": {
+      "ClaoH3Ry": {
+        "_id": "ClaoH3Ry",
+        "formula": "@item.dFlags.modifier",
+        "target": "cmb",
+        "type": "circumstance"
+      },
+      "ancTCIXW": {
+        "_id": "ancTCIXW",
+        "formula": "@item.dFlags.modifier",
+        "target": "skill.swim",
+        "type": "circumstance"
+      }
+    },
+    "contextNotes": {
+      "VTuyXIJG0bsTAQFl": {
+        "target": "landSpeed",
+        "text": "Ignores difficult terrain."
+      },
+      "JpzC1oIM67C3mCxG": {
+        "target": "cmd",
+        "text": "<em>Freedom of movement</em>."
+      }
+    },
+    "scriptCalls": {
+      "rHxVHSPv": {
+        "_id": "rHxVHSPv",
+        "name": "Fast healing",
+        "value": "const { value, max } = actor.system.attributes.hp;\nif (value < max) await actor.applyDamage(-10);",
+        "category": "merritt-qol-turn-start"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "levelNeeded": {
+        "VTuyXIJG0bsTAQFl": 8,
+        "JpzC1oIM67C3mCxG": 13,
+        "rHxVHSPv": 19
+      }
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "_id": "pScEo8ECCPwEghaA",
+  "_key": "!items!pScEo8ECCPwEghaA",
+  "name": "Self-Resurrection",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5169000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>From the ashes of your body springs forth new life. At 16th level, once per day when you are reduced below 0 hit points while you are bloodraging, you can call upon the power in your blood to pull yourself back from death. This functions as a @UUID[Compendium.pf1.spells.qiiis9ekgy3syu7j]{Breath Of Life} spell cast upon yourself.</p>\n<p>At 20th level, this instead functions as a @UUID[Compendium.pf1.spells.4re1j2w8wkvsvnsi]{Heal} spell, except that the healing can return you to life as per @UUID[Compendium.pf1.spells.qiiis9ekgy3syu7j]{Breath Of Life}, using your bloodrager level as your caster level. Using this ability does not take an action. This ability does not function if your body is completely destroyed by an effect such as @UUID[Compendium.pf1.spells.sxyiwj0z95piv96i]{Disintegrate}.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "uses": {
+      "per": "day",
+      "value": 1,
+      "maxFormula": "1"
+    },
+    "actions": {
+      "fOA0iSlJytwFvD4n": {
+        "_id": "fOA0iSlJytwFvD4n",
+        "sort": 0,
+        "name": "Self-Resurrection",
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    },
+    "scriptCalls": {
+      "uKxyWbxp": {
+        "_id": "uKxyWbxp",
+        "name": "Return to life",
+        "value": "const { applyAid } = game.modules.get(\"merritt-pow\").api;\nif (actor.system.attributes.hp.value >= 0) {\n  ui.notifications.warn(\"MERRITT_POW.Bloodline.Dead\", { localize: true });\n  shared.reject = true;\n  return;\n}\nconst level = item.$meta.class?.system.level ?? 0;\nconst roll = await new Roll.defaultImplementation(level >= 20 ? String(Math.min(150, 10 * level)) : `5d8 + ${Math.min(25, level)}`).evaluate({ allowInteractive: false });\nawait applyAid({ source: item, target: actor, aid: { healing: roll.total, revive: true } });\n(shared.templateData.footnotes ??= []).push({ text: game.i18n.format(\"MERRITT_POW.Bloodline.Healing\", { points: roll.total }) });",
+        "category": "use"
+      }
+    },
+    "tags": [
+      "16th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.OevK84qABFMPk4o1"
+        ],
+        "not": []
+      }
+    }
+  }
+}

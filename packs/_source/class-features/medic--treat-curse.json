@@ -1,0 +1,54 @@
+{
+  "_id": "IOdJix01k0UnK09e",
+  "_key": "!items!IOdJix01k0UnK09e",
+  "name": "Treat Curse",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 4018000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "tag": "treatCurse",
+    "tags": [
+      "Medic's Expertise"
+    ],
+    "description": {
+      "value": "<p>The medic may attempt to remove one curse affecting the target of her triage ability as the spell <em>remove curse</em>. The medic uses her initiator level in place of the caster level for the caster level check of the spell. The medic must be at least 6th level to select this ability.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Medic",
+        "pages": "5-6",
+        "publisher": "Dreamscarred Press"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "expertise": "treatCurse",
+      "triageOption": {
+        "scope": "target",
+        "check": true,
+        "note": "@UUID[Compendium.pf1.spells.Item.o87h8gjxevcbztgd]{Remove Curse}"
+      }
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 6,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

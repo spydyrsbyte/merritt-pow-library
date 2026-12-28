@@ -1,0 +1,54 @@
+{
+  "_id": "ozpSua08eWIjDNDF",
+  "_key": "!items!ozpSua08eWIjDNDF",
+  "name": "Transcendent Path, Greater",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "z4eLKBTafVyh2Pyd",
+  "sort": 6025000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "abilityType": "su",
+    "description": {
+      "value": "<p>(requires , zealot 10th) By expending 8 additional power points when using transcendent path, the zealot may choose to teleport a creature to any location within 30 feet of another collective member rather than to a place where they could normally teleport to as a move action.</p>"
+    },
+    "tag": "transcendentPathGreater",
+    "tags": [
+      "Conviction"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 10,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.class-features.Item.3ud7bs0atNQg45SV"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

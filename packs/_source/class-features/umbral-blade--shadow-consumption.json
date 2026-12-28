@@ -1,0 +1,140 @@
+{
+  "_id": "LfoCZOtuO24hZHKi",
+  "_key": "!items!LfoCZOtuO24hZHKi",
+  "name": "Shadow Consumption",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "GFGdZ9PZ9rGt7LnH",
+  "sort": 406000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>As the umbral blade continues to further his delving into the darkness of the Shadow Plane through the open conduit in his mind, his form becomes infused with its essence. While in <em>Embrace the Shadows</em> stance, as the umbral blade's connection to the Shadow Plane intensifies so does the merits he receives.</p>\n<p>At 4th level, his vital processes become suspended partially, transmuting his blood into thick, shadowy fluid. He uses his initiation modifier in place of his Constitution modifier for hit points and Fortitude saves. <em>Embrace the Shadows</em> is now a 4th level stance.</p>\n<p>At 7th level, his flesh becomes more insubstantial, allowing him to slip through reality ever so slightly to appear and disappear at his discretion; the umbral blade gains the use of the <em>blink</em> spell at will as a spell-like ability. <em>Embrace the Shadows</em> is now a 5th level stance.</p>\n<p>At 9th level, the umbral blade gains the ability to gain the incorporeal subtype as an at will standard action as his flesh takes on the ephemeral nature of shadow itself. <em>Embrace the Shadows</em> is now an 6th level stance.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Umbral Blade"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "149-151",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "uGx2YzI0Oh5I2R4v": {
+        "_id": "uGx2YzI0Oh5I2R4v",
+        "name": "Blink",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "duration": {
+          "value": "@initiator",
+          "units": "round"
+        }
+      },
+      "MnvhwcMLElwxRh0K": {
+        "_id": "MnvhwcMLElwxRh0K",
+        "name": "Become Incorporeal",
+        "sort": 100000,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "PRxFyTGqbjDZuq4o": {
+        "_id": "PRxFyTGqbjDZuq4o",
+        "name": "Become Corporeal",
+        "sort": 200000,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "aJvgqjoI": {
+        "_id": "aJvgqjoI",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "shadowConsumption"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Umbral_Blade",
+      "use": {
+        "uGx2YzI0Oh5I2R4v": {
+          "level": 7,
+          "when": {
+            "formula": "or(gte(@classLevel, 10), gt(@dFlags.embraceTheShadows.initiator, 0))",
+            "text": "Embrace the Shadows"
+          }
+        },
+        "MnvhwcMLElwxRh0K": {
+          "level": 9,
+          "when": {
+            "formula": "or(gte(@classLevel, 10), gt(@dFlags.embraceTheShadows.initiator, 0))",
+            "text": "Embrace the Shadows"
+          },
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.Rz5FB8IPjSjBSjEv"
+            }
+          ]
+        },
+        "PRxFyTGqbjDZuq4o": {
+          "level": 9,
+          "replaces": [
+            "Compendium.merritt-pow-library.class-features.Item.Rz5FB8IPjSjBSjEv"
+          ]
+        }
+      }
+    }
+  }
+}

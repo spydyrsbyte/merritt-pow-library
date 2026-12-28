@@ -1,0 +1,58 @@
+{
+  "_id": "xfLAqfwdQcqFpDEo",
+  "_key": "!items!xfLAqfwdQcqFpDEo",
+  "name": "Recover",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "uxiPmECGmwJQOljC",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "5IFZBr0xMlDd5DeH": {
+        "_id": "5IFZBr0xMlDd5DeH",
+        "name": "Recover",
+        "sort": 0,
+        "activation": {
+          "type": "move"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "tag": "recover",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>Starting at 6th level, if the crimson countess has at least 4 Vitae points stored, she can recover one of her expended boosts or counters as a move action.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

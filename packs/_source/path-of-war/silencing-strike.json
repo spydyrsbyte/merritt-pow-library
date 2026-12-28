@@ -1,0 +1,118 @@
+{
+  "_id": "VLPQaUwpECMH6RMJ",
+  "_key": "!items!VLPQaUwpECMH6RMJ",
+  "name": "Silencing Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "k5IZFUDCtGhbNcQK",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "steel-serpent",
+    "level": 7,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Steel Serpent (Strike)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Two Steel Serpent Maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant, 3 rounds</p>\n<p><strong>Saving Throw</strong> Fortitude partial</p>\n<hr>\n<p>By focusing his <em>ki</em> and striking at a foe's throat chakra, he can close it temporarily and cut off the target's ability to speak. The disciple makes a melee attack and if successful the strike inflicts an additional 5d6 points of damage. On a failed Fortitude save (DC 17 + initiation modifier) the target is silenced and unable to speak or vocalize for 1d6 rounds. On a successful saving throw, the target is still unable to speak for one round. This is a supernatural ability.</p>",
+      "summary": "Swift throat punch that can silence opponent, deals an additional 8d6 points of damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "108",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "5d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "fort",
+        "dc": "",
+        "description": "reduces silenced to 1 round"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "ReD8lm6U": {
+        "name": "Silenced",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Silenced",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1d6",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Cannot speak.</p>"
+            }
+          },
+          "flags": {}
+        }
+      },
+      "WS39AgSW": {
+        "name": "Silenced, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Silenced, 1 round",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Cannot speak.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Silencing_Strike"
+    }
+  }
+}

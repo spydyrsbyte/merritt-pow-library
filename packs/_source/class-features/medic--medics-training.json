@@ -1,0 +1,62 @@
+{
+  "_id": "jBKppfOqZhWHEQsA",
+  "_key": "!items!jBKppfOqZhWHEQsA",
+  "name": "Medic's Training",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 103000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>Early on in her career, a medic quickly learns to assess the battlefield in order to prioritize the needs of her allies against the dangers that her enemies present. Once per round as a free action (even if it is not her turn) the medic can assess the health of her allies. The medic is able to determine their current hit points, any conditions (including poisons or diseases) affecting them, and the duration of these conditions. As part of using this ability, the medic may also make a Heal check to assess the current health and condition of her opponents. She rolls her Heal check once and uses it for each opponent, comparing it to a DC of 10 + the opponent in question's CR. Failing this check against an opponent prevents the medic from assessing that opponent's health for one round.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Medic",
+        "pages": "2-7",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "O2sXGbB593OKlPdh": {
+        "_id": "O2sXGbB593OKlPdh",
+        "name": "Medic's Training",
+        "sort": 0,
+        "activation": {
+          "type": "free",
+          "unchained": {
+            "type": "free"
+          }
+        },
+        "target": {
+          "value": "allies and opponents in sight"
+        }
+      }
+    },
+    "scriptCalls": {
+      "X1R5BgyE": {
+        "_id": "X1R5BgyE",
+        "name": "Assess health",
+        "value": "const text = (key, data = {}) => game.i18n.format(`MERRITT_POW.Medic.${key}`, data);\nconst escape = foundry.utils.escapeHTML;\nif (!token) {\n  ui.notifications.warn(\"MERRITT_POW.Medic.NoToken\", { localize: true });\n  shared.reject = true;\n  return;\n}\nconst seen = canvas.tokens.placeables.filter((other) => other.actor && other.visible);\nconst allies = seen.filter((other) => other.document.disposition === token.document.disposition);\nconst opponents = seen.filter((other) => other.document.disposition === -token.document.disposition);\nconst check = opponents.length ? await actor.rollSkill(\"heal\") : null;\nif (opponents.length && !check) {\n  shared.reject = true;\n  return;\n}\nconst line = (other) => {\n  const { hp } = other.actor.system.attributes;\n  const effects = [...other.actor.allApplicableEffects()].filter((effect) => effect.active && (effect.statuses.size || effect.parent?.type === \"buff\"))\n    .map((effect) => `${effect.name}${Number.isFinite(effect.duration.remaining) ? ` (${effect.duration.label})` : \"\"}`);\n  return `<li><strong>${escape(other.name)}</strong>: ${text(\"HitPoints\", { value: hp.value, max: hp.max })}${effects.length ? `; ${[...new Set(effects)].map(escape).join(\", \")}` : \"\"}</li>`;\n};\nconst rating = ({ actor: other }) => other.system.details.cr?.total ?? other.system.details.level?.value ?? 0;\nconst assessed = opponents.filter((other) => check.roll.total >= 10 + rating(other));\nconst missed = opponents.filter((other) => !assessed.includes(other));\nawait ChatMessage.create({\n  speaker: ChatMessage.getSpeaker({ actor, token: token.document }),\n  whisper: [...new Set([game.user.id, ...game.users.filter((user) => user.isGM).map((user) => user.id)])],\n  content: [\n    `<h4>${text(\"Allies\")}</h4><ul>${allies.map(line).join(\"\")}</ul>`,\n    ...(assessed.length ? [`<h4>${text(\"Opponents\")}</h4><ul>${assessed.map(line).join(\"\")}</ul>`] : []),\n    ...(missed.length ? [`<p>${text(\"NotAssessed\", { names: missed.map((other) => escape(other.name)).join(\", \") })}</p>`] : [])\n  ].join(\"\")\n});",
+        "category": "use"
+      }
+    },
+    "tag": "medicsTraining"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Medic"
+    }
+  }
+}

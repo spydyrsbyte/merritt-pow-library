@@ -1,0 +1,51 @@
+{
+  "_id": "K3a7eDueBzeNDJ14",
+  "_key": "!items!K3a7eDueBzeNDJ14",
+  "name": "Fortifying Touch",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 4032000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "tag": "medicFortifyingTouch",
+    "description": {
+      "value": "<p>A bonus on the next saving throw equal to the medic's initiation modifier.</p>"
+    },
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "changes": {
+      "xDRwzBza": {
+        "_id": "xDRwzBza",
+        "formula": "@item.level",
+        "target": "allSavingThrows",
+        "type": "untyped"
+      }
+    },
+    "scriptCalls": {
+      "wgSuZM7l": {
+        "_id": "wgSuZM7l",
+        "name": "End after a saving throw",
+        "value": "if (item.isActive) await item.setActive(false);",
+        "category": "merritt-qol-custom"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "scriptHooks": {
+        "wgSuZM7l": {
+          "hook": "pf1.roll.save",
+          "runOn": "user"
+        }
+      }
+    }
+  }
+}

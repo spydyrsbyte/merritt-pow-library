@@ -1,0 +1,129 @@
+{
+  "_id": "3LbwNIfF9Xf32bSn",
+  "_key": "!items!3LbwNIfF9Xf32bSn",
+  "name": "Phantom Wind Ray",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "O59Ch05sdgm30CsX",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "solar-wind",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Solar Wind (Boost)</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> One Solar Wind maneuver</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>The disciple's knowledge of the desert mirages caused by the sun grants him the ability to obscure his attacks, using gaps in a foe's perception. The target must make a Perception check opposed by the initiator's next attack roll against the target; if the Perception check fails then he is caught flat-footed against the attack and the attack is resolved against his flat-footed armor class. This is a supernatural ability.</p>",
+      "summary": "Next ranged attack is sheathed in dazzling light to obscure it, target must make an opposed Perception check to the attack roll or be caught flat-footed."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "98",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "yNnQJuuj1L75E5dj": {
+        "_id": "yNnQJuuj1L75E5dj",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "drGDp6ou": {
+        "name": "Phantom Wind Ray, 1 round",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Phantom Wind Ray",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "bQ7XhxuA": {
+                  "always": true,
+                  "first": true,
+                  "once": true,
+                  "types": [
+                    "rwak",
+                    "twak"
+                  ],
+                  "note": "opposed Perception check: on a failure resolves against flat-footed armor class",
+                  "label": "Phantom Wind Ray"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Phantom_Wind_Ray"
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "_id": "m7w7GM4ujhPHvh37",
+  "_key": "!items!m7w7GM4ujhPHvh37",
+  "name": "Cosmic Agony",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "q9AtKwTZqtuFDF9j",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "6m4kDa6eXCUFUPFh": {
+        "_id": "6m4kDa6eXCUFUPFh",
+        "name": "Cosmic Agony",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "1",
+            "per": "round"
+          }
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute"
+        }
+      }
+    },
+    "scriptCalls": {
+      "gblTLsDt": {
+        "_id": "gblTLsDt",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "cosmicAgony",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 5th level, the excruciator gains the ability to establish a planar link which intensifies as she takes damage. Whenever the excruciator takes damage equal to or greater than her initiator level, she gains one point of temporary essence which lasts for 1 minute. The excruciator can have a maximum number of temporary essence from this ability equal to half her excruciator level. Once per round, the excruciator may intentionally harm herself to compound this link as a swift action taking damage equal to her initiator level, to enter a stance or use a boost, and gaining 1 point of temporary essence. This essence, in addition to any other essence the excruciator possesses, can be invested in the following ways</p><ul><li>Blood for Blood: For every point of essence invested in this ability, the excruciator gains a +1 bonus on all damage rolls.</li><li>Enhanced Recuperation: When recovering maneuvers from this class, the excruciator recovers one additional maneuver for every point of essence invested in this ability.</li><li>Numb to the Suffering: For every point of essence invested in this ability, the excruciator gains DR 1/- that stacks with any other forms of DR the excruciator possesses.</li><li>Planar Resolution: The excruciator gains a +1 bonus on CMB and CMD in addition to any checks made in place of a CMB check for every point of essence invested in this ability</li></ul><p>At 11th level, essence can be invested in the following additional ways:</p><ul><li>Akashic Warden: For every 2 points of essence invested in this ability, the excruciator's reach increases by 5 feet</li><li>Deathless: For every point of essence invested in this ability, treat the excruciator's Constitution score as 2 higher for the purpose of determining when she dies from negative hit points.</li><li>Heavenpiercer: For every point of essence invested in this ability, the excruciator ignores 2 points of damage reduction, energy resistance, and hardness when attacking.</li><li>Warded Steps: For every point of essence invested in this ability, the excruciator gains a +1 bonus on AC against attacks of opportunity provoked from movement.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "6m4kDa6eXCUFUPFh": {
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.o2co8eAANA0DEHo1"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

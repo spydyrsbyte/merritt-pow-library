@@ -1,0 +1,90 @@
+{
+  "_id": "GiOXlyfMkiVqNYPY",
+  "_key": "!items!GiOXlyfMkiVqNYPY",
+  "name": "Rat Takes the Cheese",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "OZ69GPcKdT6rnoDF",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "roaring-mouse",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Roaring Mouse (Boost)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Prerequisites</strong> None</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>Your opponent wasn't using that anyways. Upon initiating this boost, make a steal or disarm attempt, using an Escape Artist check in place of the normal CMB roll against the target's CMD.</p>\n<p><em>Exploit:</em> You may stow the item you took from the target as a free action that does not provoke attacks of opportunity.</p>",
+      "summary": "Disarm or steal from foe using Escape Artist."
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "24",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "LcLRU5f9Wut0cOyL": {
+        "_id": "LcLRU5f9Wut0cOyL",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "melee"
+        },
+        "target": {
+          "value": "One creature"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "escapeArtist",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Rat_Takes_the_Cheese"
+    }
+  }
+}

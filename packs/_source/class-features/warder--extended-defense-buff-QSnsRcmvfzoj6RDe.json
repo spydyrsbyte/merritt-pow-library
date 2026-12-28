@@ -1,0 +1,49 @@
+{
+  "_id": "QSnsRcmvfzoj6RDe",
+  "_key": "!items!QSnsRcmvfzoj6RDe",
+  "name": "Extended Defense",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "RxdDO0s67G2kHPu4",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "turnStart"
+    },
+    "scriptCalls": {
+      "CZHXX04v": {
+        "_id": "CZHXX04v",
+        "name": "Expend the counter",
+        "value": "if (state) return;\nconst { initiator: id, counter } = item.getFlag(\"merritt-pow\", \"extendedCounter\") ?? {};\nconst initiator = actor.items.get(id);\nif (!initiator || !counter) return;\nconst expended = initiator._source.system.maneuvers.expended;\nif (!expended.includes(counter)) await initiator.update({ \"system.maneuvers.expended\": [...expended, counter] });",
+        "category": "toggle"
+      },
+      "svuGLwvS": {
+        "_id": "svuGLwvS",
+        "name": "Keep the counter ready",
+        "value": "const [maneuver] = args;\nconst { initiator: id, counter } = item.getFlag(\"merritt-pow\", \"extendedCounter\") ?? {};\nconst initiator = actor.items.get(id);\nif (!initiator || maneuver.id !== counter) return;\nconst expended = initiator._source.system.maneuvers.expended;\nawait initiator.update({ \"system.maneuvers.expended\": expended.filter((other) => other !== counter) });",
+        "category": "merritt-qol-custom"
+      }
+    },
+    "tag": "extendedDefenseActive",
+    "description": {
+      "value": "<p>The chosen counter can be initiated at will as a free action until the start of the warder's next turn. It is expended then.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "scriptHooks": {
+        "svuGLwvS": {
+          "hook": "merritt-pow.maneuverInitiated",
+          "runOn": "user"
+        }
+      }
+    }
+  }
+}

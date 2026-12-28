@@ -1,0 +1,119 @@
+{
+  "_id": "nMyhy4aEJEcD3EqJ",
+  "_key": "!items!nMyhy4aEJEcD3EqJ",
+  "name": "Aura of Misfortune",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "d19tJnpWcrM9RzC3",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "cursed-razor",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Cursed Razor (Stance)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>You project an area of ill fortune. While you maintain this stance, all opponents within close range (25 feet + 5 feet per 2 initiator levels) take a –2 penalty on saving throws.</p>",
+      "summary": "Opponents within close range take a –2 penalty on saving throws."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "108",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "Qw9CCmDRY1oLi2ut": {
+        "_id": "Qw9CCmDRY1oLi2ut",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "EG0Zfr7O": {
+        "name": "In the aura",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "In the aura",
+          "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "changes": {
+              "RJ40fe7Y": {
+                "_id": "RJ40fe7Y",
+                "formula": "-2",
+                "target": "allSavingThrows",
+                "type": "untyped"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Aura_of_Misfortune"
+    }
+  }
+}

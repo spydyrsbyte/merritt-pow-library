@@ -1,0 +1,143 @@
+{
+  "_id": "08AWFpclC2je51Go",
+  "_key": "!items!08AWFpclC2je51Go",
+  "name": "Dark Focus",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FAwVhvMnE2conGzA",
+  "sort": 206000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>Though all Harbingers tap into violence and sorrow, they inevitably specialize in a method of combat that calls to them deep within themselves. At 2nd level, a harbinger selects one discipline she has access to from her harbinger levels to be her dark focus. She gains a +1 bonus on attack and damage rolls when initiating strikes and counters from her dark focus discipline. The bonus to attack and damage rolls increases by +1 at 5th level and every four levels thereafter. In addition, she gains a +1 bonus to the save DCs of maneuvers from her dark focus discipline.</p>\n<p>At 6th level, the harbinger gains either Advanced Study or Discipline Focus in her dark focus discipline as a bonus feat, even if she does not meet the prerequisites. In the case of Advanced Study, both maneuvers selected must be from her dark focus discipline.</p>\n<p>At 10th level, the harbinger selects a second discipline as her dark focus in addition to her original dark focus discipline. She does not gain an additional bonus feat, although the other bonuses from her dark focus class feature apply to the second discipline as well.</p>\n<p>At 14th level, the harbinger's dedication bears violent fruit. She may expend a readied maneuver to spontaneously initiate any maneuver she knows from her dark focus disciplines that is one or more levels lower than the expended maneuver, regardless of whether or not she has the dark focus maneuver readied. The initiation action of the spontaneously initiated maneuver is unchanged.</p>\n<p>At 20th level, the harbinger treats all maneuvers from her dark focus disciplines as being readied at the beginning of each encounter, in addition to her normal pool of readied maneuvers.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "scriptCalls": {
+      "rFHXABCg": {
+        "_id": "rFHXABCg",
+        "name": "Attack bonus",
+        "value": "const maneuver = game.modules.get(\"merritt-pow\").api.usedManeuver(options?.shared);\nif (![\"strike\", \"counter\"].includes(maneuver?.system.subType) || maneuver.$meta.initiator !== item.$meta.initiator) return;\nconst level = item.$meta.class?.system.level ?? 0;\nconst focus = Object.values(item.$meta.choices.darkFocus ?? {}).slice(0, level >= 10 ? 2 : 1).filter(Boolean);\nif (!focus.includes(maneuver.system.discipline)) return;\nconst bonus = 1 + Math.floor((level - 1) / 4);\nchanges.push(new pf1.models.components.MetaChange({\n  formula: String(bonus),\n  operator: \"add\",\n  target: hook === \"pf1.action.attack.configure\" ? \"~attackCore\" : \"damage\",\n  type: \"untyped\",\n  value: bonus,\n  flavor: item.name\n}));",
+        "category": "merritt-qol-attack"
+      },
+      "OPMnjvLa": {
+        "_id": "OPMnjvLa",
+        "name": "Damage bonus",
+        "value": "const maneuver = game.modules.get(\"merritt-pow\").api.usedManeuver(options?.shared);\nif (![\"strike\", \"counter\"].includes(maneuver?.system.subType) || maneuver.$meta.initiator !== item.$meta.initiator) return;\nconst level = item.$meta.class?.system.level ?? 0;\nconst focus = Object.values(item.$meta.choices.darkFocus ?? {}).slice(0, level >= 10 ? 2 : 1).filter(Boolean);\nif (!focus.includes(maneuver.system.discipline)) return;\nconst bonus = 1 + Math.floor((level - 1) / 4);\nchanges.push(new pf1.models.components.MetaChange({\n  formula: String(bonus),\n  operator: \"add\",\n  target: hook === \"pf1.action.attack.configure\" ? \"~attackCore\" : \"damage\",\n  type: \"untyped\",\n  value: bonus,\n  flavor: item.name\n}));",
+        "category": "merritt-qol-damage"
+      },
+      "HcYRFc4k": {
+        "_id": "HcYRFc4k",
+        "name": "Save DC bonus",
+        "value": "const [initiator, maneuver, bonuses] = args;\nif (initiator !== item.$meta.initiator) return;\nconst level = item.$meta.class?.system.level ?? 0;\nconst focus = Object.values(item.$meta.choices.darkFocus ?? {}).slice(0, level >= 10 ? 2 : 1).filter(Boolean);\nif (focus.includes(maneuver.system.discipline)) bonuses.push(1);",
+        "category": "merritt-qol-custom"
+      },
+      "YUspFnox": {
+        "_id": "YUspFnox",
+        "name": "Pay for dark focus maneuvers",
+        "value": "const [initiator, maneuver, payments] = args;\nif (initiator !== item.$meta.initiator || maneuver.system.subType === \"stance\") return;\nconst level = item.$meta.class?.system.level ?? 0;\nconst focus = Object.values(item.$meta.choices.darkFocus ?? {}).slice(0, level >= 10 ? 2 : 1).filter(Boolean);\nif (level < 14 || !focus.includes(maneuver.system.discipline)) return;\npayments.push(...initiator.system.usableManeuvers.filter((other) => other.system.level > maneuver.system.level));",
+        "category": "merritt-qol-custom"
+      },
+      "p2phav2t": {
+        "_id": "p2phav2t",
+        "name": "Ready dark focus maneuvers",
+        "value": "const [initiator, ready] = args;\nif (initiator !== item.$meta.initiator) return;\nconst level = item.$meta.class?.system.level ?? 0;\nconst focus = Object.values(item.$meta.choices.darkFocus ?? {}).slice(0, level >= 10 ? 2 : 1).filter(Boolean);\nif (level < 20) return;\nconst known = Object.values(initiator.system.maneuvers.known).flat();\nready.push(...known.filter((id) => focus.includes(actor.items.get(id)?.system.discipline)));",
+        "category": "merritt-qol-custom"
+      },
+      "gM0oeB8j": {
+        "_id": "gM0oeB8j",
+        "name": "Choose",
+        "value": "if (action.name !== \"Choose\") return;\nshared.reject = true;\ngame.modules.get(\"merritt-pow\").api.openChoices(item);",
+        "category": "use"
+      }
+    },
+    "tag": "darkFocus",
+    "actions": {
+      "dCBIcClB37vmuYcH": {
+        "_id": "dCBIcClB37vmuYcH",
+        "name": "Choose",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Harbinger",
+      "classChoices": {
+        "fields": [
+          {
+            "key": "darkFocus",
+            "kind": "availableDisciplines",
+            "label": "Dark Focus",
+            "levels": [
+              2,
+              10
+            ]
+          }
+        ]
+      }
+    },
+    "merritt-qol": {
+      "scriptHooks": {
+        "HcYRFc4k": {
+          "hook": "merritt-pow.maneuverDC",
+          "runOn": "user"
+        },
+        "YUspFnox": {
+          "hook": "merritt-pow.payManeuver",
+          "runOn": "user"
+        },
+        "p2phav2t": {
+          "hook": "merritt-pow.readyManeuvers",
+          "runOn": "user"
+        }
+      },
+      "picks": [
+        {
+          "id": "dq2THM4GHrBgkTd8",
+          "level": 6,
+          "name": "Bonus Feat",
+          "filters": {
+            "tag": [
+              "Dark Focus Bonus Feat"
+            ],
+            "class": [],
+            "pack": []
+          }
+        }
+      ]
+    }
+  }
+}

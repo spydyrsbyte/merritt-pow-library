@@ -1,0 +1,43 @@
+{
+  "_id": "HFaPRo3LC7NyOztl",
+  "_key": "!items!HFaPRo3LC7NyOztl",
+  "name": "Disciplines",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "F3XnHZ0KXO7BcKLq",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "disciplines",
+    "description": {
+      "value": "<p>The steelfist commando loses access to Primal Fury and Scarlet Throne, and gains access to the Broken Blade and Steel Serpent disciplines; Bluff, Heal, and Stealth are now class skills.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

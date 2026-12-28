@@ -1,0 +1,39 @@
+{
+  "_id": "qdzzZmbBHIVGNp98",
+  "_key": "!items!qdzzZmbBHIVGNp98",
+  "name": "Caster's Bane",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5072000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 20th level, spellcasters with a caster level lower than your bloodrager level always provoke attacks of opportunity within your threatened area, even when casting defensively. You have this ability constantly, even while not bloodraging.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "contextNotes": {
+      "nFdtlf8EU4aQMHYM": {
+        "target": "melee",
+        "text": "Spellcasters of a lower caster level always provoke within your threatened area, even casting defensively."
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

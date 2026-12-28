@@ -1,0 +1,53 @@
+{
+  "_id": "AcTZXQQfThxoJF2W",
+  "_key": "!items!AcTZXQQfThxoJF2W",
+  "name": "Abhyasi's Crossroads",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "wdDSsSQFB9vEaCYz",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "abhyasisCrossroads",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>With their stave held aloft, the abhyasi commands their dominion over the battlefield. At 1st level, they choose one of the following staves, granting them unique benefits when casting their arcane spells. Once this choice is made, it cannot be changed.</p><p><em>This ability modifies the rajah's crossroads class feature.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "picks": [
+        {
+          "id": "0eGyJm4Xdsf6J8Vj",
+          "level": 1,
+          "name": "Abhyasi's Crossroad",
+          "filters": {
+            "tag": [
+              "Abhyasi's Crossroads"
+            ],
+            "class": [
+              "Rajah"
+            ],
+            "pack": []
+          }
+        }
+      ]
+    }
+  }
+}

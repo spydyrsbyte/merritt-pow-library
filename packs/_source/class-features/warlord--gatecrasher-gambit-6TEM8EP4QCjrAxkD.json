@@ -1,0 +1,147 @@
+{
+  "_id": "6TEM8EP4QCjrAxkD",
+  "_key": "!items!6TEM8EP4QCjrAxkD",
+  "name": "Gatecrasher Gambit",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "O517YkK93RRxjKa2",
+  "sort": 6022000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "0D7LsMaY14qj8T2Q": {
+        "_id": "0D7LsMaY14qj8T2Q",
+        "name": "Begin the Gambit",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "fFOGflJeA1eisRgx": {
+        "_id": "fFOGflJeA1eisRgx",
+        "name": "Success",
+        "sort": 100000,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "cdhAcv3VWQoBnm8n": {
+        "_id": "cdhAcv3VWQoBnm8n",
+        "name": "Failure (Rake)",
+        "sort": 200000,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "7PsksoXd": {
+        "_id": "7PsksoXd",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "showInCombat": true,
+    "description": {
+      "value": "<p><em>Risk:</em> The warlord makes a bull rush attempt.</p><p><em>Reward:</em> The opponent is so rattled by the warlord's deft bull rush, that he suffers a penalty equal to the warlord's initiation modifier for one round on all d20 rolls.</p>"
+    },
+    "tag": "gatecrasherGambit",
+    "tags": [
+      "Gambit"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "0D7LsMaY14qj8T2Q": {
+          "combat": true,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.sPLfUhgV07SJZ0sE",
+              "level": "max(0, floor(@initiation / 2))"
+            }
+          ]
+        },
+        "fFOGflJeA1eisRgx": {
+          "recover": "max(2, @initiation)",
+          "to": "target",
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.LjdKZWkHyOuCOpZr",
+              "level": "max(1, @initiation)"
+            }
+          ],
+          "note": "A maneuver initiated as part of the gambit cannot be recovered."
+        },
+        "cdhAcv3VWQoBnm8n": {
+          "recover": 1,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.nAUMMV6KqLFs1hXV"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

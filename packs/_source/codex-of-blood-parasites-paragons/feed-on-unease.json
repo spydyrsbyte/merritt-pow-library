@@ -1,0 +1,125 @@
+{
+  "_id": "bW4Fq9hcQ6HvNBnX",
+  "_key": "!items!bW4Fq9hcQ6HvNBnX",
+  "name": "Feed on Unease",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "flzdq0gmvWrIf8Jl",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "leaden-hyena",
+    "level": 5,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Leaden Hyena (Boost)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Three Leaden Hyena Maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> 1 round</p>\n<hr>\n<p>The moans and curses of your enemies are like a song to your ears, fueling you with passion to finally end their misery. Until the end of your next turn, any attacks you make against creatures who possess a penalty to attack rolls as a result of a condition or ability (including a circumstantial penalty such as Armiger's Mark) deal +10 damage.</p>",
+      "summary": "Gain a +10 bonus to all damage rolls against penalized creatures for one round."
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "70-71",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "RIUHMf9c7rPu8BMo": {
+        "_id": "RIUHMf9c7rPu8BMo",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "31mAOGck": {
+        "name": "Feed on Unease, until the end of the next turn",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Feed on Unease",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "turnEnd"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "p1FwBQQ7": {
+                  "weaponOnly": true,
+                  "label": "Target has a penalty to attack rolls",
+                  "damage": "10",
+                  "checked": true
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Feed_on_Unease"
+    }
+  }
+}

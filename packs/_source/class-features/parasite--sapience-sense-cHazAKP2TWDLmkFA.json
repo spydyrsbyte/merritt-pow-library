@@ -1,0 +1,63 @@
+{
+  "_id": "cHazAKP2TWDLmkFA",
+  "_key": "!items!cHazAKP2TWDLmkFA",
+  "name": "Sapience Sense",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "X96OD09ELoWLiaVp",
+  "sort": 6062000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "actions": {
+      "8ypbLe3TV0jn4LWs": {
+        "_id": "8ypbLe3TV0jn4LWs",
+        "name": "Detect Thoughts",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "ft",
+          "value": "60"
+        },
+        "target": {
+          "value": "cone"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "actionType": "save",
+        "save": {
+          "type": "will",
+          "dc": "12 + @abilities.cha.mod",
+          "description": "Will negates"
+        }
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The parasite gains the ability to use Detect Thoughts as an at-will spell-like ability.</p>"
+    },
+    "tag": "sapienceSense",
+    "tags": [
+      "Mutation"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

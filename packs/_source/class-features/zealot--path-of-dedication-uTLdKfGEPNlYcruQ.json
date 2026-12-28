@@ -1,0 +1,89 @@
+{
+  "_id": "uTLdKfGEPNlYcruQ",
+  "_key": "!items!uTLdKfGEPNlYcruQ",
+  "name": "Path of Dedication",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "z4eLKBTafVyh2Pyd",
+  "sort": 6012000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "7AEFzyYZ1GQuRFI2": {
+        "_id": "7AEFzyYZ1GQuRFI2",
+        "name": "Path of Dedication",
+        "sort": 0,
+        "activation": {
+          "type": "move"
+        },
+        "range": {
+          "units": "unlimited"
+        },
+        "target": {
+          "value": "one member of your collective"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "1",
+            "per": "round"
+          }
+        }
+      }
+    },
+    "scriptCalls": {
+      "hU3RBMGM": {
+        "_id": "hU3RBMGM",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>As a move action, the zealot can grant one willing member of his collective a move action to move (even if it isn't their turn). This movement must be taken immediately, and provokes attacks of opportunity as normal. The zealot can use this ability only once per round.</p>"
+    },
+    "tag": "pathOfDedication",
+    "tags": [
+      "Conviction"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "7AEFzyYZ1GQuRFI2": {
+          "to": "bearer",
+          "tag": "collectiveMember",
+          "tagName": "Collective",
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.Iv3RN0b4IpIUyggS"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

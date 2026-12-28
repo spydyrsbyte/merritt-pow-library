@@ -1,0 +1,104 @@
+{
+  "_id": "ku0GFzbFWwi7ltuv",
+  "_key": "!items!ku0GFzbFWwi7ltuv",
+  "name": "Charging Dullahan's Advance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "eVTOhEgrbvD6VYpE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "unquiet-grave",
+    "level": 7,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Unquiet Grave (Stance)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> 3 Unquiet Grave maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>Your head vanishes when you assume this stance, leaving behind a dripping, bloody neck stump (this may complicate attempts to identify you). You suffer no ill effects from not having a head, such as blindness or an inability to utilize potions or head slot items. While maintaining this stance, you do not provoke attacks of opportunity for moving through threatened spaces (you may still provoke attacks of opportunity for other reasons). Furthermore, you and other allies within 30 ft. deal additional negative energy damage equal to your initiator level against creatures you are flanking. Your other allies do not necessarily have to also be flanking such creatures.</p>\n<p><strong>Grave Call:</strong> Additionally, an undead creature maintaining this stance may imbue its mount with this power; its mount does not provoke attacks of opportunity for moving through threatened squares (it might still provoke attacks of opportunity for other reasons).</p>",
+      "summary": "You do not provoke attacks of opportunity for moving through threatened squares. Creatures you flank suffer additional negative energy damage from attacks made by you and your allies."
+    },
+    "sources": [
+      {
+        "title": "Lords of the Night",
+        "pages": "46",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "5o7rSTlGGm1D0eEk": {
+        "_id": "5o7rSTlGGm1D0eEk",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Charging_Dullahan's_Advance",
+      "attackOptions": {
+        "tBHIiv6r": {
+          "weaponOnly": true,
+          "label": "Flanking",
+          "dice": {
+            "count": "",
+            "size": "",
+            "bonus": "@initiator"
+          },
+          "damageTypes": [
+            "negative"
+          ]
+        }
+      }
+    }
+  }
+}

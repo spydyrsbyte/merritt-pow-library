@@ -1,0 +1,56 @@
+{
+  "_id": "YZESUSuVrjhoodeI",
+  "_key": "!items!YZESUSuVrjhoodeI",
+  "name": "Deathless Defenses",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "RxdDO0s67G2kHPu4",
+  "sort": 6007000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "bswtw9Th": {
+        "_id": "bswtw9Th",
+        "formula": "5",
+        "target": "ac",
+        "type": "morale"
+      },
+      "aGlg8P1N": {
+        "_id": "aGlg8P1N",
+        "formula": "5",
+        "target": "will",
+        "type": "morale"
+      }
+    },
+    "contextNotes": {
+      "J71WXfbRTAIN1vx4": {
+        "target": "effect",
+        "text": "Hit point damage cannot kill you."
+      },
+      "dTCYeCvZPlyjzMsC": {
+        "target": "will",
+        "text": "Immune to mind-affecting abilities."
+      }
+    },
+    "scriptCalls": {
+      "EPzfXgVI": {
+        "_id": "EPzfXgVI",
+        "name": "Exhausted at the end",
+        "value": "if (!state) await actor.setConditions({ exhausted: true });",
+        "category": "toggle"
+      }
+    },
+    "tag": "deathlessDefensesActive",
+    "description": {
+      "value": "<p>Hit point damage cannot kill the warder, who is immune to mind-affecting abilities and gains the bonus of the warder's own aegis. The warder is exhausted when this ends.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

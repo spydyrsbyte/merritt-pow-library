@@ -1,0 +1,49 @@
+{
+  "_id": "ooLoEDChbIFzqyQl",
+  "_key": "!items!ooLoEDChbIFzqyQl",
+  "name": "Unshakable Will",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "0QoyAFa4DkfkzCm7",
+  "sort": 915000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 9th level, the zealot is able to maintain his concentration even after dire setbacks. The zealot automatically succeed on the Fortitude save when a member of his collective dies, and automatically succeeds on Aid Another checks to grant a member of his collective a bonus to attack rolls or AC.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "xSquGXCKEPIVmtjB": {
+        "target": "fort",
+        "text": "You succeed automatically when a member of your collective dies."
+      }
+    },
+    "tag": "unshakableWill"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Zealot"
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "_id": "9Hi8HyybOPMbm2AE",
+  "_key": "!items!9Hi8HyybOPMbm2AE",
+  "name": "Goring Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "JAiZLBB2NhQyIKqf",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "piercing-thunder",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Piercing Thunder (Strike)</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> One Piercing Thunder maneuver</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> See text</p>\n<p><strong>Target</strong> One or more creatures (see text)</p>\n<p><strong>Area</strong> Line (see text)</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>With a mighty thrust with your weapon, you pierce your enemies, delivering a devastating attack to multiple foes within your reach. During this strike, your weapon's reach increases by 5 feet. When you initiate this maneuver, your strike targets every creature in a line with a range equal to your reach. Make a melee attack roll and compare it to the AC of each creature within the area. If the attack roll hits a target, it deals weapon damage as normal plus an additional 2d6 points of damage, and the target must succeed at a Fortitude save (DC 13 + your initiation modifier) or suffer 1d4 points of bleed damage. Use the same damage roll for each target. This strike can only be initiated with a discipline weapon or a piercing weapon.</p>",
+      "summary": "Increases reach by 5 feet and attacks opponents in a line, dealing +3d6 damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "138",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "2d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "fort",
+        "dc": "",
+        "description": "negates bleed"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "dJ0EFFax": {
+        "name": "Bleed 1d4",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Bleed 1d4",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "description": {
+              "value": "<p>Bleeds 1d4 points of damage each round.</p>"
+            },
+            "conditions": [
+              "bleed"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "IBZ3g5Zz": {
+        "text": "Reach +5 ft.: compare the attack roll with each creature in the line.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Goring_Strike"
+    }
+  }
+}

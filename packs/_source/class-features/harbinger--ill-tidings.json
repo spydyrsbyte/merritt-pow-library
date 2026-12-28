@@ -1,0 +1,75 @@
+{
+  "_id": "5covg7wseliamq7c",
+  "_key": "!items!5covg7wseliamq7c",
+  "name": "Ill Tidings",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FAwVhvMnE2conGzA",
+  "sort": 105000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>Like unwanted news, the harbinger travels swiftly. At 1st level, a harbinger gains a +10-foot competence bonus to her movement speeds. At 10th level, this bonus increases by +10 feet. Apply this bonus before modifying the harbinger's movement speeds because of any load carried or armor worn.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "IQaZOvJ1": {
+        "_id": "IQaZOvJ1",
+        "formula": "min(1, @movement.land.base) * (10 + 10 * min(1, floor(@class.unlevel / 10)))",
+        "target": "landSpeed",
+        "type": "competence"
+      },
+      "jip0eN7l": {
+        "_id": "jip0eN7l",
+        "formula": "min(1, @movement.climb.base) * (10 + 10 * min(1, floor(@class.unlevel / 10)))",
+        "target": "climbSpeed",
+        "type": "competence"
+      },
+      "2iQFCV7k": {
+        "_id": "2iQFCV7k",
+        "formula": "min(1, @movement.swim.base) * (10 + 10 * min(1, floor(@class.unlevel / 10)))",
+        "target": "swimSpeed",
+        "type": "competence"
+      },
+      "ApcuZshG": {
+        "_id": "ApcuZshG",
+        "formula": "min(1, @movement.burrow.base) * (10 + 10 * min(1, floor(@class.unlevel / 10)))",
+        "target": "burrowSpeed",
+        "type": "competence"
+      },
+      "5WdXOc1e": {
+        "_id": "5WdXOc1e",
+        "formula": "min(1, @movement.fly.base) * (10 + 10 * min(1, floor(@class.unlevel / 10)))",
+        "target": "flySpeed",
+        "type": "competence"
+      }
+    },
+    "tag": "illTidings"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Harbinger"
+    }
+  }
+}

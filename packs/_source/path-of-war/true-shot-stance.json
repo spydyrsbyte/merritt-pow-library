@@ -1,0 +1,102 @@
+{
+  "_id": "8GHKFmD3aSqktcVB",
+  "_key": "!items!8GHKFmD3aSqktcVB",
+  "name": "True Shot Stance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "O59Ch05sdgm30CsX",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "solar-wind",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Solar Wind (Stance)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Solar Wind maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>The Solar Wind disciple has honed his incredible senses and while in this stance uses his inner vision to strike his foes with his most deadly attacks. While in this stance, the initiator ignores a foe's partial concealment or any cover and he doubles the critical threat range on any ranged weapon he uses. Other effects that increase critical threat range, such as a keen weapon, do not stack with this effect.</p>",
+      "summary": "Ignore concealment, double the threat range on ranged attacks."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "100",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "YSkVKrIdnt4P3Wdq": {
+        "_id": "YSkVKrIdnt4P3Wdq",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/True_Shot_Stance",
+      "attackOptions": {
+        "9EKgrHtS": {
+          "always": true,
+          "threat": "21-@critRange",
+          "types": [
+            "rwak",
+            "twak"
+          ],
+          "note": "ignores partial concealment and cover",
+          "label": "True Shot Stance"
+        }
+      }
+    }
+  }
+}

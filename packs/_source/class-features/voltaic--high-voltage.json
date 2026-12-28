@@ -1,0 +1,62 @@
+{
+  "_id": "sCE1FFD65b99Cut7",
+  "_key": "!items!sCE1FFD65b99Cut7",
+  "name": "High Voltage",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "aVhWdL31PvHeZAtR",
+  "sort": 303000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>Starting at 3rd level, the voltaic's entire being begins to crackle with electric energy as their body and mind respond to the call of combat. The voltaic's natural attacks, unarmed strikes, and any manufactured weapon they wield deals an additional 1d4 points of electricity damage; this stacks with electricity damage gained from other sources, such as the <em>shock </em>weapon property.</p>\n<p>In addition, whenever the voltaic makes an Intelligence check to spark a new boost, counter, or maneuver, they add this die to their check.</p>\n<p>At 7th level and every 4 levels thereafter, the size of this die increases by one step (1d6, 1d8, etc.) as shown on the voltaic class table above.</p>\n<p>As a free action usable once a round, a voltaic may suppress or reactive the bonus damage from high voltage.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Voltaic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "4-6",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "contextNotes": {
+      "V0fUECabfCd4HPMX": {
+        "target": "intChecks",
+        "text": "+[[(lookup(1 + floor((@class.unlevel - 3) / 4) + @dFlags.stormsFlurryActive.steps, 1, 1, 1, 1, 1, 1, 2, 2))d(lookup(1 + floor((@class.unlevel - 3) / 4) + @dFlags.stormsFlurryActive.steps, 4, 4, 6, 8, 10, 12, 6, 8))]] to spark a new boost, counter or maneuver."
+      }
+    },
+    "tag": "highVoltage"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Voltaic",
+      "attackOptions": {
+        "volt": {
+          "label": "High Voltage",
+          "types": [
+            "mwak",
+            "rwak"
+          ],
+          "checked": true,
+          "quiet": true,
+          "dice": {
+            "count": "lookup(1 + floor((@classLevel - 3) / 4) + @dFlags.stormsFlurryActive.steps, 1, 1, 1, 1, 1, 1, 2, 2)",
+            "size": "lookup(1 + floor((@classLevel - 3) / 4) + @dFlags.stormsFlurryActive.steps, 4, 4, 6, 8, 10, 12, 6, 8)"
+          },
+          "damageTypes": [
+            "electric"
+          ]
+        }
+      }
+    }
+  }
+}

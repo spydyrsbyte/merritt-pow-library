@@ -1,0 +1,74 @@
+{
+  "_id": "t1ATo2CNCFC6OwS2",
+  "_key": "!items!t1ATo2CNCFC6OwS2",
+  "name": "Bait the Dragon",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "MIrJ6ZrPOFz0pAwu",
+  "sort": 811000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 8th level, a landsknecht’s confidence and skill is such that he doesn’t just seize openings from his opponents—he creates them. As a swift action, the landsknecht can choose to take a –4 penalty to AC for one round. If he does so, any melee attack made against him for one round provokes an attack of opportunity from the landsknecht. These attacks of opportunity are resolved after the attack that provoked them.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Landsknecht"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "67-69",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "GDYulv7TdlBv8KSN": {
+        "_id": "GDYulv7TdlBv8KSN",
+        "name": "Bait the Dragon",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "WKPQmHtO": {
+        "_id": "WKPQmHtO",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "baitTheDragon"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Landsknecht",
+      "use": {
+        "GDYulv7TdlBv8KSN": {
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.L7yieYN44oxvGvHD"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

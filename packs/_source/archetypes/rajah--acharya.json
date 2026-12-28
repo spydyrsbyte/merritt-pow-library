@@ -1,0 +1,161 @@
+{
+  "_id": "PTVgIdVWnEuYD2w0",
+  "_key": "!items!PTVgIdVWnEuYD2w0",
+  "name": "Acharya",
+  "type": "merritt-qol.archetype",
+  "img": "icons/sundries/books/book-worn-brown-grey.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": {
+      "value": "<p>Possessing of divine power cements the rule of the acharya. Chosen by god or empowered by their own beliefs, the acharya channels the powers of the divine through their entitled allies to assist them in following the acharya's vision and rule.</p><p>Spell Casting: The acharya casts divine spells and orisons as a Warpriest of their rajah level, using Wisdom as their casting ability score. They also gain the warpriest's ability to spontaneously cast cure or inflict spells. Any rajah class feature or ability that references their initiation modifier or their Charisma, instead uses their casting ability score.</p><p>This replaces the rajah's maneuvers, maneuvers readied, and stances known class features.</p><p>Aura: An acharya of a chaotic, evil, good, or lawful deity has a particularly powerful aura (as a cleric) corresponding to the deity's alignment (see detect evil).</p><p>Divine Vassalage (Su): The acharya can cast spells gained through this archetype through any ally that they have shaped a veil with the Title descriptor onto. The acharya uses special rules, listed below, when casting spells through this class feature. The acharya may only use these abilities on entitled allies within Close range.</p><p>When casting a spell gained through this archetype, the acharya may use that ally's space as if it were their own, determining range, line of sight, and line of effect from that ally's space. The acharya must still be able to perceive their target from their own space, unless the spell only targets the entitled ally or is centered on the entitled ally.</p><p>For spells that require the acharya to touch a creature or make a touch attack, the acharya uses their own attributes. If they cast a touch spell that grants multiple charges, such as chill touch, on following rounds they can spend a standard action to make a touch attack using one of those charges through their entitled ally.</p><p>If the acharya casts a spell gained through this archetype that has a range of personal, they can choose whether to have the spell affect themselves or one of their entitled allies.</p><p>This modifies the rajah's vassalage class feature.</p><p>Acharya's Crossroads (Su): With their divine symbol held on high, the acharya guides their allies to victory. At 1st level, they choose one of the following symbols, granting them unique benefits when casting their divine spells. Once this choice is made, it cannot be changed.</p><ul><li>Symbol of the Sky Sovereign: The acharya's symbol radiates the piercing blue light of the clear sky when they call upon their divine power. When making an attack with a spell cast through their divine vassalage class feature, the acharya may use their casting modifier in place of their Strength or Dexterity modifiers on their attack rolls. Any time the acharya successfully hits a target when making an attack with a spell cast through their divine vassalage class feature, or when a creature fails a saving throw against a spell cast through their divine vassalage class feature, allies within Close range of the acharya gain a +1 sacred (or profane, if the acharya is of evil alignment or worships an evil deity) bonus to attack rolls and a sacred (or profane) bonus to damage rolls against the affected creature equal to the acharya's casting modifier until the end of the acharya's next turn. This bonus to attack rolls increases by an additional +1 at 6th, 11th, and 16th level.</li><li>Symbol of the Sun King: The acharya's holy symbol glows with the burning fury of the noonday sun when they call upon their divine power. When casting spells gained through this archetype, the acharya flares with the pure flames of the noonday sun. Enemies within 10 feet of the spell's casting location (either the acharya's space, or the space of the entitled ally if cast through their divine vassalage) must succeed at a Reflex save or take 1d6 points of damage per odd-numbered class level. The DC of this saving throw is equal to 10 + 1/2 the acharya's class level + their casting modifier. This damage comes from an akashic pulse of power, and as such is not reduced by damage reduction, hardness, resistances, or immunities.</li><li>Symbol of the Moon Queen: The acharya's holy symbol glows with the soothing light of the full moon when they call upon their divine power. Whenever the acharya casts a spell gained through this archetype above 0th level, the acharya and each of their allies within Close range are healed for 1d6 points of damage per level of the spell. This healing comes from an akashic pulse of power, and thus heals all types of creatures.</li></ul><p>This ability modifies the rajah's crossroads class feature.</p><p>Divine Mandate (Su): When the acharya uses their royal mandate ability, instead of swapping a single readied maneuver, the acharya grants the target of his royal mandate a number of temporary hit points equal to the acharya's class level plus their casting modifier. These temporary hit points last until the beginning of the acharya's next turn, and do not stack with themselves.</p><p>This modifies the rajah's royal mandate class feature.</p><p>Akashic Fervor: At 2nd level, the acharya can draw upon the powers of their faith and their spirit to heal wounds, harm their foes, and bolster themselves and their allies. This ability can be used a number of times per day equal to ½ the acharya's class level + their casting modifier. The acharya can use this ability through their divine vassalage.</p><p>By expending one use of this ability, a good-aligned acharya (or one who worships a good deity) can touch a creature to heal it of 1d6 points of damage, plus an additional 1d6 points of damage for every 3 rajah levels they possess above 2nd (to a maximum of 7d6 at 20th level). Using this ability is a standard action, or a swift action when the acharya uses it to heal themselves or one of their entitled allies. Alternatively, the acharya can use this ability to harm an undead creature, dealing the same amount of damage they would otherwise heal with a melee touch attack. Using akashic fervor in this way is a standard action. This ability derives its healing and damage from positive energy.</p><p>An evil acharya (or one who worships an evil deity) can use this ability to instead deal damage to living creatures with a melee touch attack and heal undead creatures with a touch (a swift action if using negative energy to heal themselves or an entitled ally). This ability derives its healing and damage from negative energy.</p><p>A neutral acharya who worships a neutral deity (or one who is not devoted to a particular deity) uses this ability as a good warpriest if they chose to spontaneously cast cure spells or as an evil warpriest if they chose to spontaneously cast inflict spells.</p><p>As a swift action, the acharya can expend one use of this ability to cast any one spell gained through this archetype they have prepared with a casting time of 1 round or shorter. When cast in this way, the spell can target only the acharya or one their entitled allies within Close range, even if it could normally affect other or multiple targets. Spells cast in this way ignore somatic components and do not provoke attacks of opportunity. The acharya does not need to have a free hand to cast a spell in this way.</p><p>Divinity: At 10th level, the divine powers the acharya channels infuse them with a spark of divinity, fortifying their mind and their spirit. They gain immunity to fear effects, and the essence capacity of all of their veils and class feature essence receptacles increases by one (This does not affect akashic items, or other non-listed receptacles).</p><p>The acharya may invest essence in this ability, granting them a sacred bonus (or profane) to their AC equal to the essence invested, and increasing the healing and damage dealt by their spells, spell-like abilities, and class features that utilize positive or negative energy by 2 per point of essence invested.</p><p>This replaces the rajah's regality class feature.</p>"
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "class": "rajah",
+    "classSource": {
+      "uuid": "Compendium.merritt-pow-library.classes.Item.XRxYpO4bFAkl8txA",
+      "name": "Rajah"
+    },
+    "features": [
+      {
+        "id": "Hn8ZpQyuVmfsI0qr",
+        "level": 1,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.Gw99UbqCd1ALW82r",
+          "name": "Maneuvers (Rajah)",
+          "level": 1
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.8oJkLZP4yIQN0EMN",
+          "name": "Spell Casting"
+        }
+      },
+      {
+        "id": "sE2iDIk4Jp436BDb",
+        "level": 1,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.MsTM4CSjatXY6hI4",
+          "name": "Maneuvers Readied (Rajah)",
+          "level": 1
+        },
+        "gained": {
+          "uuid": "",
+          "name": ""
+        }
+      },
+      {
+        "id": "ue07RaEXaSeue36Y",
+        "level": 1,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.TpSblWIWZWS0Q0mi",
+          "name": "Stances Known (Rajah)",
+          "level": 1
+        },
+        "gained": {
+          "uuid": "",
+          "name": ""
+        }
+      },
+      {
+        "id": "fKdTPPHWshPSXEwQ",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.e1HbPtXSJADMY5lo",
+          "name": "Divine Vassalage"
+        }
+      },
+      {
+        "id": "mihKAFwSAUYD1pCP",
+        "level": 1,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.d3BDFGVrdfyxwGev",
+          "name": "The Crossroads",
+          "level": 1
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.X8bxFDjxmGuswv9o",
+          "name": "Acharya's Crossroads"
+        }
+      },
+      {
+        "id": "aRrjK6oXBbh8zAy6",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.9ucTtR3sLYtDegA4",
+          "name": "Divine Mandate (Acharya)"
+        }
+      },
+      {
+        "id": "veza1A169zShpoBf",
+        "level": 2,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.CEotdootUiTD5dHJ",
+          "name": "Akashic Fervor"
+        }
+      },
+      {
+        "id": "6mUwEPtYQJoceQVa",
+        "level": 10,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.PxUzckoLKSFSWJ2e",
+          "name": "Regality",
+          "level": 10
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.5xk8CMQRoccvMIKb",
+          "name": "Divinity"
+        }
+      }
+    ],
+    "statistics": {
+      "removed": {
+        "classSkills": [],
+        "weaponProf": [],
+        "armorProf": []
+      },
+      "casting": {
+        "mode": "replace",
+        "type": "prepared",
+        "progression": "med",
+        "ability": "wis",
+        "spells": "divine",
+        "domain": 0,
+        "offset": null,
+        "cantrips": true
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "sourcebook": "merritt-pow.divergent-paths-rajah",
+      "initiator": {
+        "lost": true
+      }
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "_id": "GodfQha0271sm45k",
+  "_key": "!items!GodfQha0271sm45k",
+  "name": "Dazzling Gambit",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "vHWKBSjla4qeG7Jq",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "CMMDfdMLFqjESLPt": {
+        "_id": "CMMDfdMLFqjESLPt",
+        "name": "Dazzling Gambit",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "tag": "dazzlingGambit",
+    "description": {
+      "value": "<p>Whenever the privateer succeeds on a gambit, he can make an Intimidate check to demoralize all opponents within 30 feet as a free action, even if it isn't his turn.</p>"
+    },
+    "tags": [
+      "Gambit"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.archetypes.Item.bOaJCSQlQ3eSc3fj"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

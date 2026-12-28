@@ -1,0 +1,129 @@
+{
+  "_id": "siCA8XmFy3bGOeRq",
+  "_key": "!items!siCA8XmFy3bGOeRq",
+  "name": "Hurricane of Fangs",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "CxgX2S63C5iu5kxU",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "thrashing-dragon",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Thrashing Dragon (Boost)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> 2 Thrashing Dragon maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> One round</p>\n<hr>\n<p>Utilizing this technique, a Thrashing Dragon disciple is capable of hurling multiple blades at a target in rapid succession with brutal power and incredible accuracy and range. For one round, the range of thrown weapons with range increments (such as daggers) or thrown weapons from an associated Thrashing Dragon weapon group (improvised weapon penalties apply as applicable) is increased by +30-ft.. Additionally, these thrown weapons strike with deadly force, inflicting an additional amount of damage equal to the initiator's initiator level.</p>",
+      "summary": "Thrown weapons for the round have their range increased by 30 ft. and inflict an additional damage equal to initiator level."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "113-114",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "0F7nL1kFiOKOzClW": {
+        "_id": "0F7nL1kFiOKOzClW",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "wUpfglM5": {
+        "name": "Hurricane of Fangs, 1 round",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Hurricane of Fangs",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "qZUo0ZH8": {
+                  "always": true,
+                  "damage": "@initiator",
+                  "types": [
+                    "rwak",
+                    "twak"
+                  ],
+                  "note": "range increment +30 ft.",
+                  "label": "Hurricane of Fangs"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Hurricane_of_Fangs"
+    }
+  }
+}

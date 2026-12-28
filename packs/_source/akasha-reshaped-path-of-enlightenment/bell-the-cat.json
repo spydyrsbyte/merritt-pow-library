@@ -1,0 +1,151 @@
+{
+  "_id": "snSOxFsG5zpJbbgB",
+  "_key": "!items!snSOxFsG5zpJbbgB",
+  "name": "Bell the Cat",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "OZ69GPcKdT6rnoDF",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "roaring-mouse",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [
+      "Trick"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Roaring Mouse (Strike) [Trick]</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> 2 Roaring Mouse maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>Who will bell the cat? You, that's who. Make an attack. If it hits, it deals damage as normal plus an additional 5d6 damage. Additionally, you may make an Escape Artist check against the target's CMD. If successful, they are Tricked for a number of rounds equal to your initiation modifier and this strike gains an extra effect of your choice.</p>\n<ul><li>The foe is blinded for a number of rounds equal to your initiation modifier.</li><li>The foe is deafened for a number of rounds equal to your initiation modifier.</li></ul>\n<p><em>Exploit:</em> The blinded or deafened condition is permanent, and must be healed with magic that would cure such ailments or a Heal check with a DC equal to 15 + your initiator level. This Heal check takes 10 minutes to complete.</p>",
+      "summary": "Deal 5d6 additional damage, Escape Artist to trick and blind or deafen struck foes."
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "27",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "5d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "DXjFzepu": {
+        "name": "Tricked",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Tricked",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiation",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Tricked.</p>"
+            }
+          },
+          "flags": {}
+        }
+      },
+      "CTmEfwBr": {
+        "name": "Blinded, rounds",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Blinded (Bell the Cat)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiation",
+              "end": "initiative"
+            },
+            "conditions": [
+              "blind"
+            ]
+          },
+          "flags": {}
+        }
+      },
+      "sOakBTuT": {
+        "name": "Deafened, rounds",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Deafened (Bell the Cat)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiation",
+              "end": "initiative"
+            },
+            "conditions": [
+              "deaf"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "Am5QNZRC": {
+        "text": "@Skill[esc] against the CMD: Tricked, and blinded or deafened",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Bell_the_Cat"
+    }
+  }
+}

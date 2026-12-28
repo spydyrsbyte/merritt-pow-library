@@ -1,0 +1,90 @@
+{
+  "_id": "QDErPyJ7xUCtNczB",
+  "_key": "!items!QDErPyJ7xUCtNczB",
+  "name": "Stopwatch",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "uhzMCCIjgOj0H18D",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "riven-hourglass",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Riven Hourglass (Counter)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>With a dizzying burst of incredible speed, you step out of time, adjusting your position to possibly avoid an attack. You can initiate this counter in response to a melee or ranged attack being made against you. Make an Autohypnosis check, using your opponent's attack roll as the DC. If you succeed, you may take a 5-foot step as part of this counter. If this movement puts you in a position where the opponent would not have been able to attack you, then the attack is negated.</p>",
+      "summary": "Make an Autohypnosis check against an attack roll to take a 5-foot step, potentially negating the attack."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "144",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "h1cF5rcVxTelygRE": {
+        "_id": "h1cF5rcVxTelygRE",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "autohypnosis",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Stopwatch"
+    }
+  }
+}

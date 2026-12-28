@@ -1,0 +1,73 @@
+{
+  "_id": "CEotdootUiTD5dHJ",
+  "_key": "!items!CEotdootUiTD5dHJ",
+  "name": "Akashic Fervor",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Vke3t8aBofE2Fw4h",
+  "sort": 6008000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "1TTDUE7YwHmtlrzU": {
+        "_id": "1TTDUE7YwHmtlrzU",
+        "name": "Akashic Fervor",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "touch"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "cost": "1"
+        },
+        "actionType": "heal",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(1 + floor((@class.unlevel - 2) / 3))d6",
+              "types": [
+                "untyped"
+              ]
+            }
+          ]
+        },
+        "touch": true,
+        "ability": {
+          "attack": "str",
+          "critMult": 2
+        }
+      }
+    },
+    "tag": "akashicFervor",
+    "description": {
+      "value": "<p>At 2nd level, the acharya can draw upon the powers of their faith and their spirit to heal wounds, harm their foes, and bolster themselves and their allies. This ability can be used a number of times per day equal to ½ the acharya's class level + their casting modifier. The acharya can use this ability through their divine vassalage.</p><p>By expending one use of this ability, a good-aligned acharya (or one who worships a good deity) can touch a creature to heal it of 1d6 points of damage, plus an additional 1d6 points of damage for every 3 rajah levels they possess above 2nd (to a maximum of 7d6 at 20th level). Using this ability is a standard action, or a swift action when the acharya uses it to heal themselves or one of their entitled allies. Alternatively, the acharya can use this ability to harm an undead creature, dealing the same amount of damage they would otherwise heal with a melee touch attack. Using akashic fervor in this way is a standard action. This ability derives its healing and damage from positive energy.</p><p>An evil acharya (or one who worships an evil deity) can use this ability to instead deal damage to living creatures with a melee touch attack and heal undead creatures with a touch (a swift action if using negative energy to heal themselves or an entitled ally). This ability derives its healing and damage from negative energy.</p><p>A neutral acharya who worships a neutral deity (or one who is not devoted to a particular deity) uses this ability as a good warpriest if they chose to spontaneously cast cure spells or as an evil warpriest if they chose to spontaneously cast inflict spells.</p><p>As a swift action, the acharya can expend one use of this ability to cast any one spell gained through this archetype they have prepared with a casting time of 1 round or shorter. When cast in this way, the spell can target only the acharya or one their entitled allies within Close range, even if it could normally affect other or multiple targets. Spells cast in this way ignore somatic components and do not provoke attacks of opportunity. The acharya does not need to have a free hand to cast a spell in this way.</p>"
+    },
+    "uses": {
+      "per": "day",
+      "value": 3,
+      "maxFormula": "max(1, floor(@class.unlevel / 2) + @abilities.wis.mod)"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

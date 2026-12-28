@@ -1,0 +1,121 @@
+{
+  "_id": "AOHSqEZloNBhEEu5",
+  "_key": "!items!AOHSqEZloNBhEEu5",
+  "name": "Iron Hide Stance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "mHv9O2b6nkbBb5Fk",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "primal-fury",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Primal Fury (Stance)</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Primal Fury maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>Standing strong in the theater of war, the Primal Fury master stands as a pillar of blood-soaked iron amidst the bodies of those too weak to live in his presence. While in this stance, the initiator gains a damage reduction of 5/-, and the initiator's Strength bonus to damage is doubled (or tripled if wielding a weapon with two hands). Additionally, the initiator is treated as one size category larger (so if the initiator is Medium-sized, then he counts as Large-sized) when it benefits his CMB and CMD (such as resisting trip attacks or overrun attempts).</p>",
+      "summary": "While in this stance, double the disciple's Strength bonus to damage and gain DR 5/-; disciple is treated as Large size for some effects."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "82",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "Ep21cT8BVFQro5Iy": {
+        "_id": "Ep21cT8BVFQro5Iy",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "changes": {
+      "ty7I6QVW": {
+        "_id": "ty7I6QVW",
+        "formula": "1",
+        "target": "cmb",
+        "type": "untyped"
+      },
+      "45kgUD2x": {
+        "_id": "45kgUD2x",
+        "formula": "1",
+        "target": "cmd",
+        "type": "untyped"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Iron_Hide_Stance",
+      "attackOptions": {
+        "bGCsJvLa": {
+          "always": true,
+          "damage": "@abilities.str.mod",
+          "types": [
+            "mwak"
+          ],
+          "label": "Iron Hide Stance"
+        },
+        "UuqWndPa": {
+          "label": "Wielded in two hands",
+          "damage": "floor(@abilities.str.mod*1.5)-@abilities.str.mod",
+          "types": [
+            "mwak"
+          ]
+        }
+      }
+    }
+  }
+}

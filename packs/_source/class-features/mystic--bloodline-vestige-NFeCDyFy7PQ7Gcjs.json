@@ -1,0 +1,50 @@
+{
+  "_id": "NFeCDyFy7PQ7Gcjs",
+  "_key": "!items!NFeCDyFy7PQ7Gcjs",
+  "name": "Vestige Bloodline",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5021000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "tag": "bloodstainedBloodline",
+    "description": {
+      "value": "<p><em>You are the descendant of great heroes from a lost civilization.</em></p><p><b>Bonus Feats:</b></p>\n<ul>\n<li>@UUID[Compendium.pf1.feats.u7rGDZUL296QIuA0]{Combat Casting}</li>\n<li>@UUID[Compendium.pf1.feats.BJBC4lbo7xGWPsKJ]{Exotic Weapon Proficiency}</li>\n<li>@UUID[Compendium.pf1.feats.IER2MzJrjSvxMlNS]{Greater Weapon Focus}*</li>\n<li>@UUID[Compendium.pf1.feats.asmQDyDYTtuXg8b4]{Greater Weapon Specialization}*</li>\n<li>@UUID[Compendium.pf1.feats.iAbIGhm7T2OK9Brt]{Iron Will}</li>\n<li>@UUID[Compendium.pf1.feats.n250dFlbykAIAg5Z]{Weapon Focus}</li>\n<li>@UUID[Compendium.pf1.feats.YLCvMNeAF9V31m1h]{Weapon Specialization}*</li>\n</ul>\n<p>(The bloodrager counts his total bloodrager levels as fighter levels for the purpose of qualifying for any feats marked with an asterisk [*]. If he also has levels in fighter, these levels stack.)</p>\n<p><b>Bonus Spells:</b> </p>\n<ul>\n<li>@UUID[Compendium.pf1.spells.xco22162bwgxn7pj]{True Strike} (7th), </li>\n<li>@UUID[Compendium.pf1.spells.3ze0kso9hxff5u2f]{False Life} (10th), </li>\n<li>@UUID[Compendium.pf1.spells.zpwd0f19q1lm04p3]{Phantom Steed} (13th), </li>\n<li>@UUID[Compendium.pf1.spells.isfcr7k77gppxnwq]{Enlarge Person, Mass} (16th)</li>\n</ul>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "tags": [
+      "Bloodline (Bloodstained Scion)"
+    ],
+    "links": {
+      "supplements": [
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.8ua3t40CCnfJ1XQO",
+          "level": 2,
+          "name": "Warrior's Discipline"
+        },
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.rRyFH0HSlkxAh8O0",
+          "level": 20,
+          "name": "Call to Arms"
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

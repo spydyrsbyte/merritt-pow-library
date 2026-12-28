@@ -1,0 +1,83 @@
+{
+  "_id": "LxBx6zGYC72XmAtl",
+  "_key": "!items!LxBx6zGYC72XmAtl",
+  "name": "Hampered",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "xeCbARVHxStZLSLX",
+  "sort": 6022000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "actions": {
+      "KxeOyzfUZDaPD0II": {
+        "_id": "KxeOyzfUZDaPD0II",
+        "name": "Hampered",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "unlimited"
+        },
+        "target": {
+          "value": "creature affected by siphon"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "EvUJIrqX": {
+        "_id": "EvUJIrqX",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "cripplingSiphonHampered",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The target takes a penalty to movement speed equal to 5 times the value of the siphon penalty</p><p>The parasite can select from the following crippling siphons starting at 7th level</p>"
+    },
+    "tags": [
+      "Crippling Siphon"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "KxeOyzfUZDaPD0II": {
+          "to": "target",
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.qGpLTwgPYAUudlK2",
+              "level": "1 + floor(@classLevel / 8)",
+              "duration": "max(2, @initiation)",
+              "unique": true
+            }
+          ]
+        }
+      }
+    }
+  }
+}

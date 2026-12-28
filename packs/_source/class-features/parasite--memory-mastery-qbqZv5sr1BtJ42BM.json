@@ -1,0 +1,49 @@
+{
+  "_id": "qbqZv5sr1BtJ42BM",
+  "_key": "!items!qbqZv5sr1BtJ42BM",
+  "name": "Memory Mastery",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "X96OD09ELoWLiaVp",
+  "sort": 6056000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "abilityType": "su",
+    "description": {
+      "value": "<p>When the parasite uses Memory Feed on a creature and the creature fails its saving throw to resist, they may alter the target's memory as per a Memory Modification. A parasite must be at least 14th level to select this mutation.</p>"
+    },
+    "tag": "memoryMastery",
+    "tags": [
+      "Mutation"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 14,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.class-features.Item.SQsKnSF3Ip4rJqkt"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

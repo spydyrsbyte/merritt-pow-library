@@ -1,0 +1,328 @@
+{
+  "_id": "gQACMLmHpeRScuiH",
+  "_key": "!items!gQACMLmHpeRScuiH",
+  "name": "Epilektoi",
+  "type": "class",
+  "img": "icons/skills/melee/weapons-crossed-swords-black-gray.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "base",
+    "tag": "epilektoi",
+    "hd": 12,
+    "bab": "high",
+    "skillsPerLevel": 4,
+    "savingThrows": {
+      "fort": {
+        "value": "high"
+      },
+      "ref": {
+        "value": "low"
+      },
+      "will": {
+        "value": "high"
+      }
+    },
+    "classSkills": [
+      "acrobatics",
+      "craft",
+      "diplomacy",
+      "heal",
+      "intimidate",
+      "knowledge.local",
+      "knowledge.nobility",
+      "knowledge.religion",
+      "perform",
+      "perception",
+      "profession",
+      "ride",
+      "senseMotive",
+      "spellcraft",
+      "survival",
+      "swim",
+      "autohypnosis",
+      "knowledge.martial"
+    ],
+    "description": {
+      "value": "<p>Like an oracle, an ep-ee-lek-toy (the term is both singular and plural) is a mortal imbued with divine power. However, where an oracle is a master of divine magic, an epilektoi focuses their attention on martial prowess. Though rare, epilektoi are instantly recognizable on the battlefield, as they are often the warriors still standing after taking so many blows they're more wound than flesh, or stuck with so many arrows they look like a macabre pincushion. These unstoppable adepts are the epitome of the term “chosen one.”</p>\n<p><strong>Special:</strong> As their powers are influenced by their faith, all epilektoi must focus their worship upon a divine source. While the vast majority of epilektoi revere a specific deity, a small number dedicate themselves to a divine concept worthy of devotion—such as battle, death, justice, or knowledge—free of a deific abstraction. (Work with your GM if you prefer this path to selecting a specific deity.)</p>\n<p><strong>Alignment:</strong> An epilektoi's alignment must be within one step of their deity's, either along the law/chaos axis or the good/evil axis</p>\n<p><strong>HD:</strong> d12</p>\n<p><strong>Class Skills:</strong> The Epilektoi's class skills are Acrobatics (Dex), Autohypnosis (Wis), Craft (Int), Diplomacy (Cha), Heal (Wis), Intimidate (Cha), Knowledge (local) (Int), Knowledge (martial) (Int), Knowledge (nobility) (Int), Knowledge (religion) (Int), Perform (Cha), Perception (Wis), Profession (Wis), Ride (Dex), Sense Motive (Wis), Spellcraft (Int), Survival (Wis), and Swim (Str).</p>\n<p><strong>Skill Ranks Per Level:</strong> 4 + Int modifier</p><h3>Weapon and Armor Proficiency</h3><p>An epilektoi is proficient with all simple and martial weapons, and with all armor and shields (including tower shields). Epilektoi are also proficient with the favored weapon of their deity (gaining the Improved Unarmed Strike feat if their deity's favored weapon is an unarmed strike, as normal). Additionally, the favored weapon of their deity is always considered an associated weapon for any maneuvers from disciplines they gain access to from this class.</p>"
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "links": {
+      "supplements": [
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.Q7OAmkjXA3m07knZ"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.xg03GjlcJ6hsu1oX"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.y3M3SJHNdl6Y0ION"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.KIqKNY1nmXkDCCHN"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.D6z6YCwPw7DL7941"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.qr0ZB8eDjEcL7Kq9"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.ZtH0trjiwNQnLhuS"
+        },
+        {
+          "level": 2,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.RM8DRDl8RGVvqGJd"
+        },
+        {
+          "level": 3,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.aVTDmtEwXAqktC4M"
+        },
+        {
+          "level": 3,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.KHClSCiMy4L9B5dR"
+        },
+        {
+          "level": 3,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.uQriakcV2dsf3mvf"
+        },
+        {
+          "level": 5,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.I9ltBubJ6a9YOx34"
+        },
+        {
+          "level": 9,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.4dH88xBhgFUinITv"
+        },
+        {
+          "level": 13,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.VmjA2gdDk14YBe5P"
+        },
+        {
+          "level": 17,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.V4pb0O7BZHtqcaFI"
+        },
+        {
+          "level": 20,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.3efXiLxhbdhgVEA3"
+        },
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.A2gwejNSjuzlz5Hz"
+        },
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.sMvwGtmZdX0Xevzq"
+        }
+      ]
+    },
+    "weaponProf": [
+      "simple",
+      "martial"
+    ],
+    "armorProf": [
+      "lgt",
+      "med",
+      "hvy",
+      "shl",
+      "twr"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Epilektoi",
+      "sourcebook": "merritt-pow.akasha-reshaped-path-of-enlightenment",
+      "initiator": {
+        "level": {
+          "delta": {
+            "1": {
+              "maneuvers": {
+                "known": 6,
+                "readied": 4,
+                "stances": 1,
+                "granted": {
+                  "initial": 2,
+                  "total": 2
+                }
+              }
+            },
+            "2": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 1
+              }
+            },
+            "3": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "4": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "5": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 1,
+                "granted": {
+                  "initial": 0,
+                  "total": 1
+                }
+              }
+            },
+            "6": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "7": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "8": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 0,
+                "granted": {
+                  "initial": 0,
+                  "total": 1
+                }
+              }
+            },
+            "9": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 1
+              }
+            },
+            "10": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "11": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 1,
+                "granted": {
+                  "initial": 0,
+                  "total": 1
+                }
+              }
+            },
+            "12": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "13": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "14": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 0,
+                "granted": {
+                  "initial": 0,
+                  "total": 1
+                }
+              }
+            },
+            "15": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 1
+              }
+            },
+            "16": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "17": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 0,
+                "granted": {
+                  "initial": 0,
+                  "total": 1
+                }
+              }
+            },
+            "18": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 1
+              }
+            },
+            "19": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "20": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 0,
+                "granted": {
+                  "initial": 0,
+                  "total": 1
+                }
+              }
+            }
+          }
+        },
+        "modifier": "wis",
+        "access": "granted"
+      }
+    }
+  }
+}

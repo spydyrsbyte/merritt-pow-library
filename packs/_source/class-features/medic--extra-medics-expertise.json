@@ -1,0 +1,51 @@
+{
+  "_id": "Xz0hg1jDD0m9mKoG",
+  "_key": "!items!Xz0hg1jDD0m9mKoG",
+  "name": "Extra Medic's Expertise",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 4100000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "feat",
+    "description": {
+      "value": "<p><em>You are better at preparing your allies for unexpected emergencies.</em></p>\n<p><strong>Prerequisites:</strong> Medic's expertise class feature.</p>\n<p><strong>Benefit:</strong> You learn a new medic's expertise. You must meet the prerequisites for this expertise as normal.</p>\n<p><strong>Special:</strong> You can take this feat multiple times. Each time you do, you learn a new medic's expertise.</p>"
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Medic",
+        "pages": "11",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "extraMedicsExpertise",
+    "class": "medic"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Extra_Medic's_Expertise"
+    },
+    "merritt-qol": {
+      "picks": [
+        {
+          "id": "PYGMlmYaYIaYJoEY",
+          "level": null,
+          "name": "Medic's Expertise",
+          "filters": {
+            "tag": [
+              "Medic's Expertise"
+            ],
+            "class": [
+              "Medic"
+            ],
+            "pack": []
+          }
+        }
+      ]
+    }
+  }
+}

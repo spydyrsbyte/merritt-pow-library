@@ -1,0 +1,121 @@
+{
+  "_id": "G9ir6UfYNEMTiyVx",
+  "_key": "!items!G9ir6UfYNEMTiyVx",
+  "name": "Ancient Lich Parry",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "eVTOhEgrbvD6VYpE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "unquiet-grave",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Unquiet Grave (Counter)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> 2 Unquiet Grave maneuvers</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Special (see text)</p>\n<hr>\n<p>You shield yourself with webs of entropic energy that sap at magic directed at you. When you initiate this counter, you gain spell resistance equal to 15 plus your initiator level until the beginning of your next turn.</p>\n<p><strong>Grave Call:</strong> An undead creature initiating this counter also gains an equal amount of positive energy resistance until the beginning of its next turn.</p>",
+      "summary": "Gain spell resistance equal to 15 + your initiator level until the beginning of your next turn."
+    },
+    "sources": [
+      {
+        "title": "Lords of the Night",
+        "pages": "44-45",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "b25Qd0Jw6O90UlyO": {
+        "_id": "b25Qd0Jw6O90UlyO",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "seeText"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "lHWRZi6y": {
+        "name": "Ancient Lich Parry, until the start of your turn",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Ancient Lich Parry",
+          "img": "icons/skills/melee/shield-block-gray-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "turnStart"
+            },
+            "changes": {
+              "S8GBrJCe": {
+                "_id": "S8GBrJCe",
+                "formula": "15+@initiator",
+                "target": "spellResist",
+                "type": "untyped"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Ancient_Lich_Parry"
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "_id": "ZDNR1hP9g5qJRTPY",
+  "_key": "!items!ZDNR1hP9g5qJRTPY",
+  "name": "Energized Doom",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "hkqz3Yhqfmk1d5cT",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "mangled-gear",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Mangled Gear (Boost)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Mangled Gear Maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> close (25 feet + 5 feet/2 levels)</p>\n<p><strong>Target</strong> One weapon</p>\n<p><strong>Duration</strong> 1 round</p>\n<hr>\n<p>You overload a weapon with energy, causing it to consume energy at an unusual speed but become much more potent. Any time a creature makes an attack with the weapon, it consumes twice as many charges as it would normally (if the weapon does not use charges, it instead deals 1d6 points of damage to you every time you attack with it). If an attack with the weapon deals damage, the damage is doubled (this does not double damage from sources of precision damage such as critical hits or sneak attack, but doubles damage from all other sources).</p>",
+      "summary": "Double charge cost while doubling damage of attack."
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "78",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "BOzwvFnMFmy3e2hj": {
+        "_id": "BOzwvFnMFmy3e2hj",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "One weapon"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "JcEnoS9K": {
+        "name": "Energized weapon",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Energized weapon",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "iFtWdjxN": {
+                  "weaponOnly": true,
+                  "always": true,
+                  "note": "double damage; a weapon without charges deals [[1d6]] damage to the initiator",
+                  "label": "Energized weapon"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Energized_Doom"
+    }
+  }
+}

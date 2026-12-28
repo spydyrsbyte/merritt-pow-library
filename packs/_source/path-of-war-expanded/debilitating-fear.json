@@ -1,0 +1,125 @@
+{
+  "_id": "oUKWwT1uzrTgdG61",
+  "_key": "!items!oUKWwT1uzrTgdG61",
+  "name": "Debilitating Fear",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "TbWeWUeS1PJpvqJe",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "eternal-guardian",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [
+      "Fear"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Eternal Guardian (Boost) [Fear]</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> 60 ft.</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> 1 round</p>\n<hr>\n<p>You fill your target with the fear that prey feels when it sees a mighty predator, impairing their ability to act. When you activate this boost, choose one creature within range that is cowering, shaken, frightened, or panicked. That creature must succeed at a Will save (DC 12 + your initiation modifier) or become dazed for 1 round.</p>",
+      "summary": "Daze a cowering, shaken, frightened, or panicked opponent."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "124",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "HK3Ov7KLDX8PB8ZL": {
+        "_id": "HK3Ov7KLDX8PB8ZL",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "save",
+        "range": {
+          "units": "ft",
+          "value": "60"
+        },
+        "target": {
+          "value": "One creature"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        },
+        "save": {
+          "type": "will",
+          "dc": "@initiator.dc",
+          "description": "negates"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "vFhKAMfM": {
+        "name": "Dazed, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Dazed (Debilitating Fear)",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "dazed"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Debilitating_Fear"
+    }
+  }
+}

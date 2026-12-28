@@ -1,0 +1,127 @@
+{
+  "_id": "OtChRxnrca7D2tNA",
+  "_key": "!items!OtChRxnrca7D2tNA",
+  "name": "Saboteur's Guile",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "hkqz3Yhqfmk1d5cT",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "mangled-gear",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Mangled Gear (Boost)</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> One Mangled Gear Maneuver</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> 1 round</p>\n<hr>\n<p>You analyze a foe's equipment and pinpoint its weakest point, enabling you to easily deal immense damage to it. Make a disable device check as part of intiating this boost. The next time you deal damage to something with a sunder check, add the result of the check to your damage roll.</p>",
+      "summary": "Make a disable device check, add result to next sunder damage roll."
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "77",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "LHLjm4fXz6N5UyHX": {
+        "_id": "LHLjm4fXz6N5UyHX",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "disableDevice",
+      "bonus": ""
+    },
+    "effects": {
+      "bZwVwT3S": {
+        "name": "Saboteur's Guile, 1 round",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Saboteur's Guile",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "Rk9fP4LA": {
+                  "weaponOnly": true,
+                  "label": "Disable Device result on a sunder",
+                  "amount": "60",
+                  "damage": "@amount",
+                  "first": true,
+                  "once": true
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Saboteur's_Guile"
+    }
+  }
+}

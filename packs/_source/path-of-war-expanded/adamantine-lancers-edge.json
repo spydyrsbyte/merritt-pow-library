@@ -1,0 +1,163 @@
+{
+  "_id": "VdjnQbqwQcuKIj49",
+  "_key": "!items!VdjnQbqwQcuKIj49",
+  "name": "Adamantine Lancer's Edge",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "JAiZLBB2NhQyIKqf",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "piercing-thunder",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Piercing Thunder (Boost)</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Piercing Thunder maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> 1 round (see text)</p>\n<hr>\n<p>As a master of the Piercing Thunder discipline, you wield your lance with impossible strength and penetrating power, piercing steel as easily as flesh and bone. After initiating this boost, the next charge attack you make this turn deals an additional 8d6 points of damage. In addition, each attack you make during that charge automatically overcomes damage reduction, and any creature struck must succeed at a Fortitude save (DC 18 + your initiation modifier) or become dazed for one round.</p>",
+      "summary": "Your next charge attack deals +8d6 damage, automatically overcomes damage reduction, and may daze your target."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "141",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "z8XFmZGOSUGaTErf": {
+        "_id": "z8XFmZGOSUGaTErf",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "B0a67ooP": {
+        "name": "Adamantine Lancer's Edge, 1 round",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Adamantine Lancer's Edge",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "nE28Ci00": {
+                  "always": true,
+                  "first": true,
+                  "once": true,
+                  "dice": {
+                    "count": "8",
+                    "size": "6"
+                  },
+                  "types": [
+                    "mwak"
+                  ],
+                  "save": {
+                    "type": "fort",
+                    "dc": "10+8+@initiation",
+                    "description": "negates dazed"
+                  },
+                  "note": "overcomes damage reduction",
+                  "label": "Adamantine Lancer's Edge"
+                }
+              }
+            }
+          }
+        }
+      },
+      "bmGXwRH2": {
+        "name": "Dazed, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Dazed (Adamantine Lancer's Edge)",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "dazed"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Adamantine_Lancer's_Edge"
+    }
+  }
+}

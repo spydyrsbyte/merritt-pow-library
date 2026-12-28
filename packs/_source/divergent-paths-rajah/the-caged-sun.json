@@ -1,0 +1,98 @@
+{
+  "_id": "3T83ybFuIehRFNxe",
+  "_key": "!items!3T83ybFuIehRFNxe",
+  "name": "The Caged Sun",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "dpmL6rIAEca3V1xs",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "radiant-dawn",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Radiant Dawn (Stance)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>If you have 50% or fewer hit points, entering this stance can be done as a free action instead of a swift.</p>\n<p>While you maintain this stance, you cannot heal creatures other than yourself, but any healing you receive is increased by 50%. If you would be healed for more than your maximum amount of hit points, you instead gain an amount of temporary hit points equal to the excess healing. These temporary hit points stack with other temporary hit points granted by you, up to a maximum of your maximum hit points, and last for one minute, until initiative is rolled, or you abandon this stance.</p>\n<p><strong>Essence:</strong> Each point of essence invested into this stance increases the amount of healing you receive by 2 (before being modified by the stance's eﬀects). Each point of essence also increases your attack rolls, AC, and saves by 1.</p>",
+      "summary": "Turn your healing inwards to become a formidable warrior."
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "23",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "LjApXmZ7GQgo1NCM": {
+        "_id": "LjApXmZ7GQgo1NCM",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/The_Caged_Sun",
+      "attackOptions": {
+        "IwPwzQdm": {
+          "weaponOnly": true,
+          "label": "Essence",
+          "amount": "9",
+          "attack": "@amount"
+        }
+      }
+    }
+  }
+}

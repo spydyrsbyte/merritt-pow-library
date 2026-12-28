@@ -1,0 +1,116 @@
+{
+  "_id": "mQp5annF6N86Lbo0",
+  "_key": "!items!mQp5annF6N86Lbo0",
+  "name": "Flash of Insight",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "tJX3JozhJy3RlEeE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "sleeping-goddess",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sleeping Goddess (Boost)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> 30 ft.</p>\n<p><strong>Target</strong> One or two allies (see text)</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>You turn a sudden burst of inspiration into strength for your allies, sharing your power to give them an edge in battle and help them shrug off their wounds. You can activate this boost after making a successful attack or combat maneuver check. One ally within 30 feet gains another saving throw against a non-instantaneous effect that allows a saving throw affecting them. This saving throw has the same DC as the original save. If your ally succeeds, the effect ends. The ally does not suffer any additional effects for failing the save (such as a poison's damage). You cannot grant an ally more than one additional save against a given effect.</p>\n<p><strong>Augment:</strong> You can augment this maneuver in one or more of the following ways:</p>\n<ul><li>For every power point you spend, your ally gains a +1 insight bonus on their saving throw.</li><li>If you expend your psionic focus while initiating this boost, this boost instead affects up to two allies within 30 feet.</li></ul>",
+      "summary": "On a successful attack or CMB check, you grant an ally a new save against an ongoing effect."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "156",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "vErAoK94tPAwF8dt": {
+        "_id": "vErAoK94tPAwF8dt",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "One or two allies (see text)"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "1fqAVfQm": {
+        "name": "New save against an ongoing effect",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "New save against an ongoing effect",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "turn",
+              "end": "turnEnd"
+            },
+            "description": {
+              "value": "<p>Another saving throw at the original DC, +1 insight per power point.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Flash_of_Insight"
+    }
+  }
+}

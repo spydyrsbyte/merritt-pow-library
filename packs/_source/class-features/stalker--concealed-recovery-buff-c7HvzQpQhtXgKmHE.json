@@ -1,0 +1,32 @@
+{
+  "_id": "c7HvzQpQhtXgKmHE",
+  "_key": "!items!c7HvzQpQhtXgKmHE",
+  "name": "Concealed Recovery",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U9qxHGiBL6aGnHAq",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "turnStart"
+    },
+    "contextNotes": {
+      "pkAiYk4kHlBpSvra": {
+        "target": "ac",
+        "text": "[[ifelse(gte(@item.level, 11), 50, 20)]]% miss chance from concealment."
+      }
+    },
+    "tag": "concealedRecoveryBuff",
+    "description": {
+      "value": "<p>Concealment while recovering maneuvers: 20% miss chance, 50% from 11th level.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

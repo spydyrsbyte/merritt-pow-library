@@ -1,0 +1,118 @@
+{
+  "_id": "r9g1zQI9dCFTGjqC",
+  "_key": "!items!r9g1zQI9dCFTGjqC",
+  "name": "Leviathan Annihilation",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "Qu0StDAIZmUkOrPW",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "surging-shark",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [
+      "Lock"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Surging Shark (Strike) [Lock]</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Surging Shark maneuvers</p>\n<p><strong>Initiation Action</strong> 1 full round action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>With a mighty swing, you hit your target with overwhelming force that even shreds mighty sea vessels like they were paper. Make a melee attack. If it hits, you deal an additional 8d6 damage and the target is automatically locked. The target needs to make a Fortitude save (DC 18 + iInitiation modifier) or take an additional 8d6 damage and be stunned for 1 round. Objects must still make this save.</p>\n<p><strong>Call of the Deep:</strong> The melee attack from this maneuver can be made at Close range (25 feet + 5 feet/2 levels). When a sea vessel or creature of Gargantuan size or larger fails it's saving throw against this maneuver it instead takes 20d8 damage that ignores hardness and DR.</p>",
+      "summary": "Make an attack that deals 8d6 extra damage and locks the target. Foe must make a Fort save or take 8d6 more damage and be stunned."
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Moon and Tides",
+        "pages": "10",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "8d6",
+      "damageTypes": [],
+      "activation": "full",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "fort",
+        "dc": "",
+        "description": "negates stunned and @Damage[8d6]{8d6 damage}"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "SxM0CEaO": {
+        "name": "Stunned, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Stunned (Leviathan Annihilation)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "stunned"
+            ]
+          },
+          "flags": {}
+        }
+      },
+      "9ERhr9XF": {
+        "name": "Locked",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Locked",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "description": {
+              "value": "<p>Locked.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Leviathan_Annihilation"
+    }
+  }
+}

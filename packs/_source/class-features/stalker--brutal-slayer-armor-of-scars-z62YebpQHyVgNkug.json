@@ -1,0 +1,65 @@
+{
+  "_id": "z62YebpQHyVgNkug",
+  "_key": "!items!z62YebpQHyVgNkug",
+  "name": "Armor of Scars",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "leAKKl0854ktMsQu",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "XKaMSw8U6Qkcj4eB": {
+        "_id": "XKaMSw8U6Qkcj4eB",
+        "name": "Armor of Scars",
+        "sort": 0,
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "tag": "armorOfScars",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The brutal slayer takes as well as he gives, becoming protected by the scars of wounds he has already survived. At 1st level, a brutal slayer gains a +1 bonus to his natural armor bonus to AC. (this stacks with his existing natural armor bonus, if any) At 4th level and every four levels thereafter, this bonus increases by +1. In addition, the brutal slayer's instincts enable him to better dodge incoming blows; whenever he spends a full-round action to recover maneuvers, he gains a dodge bonus to AC equal to his brutal slayer initiation modifier.</p><p><em>This ability replaces dodge bonus.</em></p>"
+    },
+    "changes": {
+      "FlAY9DZv": {
+        "_id": "FlAY9DZv",
+        "formula": "1 + floor(@class.unlevel / 4)",
+        "target": "nac",
+        "type": "untyped"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

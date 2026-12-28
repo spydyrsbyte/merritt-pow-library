@@ -1,0 +1,133 @@
+{
+  "_id": "HTA1N96HlstpBCXv",
+  "_key": "!items!HTA1N96HlstpBCXv",
+  "name": "Painbringer",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "SaRA8kMa0cUEmcoG",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "brutal-crocodile",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Brutal Crocodile (Stance)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>You force yourself onto the opponent while grappling with them, complicating their resistance further. Any creature you are grappling has the dexterity penalty from grappling increased from -4 to -8, and takes a -4 penalty on attack rolls and combat maneuver checks rather than -2.</p>",
+      "summary": "Double grappled creature's penalties for being grappled"
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "60",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "Y2ZANdnQMVPQsGor": {
+        "_id": "Y2ZANdnQMVPQsGor",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "5QA5VrZh": {
+        "name": "Grappled harder",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Grappled harder",
+          "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "changes": {
+              "fkcNzIXQ": {
+                "_id": "fkcNzIXQ",
+                "formula": "-4",
+                "target": "dex",
+                "type": "untyped"
+              },
+              "H5wA5RHy": {
+                "_id": "H5wA5RHy",
+                "formula": "-2",
+                "target": "attack",
+                "type": "untyped"
+              },
+              "4Y82eQnu": {
+                "_id": "4Y82eQnu",
+                "formula": "-2",
+                "target": "cmb",
+                "type": "untyped"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Painbringer"
+    }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "_id": "hW9ddqRvfZPSfXMv",
+  "_key": "!items!hW9ddqRvfZPSfXMv",
+  "name": "Flowing Dance of the Fool",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "MqX9J6X0ARzAkfTU",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "fools-errand",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [
+      "Lock"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Fool's Errand (Strike) [Lock]</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Fool's Errand maneuvers</p>\n<p><strong>Initiation Action</strong> 1 full-round action</p>\n<p><strong>Range</strong> Melee attack (see text)</p>\n<p><strong>Target</strong> One creature (see text)</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>With a blindingly-fast sprint, you drag an opponent into a vicious combination attack. As part of this strike, you may move up to your speed. At any point in this movement, you can make a lock attempt against a creature within your reach. If you successfully lock them, you drag them along with you without the normal penalty to your movement speed. When your movement ends, you can take an attack action (such as Vital Strike) or initiate a readied strike with an initiation action of 1 standard action against that creature. If you initiate a strike, it is expended as normal. Your movement during this strike provokes attacks of opportunity as normal, except from the target.</p>",
+      "summary": "Move up to your speed as a full-round action and lock a creature, then make an attack or initiate another strike at the end of your movement."
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Fool's Errand",
+        "pages": "9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "full",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "NI75RWUL3SgBZH6p": {
+        "_id": "NI75RWUL3SgBZH6p",
+        "name": "Initiate",
+        "activation": {
+          "type": "full",
+          "cost": 1,
+          "unchained": {
+            "type": "action",
+            "cost": 3
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "melee"
+        },
+        "target": {
+          "value": "One creature (see text)"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "FoJwNtcE": {
+        "name": "Locked",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Locked",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "description": {
+              "value": "<p>Locked.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "uOVKQDeR": {
+        "text": "Ends with an attack action or a readied standard-action strike.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Flowing_Dance_of_the_Fool"
+    }
+  }
+}

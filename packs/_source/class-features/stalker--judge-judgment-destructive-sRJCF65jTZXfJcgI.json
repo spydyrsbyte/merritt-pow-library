@@ -1,0 +1,39 @@
+{
+  "_id": "sRJCF65jTZXfJcgI",
+  "_key": "!items!sRJCF65jTZXfJcgI",
+  "name": "Destructive",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "05R8EDIqOFxgdOdw",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "hpGqQpOT4jT6dz0f": {
+        "target": "damage",
+        "text": "Destructive: +[[1 + floor(@class.unlevel / 4)]] insight with weapons"
+      }
+    },
+    "tag": "destructive",
+    "description": {
+      "value": "<p>The judge is filled with divine wrath, gaining a +1 insight bonus on all weapon damage rolls. This bonus increases by +1 for every four judge levels he possesses.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

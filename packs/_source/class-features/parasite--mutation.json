@@ -1,0 +1,180 @@
+{
+  "_id": "WUpCJEj9vT0en7M2",
+  "_key": "!items!WUpCJEj9vT0en7M2",
+  "name": "Mutation",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "rvhJENF9fQMsvqM9",
+  "sort": 206000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>At 2nd level and every 2 levels thereafter, the parasite alters themself in some way to amplify their abilities. They select one mutation at each of these levels, but cannot select an individual mutation more than once unless the mutation specifies otherwise.</p>\n<p>Parasite Mutation</p>"
+    },
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Parasite"
+    },
+    "merritt-qol": {
+      "picks": [
+        {
+          "id": "MkUX8KUYG0RYxvXD",
+          "level": 2,
+          "name": "Mutation",
+          "filters": {
+            "tag": [
+              "Mutation"
+            ],
+            "class": [
+              "Parasite"
+            ],
+            "pack": []
+          }
+        },
+        {
+          "id": "gykZ3jqfRyFAfRXH",
+          "level": 4,
+          "name": "Mutation",
+          "filters": {
+            "tag": [
+              "Mutation"
+            ],
+            "class": [
+              "Parasite"
+            ],
+            "pack": []
+          }
+        },
+        {
+          "id": "HXbHw7FVHAWwA3YG",
+          "level": 6,
+          "name": "Mutation",
+          "filters": {
+            "tag": [
+              "Mutation"
+            ],
+            "class": [
+              "Parasite"
+            ],
+            "pack": []
+          }
+        },
+        {
+          "id": "pZWdKz8IchVDhOdF",
+          "level": 8,
+          "name": "Mutation",
+          "filters": {
+            "tag": [
+              "Mutation"
+            ],
+            "class": [
+              "Parasite"
+            ],
+            "pack": []
+          }
+        },
+        {
+          "id": "DjkLLC7WFzNw4CD5",
+          "level": 10,
+          "name": "Mutation",
+          "filters": {
+            "tag": [
+              "Mutation"
+            ],
+            "class": [
+              "Parasite"
+            ],
+            "pack": []
+          }
+        },
+        {
+          "id": "8q4YAxDhFynuL2y4",
+          "level": 12,
+          "name": "Mutation",
+          "filters": {
+            "tag": [
+              "Mutation"
+            ],
+            "class": [
+              "Parasite"
+            ],
+            "pack": []
+          }
+        },
+        {
+          "id": "0Td4NYjYsrUC9h90",
+          "level": 14,
+          "name": "Mutation",
+          "filters": {
+            "tag": [
+              "Mutation"
+            ],
+            "class": [
+              "Parasite"
+            ],
+            "pack": []
+          }
+        },
+        {
+          "id": "IJxSvnNksdK4XdMe",
+          "level": 16,
+          "name": "Mutation",
+          "filters": {
+            "tag": [
+              "Mutation"
+            ],
+            "class": [
+              "Parasite"
+            ],
+            "pack": []
+          }
+        },
+        {
+          "id": "smv0wof5PIKQVDO5",
+          "level": 18,
+          "name": "Mutation",
+          "filters": {
+            "tag": [
+              "Mutation"
+            ],
+            "class": [
+              "Parasite"
+            ],
+            "pack": []
+          }
+        },
+        {
+          "id": "UntBEb9NwAdIFoVZ",
+          "level": 20,
+          "name": "Mutation",
+          "filters": {
+            "tag": [
+              "Mutation"
+            ],
+            "class": [
+              "Parasite"
+            ],
+            "pack": []
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "_id": "ZcwCkW7tMn0fNjaQ",
+  "_key": "!items!ZcwCkW7tMn0fNjaQ",
+  "name": "Gaze",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 1st level, you can harness the power of the medusa through your gaze. As a standard action, choose a creature within your line of sight who is within 30 feet of you. The creature must succeed at a Fortitude saving throw or have its speed halved for a number of rounds equal to your Constitution modifier (minimum 1 round). The DC of this save is equal to 10 + half your bloodrager level + your Constitution modifier.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "actions": {
+      "osdvtP4wYp2JvcKy": {
+        "_id": "osdvtP4wYp2JvcKy",
+        "sort": 0,
+        "name": "Gaze",
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "one creature in line of sight"
+        },
+        "actionType": "save",
+        "save": {
+          "type": "fort",
+          "dc": "10 + floor(@class.unlevel / 2) + @abilities.con.mod",
+          "description": "negates"
+        },
+        "duration": {
+          "units": "round",
+          "value": "max(1, @abilities.con.mod)"
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    }
+  }
+}

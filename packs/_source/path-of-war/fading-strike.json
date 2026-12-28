@@ -1,0 +1,75 @@
+{
+  "_id": "4HPvNAKQl9OY0SdC",
+  "_key": "!items!4HPvNAKQl9OY0SdC",
+  "name": "Fading Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "w71DiFEp1K9dDXI5",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "veiled-moon",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [
+      "Teleportation"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Veiled Moon (Strike) [Teleportation]</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> Up to the disciple's movement speed</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>The disciple learns the basic technique at this level for walking between worlds to reach locations that previously could be inaccessible on the mortal world and potentially attack foes at those locales. As a standard action, the initiator may either teleport to a location no farther away than his maximum movement speed, and make an attack action against an opponent as part of the same standard action, or attack an adjacent target and then teleport to a location no farther away than his maximum movement speed. The teleportation destination must be clearly seen by the disciple to teleport to that location, and it must be unoccupied.</p>",
+      "summary": "Teleport up to your movement speed to an opponent and make an attack."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "118",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "Dj5XRfsO": {
+        "text": "Teleport up to your speed before or after the attack.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Fading_Strike"
+    }
+  }
+}

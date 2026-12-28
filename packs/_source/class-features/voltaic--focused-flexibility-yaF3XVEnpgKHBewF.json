@@ -1,0 +1,42 @@
+{
+  "_id": "yaF3XVEnpgKHBewF",
+  "_key": "!items!yaF3XVEnpgKHBewF",
+  "name": "Focused Flexibility",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "gtBx8NAgAD1mKqOY",
+  "sort": 6010000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Voltaic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "4-6",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "contextNotes": {
+      "sqVxkHFR8col1b6S": {
+        "target": "effect",
+        "text": "Martial Flexibility: [[1 + gte(@class.unlevel, 12)]] more feat(s) each use, while only the focus weapon is used to attack."
+      }
+    },
+    "tag": "focusedFlexibility",
+    "description": {
+      "value": "<p>One more feat each time Martial Flexibility is used, two from 12th level. All temporary feats are lost for any round with an attack by anything but the focus weapon.</p>"
+    },
+    "tags": [
+      "Path of the Storm"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

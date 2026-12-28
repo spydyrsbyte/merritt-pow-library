@@ -1,0 +1,102 @@
+{
+  "_id": "W3v1yYQSomUFBUj7",
+  "_key": "!items!W3v1yYQSomUFBUj7",
+  "name": "Soul Consumption",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "QG3cbad7TCgy4C7Q",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "black-seraph",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [
+      "Evil"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Black Seraph (Boost) [Evil]</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Black Seraph maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>The fiendish energy channeled by the disciple hungers for the souls of fallen foes and it rewards the disciple with its unquenchable thirst. When the initiator reduces a foe (minimum ½ HD) to 0 hit points or less, he may use this boost to draw the remaining life force of the foe into his own form to restore health to his body. Use of this maneuver restores 3d8 + initiator level hit points to the initiator.</p>",
+      "summary": "Draw power and health from fallen foes, healing 3d8 plus initiator level upon killing a target."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "53",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "ldz82jCz1GAFuZ0h": {
+        "_id": "ldz82jCz1GAFuZ0h",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "One creature"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "cvfjXFNn": {
+        "name": "Heal",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "3d8+@initiator",
+        "temporary": "",
+        "buff": {}
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Soul_Consumption"
+    }
+  }
+}

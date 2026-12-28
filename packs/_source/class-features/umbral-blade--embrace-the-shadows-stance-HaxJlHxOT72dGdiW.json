@@ -1,0 +1,88 @@
+{
+  "_id": "HaxJlHxOT72dGdiW",
+  "_key": "!items!HaxJlHxOT72dGdiW",
+  "name": "Embrace the Shadows",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "GFGdZ9PZ9rGt7LnH",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "2CR7NDiL": {
+        "_id": "2CR7NDiL",
+        "formula": "2 * @item.level",
+        "target": "skill.intimidate",
+        "type": "profane"
+      },
+      "NCGm83Z5": {
+        "_id": "NCGm83Z5",
+        "formula": "2",
+        "target": "nac",
+        "type": "untyped"
+      },
+      "7gDsKlan": {
+        "_id": "7gDsKlan",
+        "formula": "2",
+        "target": "allSavingThrows",
+        "type": "profane"
+      },
+      "xlESVOFd": {
+        "_id": "xlESVOFd",
+        "formula": "2 * @item.level",
+        "target": "skill.stealth",
+        "type": "profane"
+      },
+      "1WMFY4fy": {
+        "_id": "1WMFY4fy",
+        "formula": "gte(@item.level, 4) * (@item.dFlags.initiation - @abilities.con.mod) * @attributes.hd.total",
+        "target": "mhp",
+        "type": "untyped"
+      },
+      "tYrZM9fB": {
+        "_id": "tYrZM9fB",
+        "formula": "gte(@item.level, 4) * (@item.dFlags.initiation - @abilities.con.mod)",
+        "target": "fort",
+        "type": "untyped"
+      }
+    },
+    "contextNotes": {
+      "ZCi769jv6bOIvl2A": {
+        "target": "skill.handleAnimal",
+        "text": "Fails automatically."
+      }
+    },
+    "scriptCalls": {
+      "UfBGFOC4": {
+        "_id": "UfBGFOC4",
+        "name": "Save DC",
+        "value": "const [, maneuver, bonuses] = args;\nif (maneuver.actor === actor && [\"steel-serpent\", \"thrashing-dragon\", \"veiled-moon\"].includes(maneuver.system.discipline)) bonuses.push(2);",
+        "category": "merritt-qol-custom"
+      }
+    },
+    "tag": "embraceTheShadows",
+    "description": {
+      "value": "<p>Half in shadow: harder skin and stronger saves, a fearsome look, and save DC +2 for Steel Serpent, Thrashing Dragon and Veiled Moon maneuvers.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "scriptHooks": {
+        "UfBGFOC4": {
+          "hook": "merritt-pow.maneuverDC",
+          "runOn": "user"
+        }
+      }
+    },
+    "merritt-pow": {
+      "signatureStance": true
+    }
+  }
+}

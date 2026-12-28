@@ -1,0 +1,60 @@
+{
+  "_id": "rrG8NUWRmijdwoF5",
+  "_key": "!items!rrG8NUWRmijdwoF5",
+  "name": "Spell Pool",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "b74cIioRg7BnXSrY",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "GesGy9JFpEqRnDZv": {
+        "_id": "GesGy9JFpEqRnDZv",
+        "name": "Spell Pool",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "1"
+        }
+      }
+    },
+    "uses": {
+      "per": "day",
+      "value": 3,
+      "maxFormula": "max(1, @class.unlevel + @abilities.cha.mod)"
+    },
+    "tag": "spellPool",
+    "description": {
+      "value": "<p>A lordly champion gains a small reservoir of energy they can call on to create truly wondrous effects, called a spell pool. This pool contains a number of spell points equal to their class level + her casting ability modifier (minimum 1). This pool replenishes once per day after roughly 8 hours of rest.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

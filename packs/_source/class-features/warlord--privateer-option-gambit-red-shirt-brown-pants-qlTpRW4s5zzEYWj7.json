@@ -1,0 +1,84 @@
+{
+  "_id": "qlTpRW4s5zzEYWj7",
+  "_key": "!items!qlTpRW4s5zzEYWj7",
+  "name": "Red Shirt, Brown Pants",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "vHWKBSjla4qeG7Jq",
+  "sort": 6010000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "9qtYvELS0qeAqmJP": {
+        "_id": "9qtYvELS0qeAqmJP",
+        "name": "Red Shirt, Brown Pants",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "ft",
+          "value": "60"
+        },
+        "target": {
+          "value": "ally"
+        },
+        "uses": {
+          "cost": "1"
+        },
+        "actionType": "other"
+      }
+    },
+    "uses": {
+      "per": "combat",
+      "value": 3,
+      "maxFormula": "1"
+    },
+    "tag": "redShirtBrownPants",
+    "description": {
+      "value": "<p>Once per encounter when the privateer takes damage, he can grant his other allies within 60 feet gain a bonus on damage rolls equal to his privateer initiation modifier for 1d6 rounds as a free action, even if it isn't his turn.</p>"
+    },
+    "tags": [
+      "Gambit"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.archetypes.Item.bOaJCSQlQ3eSc3fj"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

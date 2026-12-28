@@ -1,0 +1,103 @@
+{
+  "_id": "kNvnEXHr6SbLf4yU",
+  "_key": "!items!kNvnEXHr6SbLf4yU",
+  "name": "Reaching Blade Stance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "KWjzt4OBa1xazN1X",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "mithral-current",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Mithral Current (Stance)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>You can translate the momentum of your swift attacks into greater reach, striking foes who would normally be out of your range. While you maintain this stance, your melee attacks deal an additional 1d6 points of damage, and you increase the reach of the first attack you make each round by 5 feet. The additional damage of this stance increases by 1d6 for every eight initiator levels you possess.</p>",
+      "summary": "Your melee attacks deal +1d6 damage, and your first attack each round has its reach increased by 5 feet."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "129",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "9rwLhkco2yprNcpe": {
+        "_id": "9rwLhkco2yprNcpe",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Reaching_Blade_Stance",
+      "attackOptions": {
+        "UDC8eXIO": {
+          "always": true,
+          "dice": {
+            "count": "(1+floor(@initiator/8))",
+            "size": "6"
+          },
+          "types": [
+            "mwak"
+          ],
+          "label": "Reaching Blade Stance"
+        }
+      }
+    }
+  }
+}

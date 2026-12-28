@@ -1,0 +1,129 @@
+{
+  "_id": "CkalcbEhjEGAa6gN",
+  "_key": "!items!CkalcbEhjEGAa6gN",
+  "name": "Blazing Crane's Wing",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "iwE1L75BbfIrvEjm",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "silver-crane",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [
+      "Good"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Silver Crane (Boost) [Good]</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Until next turn</p>\n<hr>\n<p>By filling the Silver Crane disciple's weapon with the strength of his celestial patrons, the warrior funnels their righteous wrath against those that are abominations in the eyes of all that is good. The initiator's attacks until his next turn inflict an additional 2d6 points of damage against undead or evil outsiders.</p>",
+      "summary": "Add 2d6 points of damage to attacks against undead or evil outsiders."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "90",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "GiTauQBR9MqAP6mp": {
+        "_id": "GiTauQBR9MqAP6mp",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "seeText"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "oyx8JeCt": {
+        "name": "Blazing Crane's Wing, 1 round",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Blazing Crane's Wing",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "0D3SZDiP": {
+                  "weaponOnly": true,
+                  "label": "Undead or evil outsider",
+                  "dice": {
+                    "count": "2",
+                    "size": "6"
+                  },
+                  "checked": true
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Blazing_Crane's_Wing"
+    }
+  }
+}

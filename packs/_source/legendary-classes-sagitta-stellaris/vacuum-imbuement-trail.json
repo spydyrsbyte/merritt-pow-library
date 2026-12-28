@@ -1,0 +1,102 @@
+{
+  "_id": "EBOpxH9yiYJ2BEnX",
+  "_key": "!items!EBOpxH9yiYJ2BEnX",
+  "name": "Vacuum Imbuement Trail",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "YDJlZSE7HncZnmpV",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "sagitta-stellaris",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [
+      "Rain",
+      "Trail"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sagitta Stellaris (Strike) [Rain, Trail]</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 standard action, or [Rain]</p>\n<p><strong>Range</strong> Ranged attack, [Trail] 90 ft.</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>Your attack creates a trail that imbues enemies' bodies and armor with the vast emptiness of the cosmos, turning them translucent and weakening their physical defenses. Make a 90 ft. trail ranged attack. If it hits, it deals weapon damage as normal, plus an additional 1d6 points of damage, and the creature hit is affected as if they entered the trail. After an enemy enters this trail, the first attack made against them before the end of your next turn resolves against the target's touch AC and ignores damage reduction, resistances and hardness.</p>",
+      "summary": "You create a trail that phases out enemy physical defenses."
+    },
+    "sources": [
+      {
+        "title": "Legendary Classes: Sagitta Stellaris",
+        "pages": "7",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "strike": {
+      "weapon": "ranged",
+      "attackBonus": "",
+      "damage": "1d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "axZYO0X0": {
+        "name": "Next attack against touch armor class",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Next attack against touch armor class",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "turnEnd"
+            },
+            "description": {
+              "value": "<p>The next attack resolves against touch armor class and ignores damage reduction, resistances and hardness.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "DjsELCyC": {
+        "text": "Trail 90 ft.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Vacuum_Imbuement_Trail"
+    }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "_id": "GVDNm4ksFnlojhhs",
+  "_key": "!items!GVDNm4ksFnlojhhs",
+  "name": "Weakening Venom Prana",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "k5IZFUDCtGhbNcQK",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "steel-serpent",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Steel Serpent (Boost)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Melee attack or ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<p><strong>Saving Throw</strong> Fortitude half</p>\n<hr>\n<p>By forming a deadly weakening sheen of <em>ki</em> poison along his weapon, the disciple strikes at his foe's physical might. The next attack that the disciple makes inflicts 1d4 points of Strength damage to his opponent unless the foe succeeds on a Fortitude save (DC 12 + initiation modifier). This is a supernatural ability.</p>",
+      "summary": "Next attack inflicts an additional 1d4 Strength damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "104",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "dckxRX2HEjcZFdjp": {
+        "_id": "dckxRX2HEjcZFdjp",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "melee"
+        },
+        "target": {
+          "value": "One creature"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "QO53SDOD": {
+        "name": "Weakening Venom Prana, 1 round",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Weakening Venom Prana",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "Iz8X2QY4": {
+                  "weaponOnly": true,
+                  "always": true,
+                  "first": true,
+                  "once": true,
+                  "save": {
+                    "type": "fort",
+                    "dc": "10+2+@initiation",
+                    "description": "negates [[1d4]] Strength damage"
+                  },
+                  "label": "Weakening Venom Prana"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Weakening_Venom_Prana"
+    }
+  }
+}

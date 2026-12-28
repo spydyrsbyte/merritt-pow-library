@@ -1,0 +1,34 @@
+{
+  "_id": "2M4JGg2aBv4I9DO3",
+  "_key": "!items!2M4JGg2aBv4I9DO3",
+  "name": "Barefisted Syringe",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "VyVzkJmLbC61gBcX",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ],
+    "tag": "barefistedSyringe",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The sanguinist loves to get her hands dirty, and drawing blood with her bare hands brings forth the power much quicker and easier than other methods. At 1st level, the sanguinist gains Improved Unarmed Strike as a bonus feat, even if she does not meet the prerequisites. At 3rd level, she gains Greater Unarmed Strike as a bonus feat, even if she does not meet the prerequisites, and uses her medic initiator level in place of her base attack bonus for determining the damage of her unarmed strikes. In addition, the sanguinist may choose to deal bludgeoning, piercing or slashing damage with her unarmed strikes.</p><p><em>This ability replaces one of her medic's expertises gained at 1st level.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

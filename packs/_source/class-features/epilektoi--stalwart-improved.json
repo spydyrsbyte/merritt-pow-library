@@ -1,0 +1,52 @@
+{
+  "_id": "G1oRjmE4RihIRhVL",
+  "_key": "!items!G1oRjmE4RihIRhVL",
+  "name": "Stalwart, Improved",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "StYFnC7d359oHJjh",
+  "sort": 3018000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "class": "epilektoi",
+    "tags": [
+      "Implacability"
+    ],
+    "description": {
+      "value": "<p><strong>Prerequisites:</strong> Epilektoi level 12th, stalwart</p>\n<p><strong>Benefits:</strong> The epilektoi's stalwart nature improves. In addition to negating the effect on a successful save, whenever they fail a Fortitude or Will save against an effect that has a reduced effect on a successful save, they take the reduced effect despite failing.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "4-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "contextNotes": {
+      "LhgKKSA4DNNdfjPy": {
+        "target": "fort",
+        "text": "On a failure against an effect that has a reduced effect on a successful save, take the reduced effect."
+      },
+      "LytCwJqgnAnwdwax": {
+        "target": "will",
+        "text": "On a failure against an effect that has a reduced effect on a successful save, take the reduced effect."
+      }
+    },
+    "tag": "stalwartImproved"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Epilektoi_Implacability"
+    }
+  }
+}

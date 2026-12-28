@@ -1,0 +1,73 @@
+{
+  "_id": "fmi1KMprhbKuwTwp",
+  "_key": "!items!fmi1KMprhbKuwTwp",
+  "name": "Snapping Riposte",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "NYv2Jy0frkHmyirj",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "iron-tortoise",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Iron Tortoise (Counter)</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> 1 Iron Tortoise Maneuver</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> One creature</p>\n<hr>\n<p>By searching for openings in an opponent's defenses when they reach to attack, the Iron Tortoise disciple learns to strike through this opening to score a vicious wound. The disciple makes a shield bash attempt against his foe's attack roll. If successful, he may make an immediate counter attack against them with a +2 competence bonus to hit at his full attack bonus with his main hand weapon.</p>",
+      "summary": "Make an opposed shield bash against opponent's attack roll, if successful, make a counter attack with a +2 bonus to hit."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "73",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "2",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "9UzaFIhR": {
+        "text": "First win a shield bash roll against the attack roll.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Snapping_Riposte"
+    }
+  }
+}

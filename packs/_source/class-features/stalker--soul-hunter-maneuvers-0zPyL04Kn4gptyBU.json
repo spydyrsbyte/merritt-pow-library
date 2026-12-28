@@ -1,0 +1,94 @@
+{
+  "_id": "0zPyL04Kn4gptyBU",
+  "_key": "!items!0zPyL04Kn4gptyBU",
+  "name": "Maneuvers (Soul Hunter)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "zA4pXMDYBxfXtDc0",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "cSuHqCjzYxsXZHQ1": {
+        "_id": "cSuHqCjzYxsXZHQ1",
+        "name": "Recover a Maneuver",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "N2ikD9Ru05xUmAFV": {
+        "_id": "N2ikD9Ru05xUmAFV",
+        "name": "Recover Maneuvers from the Trigger",
+        "sort": 100000,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "p5ookw41": {
+        "_id": "p5ookw41",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "maneuvers",
+    "showInCombat": true,
+    "description": {
+      "value": "<p><strong>Maneuvers</strong></p><p>A stalker with the soul hunter archetype instead adds Cursed Razor to his list of available disciplines in place of Riven Hourglass or Tempest Gale and gains Spellcraft as a class skill.</p><p><em>This alters the stalker's maneuvers.</em></p><p><strong>Maneuvers Readied</strong></p><p>A soul hunter stalker readies his maneuvers as a normal stalker would, but his recovery methods are different. In order for a soul hunter to recover maneuvers, he must either focus on the hunt of his prey or on the memories of past kills as a standard action and recover one expended maneuver. Alternately, the soul hunter may tap into the escaping energy of a soul by using his Soul Claiming ability (see Soul Claiming class feature below), and recover a number of expended maneuvers equal to his Wisdom modifier.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "cSuHqCjzYxsXZHQ1": {
+          "recover": 1,
+          "recoverOnly": true
+        },
+        "N2ikD9Ru05xUmAFV": {
+          "recover": "max(1, @initiation)",
+          "note": "Alternately, the soul hunter may tap into the escaping energy of a soul by using his Soul Claiming ability (see Soul Claiming class feature below), and recover a number of expended maneuvers equal to his Wisdom modifier."
+        }
+      }
+    }
+  }
+}

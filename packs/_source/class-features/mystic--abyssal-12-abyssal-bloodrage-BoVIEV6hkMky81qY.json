@@ -1,0 +1,66 @@
+{
+  "_id": "BoVIEV6hkMky81qY",
+  "_key": "!items!BoVIEV6hkMky81qY",
+  "name": "Abyssal Bloodrage",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5041000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 12th level, the morale bonus to Strength granted by your bloodrage increases by 2, but the penalty to AC becomes –4 instead of –2. At 16th level, this bonus increases by 4 instead. At 20th level, it increases by 6 instead.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "changes": {
+      "e79fdJoF": {
+        "_id": "e79fdJoF",
+        "formula": "2 + 2 * gte(@class.unlevel, 16) + 2 * gte(@class.unlevel, 20)",
+        "target": "str",
+        "type": "morale"
+      },
+      "ikTibvR0": {
+        "_id": "ikTibvR0",
+        "formula": "-2",
+        "target": "ac",
+        "type": "untyped"
+      }
+    },
+    "tags": [
+      "12th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.VfKAXUWZSUfap6l8"
+        ],
+        "not": []
+      }
+    }
+  }
+}

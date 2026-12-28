@@ -1,0 +1,70 @@
+{
+  "_id": "IB5CbeAvpsVhNdYv",
+  "_key": "!items!IB5CbeAvpsVhNdYv",
+  "name": "Strike of Empress Moon",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "IM0bC0f0wr19RIwJ",
+  "sort": 6008000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "cdtqcRJbAMc2IuIJ": {
+        "_id": "cdtqcRJbAMc2IuIJ",
+        "name": "Strike of Empress Moon",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "1",
+            "per": "round"
+          }
+        }
+      }
+    },
+    "tag": "strikeOfEmpressMoon",
+    "description": {
+      "value": "<p>Once per round as a free action when one of the Shi Fu's entitled allies is targeted by an attack, the Shi Fu may make an attack of opportunity against that target before the attack is rolled. If the Shi Fu takes a point of essence burn as part of using this ability, it does not count against their once per round use of this ability and does not require a use of one of their attacks of opportunity. This attack is made through the entitled ally, and is treated as if it was made using the Shi Fu's pupillage ability and is subject to its limits. A target must be within the pupil’s reach. If the Shi Fu hits with this attack, in addition to the attack's normal effects, the target must roll twice when making the provoking attack, taking the lower result. If this result is a critical threat, they must roll twice and take the lowest result on the confirmation roll as well.</p>"
+    },
+    "tags": [
+      "Shi Fu Crossroads"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

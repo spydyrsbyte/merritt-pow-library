@@ -1,0 +1,90 @@
+{
+  "_id": "3gfvOcwwC16ecguh",
+  "_key": "!items!3gfvOcwwC16ecguh",
+  "name": "Maneuvers (Harbinger)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FAwVhvMnE2conGzA",
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>A harbinger begins her career with knowledge of five martial maneuvers. The disciplines available to her are Cursed Razor, Riven Hourglass, Scarlet Throne, Shattered Mirror, and Veiled Moon.</p>\n<p>Once the harbinger knows a maneuver, she must ready it before she can use it (see Maneuvers Readied, below). A maneuver usable by harbingers is considered an extraordinary ability unless otherwise noted in it or its discipline's description. A harbinger's maneuvers are not affected by spell resistance, and she does not provoke attacks of opportunity when she initiates one.</p>\n<p>The harbinger learns additional maneuvers at higher levels, as indicated on Table 1-1: Harbinger. A harbinger must meet a maneuver's prerequisite to learn it. See the Systems and Use page for more details on how maneuvers are used.</p>\n<p>Upon reaching initiator level 4th, and at every even numbered initiator level thereafter (6th, 8th, 10th, and so on), the harbinger can choose to learn a new maneuver in place of one she already knows. In effect, she loses the old maneuver in exchange for the new one. She can choose a new maneuver of any level she likes, as long as she observes the restriction on the highest-level maneuvers she knows; the harbinger need not replace the old maneuver with a maneuver of the same level. She can swap only a single maneuver at any given level. A harbinger's initiation modifier is Intelligence.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "showInCombat": true,
+    "actions": {
+      "T6wSLN5dhqnkUavM": {
+        "_id": "T6wSLN5dhqnkUavM",
+        "name": "Recover a Maneuver",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    },
+    "scriptCalls": {
+      "5FFPiIiP": {
+        "_id": "5FFPiIiP",
+        "name": "Recover a maneuver",
+        "value": "const recovered = await item.$meta.initiator?.system.recover(1);\nif (!recovered?.length) shared.reject = true;",
+        "category": "use"
+      },
+      "PbA6liXp": {
+        "_id": "PbA6liXp",
+        "name": "Recover when a Claimed creature drops",
+        "value": "const [, { source }] = args;\nconst initiator = item.$meta.initiator;\nif (source.actor !== actor || source.system.tag !== \"darkClaim\" || !initiator?.system.maneuvers.expended.length) return;\nawait initiator.system.recover(Math.max(2, initiator.system.settings.modifier.value));",
+        "category": "merritt-qol-custom"
+      }
+    },
+    "tag": "maneuvers"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Harbinger",
+      "disciplines": {
+        "list": [
+          "cursed-razor",
+          "riven-hourglass",
+          "scarlet-throne",
+          "shattered-mirror",
+          "veiled-moon"
+        ]
+      }
+    },
+    "merritt-qol": {
+      "scriptHooks": {
+        "PbA6liXp": {
+          "hook": "merritt-pow.placedBuffDropped",
+          "runOn": "user"
+        }
+      }
+    }
+  }
+}

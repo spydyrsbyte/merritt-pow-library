@@ -1,0 +1,86 @@
+{
+  "_id": "6plHdXAnTDmxZpM4",
+  "_key": "!items!6plHdXAnTDmxZpM4",
+  "name": "Strike of Defeat",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "Kagt8jFaGOAhhcA4",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "scarlet-throne",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Scarlet Throne (Strike)</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> One Scarlet Throne maneuver</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>‘A dead foe is a foe that can trouble you no more,’ is an old adage of the Scarlet Throne disciple. An injured foe is easy prey, but is still a foe nonetheless. By utilizing this swift executioner’s strike, the Scarlet Throne disciple removes a potential threat and obstacle from his path. The disciple makes an attack against a foe which if successful deals additional damage determined by the state of the enemy’s hit points. If the enemy has more than 75% of his total hit points, this strike does no additional damage. If the foe has less than 75% hit points, this strike inflicts an additional 4d6 points of damage. If the foe has less than 25% of his total hit points, this strike inflicts an additional 8d6 points of damage.</p>",
+      "summary": "Make a melee attack against a foe, deals additional damage based on current hit points."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "84",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Strike_of_Defeat",
+      "attackOptions": {
+        "z8uqGRrq": {
+          "any": true,
+          "label": "Target below 75% of its hit points",
+          "dice": {
+            "count": "4",
+            "size": "6"
+          },
+          "checked": true
+        },
+        "AiDcDCvU": {
+          "any": true,
+          "label": "Target below 25% of its hit points",
+          "dice": {
+            "count": "4",
+            "size": "6"
+          }
+        }
+      }
+    }
+  }
+}

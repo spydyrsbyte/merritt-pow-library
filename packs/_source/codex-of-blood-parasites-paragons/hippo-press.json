@@ -1,0 +1,126 @@
+{
+  "_id": "RAGiEY33HNJT7P9Y",
+  "_key": "!items!RAGiEY33HNJT7P9Y",
+  "name": "Hippo Press",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "SaRA8kMa0cUEmcoG",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "brutal-crocodile",
+    "level": 7,
+    "prerequisite": 3,
+    "descriptors": [
+      "G"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Brutal Crocodile (Strike) [G]</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Three Brutal Crocodile Maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action or [G]</p>\n<p><strong>Range</strong> Melee</p>\n<p><strong>Target</strong> Creature you are Grappling</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>In a smooth motion, you slam your helpless foe into the ground beneath you and prepare yourself to fight off oncoming attackers. When you initiate this maneuver, the target takes 11d8 damage while gaining the pinned condition. Upon initiating the maneuver, you lose the grappled condition, but are still considered to be pinning the target so long as you do not move from your position.</p>",
+      "summary": "Pins foe under you, so long as you don't move from the spot the target remains pinned (and you automatically maintain) while you lose the grappled condition."
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "65",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "Wumh2klACWuxzHzJ": {
+        "_id": "Wumh2klACWuxzHzJ",
+        "name": "Initiate",
+        "activation": {
+          "type": "standard",
+          "cost": 1,
+          "unchained": {
+            "type": "action",
+            "cost": 2
+          }
+        },
+        "actionType": "other",
+        "damage": {
+          "parts": [
+            {
+              "formula": "11d8",
+              "types": [
+                "untyped"
+              ]
+            }
+          ]
+        },
+        "range": {
+          "units": "melee"
+        },
+        "target": {
+          "value": "Creature you are Grappling"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "vhW8Tlix": {
+        "name": "Pinned",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Pinned (Hippo Press)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "conditions": [
+              "pinned"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Hippo_Press"
+    }
+  }
+}

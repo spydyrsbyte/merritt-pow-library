@@ -1,0 +1,33 @@
+{
+  "_id": "r5fvDsJ4Gmmw4R8R",
+  "_key": "!items!r5fvDsJ4Gmmw4R8R",
+  "name": "Borrow Legends",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "KD1zXhaRzf4BGSqX",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "borrowLegends",
+    "description": {
+      "value": "<p>At 1st level the mahesvara gains the ability to summon powerful equipment from legendary heroes, villains, and beasts. Choose any three constellations, these constellations may come from different cosmologies with the exception that the mahesvara may never choose constellations who's champions gain martial initiation class levels. The mahesvara may now manifest the equipment forms of those constellations by paying their burn cost. At every level you may exchange your constellations known for different ones.</p><p>At 8th level and 15th level the mahesvara may choose an additional constellation to learn.</p><p><em>This ability counts as the Constellations class feature for the purpose of feats and abilities and their rajah level as their zodiac level for the purpose of constellations and feats and abilities that affect them.</em></p><p><em>This ability replaces The Crossroads ability.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

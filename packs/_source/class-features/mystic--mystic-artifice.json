@@ -1,0 +1,73 @@
+{
+  "_id": "EHEnyxSXn0FVj1Kb",
+  "_key": "!items!EHEnyxSXn0FVj1Kb",
+  "name": "Mystic Artifice",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 409000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>Starting at 4th level, a mystic is able to channel her animus into her craft, substituting primal arcane energies in place of more ordinary spells. When crafting an item, the mystic uses her initiator level as her caster level to determine how potent a creation she can and for the purposes of meeting caster level prerequisites. In order to create a spell trigger or spell completion item, the mystic's initiator must be at least the minimum required to cast the spell or spells in question. When attempting to create a magical item for which she does not possess a prerequisite spell, the mystic can attempt to replicate the spell through her innate power with a Spellcraft check (DC 15 + the level of the spell being replicated). If successful, she can create the item as if she had cast the prerequisite spell. The mystic must possess any material components necessary for casting the spell that she is replicating. If the item being created requires multiple spells, she must make this check for each spell she intends to replicate. If she fails the skill check, she may not try again for that spell while creating that item—the item creation DC increases as normal for the creation of an item without a prerequisite spell in such a case.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "9-15",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "mysticArtifice",
+    "actions": {
+      "OYmBXIR2wkVeDQpM": {
+        "_id": "OYmBXIR2wkVeDQpM",
+        "sort": 0,
+        "name": "Replicate a Spell",
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "BOC5u48S": {
+        "_id": "BOC5u48S",
+        "name": "Replicate a spell",
+        "value": "const text = (key, data = {}) => game.i18n.format(`MERRITT_POW.Mystic.${key}`, data);\nconst { createFormGroup, createSelectInput } = foundry.applications.fields;\nconst options = Array.from({ length: 10 }, (_, level) => ({ value: String(level), label: String(level) }));\nconst picked = await foundry.applications.api.DialogV2.prompt({\n  window: { title: item.name },\n  classes: [\"merritt-pow\"],\n  content: createFormGroup({ label: text(\"SpellLevel\"), input: createSelectInput({ name: \"level\", options, value: \"1\" }) }).outerHTML,\n  ok: { label: text(\"Choose\"), callback: (event, button) => button.form.elements.level.value },\n  rejectClose: false\n});\nif (!picked) {\n  shared.reject = true;\n  return;\n}\nconst dc = 15 + Number(picked);\nconst result = await actor.rollSkill(\"spellcraft\", { dc });\nif (!result?.roll) {\n  shared.reject = true;\n  return;\n}\n(shared.templateData.footnotes ??= []).push({ text: text(result.roll.total >= dc ? \"ArtificeSucceeded\" : \"ArtificeFailed\", { level: picked }) });",
+        "category": "use"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Mystic"
+    }
+  }
+}

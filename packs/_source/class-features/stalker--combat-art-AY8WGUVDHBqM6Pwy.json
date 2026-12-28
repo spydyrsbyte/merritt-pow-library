@@ -1,0 +1,46 @@
+{
+  "_id": "AY8WGUVDHBqM6Pwy",
+  "_key": "!items!AY8WGUVDHBqM6Pwy",
+  "name": "Combat Art",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "F74dANMyfMAOHfjW",
+  "sort": 6011000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "description": {
+      "value": "<p>A stalker that selects this art gains a bonus combat feat. The stalker must meet the prerequisites for selecting this feat. This art may be selected more than once.</p>"
+    },
+    "tag": "combatArt",
+    "tags": [
+      "Stalker Art"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": true,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

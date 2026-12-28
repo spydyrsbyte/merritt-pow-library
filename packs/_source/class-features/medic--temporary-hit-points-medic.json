@@ -1,0 +1,26 @@
+{
+  "_id": "MAdtbYLlDMmMD07f",
+  "_key": "!items!MAdtbYLlDMmMD07f",
+  "name": "Temporary Hit Points (Medic)",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 4031000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "tag": "medicTemporary",
+    "description": {
+      "value": "<p>Temporary hit points from a medic. Those still left are lost when this ends.</p>"
+    },
+    "duration": {
+      "units": "round",
+      "value": "10",
+      "end": "initiative"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

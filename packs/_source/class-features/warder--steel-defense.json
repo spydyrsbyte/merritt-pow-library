@@ -1,0 +1,44 @@
+{
+  "_id": "cx4uCgXnjDmgS49E",
+  "_key": "!items!cx4uCgXnjDmgS49E",
+  "name": "Steel Defense",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "RxdDO0s67G2kHPu4",
+  "sort": 1512000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 15th level, the warder is capable of turning an otherwise lethal blow and continue the fight. When an attack that inflicts hit point damage from a natural attack, melee weapon, or ranged weapon would reduce the warder to 0 or fewer hit points, she can make a Fortitude save (DC the attacker's attack roll) to deflect the attack to her armor or shield (light, heavy, or tower shields only), causing it to suffer the damage in her place (apply item hardness as normal). If this would break the character's armor, it gains the broken condition until it is repaired. The warder cannot use this ability with broken armor or a broken shield. The warder must be wearing armor or a shield to use this ability.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "ep3x28FGxrO3c4hq": {
+        "target": "fort",
+        "text": "Steel Defense: when a weapon or natural attack would drop you to 0 hit points or fewer, save (DC the attack roll) so your unbroken armor or shield takes the damage."
+      }
+    },
+    "tag": "steelDefense"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Warder"
+    }
+  }
+}

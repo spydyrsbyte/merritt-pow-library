@@ -1,0 +1,95 @@
+{
+  "_id": "pzJ5V0rCICRVNdxw",
+  "_key": "!items!pzJ5V0rCICRVNdxw",
+  "name": "Curse of the Smoking Mirror",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "5NmXHJgPMtFpEE5C",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "shattered-mirror",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [
+      "Curse"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Shattered Mirror (Strike) [Curse]</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Shattered Mirror maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>With an obsidian-edged blow, you reflect an enemy's malice back onto itself, tainting them from within. Make a melee attack. If it hits, it deals weapon damage as normal, and the target must succeed at a Will save (DC 15 + your initiation modifier) or fall prey to a reflected curse for a number of rounds equal to your initiation modifier. While affected, the target becomes Cursed, and whenever it deals damage (by any means) during this time it takes an equal amount of damage of the same type(s). Damage reduction, resistances, and immunities are applied to this damage as normal.</p>",
+      "summary": "Your attack causes the target to fall prey to a reflective curse unless it succeeds at a Will save."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "151",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "negates"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "P0RyrHBc": {
+        "name": "Cursed, reflected damage",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Cursed, reflected damage",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiation",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Cursed. Takes the same damage it deals.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Curse_of_the_Smoking_Mirror"
+    }
+  }
+}

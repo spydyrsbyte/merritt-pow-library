@@ -1,0 +1,90 @@
+{
+  "_id": "GBh1FXeKLtFWgsD2",
+  "_key": "!items!GBh1FXeKLtFWgsD2",
+  "name": "Eye for an Eye",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "d19tJnpWcrM9RzC3",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "cursed-razor",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Cursed Razor (Counter)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Cursed Razor maneuvers</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> See text</p>\n<p><strong>Target</strong> Creature targeting you</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>With a snarled curse you level vengeance at your enemy. You can initiate this counter whenever you are struck by an attack or when you fail a saving throw against a maneuver, power, psi-like ability, spell, or spell-like ability. This counter cannot be initiated in response to failing a save against a harmless effect. The creature originating the attack or effect suffers all damage and effects inflicted upon you, just as if they'd targeted themselves. This maneuver only duplicates the effects you suffered on the creature, not the entire effect.</p>",
+      "summary": "An opponent suffers the effects of an attack, spell, or power they used against you."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "112",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "DRPG9TeZ28I0KVyM": {
+        "_id": "DRPG9TeZ28I0KVyM",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "spec"
+        },
+        "target": {
+          "value": "Creature targeting you"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Eye_for_an_Eye"
+    }
+  }
+}

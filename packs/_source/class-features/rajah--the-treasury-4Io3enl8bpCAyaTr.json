@@ -1,0 +1,66 @@
+{
+  "_id": "4Io3enl8bpCAyaTr",
+  "_key": "!items!4Io3enl8bpCAyaTr",
+  "name": "The Treasury",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FXUBousSM7NHrdJF",
+  "sort": 6024000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "hyY6BKa7dTQqKPqN": {
+        "target": "effect",
+        "text": "The treasury holds [[50 * @class.unlevel + 50 * @abilities.cha.mod]] lbs."
+      }
+    },
+    "actions": {
+      "HVt6iDHZQ8U0cv9u": {
+        "_id": "HVt6iDHZQ8U0cv9u",
+        "name": "Conjure or Dismiss the Treasury (servants)",
+        "sort": 0,
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>Your <em>unseen servants </em>can conjure your personal treasury as a full-round action. This functions as an extra-dimensional storage space that appears as a heavy, wooden chest holding up to 50 lbs per class level plus 50 lbs per point of initiation modifier. When dismissed (a full-round action on the part of the unseen servants), any creatures inside the extradimensional storage are ejected (as well as anything they are carrying or wearing), and the treasury, along with its contents, teleports to a secure location on the astral plane. Should you die, the contents of this treasury safely pour out around you at 50 lbs per round.</p>"
+    },
+    "tag": "theTreasury",
+    "tags": [
+      "Heraldry"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

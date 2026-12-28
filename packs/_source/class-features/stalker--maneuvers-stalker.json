@@ -1,0 +1,82 @@
+{
+  "_id": "nYhoDxhf1Rk3MTdR",
+  "_key": "!items!nYhoDxhf1Rk3MTdR",
+  "name": "Maneuvers (Stalker)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U9qxHGiBL6aGnHAq",
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>A stalker begins his career with knowledge of six martial maneuvers. The disciplines available to him are Broken Blade, Solar Wind, Steel Serpent, Thrashing Dragon, Veiled Moon, and either Riven Hourglass or Tempest Gale. If he does not have that discipline's associated skill as a class skill, he gains it as a class skill.</p>\n<p>Once he knows a maneuver, he must ready it before he can use it (see Maneuvers Readied, below). A maneuver usable by stalkers is considered an extraordinary ability unless otherwise noted in its description. His maneuvers are not affected by spell resistance, and he does not provoke attacks of opportunity when he initiates one. He learns additional maneuvers at higher levels, as shown above. The stalker must meet a maneuver's prerequisite to learn it. See the Systems and Use chapter.</p>\n<p>Upon reaching initiator level 4th, and at every even numbered initiator level thereafter (6th, 8th, 10th, and so on), the stalker can choose to learn a new maneuver in place of one he already knows. In effect, the stalker loses the old maneuver in exchange for the new one. The stalker need not replace the old maneuver with a maneuver of the same level. He can choose a new maneuver of any level he likes, as long as he observes his restriction on the highest-level maneuvers he knows. The stalker can swap only a single maneuver at any given level. A stalker's initiator modifier is Wisdom.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "VeMOlK3m8YRz95Qi": {
+        "_id": "VeMOlK3m8YRz95Qi",
+        "name": "Choose",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    },
+    "scriptCalls": {
+      "P6T3XFxF": {
+        "_id": "P6T3XFxF",
+        "name": "Choose",
+        "value": "if (action.name !== \"Choose\") return;\nshared.reject = true;\ngame.modules.get(\"merritt-pow\").api.openChoices(item);",
+        "category": "use"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Stalker",
+      "disciplines": {
+        "list": [
+          "broken-blade",
+          "solar-wind",
+          "steel-serpent",
+          "thrashing-dragon",
+          "veiled-moon"
+        ],
+        "choice": [
+          {
+            "count": 1,
+            "options": [
+              "riven-hourglass",
+              "tempest-gale"
+            ],
+            "alignment": ""
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "bSFMizPZNh20BzbM",
+  "_key": "!items!bSFMizPZNh20BzbM",
+  "name": "No Aura",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "fMg2I5jnlya7ViFW",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "tag": "noAura",
+    "description": {
+      "value": "<p>A populist does not radiate an alignment aura.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

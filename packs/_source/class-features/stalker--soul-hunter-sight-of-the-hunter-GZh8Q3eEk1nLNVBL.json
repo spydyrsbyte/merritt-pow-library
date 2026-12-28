@@ -1,0 +1,75 @@
+{
+  "_id": "GZh8Q3eEk1nLNVBL",
+  "_key": "!items!GZh8Q3eEk1nLNVBL",
+  "name": "Sight of the Hunter",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "zA4pXMDYBxfXtDc0",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "FtW8A6tD37PBvEFC": {
+        "_id": "FtW8A6tD37PBvEFC",
+        "name": "Sight of the Hunter",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "SQdGSLEN": {
+        "_id": "SQdGSLEN",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "sightOfTheHunter",
+    "abilityType": "sp",
+    "description": {
+      "value": "<p>The soul hunter learns ways to be able to hunt his prey with his extrasensory abilities. At 6th level, the soul hunter may spend 1 ki and use the spell clairaudience/clairvoyance (clairvoyance only) as a spell-like ability, using his stalker level as his caster level for the effect. He may spend an additional ki point to Claim a target seen in such a way. At 16th level, he may spend a ki point to use Scrying and Locate Creature as spell-like abilities, and Claim targets spied upon in such a manner. The soul hunter must have either visited the location first, or have a clear picture of the target within his mind to use these abilities (as per the spells specific requirements).</p><p><em>This replaces the blending and improved blending class features.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "FtW8A6tD37PBvEFC": {
+          "spend": {
+            "tag": "kiPool",
+            "cost": 1
+          }
+        }
+      }
+    }
+  }
+}

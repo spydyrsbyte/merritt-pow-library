@@ -1,0 +1,90 @@
+{
+  "_id": "yNkLcC2qtaAQJiTs",
+  "_key": "!items!yNkLcC2qtaAQJiTs",
+  "name": "Sun Dips Low",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "CxgX2S63C5iu5kxU",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "thrashing-dragon",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Thrashing Dragon (Counter)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> One melee attack</p>\n<p><strong>Target</strong> Personal</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>With a sudden, darting movement the Thrashing Dragon disciple may dodge an attack and protect himself from harm, if perfectly timed. The disciple opposes an enemy's attack roll by making an Acrobatics check. If successful then he successfully evades the attack. If not, he is struck by the blow as normal.</p>",
+      "summary": "Make an opposed Acrobatics check against an attack to negate it."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "111",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "4Nos1WwI9py4uLfQ": {
+        "_id": "4Nos1WwI9py4uLfQ",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "melee"
+        },
+        "target": {
+          "value": "Personal"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "acrobatics",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Sun_Dips_Low"
+    }
+  }
+}

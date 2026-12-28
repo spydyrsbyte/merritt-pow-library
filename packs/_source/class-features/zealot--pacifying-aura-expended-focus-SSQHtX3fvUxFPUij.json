@@ -1,0 +1,34 @@
+{
+  "_id": "SSQHtX3fvUxFPUij",
+  "_key": "!items!SSQHtX3fvUxFPUij",
+  "name": "Pacifying Aura (expended focus)",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "0QoyAFa4DkfkzCm7",
+  "sort": 6030000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "changes": {
+      "ljT1v0jc": {
+        "_id": "ljT1v0jc",
+        "formula": "-4",
+        "target": "attack",
+        "type": "untyped"
+      }
+    },
+    "tag": "pacifyingAuraExpendedFocusBuff",
+    "description": {
+      "value": "<p>The penalty is -6 on one attack.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

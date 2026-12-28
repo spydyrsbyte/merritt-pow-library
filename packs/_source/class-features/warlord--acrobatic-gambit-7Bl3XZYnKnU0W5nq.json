@@ -1,0 +1,148 @@
+{
+  "_id": "7Bl3XZYnKnU0W5nq",
+  "_key": "!items!7Bl3XZYnKnU0W5nq",
+  "name": "Acrobatic Gambit",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "O517YkK93RRxjKa2",
+  "sort": 6016000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "xbfbctThoaRjEBTK": {
+        "_id": "xbfbctThoaRjEBTK",
+        "name": "Begin the Gambit",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "3ThEJGqAhXee0MRJ": {
+        "_id": "3ThEJGqAhXee0MRJ",
+        "name": "Success",
+        "sort": 100000,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "OYwgq2mZcSscxwju": {
+        "_id": "OYwgq2mZcSscxwju",
+        "name": "Failure (Rake)",
+        "sort": 200000,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "G1rHDxJF": {
+        "_id": "G1rHDxJF",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "showInCombat": true,
+    "description": {
+      "value": "<p><em>Risk:</em> The warlord makes an Acrobatics check to move through a creature's threatened area without provoking attacks of opportunity.</p><p><em>Reward:</em> The warlord and each of his allies gains a morale bonus equal to the warlord's initiation modifier on the damage roll of the next attack they make against that creature before the start of the warlord's next turn.</p>"
+    },
+    "tag": "acrobaticGambit",
+    "tags": [
+      "Gambit"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "xbfbctThoaRjEBTK": {
+          "combat": true,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.sPLfUhgV07SJZ0sE",
+              "level": "max(0, floor(@initiation / 2))"
+            }
+          ]
+        },
+        "3ThEJGqAhXee0MRJ": {
+          "recover": "max(2, @initiation)",
+          "to": "allies",
+          "feet": 60,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.dYKswpUJ8XHsWYpq",
+              "level": "max(1, @initiation)"
+            }
+          ],
+          "note": "Only against the creature you moved past. A maneuver initiated as part of the gambit cannot be recovered."
+        },
+        "OYwgq2mZcSscxwju": {
+          "recover": 1,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.nAUMMV6KqLFs1hXV"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

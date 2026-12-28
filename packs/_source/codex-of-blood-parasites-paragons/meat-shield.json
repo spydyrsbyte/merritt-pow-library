@@ -1,0 +1,126 @@
+{
+  "_id": "q8b1WrtvwHqvqWPa",
+  "_key": "!items!q8b1WrtvwHqvqWPa",
+  "name": "Meat Shield",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "SaRA8kMa0cUEmcoG",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "brutal-crocodile",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Brutal Crocodile (Counter)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Brutal Crocodile Maneuvers</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<hr>\n<p>An attacker finds its assault intercepted by a hapless creature in your grasp. When a creature makes a melee or ranged attack against you or you are forced to make a reflex saving throw, you may block the threat using a creature you are grappling, gaining the benefits of improved cover. If you avoid the attack or succeed on the saving throw, the creature you are grappling is considered hit by that attack or failing his saving throw, and thus takes damage instead of you. You must be grappling a creature in order to use this counter.</p>",
+      "summary": "Place grappled creature in the way of attack, causing them to take damage in place of you."
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "63",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "sbihH7C8EMirHZkd": {
+        "_id": "sbihH7C8EMirHZkd",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "pD19aS3g": {
+        "name": "Improved cover",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Improved cover",
+          "img": "icons/skills/melee/shield-block-gray-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "turn",
+              "end": "turnEnd"
+            },
+            "changes": {
+              "6wutJLjQ": {
+                "_id": "6wutJLjQ",
+                "formula": "4",
+                "target": "ac",
+                "type": "untyped"
+              },
+              "MsQ7n2tM": {
+                "_id": "MsQ7n2tM",
+                "formula": "2",
+                "target": "ref",
+                "type": "untyped"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Meat_Shield"
+    }
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "_id": "ae34bruZyAKAWK6Q",
+  "_key": "!items!ae34bruZyAKAWK6Q",
+  "name": "Deadeye Gambit",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "O517YkK93RRxjKa2",
+  "sort": 6020000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "Yxyjp39vpHfhHLSJ": {
+        "_id": "Yxyjp39vpHfhHLSJ",
+        "name": "Begin the Gambit",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "mxQhCGxBwfFnQr8f": {
+        "_id": "mxQhCGxBwfFnQr8f",
+        "name": "Success",
+        "sort": 100000,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "JNXjI7lL5jU8jbLK": {
+        "_id": "JNXjI7lL5jU8jbLK",
+        "name": "Failure (Rake)",
+        "sort": 200000,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "WCFKlYld": {
+        "_id": "WCFKlYld",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "showInCombat": true,
+    "description": {
+      "value": "<p><em>Risk:</em> The warlord attempts a called shot.</p><p><em>Reward:</em> The warlord and each of his allies gain temporary hit points equal to his warlord initiation modifier. These temporary hit points last until the end of the encounter or until used.</p>"
+    },
+    "tag": "deadeyeGambit",
+    "tags": [
+      "Gambit"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "Yxyjp39vpHfhHLSJ": {
+          "combat": true,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.sPLfUhgV07SJZ0sE",
+              "level": "max(0, floor(@initiation / 2))"
+            }
+          ]
+        },
+        "mxQhCGxBwfFnQr8f": {
+          "recover": "max(2, @initiation)",
+          "to": "allies",
+          "feet": 60,
+          "temporary": {
+            "uuid": "Compendium.merritt-pow-library.class-features.Item.zKLcHTdzoLkFZHha",
+            "amount": "max(1, @initiation)"
+          },
+          "note": "A maneuver initiated as part of the gambit cannot be recovered."
+        },
+        "JNXjI7lL5jU8jbLK": {
+          "recover": 1,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.nAUMMV6KqLFs1hXV"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

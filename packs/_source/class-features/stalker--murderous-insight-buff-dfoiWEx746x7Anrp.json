@@ -1,0 +1,32 @@
+{
+  "_id": "dfoiWEx746x7Anrp",
+  "_key": "!items!dfoiWEx746x7Anrp",
+  "name": "Murderous Insight",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U9qxHGiBL6aGnHAq",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "contextNotes": {
+      "YULCKNJurU2DrpMV": {
+        "target": "attack",
+        "text": "Murderous Insight: once each round, roll this attack twice and take the higher result."
+      }
+    },
+    "tag": "murderousInsightBuff",
+    "description": {
+      "value": "<p>Once each round, roll twice on one attack roll and take the higher result.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

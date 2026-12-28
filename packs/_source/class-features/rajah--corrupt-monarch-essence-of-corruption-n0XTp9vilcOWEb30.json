@@ -1,0 +1,52 @@
+{
+  "_id": "n0XTp9vilcOWEb30",
+  "_key": "!items!n0XTp9vilcOWEb30",
+  "name": "Essence of Corruption",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "o09TajffG7ctHtAx",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "KboVcRHJFsKJO3Oj": {
+        "_id": "KboVcRHJFsKJO3Oj",
+        "name": "Essence of Corruption",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "tag": "essenceOfCorruption",
+    "description": {
+      "value": "<p>All of the corrupt monarch's essence gained from their rajah class levels is treated as Corrupted Essence.</p><p>Whenever the corrupt monarch entitles a creature with a Corrupt veil or a Title veil invested with corrupted essence, the entitled creature is considered to have the corrupted essence invested in that veil in their own essence pool for the purposes of the effects of investing corrupted essence; the entitled creature suffers the penalties associated with that essence rather than the corrupt monarch.</p><p>Whenever a creature entitled by one of the corrupt monarch's veils invested with the corrupt monarch's corrupted essence begins their turn, they can choose to suppress that veil as a free action. This counts as voluntarily suppressing it for the purposes of the Corrupted descriptor and for the purposes of corrupted essence.</p><p>Whenever a creature entitled by one of the corrupt monarch's veils invested with the corrupt monarch's corrupted essence begins their turn with any of those veils voluntarily suppressed and they are within range of the corrupt monarch, they may unsuppress any of those veils as a free action.</p><p><em>This modifies the rajah and retold rajah's essence pool.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

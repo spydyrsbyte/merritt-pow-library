@@ -1,0 +1,164 @@
+{
+  "_id": "RtxiqW1tSxHQXi4g",
+  "_key": "!items!RtxiqW1tSxHQXi4g",
+  "name": "Royal Blade",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "Kagt8jFaGOAhhcA4",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "scarlet-throne",
+    "level": 7,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Scarlet Throne (Boost)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Two Scarlet Throne maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> One round</p>\n<hr>\n<p>As a true king of battle, the disciple brings his mastery of Scarlet Throne to the battlefield to the despair of his foes. By initiating this maneuver, his show of majestic force proves his claim to power. The disciple may add a +5 insight bonus to his attack roll and +5d8 insight bonus to his damage roll on a single melee attack made during this turn. Additionally targets who’ve been struck by an attack augmented with this boost must make a Will save (DC 17 + initiation modifier) or be left cowering for 1 round.</p>",
+      "summary": "+5 to attack roll and +5d8 to damage roll on a single melee attack, potentially cowering foe."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "88",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "7tYyWPcFKPGUH0Or": {
+        "_id": "7tYyWPcFKPGUH0Or",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "nzzHq6Dp": {
+        "name": "Royal Blade, 1 round",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Royal Blade",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "xQcoBNJ9": {
+                  "always": true,
+                  "first": true,
+                  "once": true,
+                  "attack": "5",
+                  "type": "insight",
+                  "dice": {
+                    "count": "5",
+                    "size": "8"
+                  },
+                  "types": [
+                    "mwak"
+                  ],
+                  "save": {
+                    "type": "will",
+                    "dc": "10+7+@initiation",
+                    "description": "negates cowering"
+                  },
+                  "label": "Royal Blade"
+                }
+              }
+            }
+          }
+        }
+      },
+      "YrPDqlPJ": {
+        "name": "Cowering, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Cowering (Royal Blade)",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "cowering"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Royal_Blade"
+    }
+  }
+}

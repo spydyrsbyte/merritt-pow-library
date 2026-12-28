@@ -1,0 +1,67 @@
+{
+  "_id": "iukCNcpNBgruKUaS",
+  "_key": "!items!iukCNcpNBgruKUaS",
+  "name": "Scarlet Riposte",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "Kagt8jFaGOAhhcA4",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "scarlet-throne",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Scarlet Throne (Counter)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Scarlet Throne maneuvers</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> One attack</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>Within the focus of the disciple’s mind, pathways to victory form which he uses to sculpt and mold the outcome of the battle. When an enemy’s attack threatens to unravel these pathways, a supreme act of will can restore order to them. The disciple makes a Sense Motive check with a +4 competence bonus opposing his enemy’s melee attack roll. If successful, the attack is blocked and he may make an immediate counter attack against that opponent at his full attack bonus and inflict an additional 3d6 points of damage.</p>",
+      "summary": "Make a Sense Motive check opposing an enemy’s attack roll, if successful, block the attack then make an immediate counter attack inflicting an additional 3d6 points of damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "87",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "3d6",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "senseMotive",
+      "bonus": "4"
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Scarlet_Riposte"
+    }
+  }
+}

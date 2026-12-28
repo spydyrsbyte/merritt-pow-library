@@ -1,0 +1,51 @@
+{
+  "_id": "VApSqUDDRciOEAf6",
+  "_key": "!items!VApSqUDDRciOEAf6",
+  "name": "Taxing Echoes",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "z4eLKBTafVyh2Pyd",
+  "sort": 6023000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "description": {
+      "value": "<p>Whenever the zealot uses his echoes of steel class feature, he may deal strain damage on all creatures affected by the ability equal to the maneuver's level. If he does, the target may use the maneuver one additional time before it is used up. Each creature still loses all uses of the maneuver should the zealot regain the maneuver selected with echoes of steel. The zealot must be at least 6th level to select this conviction.</p>"
+    },
+    "tag": "taxingEchoes",
+    "tags": [
+      "Conviction"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 6,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

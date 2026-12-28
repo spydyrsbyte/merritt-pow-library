@@ -1,0 +1,58 @@
+{
+  "_id": "Ji2NhA7iIV9FRNL3",
+  "_key": "!items!Ji2NhA7iIV9FRNL3",
+  "name": "Glyph: Elemental Armor (Electricity)",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "7DcpxXI1BsH1NCwk",
+  "sort": 6022000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "actions": {
+      "hRfDODKwtfMWDOAU": {
+        "_id": "hRfDODKwtfMWDOAU",
+        "name": "Strike Back",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "touch"
+        },
+        "target": {
+          "value": "creature that hit you in melee"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "2d6",
+              "types": [
+                "electric"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "tag": "glyphElementalArmorElectricity",
+    "description": {
+      "value": "<p>Creatures that hit with a melee attack take energy damage.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

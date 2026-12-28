@@ -1,0 +1,124 @@
+{
+  "_id": "XrNN4i53d0Aeq5h3",
+  "_key": "!items!XrNN4i53d0Aeq5h3",
+  "name": "Night's Knife",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "k5IZFUDCtGhbNcQK",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "steel-serpent",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Steel Serpent (Boost)</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> One Steel Serpent Maneuver</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> One turn</p>\n<hr>\n<p>With the surgical precision of the striking serpent, the disciple lands an attack with exacting damage through his knowledge of anatomy. The initiator's attacks for the round gain a damage bonus equal to the number of ranks he possesses in the Heal skill.</p>",
+      "summary": "Grants a damage bonus equal to the number of ranks in Heal possessed."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "104",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "9QaKYbE1BKyCE1iF": {
+        "_id": "9QaKYbE1BKyCE1iF",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "value": "1",
+          "units": "turn"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "wF9RL0FI": {
+        "name": "Night's Knife, this turn",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Night's Knife",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "turn",
+              "end": "turnEnd"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "uu0WxpOy": {
+                  "weaponOnly": true,
+                  "always": true,
+                  "damage": "@skills.heal.rank",
+                  "label": "Night's Knife"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Night's_Knife"
+    }
+  }
+}

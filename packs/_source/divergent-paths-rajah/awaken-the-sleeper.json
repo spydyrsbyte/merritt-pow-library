@@ -1,0 +1,116 @@
+{
+  "_id": "lHKwtH86ql4GHURg",
+  "_key": "!items!lHKwtH86ql4GHURg",
+  "name": "Awaken the Sleeper",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "dpmL6rIAEca3V1xs",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "radiant-dawn",
+    "level": 7,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Radiant Dawn (Boost)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Three Radiant Dawn maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Close (25 ft. + 5 ft./2 levels)</p>\n<p><strong>Target</strong> One ally</p>\n<p><strong>Duration</strong> 1 round; see text</p>\n<hr>\n<p>It’s said that the soul of a mortal contains power that can rival the gods, and this maneuver awakens a fraction of that power for a brief moment. When you initiate this maneuver, choose one ally within close range other than yourself. That ally gains a maneuver known by you of 6th or lower level, readied and unexpended for the duration of this maneuver. An ally may choose to use your initiation modifier and initiator level in place of their own (if any) for this granted maneuvers. Additionally, the ally may may roll twice for any attack, saving throw, damage roll, or any skill check made as part of a maneuver they make during that round. Finally, that ally also gains temporary hit points equal to half of their maximum hit points. These temporary hit points last for 1 round.</p>\n<p><strong>Essence:</strong> Each point of essence invested into this maneuver increases the target’s movement speeds by 15 feet.</p>",
+      "summary": "Embolden an ally for a brief moment."
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "29",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "3H4I8WHjEUxc384D": {
+        "_id": "3H4I8WHjEUxc384D",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "One ally"
+        },
+        "duration": {
+          "units": "seeText"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "IGdyi1um": {
+        "name": "Temporary hit points, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "floor(@attributes.hp.max/2)",
+        "buff": {
+          "name": "Awaken the Sleeper",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Holds one of the maneuvers of the initiator (6th level or lower) and may roll twice.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Awaken_the_Sleeper"
+    }
+  }
+}

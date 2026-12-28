@@ -1,0 +1,44 @@
+{
+  "_id": "5oaGJfRaVdHjL3uZ",
+  "_key": "!items!5oaGJfRaVdHjL3uZ",
+  "name": "Courtly Skill (Knowledge (Dungeoneering))",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "cEoaeS15ykH0fPvp",
+  "sort": 6038000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "W2BOMKti": {
+        "_id": "W2BOMKti",
+        "formula": "ifelse(gte(@class.unlevel, 12), 3, 2)",
+        "target": "skill.knowledge.dungeoneering",
+        "type": "untyped"
+      }
+    },
+    "tag": "courtlySkillKnowledgeDungeoneering",
+    "description": {
+      "value": "<p>Bonus on Knowledge (Dungeoneering) checks from Warrior of the Court.</p>"
+    },
+    "tags": [
+      "Warrior of the Court"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

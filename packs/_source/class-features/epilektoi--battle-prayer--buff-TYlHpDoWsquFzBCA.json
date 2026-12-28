@@ -1,0 +1,40 @@
+{
+  "_id": "TYlHpDoWsquFzBCA",
+  "_key": "!items!TYlHpDoWsquFzBCA",
+  "name": "Battle Prayer",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "StYFnC7d359oHJjh",
+  "sort": 4000000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "tag": "battlePrayerBlessing",
+    "description": {
+      "value": "<p>DR/- equal to the points in the delayed damage pool, and a +1 bonus to saving throws for each 5 points in the pool, until the start of the epilektoi's next turn.</p>"
+    },
+    "duration": {
+      "value": "1",
+      "units": "round",
+      "end": "turnStart"
+    },
+    "changes": {
+      "wJmU1XSf": {
+        "_id": "wJmU1XSf",
+        "formula": "floor(@resources.delayedDamagePool.value / 5)",
+        "target": "allSavingThrows",
+        "type": "untyped"
+      }
+    },
+    "dr": [
+      {
+        "formula": "@resources.delayedDamagePool.value",
+        "types": []
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

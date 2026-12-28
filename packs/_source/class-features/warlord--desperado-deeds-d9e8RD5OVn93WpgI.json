@@ -1,0 +1,43 @@
+{
+  "_id": "d9e8RD5OVn93WpgI",
+  "_key": "!items!d9e8RD5OVn93WpgI",
+  "name": "Deeds",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "gKEo8unJt6ltNzCr",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "deeds",
+    "description": {
+      "value": "<p>Desperados spend grit points to accomplish deeds. Most deeds grant the desperado some momentary bonus or effect, but there are some that provide longer lasting effects. Some deeds stay in effect as long as the desperado has at least 1 grit point. For the purposes of learning and performing deeds and for prerequisites, a desperado's effective gunslinger level is equal to his class level –4. Unless otherwise noted, a deed can be performed multiple successive times, as long as the appropriate amount of grit is spent to perform the deed. At 5th level and again at 7th, 9th, 11th, 13th, and 15th levels, the desperado learns a deed that a gunslinger of his effective gunslinger level could learn. He may select deeds from both the standard gunslinger's list and those normally only available to specific gunslinger archetypes.</p><p><em>This ability replaces dual tactical presence and warlord's presence.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

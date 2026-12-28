@@ -1,0 +1,32 @@
+{
+  "_id": "SrrtCU9dcrEreaVW",
+  "_key": "!items!SrrtCU9dcrEreaVW",
+  "name": "Assured Victory",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "MIrJ6ZrPOFz0pAwu",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "Q2PBjWiK": {
+        "_id": "Q2PBjWiK",
+        "formula": "@item.level",
+        "target": "attack",
+        "type": "circumstance"
+      }
+    },
+    "tag": "assuredVictoryBuff",
+    "description": {
+      "value": "<p>Circumstance bonus on attack rolls near a landsknecht. Opponents that attack an ally within 30 feet provoke.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

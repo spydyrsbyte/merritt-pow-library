@@ -1,0 +1,104 @@
+{
+  "_id": "wTF8AOcFGMRq4T99",
+  "_key": "!items!wTF8AOcFGMRq4T99",
+  "name": "Kill the Wounded",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "1EVrH0JljGO6tpWJ",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "golden-lion",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Golden Lion (Strike)</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> 1 Golden Lion maneuver</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Any attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> One round</p>\n<hr>\n<p>The Golden Lion disciple makes a ferocious assault on his foe, opening the enemy's defenses to the attacks of his allies. The initiator makes a melee attack against a foe and if successful, subsequent attacks made by the initiator's allies inflict an additional 2d6 points of damage per successful attack until the initiator's next turn.</p>",
+      "summary": "Target of this strike takes an additional 2d6 points of damage on attacks made upon him by allies."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "65",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "VyYp1jLA": {
+        "name": "Attacks against the target",
+        "to": "others",
+        "feet": "60",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Attacks against the target",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "turnStart"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "CLkPn2O1": {
+                  "weaponOnly": true,
+                  "label": "Target of Kill the Wounded",
+                  "dice": {
+                    "count": "2",
+                    "size": "6"
+                  },
+                  "checked": true
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Kill_the_Wounded"
+    }
+  }
+}

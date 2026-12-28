@@ -1,0 +1,34 @@
+{
+  "_id": "wEdNPK3Xpc4lf3nu",
+  "_key": "!items!wEdNPK3Xpc4lf3nu",
+  "name": "Indomitable Presence",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U0EWqhojOpVLboqG",
+  "sort": 6039000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "perm"
+    },
+    "contextNotes": {
+      "IUHtlTI68qVfS6Dr": {
+        "target": "fort",
+        "text": "+[[@item.level]] morale bonus against death effects, fatigue, exhaustion and poison."
+      },
+      "Q68c49rgiuUE5qnA": {
+        "target": "effect",
+        "text": "Diehard: act normally below 0 hit points and stabilize by yourself."
+      }
+    },
+    "tag": "indomitablePresenceAllyBuff",
+    "description": {
+      "value": "<p>Given by a warlord within 30 feet.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,417 @@
+{
+  "_id": "VnJiqxMkQiG0GiST",
+  "_key": "!items!VnJiqxMkQiG0GiST",
+  "name": "Martial Flexibility",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "aVhWdL31PvHeZAtR",
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>A voltaic can take a move action to gain the benefit of a combat feat they don't possess. This effect lasts for 1 minute. The voltaic must meet all the feat's prerequisites. They may use this ability a number of times per day equal to 3+1/2 their voltaic level (minimum 1).</p>\n<p>The voltaic can use this ability again before the duration expires in order to replace the previous combat feat with another choice.</p>\n<p>If a combat feat has a daily use limitation (such as Stunning Fist), any uses of that combat feat while using this ability count toward that feat's daily limit.</p>\n<p>At 6th level, a voltaic can use this ability to gain the benefit of two combat feats at the same time. They may select one feat as a swift action or two feats as a move action. They may use one of these feats to meet a prerequisite of the second feat; doing so means that they cannot replace a feat currently fulfilling another's prerequisite without also replacing those feats that require it. Each individual feat selected counts toward their daily uses of this ability.</p>\n<p>At 10th level, a voltaic can use this ability to gain the benefit of three combat feats at the same time. They may select one feat as a free action, two feats as a swift action, or three feats as a move action. They may use one of the feats to meet a prerequisite of the second and third feats, and use the second feat to meet a prerequisite of the third feat. Each individual feat selected counts toward their daily uses of this ability.</p>\n<p>At 12th level, a voltaic can use this ability to gain the benefit of one combat feat as an immediate action or three combat feats as a swift action. Each individual feat selected counts toward their daily uses of this ability.</p>\n<p>At 20th level, a voltaic can use this ability to gain the benefit of any number of combat feats as a swift action. Each feat selected counts toward their daily uses of this ability.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Voltaic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "4-6",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "actions": {
+      "GVe9HCH11NBkdlWQ": {
+        "_id": "GVe9HCH11NBkdlWQ",
+        "name": "One Feat",
+        "sort": 0,
+        "activation": {
+          "type": "move"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute"
+        }
+      },
+      "7eNByylCnyo9w5Q7": {
+        "_id": "7eNByylCnyo9w5Q7",
+        "name": "Two Feats",
+        "sort": 100000,
+        "activation": {
+          "type": "move"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute"
+        }
+      },
+      "JTHugLGxhpmanAH5": {
+        "_id": "JTHugLGxhpmanAH5",
+        "name": "One Feat (swift)",
+        "sort": 200000,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute"
+        }
+      },
+      "yJJbAXSYaQN0TgC9": {
+        "_id": "yJJbAXSYaQN0TgC9",
+        "name": "Three Feats",
+        "sort": 300000,
+        "activation": {
+          "type": "move"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute"
+        }
+      },
+      "Tet8tMgCQDQBEUlv": {
+        "_id": "Tet8tMgCQDQBEUlv",
+        "name": "Two Feats (swift)",
+        "sort": 400000,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute"
+        }
+      },
+      "ctxiZ387CCv4pQXt": {
+        "_id": "ctxiZ387CCv4pQXt",
+        "name": "One Feat (free)",
+        "sort": 500000,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute"
+        }
+      },
+      "g1f3PPI999ueVbhB": {
+        "_id": "g1f3PPI999ueVbhB",
+        "name": "Three Feats (swift)",
+        "sort": 600000,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute"
+        }
+      },
+      "labcPvlX7dZ6Wyyn": {
+        "_id": "labcPvlX7dZ6Wyyn",
+        "name": "One Feat (immediate)",
+        "sort": 700000,
+        "activation": {
+          "type": "immediate"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute"
+        }
+      },
+      "aGEEIToQtiPyDGij": {
+        "_id": "aGEEIToQtiPyDGij",
+        "name": "Any Number of Feats",
+        "sort": 800000,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute"
+        }
+      }
+    },
+    "scriptCalls": {
+      "ghQHjsHF": {
+        "_id": "ghQHjsHF",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "uses": {
+      "per": "day",
+      "value": 3,
+      "maxFormula": "3 + floor(@class.unlevel / 2)"
+    },
+    "tag": "martialFlexibility"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Voltaic",
+      "use": {
+        "GVe9HCH11NBkdlWQ": {
+          "spend": {
+            "tag": "martialFlexibility",
+            "cost": 1
+          },
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.UcN2ht6MfYngLdWW"
+            },
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.JpyLB6krv8JqA9BO",
+              "feature": "stormsFlurry",
+              "values": {
+                "steps": "1 + gte(@classLevel, 16)"
+              }
+            }
+          ]
+        },
+        "7eNByylCnyo9w5Q7": {
+          "spend": {
+            "tag": "martialFlexibility",
+            "cost": 2
+          },
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.UcN2ht6MfYngLdWW"
+            },
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.JpyLB6krv8JqA9BO",
+              "feature": "stormsFlurry",
+              "values": {
+                "steps": "1 + gte(@classLevel, 16)"
+              }
+            }
+          ],
+          "level": 6
+        },
+        "JTHugLGxhpmanAH5": {
+          "spend": {
+            "tag": "martialFlexibility",
+            "cost": 1
+          },
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.UcN2ht6MfYngLdWW"
+            },
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.JpyLB6krv8JqA9BO",
+              "feature": "stormsFlurry",
+              "values": {
+                "steps": "1 + gte(@classLevel, 16)"
+              }
+            }
+          ],
+          "level": 6
+        },
+        "yJJbAXSYaQN0TgC9": {
+          "spend": {
+            "tag": "martialFlexibility",
+            "cost": 3
+          },
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.UcN2ht6MfYngLdWW"
+            },
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.JpyLB6krv8JqA9BO",
+              "feature": "stormsFlurry",
+              "values": {
+                "steps": "1 + gte(@classLevel, 16)"
+              }
+            }
+          ],
+          "level": 10
+        },
+        "Tet8tMgCQDQBEUlv": {
+          "spend": {
+            "tag": "martialFlexibility",
+            "cost": 2
+          },
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.UcN2ht6MfYngLdWW"
+            },
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.JpyLB6krv8JqA9BO",
+              "feature": "stormsFlurry",
+              "values": {
+                "steps": "1 + gte(@classLevel, 16)"
+              }
+            }
+          ],
+          "level": 10
+        },
+        "ctxiZ387CCv4pQXt": {
+          "spend": {
+            "tag": "martialFlexibility",
+            "cost": 1
+          },
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.UcN2ht6MfYngLdWW"
+            },
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.JpyLB6krv8JqA9BO",
+              "feature": "stormsFlurry",
+              "values": {
+                "steps": "1 + gte(@classLevel, 16)"
+              }
+            }
+          ],
+          "level": 10
+        },
+        "g1f3PPI999ueVbhB": {
+          "spend": {
+            "tag": "martialFlexibility",
+            "cost": 3
+          },
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.UcN2ht6MfYngLdWW"
+            },
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.JpyLB6krv8JqA9BO",
+              "feature": "stormsFlurry",
+              "values": {
+                "steps": "1 + gte(@classLevel, 16)"
+              }
+            }
+          ],
+          "level": 12
+        },
+        "labcPvlX7dZ6Wyyn": {
+          "spend": {
+            "tag": "martialFlexibility",
+            "cost": 1
+          },
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.UcN2ht6MfYngLdWW"
+            },
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.JpyLB6krv8JqA9BO",
+              "feature": "stormsFlurry",
+              "values": {
+                "steps": "1 + gte(@classLevel, 16)"
+              }
+            }
+          ],
+          "level": 12
+        },
+        "aGEEIToQtiPyDGij": {
+          "level": 20,
+          "amount": {
+            "max": "3 + floor(@classLevel / 2)",
+            "label": "feats"
+          },
+          "spend": {
+            "tag": "martialFlexibility",
+            "cost": "@amount"
+          },
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.UcN2ht6MfYngLdWW"
+            },
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.JpyLB6krv8JqA9BO",
+              "feature": "stormsFlurry",
+              "values": {
+                "steps": "1 + gte(@classLevel, 16)"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "_id": "v4tkRUgFP7TBPCcJ",
+  "_key": "!items!v4tkRUgFP7TBPCcJ",
+  "name": "Eel Energize",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "Qu0StDAIZmUkOrPW",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "surging-shark",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Surging Shark (Boost)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> 1 round</p>\n<hr>\n<p>You fill your weapons with an electrical charge. Each time you hit with a weapon attack until the beginning of your next turn, it deals an additional 1d6 electrical damage. This is a supernatural maneuver.</p>",
+      "summary": "Your attacks deal 1d6 electrical damage until the beginning of your next turn."
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Moon and Tides",
+        "pages": "6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "aUsjKz9BX7rx1tZA": {
+        "_id": "aUsjKz9BX7rx1tZA",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "SgMj8IFH": {
+        "name": "Eel Energize, 1 round",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Eel Energize",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "TPx4GdD7": {
+                  "weaponOnly": true,
+                  "always": true,
+                  "dice": {
+                    "count": "1",
+                    "size": "6"
+                  },
+                  "damageTypes": [
+                    "electric"
+                  ],
+                  "label": "Eel Energize"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Eel_Energize"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "_id": "iHUg6G4kCIm6A4qA",
+  "_key": "!items!iHUg6G4kCIm6A4qA",
+  "name": "Rising Phoenix Dance",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Ymv08isuZBR2bZpU",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "jPKmOTYe": {
+        "_id": "jPKmOTYe",
+        "formula": "@movement.land.base",
+        "target": "flySpeed",
+        "type": "base"
+      },
+      "KTzxdduP": {
+        "_id": "KTzxdduP",
+        "formula": "max(1, @movement.fly.maneuverability)",
+        "target": "flyManeuverability",
+        "type": "untyped",
+        "operator": "set",
+        "priority": -1
+      },
+      "Sc1ZRxzR": {
+        "_id": "Sc1ZRxzR",
+        "formula": "floor(@item.dFlags.initiator / 2)",
+        "target": "skill.fly",
+        "type": "untyped"
+      }
+    },
+    "tag": "risingPhoenix",
+    "description": {
+      "value": "<p>Fly speed equal to land speed (good). Allies within 30 feet gain protection from evil and a bonus against evil creatures.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "signatureStance": true,
+      "aura": {
+        "uuid": "Compendium.merritt-pow-library.class-features.Item.QmsUfNkVpYdGw9eW",
+        "level": "@item.level",
+        "feet": 30,
+        "self": true
+      }
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "_id": "MquZSj4UScKxFDpo",
+  "_key": "!items!MquZSj4UScKxFDpo",
+  "name": "Starving Vampire Stance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "eVTOhEgrbvD6VYpE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "unquiet-grave",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Unquiet Grave (Stance)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>When you assume this stance, you skin gains a deathly pallor, and your canines, if any, sharpen and elongate. While maintaining this stance, whenever you reduce a creature to 0 or fewer hit points, you gain twice that creature's Hit Dice in temporary hit points. The temporary hit points gained from this stance stack with those gained from other Unquiet Grave maneuvers, up to the normal maximum.</p>",
+      "summary": "Gain temporary hit points whenever you slay a creature."
+    },
+    "sources": [
+      {
+        "title": "Lords of the Night",
+        "pages": "42",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "n2t823I4XHBg2MM5": {
+        "_id": "n2t823I4XHBg2MM5",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "P0RRBQPO": {
+        "name": "Temporary hit points: enter twice the Hit Dice",
+        "to": "self",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Temporary hit points: enter twice the Hit Dice",
+          "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "description": {
+              "value": "<p>Twice the Hit Dice of the slain creature in temporary hit points.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Starving_Vampire_Stance"
+    }
+  }
+}

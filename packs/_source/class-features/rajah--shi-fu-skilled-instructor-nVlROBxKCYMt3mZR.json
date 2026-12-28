@@ -1,0 +1,58 @@
+{
+  "_id": "nVlROBxKCYMt3mZR",
+  "_key": "!items!nVlROBxKCYMt3mZR",
+  "name": "Skilled Instructor",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "IM0bC0f0wr19RIwJ",
+  "sort": 6016000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "VdPdsnrkhjXiLLJQ": {
+        "_id": "VdPdsnrkhjXiLLJQ",
+        "name": "Skilled Instructor",
+        "sort": 0,
+        "activation": {
+          "type": "immediate"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "1"
+        }
+      }
+    },
+    "uses": {
+      "per": "day",
+      "value": 3,
+      "maxFormula": "2 * gte(@class.unlevel, 8)"
+    },
+    "tag": "skilledInstructor",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>A Shi Fu is a teacher of more than just martial arts. At 4th level, as an immediate action the Shi Fu can take one point of essence burn to use the “aid another” action in any skill they have ranks or that can be used untrained.</p><p>At 8th level, twice per day as an immediate action, after seeing the result of a skill check they aided via this ability, they may choose to change the result of that die roll to “11”.</p><p>At 12th level, the Shi Fu increases the Aid Another bonus they grant to skills to be equal to their Wisdom modifier, if greater than +2.</p><p>At 16th level, once per day as an immediate action, after seeing the result of a skill check they aided with this ability, they may choose to change the result of that die roll to ‘15’.</p><p><em>This replaces the rajah’s warrior of the court class feature.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

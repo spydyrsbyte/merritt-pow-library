@@ -1,0 +1,78 @@
+{
+  "_id": "Gw99UbqCd1ALW82r",
+  "_key": "!items!Gw99UbqCd1ALW82r",
+  "name": "Maneuvers (Rajah)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Zyiy3QcxumEX7dNr",
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>A rajah begins her career with knowledge of five martial maneuvers. The disciplines available to her are Golden Lion, Radiant Dawn, Scarlet Throne, Solar Wind, and one discipline of the initiator's choice.</p>\n<p>Once the rajah knows a maneuver, she must ready it before she can use it (see Maneuvers Readied, below). A maneuver usable by rajahs is considered an extraordinary ability unless otherwise noted in it or its discipline's description. A rajah's maneuvers are not affected by spell resistance, and she does not provoke attacks of opportunity when she initiates one.</p>\n<p>The rajah learns additional maneuvers at higher levels, as indicated on Table 1-1: Rajah. A rajah must meet a maneuver's prerequisite to learn it. See the Systems and Use chapter in <em>Path of War </em>for more details on how maneuvers are used.</p>\n<p>Upon reaching 4th level, and at every even numbered initiator level thereafter (6th, 8th, 10th, and so on), the rajah can choose to learn a new maneuver in place of one she already knows. In effect, she loses the old maneuver in exchange for the new one. She can choose a new maneuver of any level she likes, as long as she observes the restriction on the highest-level maneuvers she knows; the rajah need not replace the old maneuver with a maneuver of the same level. She can swap only a single maneuver at any given level. A rajah's initiation modifier is Charisma.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "wGDC7rDSdvXe5gkS": {
+        "_id": "wGDC7rDSdvXe5gkS",
+        "name": "Choose",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    },
+    "scriptCalls": {
+      "qx8tAJql": {
+        "_id": "qx8tAJql",
+        "name": "Choose",
+        "value": "if (action.name !== \"Choose\") return;\nshared.reject = true;\ngame.modules.get(\"merritt-pow\").api.openChoices(item);",
+        "category": "use"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Rajah",
+      "disciplines": {
+        "list": [
+          "golden-lion",
+          "radiant-dawn",
+          "scarlet-throne",
+          "solar-wind"
+        ],
+        "choice": [
+          {
+            "count": 1,
+            "options": [],
+            "alignment": ""
+          }
+        ]
+      }
+    }
+  }
+}

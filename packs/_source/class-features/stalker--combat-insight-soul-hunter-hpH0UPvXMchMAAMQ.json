@@ -1,0 +1,52 @@
+{
+  "_id": "hpH0UPvXMchMAAMQ",
+  "_key": "!items!hpH0UPvXMchMAAMQ",
+  "name": "Combat Insight (Soul Hunter)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "zA4pXMDYBxfXtDc0",
+  "sort": 206000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 2nd level, the keen senses and awareness of the stalker delivers him a sort of sixth sense. This insight performs as an intuitive alarm, alerting him of danger. Through his rigorous practice and learning to trust his instincts and intuition to an unearthly level, the senses of the stalker are unusually sharp.</p>\n<p>At 2nd level, the stalker's combat sense opens his third eye, granting him defensive reflexes that protect him in combat. The stalker may add his stalker initiation modifier to his initiative score and to Reflex saving throws as an insight bonus.</p>\n<p>At 4th level, the heightened perceptions of the stalker allow him to know when his prey could get the jump on him, granting him the uncanny dodge class feature (see rogue class for details).</p>\n<p>At 8th level, the killer's instinct in the stalker is honed to a razor's fine edge, allowing him to add his stalker initiation modifier as a competence bonus to confirm critical hits. This ability counts as if the character possessed the Critical Focus feat, and for the purposes of taking Critical feats that the character qualifies for. The character may not select the Critical Focus feat once he has this ability, and should he have it before he gains this ability, he loses the Critical Focus feat and may select a critical feat in its place.</p>\n<p>At 12th level, the stalker's insight allows him to funnel the <em>ki</em> of his foes into his form with his deadly attacks. The character can recover a single expended maneuver when he scores a successful critical hit against a living creature. This ability does not function against constructs, undead, or creatures with under 1/2 HD.</p>\n<p>At 18th level, the heightened precognitive abilities of the stalker manifest in his ability to sense things around him that others cannot, granting him blindsight of 30-ft. . This is a supernatural ability.</p><p><strong>Soul Hunter:</strong> not gained at level 2, 12.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "VhYaykie": {
+        "_id": "VhYaykie",
+        "formula": "max(0, @abilities.wis.mod)",
+        "target": "init",
+        "type": "insight"
+      },
+      "4084Cq1t": {
+        "_id": "4084Cq1t",
+        "formula": "max(0, @abilities.wis.mod)",
+        "target": "ref",
+        "type": "insight"
+      }
+    },
+    "tag": "combatInsight"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Stalker"
+    }
+  }
+}

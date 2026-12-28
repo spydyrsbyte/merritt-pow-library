@@ -1,0 +1,148 @@
+{
+  "_id": "6rmOcjFMdZengaTS",
+  "_key": "!items!6rmOcjFMdZengaTS",
+  "name": "Drowning Curse",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "RFhNkREHvhUuppkG",
+  "sort": 6054000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Animus Adept"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "64-67",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "MAZAcERLrZOlRwKU": {
+        "_id": "MAZAcERLrZOlRwKU",
+        "name": "Cast",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "actionType": "save",
+        "save": {
+          "type": "fort",
+          "dc": "10 + floor(@initiator / 2) + @initiation",
+          "description": "Fortitude partial"
+        },
+        "duration": {
+          "value": "max(1, 1 + @initiation)",
+          "units": "round"
+        }
+      },
+      "SrQOPDvKsqzcUAeL": {
+        "_id": "SrQOPDvKsqzcUAeL",
+        "name": "Cast on a Strike",
+        "sort": 100000,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "1",
+            "per": "round"
+          }
+        },
+        "actionType": "save",
+        "save": {
+          "type": "fort",
+          "dc": "10 + floor(@initiator / 2) + @initiation",
+          "description": "Fortitude partial"
+        },
+        "duration": {
+          "value": "max(1, 1 + @initiation)",
+          "units": "round"
+        }
+      }
+    },
+    "scriptCalls": {
+      "G1twyynt": {
+        "_id": "G1twyynt",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The target chokes and gasps, becoming nauseated and unable to speak or perform the verbal components of spells. The target can attempt a Fortitude save at the start of each of their turns while they are affected by this glyph; if they succeed, they can ignore its effects and act normally for one round.</p>"
+    },
+    "tag": "drowningCurse",
+    "tags": [
+      "Martial Glyph"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "MAZAcERLrZOlRwKU": {
+          "animus": 1,
+          "to": "target",
+          "feet": "25 + 5 * floor(@initiator / 2)",
+          "selfToo": false,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.Y0kBbl5Jef8vbQJv",
+              "level": "@initiator",
+              "duration": "max(1, 1 + @initiation)",
+              "unique": true
+            }
+          ]
+        },
+        "SrQOPDvKsqzcUAeL": {
+          "animus": 1,
+          "to": "target",
+          "feet": "25 + 5 * floor(@initiator / 2)",
+          "selfToo": false,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.Y0kBbl5Jef8vbQJv",
+              "level": "@initiator",
+              "duration": "max(1, 1 + @initiation)",
+              "unique": true
+            }
+          ]
+        }
+      }
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 5,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

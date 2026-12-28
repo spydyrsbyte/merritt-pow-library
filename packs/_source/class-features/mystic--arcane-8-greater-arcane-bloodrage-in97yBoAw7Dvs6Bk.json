@@ -1,0 +1,90 @@
+{
+  "_id": "in97yBoAw7Dvs6Bk",
+  "_key": "!items!in97yBoAw7Dvs6Bk",
+  "name": "Greater Arcane Bloodrage",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5065000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "sp",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 8th level, when entering a bloodrage, you can choose to apply the effects of either @UUID[Compendium.pf1.spells.r190q9zxmei82lmv]{Displacement} or @UUID[Compendium.pf1.spells.s9amdo5398alb5p0]{Haste} to yourself. This is in addition to arcane bloodrage, and otherwise works as that ability.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "actions": {
+      "YDcDs0pbY9qQ3F93": {
+        "_id": "YDcDs0pbY9qQ3F93",
+        "sort": 0,
+        "name": "Greater Arcane Bloodrage",
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    },
+    "scriptCalls": {
+      "bylBl9Ck": {
+        "_id": "bylBl9Ck",
+        "name": "Choose the effect",
+        "value": "const { applyAid, alliesWithin } = game.modules.get(\"merritt-pow\").api;\nconst choice = item.getFlag(\"merritt-pow\", \"choices\")?.[action.id];\nif (!choice) return;\nconst text = (key, data = {}) => game.i18n.format(`MERRITT_POW.Bloodline.${key}`, data);\nconst stop = (message) => {\n  if (message) ui.notifications.warn(message);\n  shared.reject = true;\n};\nconst level = item.$meta.class?.system.level ?? item.system.level ?? 0;\nif (level < (choice.level ?? 0)) return stop(text(\"NeedsLevel\", { level: choice.level }));\nconst allies = choice.ally ? alliesWithin(actor, [...game.user.targets], choice.ally) : [];\nif (choice.ally && allies.length !== 1) return stop(game.i18n.format(\"MERRITT_POW.Candle.Ally\", { feet: choice.ally }));\nlet picked = choice.options[0].uuid;\nif (choice.options.length > 1) {\n  const { createFormGroup, createSelectInput } = foundry.applications.fields;\n  const input = createSelectInput({ name: \"effect\", options: choice.options.map(({ uuid, name }) => ({ value: uuid, label: name })), value: picked });\n  picked = await foundry.applications.api.DialogV2.prompt({\n    window: { title: action.name },\n    classes: [\"merritt-pow\"],\n    content: createFormGroup({ label: text(\"Effect\"), input }).outerHTML,\n    ok: { label: text(\"Choose\"), callback: (event, button) => button.form.elements.effect.value },\n    rejectClose: false\n  });\n  if (!picked) return stop();\n}\nconst { name } = choice.options.find(({ uuid }) => uuid === picked);\nconst target = allies[0]?.actor ?? actor;\nconst limit = 1 + (choice.more ?? []).filter((needed) => needed <= level).length;\nconst others = target.itemTypes.buff.filter((buff) => buff.getFlag(\"merritt-pow\", \"placed\")?.by === item.uuid && buff._stats.compendiumSource !== picked && choice.options.some(({ uuid }) => uuid === buff._stats.compendiumSource));\nconst replaces = others.slice(0, Math.max(0, others.length + 1 - limit)).map((buff) => buff._stats.compendiumSource);\nlet duration;\nif (choice.duration) {\n  const roll = await new Roll.defaultImplementation(choice.duration).evaluate({ allowInteractive: false });\n  duration = roll.total;\n}\nawait applyAid({ source: item, target, aid: { replaces, buffs: [{ buff: picked, level, duration }] } });\nif (choice.self) await applyAid({ source: item, target: actor, aid: { buffs: [{ buff: choice.self, level }] } });\n(shared.templateData.footnotes ??= []).push({ text: text(\"Active\", { name: target === actor ? name : `${name} (${target.name})` }) });",
+        "category": "use"
+      }
+    },
+    "tags": [
+      "8th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3,
+      "choices": {
+        "YDcDs0pbY9qQ3F93": {
+          "options": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.8oK2URcsx5B8foD5",
+              "name": "Displacement"
+            },
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.1Qmax1h6iUS1a3Fl",
+              "name": "Bloodline Haste"
+            }
+          ]
+        }
+      }
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.Fv0QwwtogUqse9GM"
+        ],
+        "not": []
+      }
+    }
+  }
+}

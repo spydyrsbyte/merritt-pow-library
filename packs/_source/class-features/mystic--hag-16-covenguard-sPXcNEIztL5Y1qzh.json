@@ -1,0 +1,79 @@
+{
+  "_id": "sPXcNEIztL5Y1qzh",
+  "_key": "!items!sPXcNEIztL5Y1qzh",
+  "name": "Covenguard",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5011000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 16th level, you can cast @UUID[Compendium.pf1.spells.lsboosfk26m0ycqv]{Bestow Curse} three times per day as a spell-like ability. You count as a hag for the purposes of joining a coven; the coven must contain at least one hag.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "uses": {
+      "per": "day",
+      "value": 3,
+      "maxFormula": "3"
+    },
+    "actions": {
+      "ibFVXHAnohyCVDRP": {
+        "_id": "ibFVXHAnohyCVDRP",
+        "sort": 0,
+        "name": "Bestow Curse",
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "touch"
+        },
+        "target": {
+          "value": "creature touched"
+        },
+        "actionType": "save",
+        "save": {
+          "type": "will",
+          "dc": "14 + @abilities.cha.mod",
+          "description": "negates"
+        }
+      }
+    },
+    "tags": [
+      "16th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.gKPnWZl4aNTUFlO1"
+        ],
+        "not": []
+      }
+    }
+  }
+}

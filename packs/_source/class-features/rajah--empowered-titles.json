@@ -1,0 +1,44 @@
+{
+  "_id": "4sxuheFVVosv38Uo",
+  "_key": "!items!4sxuheFVVosv38Uo",
+  "name": "Empowered Titles",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Zyiy3QcxumEX7dNr",
+  "sort": 409000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 4th level, a rajah's mastery over akasha enables her to bind titles for greater effects. The rajah can bind title veils she has shaped onto her allies to the Belt, Body, Chest, Feet, Hands, Head, Headband, Neck, Shoulders, and Wrists slots, even if she cannot normally bind veils to those slots. The rajah, however, is limited in how many titles she can have bound at once, as noted by Table 1-1: Rajah. This limit only applies to veils gained from the rajah's Veilweaving class feature; veils gained through feats or through another class follow their own rules. More information about titles can be found on page 10.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "jXqNSkHsVcX4gXWC": {
+        "target": "effect",
+        "text": "Bound titles: [[lookup(@class.unlevel, 0, 0, 0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5)]]."
+      }
+    },
+    "tag": "empoweredTitles"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Rajah"
+    }
+  }
+}

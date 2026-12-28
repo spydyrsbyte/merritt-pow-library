@@ -1,0 +1,37 @@
+{
+  "_id": "KIqKNY1nmXkDCCHN",
+  "_key": "!items!KIqKNY1nmXkDCCHN",
+  "name": "Maneuvers Readied/Granted (Epilektoi)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "StYFnC7d359oHJjh",
+  "sort": 102000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>An epilektoi can ready four of their six starting maneuvers, and as they advance in level and learn more maneuvers, they are able to ready more, but must still choose which maneuvers to ready. They ready their maneuvers by praying for 10 minutes. The maneuvers they choose remain readied until they decide to repeat this again and change them. Epilektoi do not need to sleep or rest for any long period of time to ready their maneuvers; any time they spend 10 minutes praying, they can change their readied maneuvers. They may not ready any individual maneuver more than once.</p>\n<p>An epilektoi begins an encounter with all readied maneuvers unexpended, regardless of how many times they may have already used them since they chose them. When the epilektoi initiates a maneuver, they expend it for the current encounter, so each of their readied maneuvers can be used once per encounter (until they are recovered, see below).</p>\n<p>Epilektoi are unique among martial disciples in that they rely on flashes of divine inspiration to power their martial maneuvers. Because of this, they do not have full control over their readied maneuvers; when an epilektoi readies their maneuvers, they select two of their readied maneuvers to be immediately granted to them for use at any time (when these two maneuvers are used outside of combat, they recover on their own in the following round), with the rest of their initially randomized maneuvers waiting to be granted in combat. The remainder of their readied maneuvers are withheld and currently inaccessible until combat begins. If they are able to act in a surprise round when combat begins, they are granted their maneuvers then as normal, but if they are caught unaware, they must wait until their initiative before their maneuvers are granted (beyond the initial two). At the end of each of their combat turns, one previously withheld maneuver (randomly determined) is granted to them, and thus becomes accessible for their next turn and subsequent turns. They can freely choose to initiate any maneuver that is currently granted when their turn begins, but they cannot initiate a withheld maneuver. If the epilektoi chooses not to employ a maneuver in a given round, their currently granted maneuvers remain available, and a previously withheld maneuver is granted, as described above. In other words, it doesn't matter if they use their maneuvers or not—at the end of each of their turns, one withheld maneuver from their selection of readied maneuvers is granted to them. Over the course of a few rounds, all the epilektoi's maneuvers will eventually be granted.</p>\n<p>An epilektoi can change the two readied maneuvers they have chosen to be immediately granted for use at any time by spending one minute praying.</p>\n<p>If, at the end of the epilektoi's turn, they cannot be granted a maneuver because they have no withheld maneuvers remaining, they recover all expended maneuvers, and a new group of readied maneuvers is granted to them, replacing their previously granted maneuvers if any remain unspent. They select two of their choice (and gain the remainder of granted maneuvers as randomized selections, see below). At the end of their next turn, a withheld maneuver is granted to the epilektoi, and the process of divine inspiration begins again.</p>\n<p>At 5th level and again at 8th, 11th, 14th, 17th, and 20th levels, the number of maneuvers granted to the epilektoi at the beginning of an encounter and when they recover their maneuvers increases by one. Unlike the epilektoi's initial granted maneuvers, these additional maneuvers are randomly determined (for example, at the beginning of an encounter, a 6th level epilektoi would choose two maneuvers to have access to, then randomly be granted one more).</p>"
+    },
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "tag": "maneuversReadiedgranted"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Epilektoi"
+    }
+  }
+}

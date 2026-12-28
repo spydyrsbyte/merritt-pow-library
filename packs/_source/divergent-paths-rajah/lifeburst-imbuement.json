@@ -1,0 +1,145 @@
+{
+  "_id": "c9FKI7mudIvfX9N0",
+  "_key": "!items!c9FKI7mudIvfX9N0",
+  "name": "Lifeburst Imbuement",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "dpmL6rIAEca3V1xs",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "radiant-dawn",
+    "level": 4,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Radiant Dawn (Boost)</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Close (25 ft. + 5 ft./2 levels)</p>\n<p><strong>Target</strong> One ally</p>\n<p><strong>Duration</strong> 1 round</p>\n<hr>\n<p>This maneuver imbues another to carry out your will. The target’s next attack that hits also deals an additional 2d6 points of damage. When this attack hits, you can also heal yourself and allies within close range (25 feet + 5 feet per 2 initiator levels) for a total number of hit points equal to four times your initiation modifier, divided as you choose between you and your allies.</p>\n<p><strong>Essence:</strong> Each point of essence invested into this boost increases the total amount of healing done by 6 hit points. This healing is split up between targets normally.</p>",
+      "summary": "Your or your allies causes healing in an area."
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "26",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "znDPCAIN7SxIx4Xp": {
+        "_id": "znDPCAIN7SxIx4Xp",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "One ally"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "Hb5hrWPp": {
+        "name": "Lifeburst Imbuement, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Lifeburst Imbuement",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "XlWdwGTE": {
+                  "weaponOnly": true,
+                  "always": true,
+                  "dice": {
+                    "count": "2",
+                    "size": "6"
+                  },
+                  "first": true,
+                  "once": true,
+                  "label": "Lifeburst Imbuement"
+                }
+              }
+            }
+          }
+        }
+      },
+      "2cBgBT1P": {
+        "name": "Heal",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "4*@initiation",
+        "temporary": "",
+        "buff": {}
+      }
+    },
+    "notes": {
+      "PjRYqe8V": {
+        "text": "Essence: +6 healing per point.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Lifeburst_Imbuement"
+    }
+  }
+}

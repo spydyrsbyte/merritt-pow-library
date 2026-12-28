@@ -1,0 +1,105 @@
+{
+  "_id": "IrRweK30AkM25keO",
+  "_key": "!items!IrRweK30AkM25keO",
+  "name": "Terrifying Blow (maneuver)",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "TbWeWUeS1PJpvqJe",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "eternal-guardian",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [
+      "Fear"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Eternal Guardian (Strike) [Fear]</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee or ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>With a bellowing cry, you deliver a fearsome wound to your opponent. Make an attack. If it hits, it deals weapon damage as normal, and the target must succeed at a Will save (DC 11 + your initiation modifier) or become frightened for one round. If your target is Cursed, your attack deals an additional 1d6 points of damage.</p>",
+      "summary": "Your attack may frighten the target. Deals +1d6 damage against a cursed opponent."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "123",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "negates"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "hAoS0A9W": {
+        "name": "Frightened, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Frightened (Terrifying Blow (maneuver))",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "frightened"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Terrifying_Blow_(maneuver)",
+      "attackOptions": {
+        "735hDc6x": {
+          "any": true,
+          "label": "Target Cursed",
+          "dice": {
+            "count": "1",
+            "size": "6"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "_id": "NztauQLAphRLeh3w",
+  "_key": "!items!NztauQLAphRLeh3w",
+  "name": "Phage's Resilience",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "rvhJENF9fQMsvqM9",
+  "sort": 208000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>As a parasite matures, their physiology adapts to better defend against various hazards. At 5th level and every 4 levels thereafter, a parasite gains a new method of defending against oncoming attacks.</p>\n<ul><li>At 5th level, a parasite becomes immune to disease</li><li>At 9th level, a parasite becomes immune to paralysis and sleep effects</li><li>At 13th level, a parasite becomes immune to poison, fatigue, and exhaustion</li><li>At 17th level, a parasite becomes immune to ability damage and ability drain</li></ul>"
+    },
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "contextNotes": {
+      "xw9thaKNLXCaTiXm": {
+        "target": "fort",
+        "text": "Immune to disease."
+      },
+      "PkqYBvizRLiMP9MU": {
+        "target": "fort",
+        "text": "Immune to paralysis and sleep (from 9th level), poison, fatigue and exhaustion (from 13th level), ability damage and drain (from 17th level)."
+      }
+    },
+    "tag": "phagesResilience"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Parasite"
+    }
+  }
+}

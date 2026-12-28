@@ -1,0 +1,90 @@
+{
+  "_id": "TvQv9LPWpZl4jZBa",
+  "_key": "!items!TvQv9LPWpZl4jZBa",
+  "name": "Ki Insight",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U9qxHGiBL6aGnHAq",
+  "sort": 6040000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "s8GQnU0uiWSZu0hc": {
+        "_id": "s8GQnU0uiWSZu0hc",
+        "name": "Ki Insight",
+        "sort": 0,
+        "activation": {
+          "type": "immediate"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "MKP8stgp": {
+        "_id": "MKP8stgp",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 1st level, the stalker may spend 1 point of ki to grant himself a +4 insight bonus to a single Perception or Sense Motive check as an immediate action, as he uses his ki to feel out the vibrations of others and their hidden motives.</p>"
+    },
+    "tag": "kiInsight"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "s8GQnU0uiWSZu0hc": {
+          "spend": {
+            "tag": "kiPool",
+            "cost": 1
+          },
+          "choose": [
+            {
+              "name": "Perception",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.GySRsZo08Gm8vzJu"
+                }
+              ]
+            },
+            {
+              "name": "Sense Motive",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.w8CO2sUGlafqw9as"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "_id": "qTFuBzWFkhe8LFDg",
+  "_key": "!items!qTFuBzWFkhe8LFDg",
+  "name": "Mithral Flash",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "KWjzt4OBa1xazN1X",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "mithral-current",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Mithral Current (Counter)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Mithral Current maneuvers</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>Though the Mithral Current discipline is noted for its graceful movements and artful dodges, you are just as capable of blocking blades as you are avoiding them. You can initiate this counter response to a melee or ranged attack being made against you. Make an attack roll with a weapon you are wielding. If your attack roll is higher than your opponent's, their attack is negated. If you drew your weapon as part of this counter, you can make an attack against your attacker. If it hits, it deals weapon damage as normal plus an additional 5d6 points of damage, and your weapon is treated as silver for the purposes of vulnerabilities and overcoming damage reduction. You cannot make this counterattack if the target is not within your melee reach or otherwise targetable with a melee attack.</p>",
+      "summary": "Make an opposed attack roll to negate an opponent’s attack. If you drew your weapon as part of this counter, you can attack the creature back for +5d6 damage, treating your weapons as silver while you do so."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "132",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Mithral_Flash",
+      "attackOptions": {
+        "VPh6DefD": {
+          "any": true,
+          "label": "Opposed attack roll",
+          "checked": true,
+          "note": "no damage"
+        },
+        "ltbMhK6y": {
+          "any": true,
+          "label": "Weapon drawn as part of this",
+          "dice": {
+            "count": "5",
+            "size": "6"
+          },
+          "note": "counts as silver"
+        }
+      }
+    }
+  }
+}

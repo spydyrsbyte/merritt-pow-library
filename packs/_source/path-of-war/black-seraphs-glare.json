@@ -1,0 +1,96 @@
+{
+  "_id": "gGr8JISksE32JFHf",
+  "_key": "!items!gGr8JISksE32JFHf",
+  "name": "Black Seraph's Glare",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "QG3cbad7TCgy4C7Q",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "black-seraph",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Black Seraph (Stance)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>Disciples of the Black Seraph know that half the battle is won through the mind, and by attacking his opponent's mind with fear, he can goad him to make mistakes and shatter his resolve and confidence. While in this stance, the disciple may make Intimidate checks to demoralize foes as a free action, but only against those that he has damaged that turn. He gains a +4 profane bonus (see Intimidate skill description for details) to these Intimidate checks.</p>",
+      "summary": "Damage foes to make a demoralization attempt as a free action with a +4 profane bonus."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "49",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "Y5QKzUSW9FILumaA": {
+        "_id": "Y5QKzUSW9FILumaA",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "contextNotes": {
+      "jpalLCWF": {
+        "target": "skill.intimidate",
+        "text": "+4 profane to demoralize a foe damaged this turn, as a free action"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Black_Seraph's_Glare"
+    }
+  }
+}

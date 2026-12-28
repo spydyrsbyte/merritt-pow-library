@@ -1,0 +1,91 @@
+{
+  "_id": "Agf9f1ZNtcPlJdvR",
+  "_key": "!items!Agf9f1ZNtcPlJdvR",
+  "name": "Rat Takes the Cat",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "OZ69GPcKdT6rnoDF",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "roaring-mouse",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Roaring Mouse (Counter)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> 2 Roaring Mouse maneuvers</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Close (25 ft. + 5ft./2 levels)</p>\n<p><strong>Target</strong> One creature within range</p>\n<p><strong>Duration</strong> 1 round</p>\n<hr>\n<p>With a simple technique, you flip the world upside down. You may initiate this counter upon any creature within range (including yourself) becoming subject to an effect which grants a saving throw. For one round, the target may make saving throws using whichever save they prefer, and gaining any special effects related to that save (such as the evasion ability) when they do so. This is a supernatural maneuver.</p>\n<p><em>Exploit:</em> Choose one enemy in range and make an Escape Artist check against their CMD. You may affect that enemy with this maneuver, and they must use their worst save when making saving throws. They only gain the effects of special abilities (such as evasion) if the save they are making is the normal one for the effect to which they are subjected. For example, a foe using their Reflex save against a poison would not gain evasion, but one who was making a Reflex save against a fireball spell would. Upon using this exploit, the target is immune to this exploit for four rounds.</p>\n<p><strong>Special:</strong> If a creature is ever subjected to both the normal and exploit effects of this maneuver, the two cancel each other out unless the difference in initiator level between the two initiators is greater than 4. In that case, the effect of the higher level initiator overwhelms the other.</p>",
+      "summary": "Allow allies to use any saving throw they wish."
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "27",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "r2E0ezi1yxjespcJ": {
+        "_id": "r2E0ezi1yxjespcJ",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "One creature within range"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Rat_Takes_the_Cat"
+    }
+  }
+}

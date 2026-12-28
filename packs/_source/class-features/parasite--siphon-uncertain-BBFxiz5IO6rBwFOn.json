@@ -1,0 +1,34 @@
+{
+  "_id": "BBFxiz5IO6rBwFOn",
+  "_key": "!items!BBFxiz5IO6rBwFOn",
+  "name": "Siphon: Uncertain",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "rvhJENF9fQMsvqM9",
+  "sort": 6013000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "changes": {
+      "3XESecJa": {
+        "_id": "3XESecJa",
+        "formula": "-@item.level",
+        "target": "will",
+        "type": "untyped"
+      }
+    },
+    "tag": "siphonUncertain",
+    "description": {
+      "value": "<p>The target takes a penalty to Will saving throws</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

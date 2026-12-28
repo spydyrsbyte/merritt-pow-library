@@ -1,0 +1,97 @@
+{
+  "_id": "wPXtWOMDrUS1ZHuP",
+  "_key": "!items!wPXtWOMDrUS1ZHuP",
+  "name": "Scarlet Majesty Stance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "Kagt8jFaGOAhhcA4",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "scarlet-throne",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [
+      "Mind-affecting"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Scarlet Throne (Stance) [Mind-affecting]</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Scarlet Throne maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>The fearsome glory of a master disciple of the Scarlet Throne discipline causes him to appear as nothing less than a god of war incarnated in flesh and steel. While in this stance, any creature with an Intelligence of 1 or higher must make a Will save (DC 18 + initiation modifier) to make an attack against him. If this saving throw is a success, then it may proceed to attack him as normal. If the opponent fails, it may not attack the disciple on this round but its action is not wasted. Targets who have successfully struck the disciple for damage after a successful Will save acquire immunity to this effect for 24 hours. Should the target fail to hit the disciple after a successful Will save, it must make another Will save in subsequent rounds to attempt to attack the disciple. A single attempt to overcome the awe-inspiring presence of the Scarlet Throne disciple may be made per round by any one creature.</p>",
+      "summary": "Enemies must make a Will save to attack you."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "88-89",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "free",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "VZDAnNTVEfD8oTdl": {
+        "_id": "VZDAnNTVEfD8oTdl",
+        "name": "Initiate",
+        "activation": {
+          "type": "free",
+          "cost": 1,
+          "unchained": {
+            "type": "free",
+            "cost": 1
+          }
+        },
+        "actionType": "save",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        },
+        "save": {
+          "type": "will",
+          "dc": "18+@initiator.mod",
+          "description": "or it may not attack you this round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Scarlet_Majesty_Stance"
+    }
+  }
+}

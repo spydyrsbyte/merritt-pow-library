@@ -1,0 +1,44 @@
+{
+  "_id": "3VFKOhPMGxKooqaN",
+  "_key": "!items!3VFKOhPMGxKooqaN",
+  "name": "Retained Feat",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "gtBx8NAgAD1mKqOY",
+  "sort": 6008000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Voltaic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "4-6",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "changes": {
+      "vFfGXwa3": {
+        "_id": "vFfGXwa3",
+        "formula": "1 + gte(@class.unlevel, 12) + gte(@class.unlevel, 20)",
+        "target": "bonusFeats",
+        "type": "untyped"
+      }
+    },
+    "description": {
+      "value": "<p>At 4th level whenever the voltaic's martial flexibility feature's duration ends, the voltaic may select one feat to retain as a bonus feat until the next time they activate that class feature.</p>"
+    },
+    "tag": "retainedFeat",
+    "tags": [
+      "Path of the Storm"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

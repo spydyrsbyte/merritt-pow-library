@@ -1,0 +1,54 @@
+{
+  "_id": "QPbphi3ZkbIKlfQO",
+  "_key": "!items!QPbphi3ZkbIKlfQO",
+  "name": "Commando Prowess",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "F3XnHZ0KXO7BcKLq",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "q2LsVzvSvE4e2xmE": {
+        "target": "attack",
+        "text": "While in a martial stance, he adds a +1 competence bonus to attack and damage rolls, and +2 competence bonus to his CMB and CMD."
+      },
+      "McAY8FA0VoJQPUlS": {
+        "target": "damage",
+        "text": "While in a martial stance, he adds a +1 competence bonus to attack and damage rolls, and +2 competence bonus to his CMB and CMD."
+      }
+    },
+    "tag": "commandoProwess",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 5th level, the prowess of the steelfist commando expresses itself in his mastery of the unarmed arts as well as in stealth. While in a martial stance, he adds a +1 competence bonus to attack and damage rolls, and +2 competence bonus to his CMB and CMD. This improves by +1 for attack and damage rolls and +2 to CMB and CMD at 12th level and again at 19th level. Additionally, while in a martial stance, he may add his Charisma modifier to Stealth rolls.</p><p><em>This replaces the battle prowess class feature.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

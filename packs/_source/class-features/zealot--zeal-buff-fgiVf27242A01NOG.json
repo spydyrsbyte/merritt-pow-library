@@ -1,0 +1,34 @@
+{
+  "_id": "fgiVf27242A01NOG",
+  "_key": "!items!fgiVf27242A01NOG",
+  "name": "Zeal",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "0QoyAFa4DkfkzCm7",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "changes": {
+      "3CTZGZ0X": {
+        "_id": "3CTZGZ0X",
+        "formula": "@item.level",
+        "target": "attack",
+        "type": "morale"
+      }
+    },
+    "tag": "zealActive",
+    "description": {
+      "value": "<p>Morale bonus on attack rolls from the zealot's zeal.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

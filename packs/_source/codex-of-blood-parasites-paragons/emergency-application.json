@@ -1,0 +1,90 @@
+{
+  "_id": "CXYJHRwHV5g9DpQ4",
+  "_key": "!items!CXYJHRwHV5g9DpQ4",
+  "name": "Emergency Application",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "hkqz3Yhqfmk1d5cT",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "mangled-gear",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Mangled Gear (Boost)</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> One Mangled Gear Maneuver</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>Rapidly, you procure and activate an item in your employ. As part of the action to perform this boost, you draw an item of any sort from your person and use it (this includes things such as wands, potions, and other use-activated items, but not weapons).</p>",
+      "summary": "retrieve a stowed item and use it as part of the same action as initiating this boost."
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "76",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "mdwRaC5iVrPdMMtk": {
+        "_id": "mdwRaC5iVrPdMMtk",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Emergency_Application"
+    }
+  }
+}

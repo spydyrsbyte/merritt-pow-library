@@ -1,0 +1,44 @@
+{
+  "_id": "L20X5SIdNMnPOtiT",
+  "_key": "!items!L20X5SIdNMnPOtiT",
+  "name": "Damage Reduction",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "VQr0PZe01RNKsgvJ",
+  "sort": 204000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 2nd level, the kipchak gains DR 1/-. Every 2 levels thereafter, this DR increases by +1. This damage reduction stacks with other sources of damage reduction the kipchak may have.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Kipchak"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Apocryphal Disciplines — Intoxicating Petal",
+        "pages": "15-17",
+        "publisher": "Studio M—"
+      }
+    ],
+    "dr": [
+      {
+        "formula": "floor(@class.unlevel / 2)",
+        "types": []
+      }
+    ],
+    "tag": "damageReduction"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Kipchak"
+    }
+  }
+}

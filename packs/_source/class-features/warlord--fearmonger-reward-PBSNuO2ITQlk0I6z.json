@@ -1,0 +1,32 @@
+{
+  "_id": "PBSNuO2ITQlk0I6z",
+  "_key": "!items!PBSNuO2ITQlk0I6z",
+  "name": "Fearmonger's Gambit",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U0EWqhojOpVLboqG",
+  "sort": 6015000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "turnEnd"
+    },
+    "contextNotes": {
+      "ikIb22bfGy9AEG8b": {
+        "target": "ac",
+        "text": "The next attack against this creature deals [[@item.level]] extra damage."
+      }
+    },
+    "tag": "fearmongerRewardBuff",
+    "description": {
+      "value": "<p>The next attack against this creature deals extra damage.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

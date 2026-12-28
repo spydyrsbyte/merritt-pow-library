@@ -1,0 +1,51 @@
+{
+  "_id": "3yxobR3wSjmyvUMC",
+  "_key": "!items!3yxobR3wSjmyvUMC",
+  "name": "Path of Echoing Thunder",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "gtBx8NAgAD1mKqOY",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Voltaic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "4-6",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "description": {
+      "value": "<p>At 4th level whenever the voltaic's martial flexibility feature's duration ends, the voltaic may select one feat to retain as a bonus feat until the next time they activate that class feature.</p><p>At 8th level and again at 16th level the voltaic gains Extra Stamina as a bonus feat.</p><p>At 12th level and again at 20th the voltaic may retain an additional feat to retain as a bonus feat between each use of martial flexibility.</p>"
+    },
+    "tag": "pathOfEchoingThunder",
+    "tags": [
+      "Path of the Storm",
+      "Path of the Storm (Voltaic)"
+    ],
+    "links": {
+      "supplements": [
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.3VFKOhPMGxKooqaN",
+          "level": 4,
+          "name": "Retained Feat"
+        },
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.Wl3bjbPATpsfSp7j",
+          "level": 8,
+          "name": "Extra Stamina"
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

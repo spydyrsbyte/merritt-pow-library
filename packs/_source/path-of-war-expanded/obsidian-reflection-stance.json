@@ -1,0 +1,163 @@
+{
+  "_id": "2F2d4gp1Vkaef1q4",
+  "_key": "!items!2F2d4gp1Vkaef1q4",
+  "name": "Obsidian Reflection Stance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "5NmXHJgPMtFpEE5C",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "shattered-mirror",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Shattered Mirror (Stance)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal (see text)</p>\n<p><strong>Target</strong> You (see text)</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>You emanate an aura that either enhances the perceptions of those within it or makes them warped and twisted. While you maintain this stance, all creatures (including you) within 20 feet of you gain either a +1 bonus on attack and damage rolls or a –1 penalty on attack and damage rolls. Once per round as a free action, you can change which of these effects is applied. These bonuses increase by +1 for every four initiator levels you possess (+/– 2 at 4th level, +/– 3 at 8th level, and so on).</p>",
+      "summary": "You apply a bonus or penalty on attack and damage rolls to all creatures within 20 feet (including you)."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "149",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "33mKpw5Ku6e6cLeu": {
+        "_id": "33mKpw5Ku6e6cLeu",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You (see text)"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "cu3FmKuU": {
+        "name": "Bonus",
+        "to": "allies",
+        "feet": "20",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Bonus",
+          "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "changes": {
+              "OF5wHwXW": {
+                "_id": "OF5wHwXW",
+                "formula": "1+floor(@initiator/4)",
+                "target": "attack",
+                "type": "untyped"
+              },
+              "S7BQ6KiD": {
+                "_id": "S7BQ6KiD",
+                "formula": "1+floor(@initiator/4)",
+                "target": "damage",
+                "type": "untyped"
+              }
+            }
+          },
+          "flags": {}
+        }
+      },
+      "KHsYyqiF": {
+        "name": "Penalty",
+        "to": "others",
+        "feet": "20",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Penalty",
+          "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "changes": {
+              "qq7BJeVu": {
+                "_id": "qq7BJeVu",
+                "formula": "-(1+floor(@initiator/4))",
+                "target": "attack",
+                "type": "untyped"
+              },
+              "nP7tDtyj": {
+                "_id": "nP7tDtyj",
+                "formula": "-(1+floor(@initiator/4))",
+                "target": "damage",
+                "type": "untyped"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Obsidian_Reflection_Stance"
+    }
+  }
+}

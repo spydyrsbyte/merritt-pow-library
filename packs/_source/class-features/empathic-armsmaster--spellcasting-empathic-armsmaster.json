@@ -1,0 +1,36 @@
+{
+  "_id": "jgCYppKtVJeXKyd6",
+  "_key": "!items!jgCYppKtVJeXKyd6",
+  "name": "Spellcasting (Empathic Armsmaster)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "oyU2WgfDQXl2ACED",
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>At the indicated levels, the empathic armsmaster gains new spells per day, an increase in caster level, and spells known as if he had also gained a level in a psychic spellcasting class to which he belonged before adding the prestige class level. He does not, however, gain any other benefit a character of that class would have gained. If the character had more than one psychic spellcasting class before becoming an empathic armsmaster, he must decide which class to add each level for the purpose of determining spells per day, caster level, and spells known.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Empathic Armsmaster"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Adepts of the Inward Eye",
+        "pages": "5-8",
+        "publisher": "Total Party Kill Games"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Empathic_Armsmaster"
+    }
+  }
+}

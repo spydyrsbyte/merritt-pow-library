@@ -1,0 +1,48 @@
+{
+  "_id": "BrsHB2CBTg0Lm5ss",
+  "_key": "!items!BrsHB2CBTg0Lm5ss",
+  "name": "Strength of Arms",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "MIrJ6ZrPOFz0pAwu",
+  "sort": 103000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 1st level, a landsknecht learns to deliver maximum power with his one-handed weapon. As long as the landsknecht only attacks with a single weapon wielded in one hand during a round, he adds 1-1/2 times his Strength modifier to damage instead of his Strength modifier, as if he was wielding the weapon in two hands.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Landsknecht"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "67-69",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "strengthOfArms"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Landsknecht",
+      "attackOptions": {
+        "arms": {
+          "label": "Strength of Arms",
+          "types": [
+            "mwak"
+          ],
+          "damage": "max(0, floor(@abilities.str.mod / 2))",
+          "note": "one weapon in one hand this round"
+        }
+      }
+    }
+  }
+}

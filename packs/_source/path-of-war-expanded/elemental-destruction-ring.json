@@ -1,0 +1,250 @@
+{
+  "_id": "smB5P2ZtAQ3jTGEb",
+  "_key": "!items!smB5P2ZtAQ3jTGEb",
+  "name": "Elemental Destruction Ring",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "LQ3e0BGYAyYJO70w",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "elemental-flux",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Elemental Flux (Strike)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Elemental Flux maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> 20 ft.</p>\n<p><strong>Area</strong> 20-ft. radius burst, centered on you</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>You whip the elements around you into a fury, then unleash the energy at all the foes who surround you. When you initiate this maneuver, you release a 20-foot burst of energy centered on you that deals 12d6 points of damage of your active element's associated energy type to any creatures in the area. You do not take damage from this burst.</p>\n<p>This strike also has one of the following effects, based on your active element:</p>\n<ul><li><strong>Air:</strong> The flash of lightning blinds targets for 1d4 rounds.</li><li><strong>Earth:</strong> The acid is gummy and sticky, applying a –4 penalty to targets' Dexterity scores and a –2 penalty to attack rolls for 1d4 rounds. In addition, targets take 1d6 points of acid damage at the start of each of their turns for a number of rounds equal to your initiation modifier.</li><li><strong>Fire:</strong> The intense heat and pain from the blast dazes targets for one round.</li><li><strong>Water:</strong> Target become staggered for 1d6 rounds from the intense chill.</li></ul>\n<p>Creatures caught in the burst can make a Reflex save (DC 16 + your initiation modifier) to take half damage and negate the added effect.</p>\n<p><strong>Animus augmentation:</strong> You may spend any number of animus points to augment this strike, regardless of your level. For every point of animus you spend, this strike's damage increases by 1d6. The total damage dice for this maneuver may not exceed your initiator level (up to a maximum of 20d6).</p>",
+      "summary": "You create a 20-foot burst around you that deals 12d6 points of energy damage, plus an additional effect based on your active element."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "120",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "@animusPool",
+      "damage": "(min(@animus,max(0,min(20,@initiator.level)-12)))d6",
+      "dc": ""
+    },
+    "actions": {
+      "VN1NbQgPSst4FLrs": {
+        "_id": "VN1NbQgPSst4FLrs",
+        "name": "Initiate",
+        "activation": {
+          "type": "standard",
+          "cost": 1,
+          "unchained": {
+            "type": "action",
+            "cost": 2
+          }
+        },
+        "actionType": "other",
+        "damage": {
+          "parts": [
+            {
+              "formula": "12d6",
+              "types": [
+                "activeElement"
+              ]
+            }
+          ]
+        },
+        "areaTemplate": {
+          "type": "circle",
+          "size": "20",
+          "origin": {
+            "self": true
+          }
+        },
+        "range": {
+          "units": "ft",
+          "value": "20"
+        },
+        "target": {
+          "value": "20-ft. radius burst, centered on you"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "save": {
+          "type": "ref",
+          "dc": "@initiator.dc",
+          "description": "half and negates the added effect"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "OPpZAsT9": {
+        "name": "Blinded, 1d4 rounds",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Blinded (Elemental Destruction Ring)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1d4",
+              "end": "initiative"
+            },
+            "conditions": [
+              "blind"
+            ]
+          },
+          "flags": {}
+        }
+      },
+      "Zttjo95n": {
+        "name": "Earth: gummy acid",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Earth: gummy acid",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1d4",
+              "end": "initiative"
+            },
+            "changes": {
+              "isPOfpGc": {
+                "_id": "isPOfpGc",
+                "formula": "-4",
+                "target": "dex",
+                "type": "untyped"
+              },
+              "ci9HD3pT": {
+                "_id": "ci9HD3pT",
+                "formula": "-2",
+                "target": "attack",
+                "type": "untyped"
+              }
+            }
+          },
+          "flags": {}
+        }
+      },
+      "HCVRnj2o": {
+        "name": "Earth: 1d6 acid each round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Earth: 1d6 acid each round",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiation",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>1d6 acid damage at the start of each turn.</p>"
+            }
+          },
+          "flags": {}
+        }
+      },
+      "UfymLePr": {
+        "name": "Dazed, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Dazed (Elemental Destruction Ring)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "dazed"
+            ]
+          },
+          "flags": {}
+        }
+      },
+      "488UMt5X": {
+        "name": "Staggered, 1d6 rounds",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Staggered (Elemental Destruction Ring)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1d6",
+              "end": "initiative"
+            },
+            "conditions": [
+              "staggered"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Elemental_Destruction_Ring"
+    }
+  }
+}

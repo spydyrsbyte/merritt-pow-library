@@ -1,0 +1,57 @@
+{
+  "_id": "AkAqg8FnhtAFqyqU",
+  "_key": "!items!AkAqg8FnhtAFqyqU",
+  "name": "Indomitable Spirit",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "fMg2I5jnlya7ViFW",
+  "sort": 6011000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "actions": {
+      "3n4vD7XfEOr3JcVH": {
+        "_id": "3n4vD7XfEOr3JcVH",
+        "name": "Indomitable Spirit",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "1"
+        }
+      }
+    },
+    "uses": {
+      "per": "day",
+      "value": 3,
+      "maxFormula": "1 + floor((@class.unlevel - 13) / 2)"
+    },
+    "tag": "indomitableSpirit",
+    "description": {
+      "value": "<p>Starting at 13th level, once per day as a free action, the populist can be temporarily granted a single readied maneuver of their choice. If this maneuver is from a discipline they have access to, it may be any maneuver up to the highest level maneuver they currently know. If it is from a discipline they do not have access to, it must be at least one level lower than the highest level maneuver they know. The populist may use this ability an additional time per day for every 2 populist levels beyond 13th.</p><p><em>This ability replaces intervention.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

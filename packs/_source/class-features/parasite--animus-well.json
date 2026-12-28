@@ -1,0 +1,69 @@
+{
+  "_id": "Kz42YsWLEAUAXaal",
+  "_key": "!items!Kz42YsWLEAUAXaal",
+  "name": "Animus Well",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "rvhJENF9fQMsvqM9",
+  "sort": 1610000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>At 16th level, a parasite gains the ability to draw in energy from the world around them, converting it into animus to fuel their own primal power. As a move action, the parasite can add a number of points of animus to their animus pool equal to 1d6 + their parasite initiation modifier. Unlike other animus abilities, this may be used outside of combat to generate a small pool of animus that persists for one minute outside of combat. A parasite cannot use this ability multiple times to accumulate animus; additional attempts only reset their animus pool to 1d6 + their parasite initiation modifier. The parasite may use this a number of times per day equal to their parasite initiation modifier + 1 (minimum of 1).</p>"
+    },
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "actions": {
+      "LepHTM3HLVXbiNZa": {
+        "_id": "LepHTM3HLVXbiNZa",
+        "name": "Animus Well",
+        "sort": 0,
+        "activation": {
+          "type": "move"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "1"
+        }
+      }
+    },
+    "scriptCalls": {
+      "meoxvXk5": {
+        "_id": "meoxvXk5",
+        "name": "Gain animus",
+        "value": "if (shared.reject) return;\nconst { animusPoints, setAnimusPoints } = game.modules.get(\"merritt-pow\").api;\nconst roll = await new pf1.dice.RollPF(\"1d6 + @initiation\", { initiation: item.$meta.initiator?.system.settings.modifier.value ?? 0 }).evaluate({ allowInteractive: false });\nconst gained = Math.max(0, roll.total);\nawait setAnimusPoints(actor, actor.inCombat ? animusPoints(actor) + gained : gained);\n(shared.templateData.footnotes ??= []).push({ text: `+${gained} animus` });",
+        "category": "use"
+      }
+    },
+    "uses": {
+      "per": "day",
+      "value": 3,
+      "maxFormula": "max(1, @abilities.cha.mod + 1)"
+    },
+    "tag": "animusWell"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Parasite"
+    }
+  }
+}

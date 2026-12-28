@@ -1,0 +1,32 @@
+{
+  "_id": "t7n8EyfsDIgBMofC",
+  "_key": "!items!t7n8EyfsDIgBMofC",
+  "name": "Symbol of Authority",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Zyiy3QcxumEX7dNr",
+  "sort": 6056000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "contextNotes": {
+      "6dgr1QuMxcCHc1Yv": {
+        "target": "will",
+        "text": "Once: roll twice and take the higher result against mind-affecting effects."
+      }
+    },
+    "tag": "symbolOfAuthorityBuff",
+    "description": {
+      "value": "<p>One Will save against mind-affecting effects: roll twice and take the higher result.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

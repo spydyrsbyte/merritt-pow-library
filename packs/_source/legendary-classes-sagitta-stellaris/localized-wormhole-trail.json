@@ -1,0 +1,77 @@
+{
+  "_id": "cdN859XzVlhj1uBz",
+  "_key": "!items!cdN859XzVlhj1uBz",
+  "name": "Localized Wormhole Trail",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "YDJlZSE7HncZnmpV",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "sagitta-stellaris",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [
+      "Rain",
+      "Teleportation",
+      "Trail"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sagitta Stellaris (Strike) [Rain, Teleportation, Trail]</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Sagitta Stellaris maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action, or [Rain]</p>\n<p><strong>Range</strong> Ranged attack, [Trail] 90 ft.</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>Your attack reweaves physical space. Make a 90 ft. trail ranged attack. If it hits, it deals weapon damage as normal plus an additional 5d6 points of damage, and the creature hit is affected as if they entered the trail. Whenever an ally enters a space in the trail, you may teleport them to any other space in the trail without needing an action. When an enemy enters the trail, they must make a will save (DC 15 + your initiation modifier) or be teleported to any other space in the trail of your choice, as long as it isn't an inherently dangerous space for them.</p>",
+      "summary": "Teleport allies and enemies entering the trail to anywhere else in it."
+    },
+    "sources": [
+      {
+        "title": "Legendary Classes: Sagitta Stellaris",
+        "pages": "12",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "strike": {
+      "weapon": "ranged",
+      "attackBonus": "",
+      "damage": "5d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "negates teleportation"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "43oRe6cR": {
+        "text": "Trail 90 ft.: allies may teleport within it.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Localized_Wormhole_Trail"
+    }
+  }
+}

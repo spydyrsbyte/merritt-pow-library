@@ -1,0 +1,40 @@
+{
+  "_id": "QK3qGF0jxus7ER75",
+  "_key": "!items!QK3qGF0jxus7ER75",
+  "name": "Regality",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Zyiy3QcxumEX7dNr",
+  "sort": 6009000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "Gro168fi": {
+        "_id": "Gro168fi",
+        "formula": "@item.level",
+        "target": "allSavingThrows",
+        "type": "insight"
+      }
+    },
+    "scriptCalls": {
+      "SRtMtUB3": {
+        "_id": "SRtMtUB3",
+        "name": "Return the essence",
+        "value": "if (!state) await game.modules.get(\"merritt-pow\").api.refillPool(actor, \"essencePool\", item.system.level);",
+        "category": "toggle"
+      }
+    },
+    "tag": "regalityActive",
+    "description": {
+      "value": "<p>Essence invested in Regality: an insight bonus on saving throws. The essence returns to the pool when this ends.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

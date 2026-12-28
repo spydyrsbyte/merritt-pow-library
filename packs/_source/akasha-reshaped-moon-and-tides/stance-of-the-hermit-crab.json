@@ -1,0 +1,90 @@
+{
+  "_id": "nl45WTGsOFlgLn6n",
+  "_key": "!items!nl45WTGsOFlgLn6n",
+  "name": "Stance of the Hermit Crab",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "Qu0StDAIZmUkOrPW",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "surging-shark",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Surging Shark (Stance)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Surging Shark maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>You know the secret of the humble hermit crab, carrying its home on its back. While maintaining this stance, you can carry a shield on your back and still gain its shield bonus, despite not wielding it. You may not make shield bashes while doing so. Carrying a shield in this fashion does not interfere with abilities which require an empty hand (such as a swashbuckler's precise strike or prohibit the use of shields (such as a monk's AC bonus).</p>",
+      "summary": "Gain a shield bonus while wearing a shield on your back."
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Moon and Tides",
+        "pages": "8-9",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "3T5ByYteXAE4wwsC": {
+        "_id": "3T5ByYteXAE4wwsC",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Stance_of_the_Hermit_Crab"
+    }
+  }
+}

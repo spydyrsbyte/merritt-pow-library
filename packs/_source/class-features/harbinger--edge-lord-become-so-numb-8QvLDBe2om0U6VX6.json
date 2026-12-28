@@ -1,0 +1,53 @@
+{
+  "_id": "8QvLDBe2om0U6VX6",
+  "_key": "!items!8QvLDBe2om0U6VX6",
+  "name": "Become So Numb",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "SKAGDEZxVx53lWIP",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "becomeSoNumb",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 1st level, an edge lord dons a floor length black or red leather coat formed from their own affected indifference, often displaying clasps or buttons of bismuth crystal. This coat provides a bonus to the edge lord’s AC equal to the his Intelligence modifier. In addition, an edge lord gains a +1 dodge bonus to his AC at 3rd level, which increases by a further +1 at 8th level and every five levels thereafter. The edge lord loses both of these bonuses while wearing armor of any kind.</p><p><em>This ability replaces accursed will.</em></p>"
+    },
+    "changes": {
+      "Zf18Wfqm": {
+        "_id": "Zf18Wfqm",
+        "formula": "(1 - min(1, @armor.type)) * max(0, @abilities.int.mod)",
+        "target": "ac",
+        "type": "untyped"
+      },
+      "AyyuvrtP": {
+        "_id": "AyyuvrtP",
+        "formula": "(1 - min(1, @armor.type)) * gte(@class.unlevel, 3) * (1 + floor((@class.unlevel - 3) / 5))",
+        "target": "ac",
+        "type": "dodge"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

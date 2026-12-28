@@ -1,0 +1,84 @@
+{
+  "_id": "2PqNLWZs5IU4GU5l",
+  "_key": "!items!2PqNLWZs5IU4GU5l",
+  "name": "Electric Thrust",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "wbzsktBCZItAZ9aH",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "spark-of-battle",
+    "level": 4,
+    "prerequisite": 0,
+    "descriptors": [
+      "Electricity"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Spark of Battle (Strike) [Electricity]</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee + 5 feet</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>Lunging forward in a vicious thrust, the initiator extends their body to strike from an unexpected distance with surprising force. Temporarily increasing their melee reach by 5 feet, the initiator makes a single powerful attack against an enemy, adding twice their Strength bonus (instead of their standard Strength bonus) and 5d6 electricity damage to the attack. This is a supernatural maneuver.</p>\n<p><strong>Special:</strong> If the initiator has the Spark of Inspiration feat, they may spend an additional stamina point to activate this maneuver as a full round action and make the granted attack as part of a charge.</p>",
+      "summary": "A powerful thrusting attack creates a burst of electrical energy."
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "15",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "5d6+@abilities.str.mod",
+      "damageTypes": [
+        "electric"
+      ],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "7w1fxtHq": {
+        "text": "Reach +5 ft.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Electric_Thrust",
+      "attackOptions": {
+        "pS2uNQWG": {
+          "any": true,
+          "label": "Stamina: charge",
+          "attack": "2"
+        }
+      }
+    }
+  }
+}

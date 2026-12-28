@@ -1,0 +1,67 @@
+{
+  "_id": "i712LlLKGaFZyHEy",
+  "_key": "!items!i712LlLKGaFZyHEy",
+  "name": "Flowing River",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "KWjzt4OBa1xazN1X",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "mithral-current",
+    "level": 7,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Mithral Current (Counter)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Two Mithral Current maneuvers</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>The dance of the Mithral Current allows you to avoid an incoming effect and return the insult with great fury. You can initiate this counter in response to being targeted by or caught in an effect that allows a saving throw. Make a Perform (dance) check in place of your saving throw. If you succeed, you can immediately move to any space adjacent to the creature that originated the effect without provoking attacks of opportunity, even if the creature is further away than your movement speed. If your weapon is sheathed when you initiate this maneuver, you may draw it and make a melee attack against that creature. If it hits, it deals weapon damage as normal plus an additional 5d6 points of damage.</p>",
+      "summary": "Make a Perform (dance) check in place of a saving throw. If you succeed, you can move to a space adjacent to the originator of the effect and attack them with a sheathed weapon for +5d6 damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "134",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "5d6",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "perform",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Flowing_River"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "_id": "bQmYgWMien8RjKNL",
+  "_key": "!items!bQmYgWMien8RjKNL",
+  "name": "Mage Hunter Concentration",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "sIksUoPKsmq6r5br",
+  "sort": 609000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 6th level, the mage hunter has learned to focus his mind on both steel and spell, granting him a +4 competence bonus to attempts to cast mage hunter spells defensively, and a +2 insight bonus to saves against spells.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Mage Hunter"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "146-149",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "nYoKGzFrJJw5uNFB": {
+        "target": "concentration",
+        "text": "+4 competence bonus to cast mage hunter spells defensively."
+      },
+      "8hGO3VSkThkM6Daf": {
+        "target": "allSavingThrows",
+        "text": "+2 insight bonus against spells."
+      }
+    },
+    "tag": "mageHunterConcentration"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Mage_Hunter"
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "_id": "B5EGxwvbXuWrQi79",
+  "_key": "!items!B5EGxwvbXuWrQi79",
+  "name": "Breaking the Charge",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "JAiZLBB2NhQyIKqf",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "piercing-thunder",
+    "level": 7,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Piercing Thunder (Counter)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Two Piercing Thunder maneuvers</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>The disciple of the Piercing Thunder is wise to the ways of combat, and when opponents rush by, his lance is always at the ready. You can initiate this counter whenever a charging opponent passes within 10 feet of you (including if you yourself are being charged). Make a melee attack against that creature with a weapon you are wielding, even if its reach would not otherwise allow you to strike the foe. If it hits, it deals weapon damage as normal plus an additional 5d6 points of damage, and the target must succeed at a Reflex save (DC 17 + your initiation modifier) or be knocked prone. Regardless of whether or not they succeed at the save, the target's movement ends, potentially keeping them from making their charge attack. This maneuver may only be made with a discipline weapon.</p>",
+      "summary": "Interrupt a charge attack passing through your reach with an attack that deals +5d6 damage and may knock the target prone."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "141",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "5d6",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "ref",
+        "dc": "",
+        "description": "negates prone"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "qKmlf1U4": {
+        "name": "Prone",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Prone (Breaking the Charge)",
+          "img": "icons/skills/melee/shield-block-gray-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "conditions": [
+              "prone"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Breaking_the_Charge"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "_id": "JTnQT6vcv1S8fVI5",
+  "_key": "!items!JTnQT6vcv1S8fVI5",
+  "name": "Hunting Zephyr",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "HYkyFgZDaSH4qPdy",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "tempest-gale",
+    "level": 7,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Tempest Gale (Strike)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Two Tempest Gale maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>As a master of the Tempest Gale, you never miss your mark; each shot is perfect. Make a ranged attack. This attack automatically hits, threatens a critical hit, and cannot be negated by the Deflect Arrows feat, a counter, or another defensive ability activated as an immediate action (such as the emergency force sphere spell or a similar effect). It deals weapon damage as normal.</p>",
+      "summary": "Your ranged attack automatically hits and threatens a critical hit."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "170",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "ranged",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "W2aItfiA": {
+        "text": "Hits automatically and cannot be negated.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Hunting_Zephyr",
+      "attackOptions": {
+        "QnDeAB0O": {
+          "always": true,
+          "any": true,
+          "threat": "19",
+          "label": "Hunting Zephyr"
+        }
+      }
+    }
+  }
+}

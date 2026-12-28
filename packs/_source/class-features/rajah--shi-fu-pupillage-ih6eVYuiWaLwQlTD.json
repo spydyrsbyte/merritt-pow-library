@@ -1,0 +1,52 @@
+{
+  "_id": "ih6eVYuiWaLwQlTD",
+  "_key": "!items!ih6eVYuiWaLwQlTD",
+  "name": "Pupillage",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "IM0bC0f0wr19RIwJ",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "WmjZjQpcEM5C2ql5": {
+        "_id": "WmjZjQpcEM5C2ql5",
+        "name": "Pupillage",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "tag": "pupillage",
+    "description": {
+      "value": "<p>A Shi Fu can use any of their special martial art attacks (flurry of blows, stunning fist, unarmed strike with improved unarmed damage, ki power, ki strike or style strike) through their entitled allies within Close (25 feet plus 5 feet per two rajah levels) range of them. The Shi Fu uses special rules when attacking and utilizing their special abilities through their allies, as listed below.</p><p>When performing an attack action or a combat maneuver as a standard action, the Shi Fu may use an entitled ally’s space and reach as if it were their own for this attack, but uses their unarmed strikes. The Shi Fu still suffers any penalties for attacking a creature they cannot see.</p><p>Attacks and combat maneuvers made using this ability are treated in all ways as if the Shi Fu had made the attack or maneuver (for the purposes of attack bonus, weapon used, feats, the effects of boosts or spells, and the like). Unarmed attacks made through allies that don’t have the Improved Unarmed Strike feat with this ability do not provoke attacks of opportunity.</p><p>If an ability allows an attack or combat maneuver and isn’t performed as an attack action, the Shi Fu can choose to make it through their ally with the rules noted above. If the Shi Fu grapples a creature using their pupillage feature, the grapple automatically ends if the ally you made the grapple through moves out of reach of the grappled creature. The Shi Fu suffers the normal penalties for grappling a creature, and must use their actions to maintain a grapple as normal.</p><p>When using an ability that has additional effects on the Shi Fu (such as allowing movement, teleporting them, or granting bonuses), the pupil is the one who gains such effects. For example, if the Shi Fu uses the Flying Kick style strike, the pupil may move up to the Shi Fu's fast movement bonus, and then make an unarmed attack through the entitled pupil.</p><p>Finally, the Shi Fu treats their base attack bonus from rajah levels as equal to their class level for attacks, combat maneuvers, and martial art attacks made through their pupillage class feature. They also gain a bonus to damage rolls on attacks made using this feature equal to the number of title veils they have shaped onto other creatures.</p><p><em>This modifies the rajah’s vassalage class feature.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

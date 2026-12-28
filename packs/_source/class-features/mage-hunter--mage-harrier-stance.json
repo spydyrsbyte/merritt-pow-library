@@ -1,0 +1,142 @@
+{
+  "_id": "rwI6YpFHQjdSHM6o",
+  "_key": "!items!rwI6YpFHQjdSHM6o",
+  "name": "Mage Harrier Stance",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "sIksUoPKsmq6r5br",
+  "sort": 1012000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The final technique that the <em>Grimoire Serpentis Ferra</em> can teach its students is the Mage Harrier Stance, allowing him to cripple the ability of the mage within close range to him. This is a 6th level stance of no particular discipline. To enter this stance, as a swift action the mage hunter abandons a martial stance he is currently using. The benefits of this ability end if the mage hunter assumes a martial stance until or unless the mage hunter abandons his stance as a swift action. Once within this stance, the mage hunter prevents magic-users from being able to cast defensively under any condition if they are within his melee reach; his knowledge of combating them allows him to disrupt their delicate spellcasting needs. Enemies affected by this stance can make a Knowledge (martial) or Spellcraft check (DC 21) to identify the stance and know that they would be vulnerable to it (allowing them to attempt to cast defensively once more). Additionally, while in this stance he gains spell resistance equal to 15 + his initiator level, and spells that fail against his spell resistance or that he successfully saves against grant a number of temporary hit points equal to twice the spell level cast against him to the mage hunter, as his strength is restored as the mage’s strength fades. Temporary hit points last until used or until the end of the encounter.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Mage Hunter"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "146-149",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "BOsRpBe1Fso9ZBcN": {
+        "_id": "BOsRpBe1Fso9ZBcN",
+        "name": "Enter the Stance",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "nHOM1fLTZjHHI9pk": {
+        "_id": "nHOM1fLTZjHHI9pk",
+        "name": "Leave the Stance",
+        "sort": 100000,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "qBxPWq57xoRvo0e1": {
+        "_id": "qBxPWq57xoRvo0e1",
+        "name": "Resist a Spell",
+        "sort": 200000,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "hmp9MHSq": {
+        "_id": "hmp9MHSq",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "mageHarrierStance"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Mage_Hunter",
+      "use": {
+        "BOsRpBe1Fso9ZBcN": {
+          "stance": true,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.s9ErIjSxsZXLvOlf",
+              "level": "@classLevel",
+              "values": {
+                "initiation": "@initiation",
+                "initiator": "@initiator"
+              }
+            }
+          ]
+        },
+        "nHOM1fLTZjHHI9pk": {
+          "replaces": [
+            "Compendium.merritt-pow-library.class-features.Item.s9ErIjSxsZXLvOlf"
+          ]
+        },
+        "qBxPWq57xoRvo0e1": {
+          "needs": {
+            "tag": "mageHarrier",
+            "name": "Mage Harrier Stance"
+          },
+          "amount": {
+            "max": "9",
+            "label": "(spell level)"
+          },
+          "temporary": {
+            "uuid": "Compendium.merritt-pow-library.class-features.Item.0VpcRwtEjgdgFX6r",
+            "amount": "2 * @amount",
+            "stacks": true
+          }
+        }
+      }
+    }
+  }
+}

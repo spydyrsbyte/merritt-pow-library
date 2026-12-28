@@ -1,0 +1,33 @@
+{
+  "_id": "k1bpqCzqXTFpGhd9",
+  "_key": "!items!k1bpqCzqXTFpGhd9",
+  "name": "Improved Essence Capacity",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "skwjGjte07kPw7SH",
+  "sort": 6011000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ],
+    "tag": "improvedEssenceCapacity",
+    "description": {
+      "value": "<p>Constant exposure to surging energies has increased the dao healer's essence capacity. At 7th and 14th level the capacity for all of the dao healer's essence receptacles increases by 1.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

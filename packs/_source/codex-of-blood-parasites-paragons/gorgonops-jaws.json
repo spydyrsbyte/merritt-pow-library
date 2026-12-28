@@ -1,0 +1,90 @@
+{
+  "_id": "M86t2e9X8O2AYcYX",
+  "_key": "!items!M86t2e9X8O2AYcYX",
+  "name": "Gorgonops' Jaws",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "SaRA8kMa0cUEmcoG",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "brutal-crocodile",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Brutal Crocodile (Stance)</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Brutal Crocodile Maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>As you assume a fighting position, your hands tense, prepared to unleash your nightmarish wrestling skills on your victim as soon as your hands take hold. While you maintain this stance, any attacks that you make with discipline weapons gain the grab ability. In addition any time that you initiate a grapple with another creature, you may initiate a maneuver with the [G] descriptor as a free action once per round.</p>",
+      "summary": "G ain Grab ability on attacks, may initiate [G] maneuver immediately upon starting the grapple."
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "65",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "Sj6AAeoFo3HsxjJT": {
+        "_id": "Sj6AAeoFo3HsxjJT",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Gorgonops'_Jaws"
+    }
+  }
+}

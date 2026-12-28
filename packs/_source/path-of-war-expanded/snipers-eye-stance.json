@@ -1,0 +1,106 @@
+{
+  "_id": "tazQ2wbCQAaaQNL7",
+  "_key": "!items!tazQ2wbCQAaaQNL7",
+  "name": "Sniper's Eye Stance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "HYkyFgZDaSH4qPdy",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "tempest-gale",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Tempest Gale (Stance)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>As a Tempest Gale disciple, distance is no obstacle to you. While you maintain this stance, you reduce the total penalty from attacking creatures beyond your weapon's first range increment by 2, and you gain a +2 bonus on combat maneuver checks made with ranged attacks. For every four initiator levels you possess, the penalty to ranged attacks lessens by another 2, and the bonus to ranged combat maneuver checks increases by +2.</p>",
+      "summary": "You reduce the penalty for making attacks at multiple range increments, and gain a bonus on ranged combat maneuver attempts."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "165",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "IjY5Y6LapgEGrEVF": {
+        "_id": "IjY5Y6LapgEGrEVF",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "contextNotes": {
+      "CtsDIyg0": {
+        "target": "cmb",
+        "text": "+[[2+2*floor(@initiator.level/4)]] with ranged attacks"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Sniper's_Eye_Stance",
+      "attackOptions": {
+        "SN0RZjMA": {
+          "label": "Beyond the first range increment",
+          "attack": "2+2*floor(@initiator/4)",
+          "types": [
+            "rwak",
+            "twak"
+          ]
+        }
+      }
+    }
+  }
+}

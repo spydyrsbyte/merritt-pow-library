@@ -1,0 +1,42 @@
+{
+  "_id": "o9XFc2fDq5BitZN7",
+  "_key": "!items!o9XFc2fDq5BitZN7",
+  "name": "Killer's Instinct",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U9qxHGiBL6aGnHAq",
+  "sort": 6044000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "3A1HkBmT": {
+        "_id": "3A1HkBmT",
+        "formula": "max(0, @abilities.wis.mod)",
+        "target": "critConfirm",
+        "type": "competence"
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 8th level, the killer's instinct in the stalker is honed to a razor's fine edge, allowing him to add his stalker initiation modifier as a competence bonus to confirm critical hits. This ability counts as if the character possessed the Critical Focus feat, and for the purposes of taking Critical feats that the character qualifies for. The character may not select the Critical Focus feat once he has this ability, and should he have it before he gains this ability, he loses the Critical Focus feat and may select a critical feat in its place.</p>"
+    },
+    "tag": "combatInsight8"
+  },
+  "effects": [],
+  "flags": {}
+}

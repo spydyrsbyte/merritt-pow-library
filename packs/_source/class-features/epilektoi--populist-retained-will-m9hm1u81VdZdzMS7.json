@@ -1,0 +1,33 @@
+{
+  "_id": "m9hm1u81VdZdzMS7",
+  "_key": "!items!m9hm1u81VdZdzMS7",
+  "name": "Retained Will",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "fMg2I5jnlya7ViFW",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "tag": "retainedWill",
+    "description": {
+      "value": "<p>Starting at 3rd level, the populist adds their initiation modifier to one saving throw of their choice, chosen when they first gain this archetype. Once this choice is made, it cannot be changed.</p><p><em>This ability replaces will of the gods.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

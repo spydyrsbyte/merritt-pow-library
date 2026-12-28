@@ -1,0 +1,76 @@
+{
+  "_id": "EJjAXeHyCzPUm52B",
+  "_key": "!items!EJjAXeHyCzPUm52B",
+  "name": "Martial Healer",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 4010000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "tag": "martialHealer",
+    "tags": [
+      "Medic's Expertise"
+    ],
+    "description": {
+      "value": "<p>When the medic successfully hits with a strike, she may spend a triage as a swift action to heal an ally within 30 feet. This use of triage only heals 1/2 the normal amount of damage.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Medic",
+        "pages": "5-6",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "ma7kVKg5ZZ3keUcj": {
+        "_id": "ma7kVKg5ZZ3keUcj",
+        "name": "Martial Healer",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "target": {
+          "value": "one ally"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "range": {
+          "value": "30",
+          "units": "ft"
+        }
+      }
+    },
+    "scriptCalls": {
+      "td5vsUxY": {
+        "_id": "td5vsUxY",
+        "name": "Triage",
+        "value": "const triage = actor.items.find((other) => other.type === \"feat\" && other.isActive && other.getFlag(\"merritt-pow\", \"triage\"));\nconst script = triage?.scriptCalls.find((entry) => entry.category === \"use\");\nif (!script) {\n  ui.notifications.warn(\"MERRITT_POW.Medic.TriageMissing\", { localize: true });\n  shared.reject = true;\n  return;\n}\nconst run = { item: triage, actor, action, request: item.getFlag(\"merritt-pow\", \"requests\")[action.id], templateData: shared.templateData };\nawait script.execute(run);\nif (run.reject) shared.reject = true;",
+        "category": "use"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "expertise": "martialHealer",
+      "requests": {
+        "ma7kVKg5ZZ3keUcj": {
+          "cost": 1,
+          "ratio": 0.5,
+          "range": 30,
+          "still": true
+        }
+      }
+    }
+  }
+}

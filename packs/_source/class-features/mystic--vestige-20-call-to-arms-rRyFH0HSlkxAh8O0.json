@@ -1,0 +1,63 @@
+{
+  "_id": "rRyFH0HSlkxAh8O0",
+  "_key": "!items!rRyFH0HSlkxAh8O0",
+  "name": "Call to Arms",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5020000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 20th level, you can summon a ghostly army from a fallen civilization once per day. This functions as @UUID[Compendium.pf1.spells.0lrux8tmaml5fkw6]{Spiritual Ally} with a caster level equal to your level, except that it summons a number of allies equal to your Constitution modifier, and the allies use your Strength modifier for attack rolls. You can direct all of these allies with a single swift action. Each ally can attack a different target or the same target, as you direct. The allies remain until the spell’s duration ends or your bloodrage ends, whichever comes first.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "uses": {
+      "per": "day",
+      "value": 1,
+      "maxFormula": "1"
+    },
+    "actions": {
+      "2AkP8mXlvFsBqVrB": {
+        "_id": "2AkP8mXlvFsBqVrB",
+        "sort": 0,
+        "name": "Call to Arms",
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "medium"
+        },
+        "target": {
+          "value": "[[max(1, @abilities.con.mod)]] spiritual allies"
+        },
+        "duration": {
+          "units": "round",
+          "value": "@class.unlevel"
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    }
+  }
+}

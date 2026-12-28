@@ -1,0 +1,104 @@
+{
+  "_id": "oeaDuVtWCvk18CrZ",
+  "_key": "!items!oeaDuVtWCvk18CrZ",
+  "name": "Elemental Flux Stance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "LQ3e0BGYAyYJO70w",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "elemental-flux",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Elemental Flux (Stance)</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> One Elemental Flux maneuver</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>Filling both your body and soul with the power of the elements, you open yourself up to new powers. While you maintain this stance, your attacks deal an additional 2d6 points of damage of your active element's associated energy type, you gain energy resistance 15 to your active element's associated energy type, and you gain one of the following effects, based on your active element:</p>\n<ul><li><strong>Air:</strong> Your speed and perception are heightened, granting you a +4 bonus on initiative checks and a +4 dodge bonus to your AC.</li><li><strong>Earth:</strong> The strength and durability of the earth suffuses your bones, granting you DR 5/adamantine.</li><li><strong>Fire:</strong> Your body is filled with warmth and healing light, granting you fast healing 1. In addition, you glow like a torch as if under the effect of a light spell.</li><li><strong>Water:</strong> Your body is inured against debilitating effects, granting you a +2 bonus on all saving throws.</li></ul>",
+      "summary": "Your attacks deal +2d6 energy damage. In addition, you gain energy resistance 15 and an additional effect based on your active element."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "117",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "G7mxVErEyE7cUjeE": {
+        "_id": "G7mxVErEyE7cUjeE",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Elemental_Flux_Stance",
+      "attackOptions": {
+        "SyuwlfUo": {
+          "always": true,
+          "weaponOnly": true,
+          "dice": {
+            "count": "2",
+            "size": "6"
+          },
+          "damageTypes": [
+            "activeElement"
+          ],
+          "label": "Elemental Flux Stance"
+        }
+      }
+    }
+  }
+}

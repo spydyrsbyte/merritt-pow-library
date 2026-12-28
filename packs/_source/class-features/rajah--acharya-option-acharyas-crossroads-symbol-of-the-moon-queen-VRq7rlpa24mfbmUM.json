@@ -1,0 +1,46 @@
+{
+  "_id": "VRq7rlpa24mfbmUM",
+  "_key": "!items!VRq7rlpa24mfbmUM",
+  "name": "Symbol of the Moon Queen",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Vke3t8aBofE2Fw4h",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "symbolOfTheMoonQueen",
+    "description": {
+      "value": "<p>The acharya's holy symbol glows with the soothing light of the full moon when they call upon their divine power. Whenever the acharya casts a spell gained through this archetype above 0th level, the acharya and each of their allies within Close range are healed for 1d6 points of damage per level of the spell. This healing comes from an akashic pulse of power, and thus heals all types of creatures.</p>"
+    },
+    "tags": [
+      "Acharya's Crossroads"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

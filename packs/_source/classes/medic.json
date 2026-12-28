@@ -1,0 +1,279 @@
+{
+  "_id": "FCxpQeYaVFzo27NR",
+  "_key": "!items!FCxpQeYaVFzo27NR",
+  "name": "Medic",
+  "type": "class",
+  "img": "icons/skills/melee/weapons-crossed-swords-black-gray.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "base",
+    "tag": "medic",
+    "hd": 8,
+    "bab": "med",
+    "skillsPerLevel": 4,
+    "savingThrows": {
+      "fort": {
+        "value": "high"
+      },
+      "ref": {
+        "value": "low"
+      },
+      "will": {
+        "value": "high"
+      }
+    },
+    "classSkills": [
+      "acrobatics",
+      "appraise",
+      "bluff",
+      "craft",
+      "diplomacy",
+      "heal",
+      "knowledge.nature",
+      "knowledge.nobility",
+      "perception",
+      "profession",
+      "senseMotive",
+      "sleightOfHand"
+    ],
+    "wealth": "5d6 * 10",
+    "description": {
+      "value": "<p>While everyone would love the opportunity to receive the healing magics of the great churches, genius alchemists or noble paladins, the service of such heroes is a rare and valuable thing. Not everyone can afford the cost of such potent magics. For the rest of the world, natural healers great and small service those who are in need of care. On the battlefield, where wounds, disease and death run rampant, the ones who answer this call are known as medics. These brave warriors possess a keen wisdom and insight into the healing arts, which they use to aid their brothers on the field of combat. Though a medic's hands can heal, they are no slouches in combat, and their strength in arms can rival any warrior.</p>\n<p><strong>Adventures:</strong> Medics often begin their adventuring careers alongside friends or companions whom they've known for some time. The medic's natural concern for others leads them to follow those important to them, to ensure their survival. Other medics may have begun their careers in the military, and thus adventure as part of special missions set out by their commanders. Still others are simply mercenary, offering their services to whomever provides the coin.</p>\n<p><strong>Characteristics:</strong> The nature of a medic's job requires a calm, forceful demeanor. Medics cannot be ones to shy away from gore, filth, or horror of any kind and they do not rattle easily. This calm and dedicated personality often makes them a reliable companion.</p>\n<p><strong>Alignment:</strong> Any. Medics work to heal wounds and sickness, but they are not always driven by a moral compulsion to do good. Some are greedy and charge high but fair prices for their services. Others revel in the pain and suffering of battle and take their time exploring the wounds they seek to heal with little thought for the suffering of their patients.</p>\n<p><strong>Religion:</strong> Those medics who do believe in gods tend to favor gods of knowledge, medicine or community. Medics who began their careers as military personnel may choose to worship gods of war or glory. Whether or not a medic is particularly religious is a gamble though. While many look upon the acts of gods and their chosen faithful to draw strength, still others spit at the mention of gods and blame them for the messes that medics feel they must clean up.</p>\n<p><strong>Background:</strong> Many medics could have made fine clergymen or intellectuals, but due to their station or upbringing these options were not available to them. More commonly though, the role of medic is one that is thrust upon them. Someone needed to step up and do the job, and they quickly find a talent for the dirty work of treating wounds.</p>\n<p><strong>Races:</strong> Medics are common among many different races and all walks of life. They are more common among militaristic cultures, and cultures that are antagonistic towards magic. Thus, races such as humans, orcs, hobgoblins and maenads often produce medics.</p>\n<p><strong>Other Classes:</strong> The nature of a medic's job makes them fast friends and allies with many different classes. Though they tend to be looked down upon by holierthan-thou clerics and the occasional haughty wizard, few are truly willing to turn down the aid of a medic when in need.</p>\n<p>Medics perform damage control for their parties. A medic's job on the battlefield is often frantic as they must quickly prioritize their allies needs in order to best keep everyone alive. Some medics do this by performing emergency healing on allies, while others act to stop problems before they arise through proactive engagement.</p>\n<p><strong>Abilities:</strong> Wisdom is the primary ability score that concerns medics as it determines the strength of their maneuvers and many aspects of their healing ability. Constitution and Dexterity are also important to medics as they help keep the medic in the fight and thus help them protect their allies.</p>\n<p><strong>Starting Age:</strong> Self-Taught.</p>\n<p><strong>Starting Wealth:</strong> 5d6 × 10 gp (average 140 gp.) In addition, each character begins play with an outfit worth 10 gp or less.</p>\n<p><strong>Hit Die:</strong> d8.</p>\n<p><strong>Class Skills: </strong>The medic's class skills are Acrobatics (Dex), Appraise (Int), Bluff (Cha), Craft (Int), Diplomacy (Cha), Heal (Wis), Knowledge (Martial) (Int), Knowledge (Nature) (Int), Knowledge (Nobility), Perception (Wis), Profession (Wis), Sense Motive (Wis), and Sleight of Hand (Dex).</p>\n<p><strong>Skill Ranks per Level:</strong> 4 + Int modifier.</p>\n<p>The following are the class features of the medic.</p><h3>Weapon and Armor Proficiency</h3><p>A medic is proficient with all simple and martial weapons, with light and medium armor, and with shields (except for tower shields).</p>"
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Medic",
+        "pages": "2-7",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "links": {
+      "supplements": [
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.LOQfDEypBPtrzLHG"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.Qu5oPYDHG1XUXAD7"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.QgUzvUOI0DwM6uIH"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.jBKppfOqZhWHEQsA"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.wdJqToEU9DJTtbg0"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.8mVp5XJiYWRFSi2T"
+        },
+        {
+          "level": 2,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.U8n2HwKbXYHFwDkx"
+        },
+        {
+          "level": 3,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.6ayjDryWdqvExvgK"
+        },
+        {
+          "level": 5,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.1CRXbkEsHtkHw3a6"
+        },
+        {
+          "level": 6,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.HenzeWXARohnAyO9"
+        },
+        {
+          "level": 9,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.Ujh8Gb2MCVed0ANM"
+        },
+        {
+          "level": 14,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.8acQpglvnvlk4QoF"
+        },
+        {
+          "level": 17,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.Hc3uKLP7Tpi58UPz"
+        },
+        {
+          "level": 20,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.NI7iB30Exq0Myzqu"
+        }
+      ]
+    },
+    "weaponProf": [
+      "simple",
+      "martial"
+    ],
+    "armorProf": [
+      "lgt",
+      "med",
+      "shl"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Medic",
+      "sourcebook": "",
+      "initiator": {
+        "level": {
+          "delta": {
+            "1": {
+              "maneuvers": {
+                "known": 5,
+                "readied": 3,
+                "stances": 1
+              }
+            },
+            "2": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 1
+              }
+            },
+            "3": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "4": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "5": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 1
+              }
+            },
+            "6": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "7": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "8": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 0
+              }
+            },
+            "9": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 1
+              }
+            },
+            "10": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "11": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 1
+              }
+            },
+            "12": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "13": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "14": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 0
+              }
+            },
+            "15": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 1
+              }
+            },
+            "16": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "17": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 0
+              }
+            },
+            "18": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 1
+              }
+            },
+            "19": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "20": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 0
+              }
+            }
+          }
+        },
+        "modifier": "wis",
+        "access": "readied"
+      }
+    }
+  }
+}

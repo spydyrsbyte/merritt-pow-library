@@ -1,0 +1,126 @@
+{
+  "_id": "amDQHFXxSrejanGN",
+  "_key": "!items!amDQHFXxSrejanGN",
+  "name": "Phantom Sunstorm",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "O59Ch05sdgm30CsX",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "solar-wind",
+    "level": 7,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Solar Wind (Boost)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Two Solar Wind maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> One ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>The disciple draws back one weapon and lets loose with a hundred. The initiator creates dozens of phantom weapons that cause very real injuries in addition to the one real weapon used in the attack. The initiator initiates this boost as part of an attack or strike. If the attack is successful, then it inflicts maximum damage. This is a supernatural ability.</p>",
+      "summary": "Creates a hail of quasireal weapons that strike with the real one, causing maximum damage on a single attack"
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "101",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "6FueuM29JTEbgj5c": {
+        "_id": "6FueuM29JTEbgj5c",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "spec"
+        },
+        "target": {
+          "value": "One creature"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "guio45wO": {
+        "name": "Phantom Sunstorm, 1 round",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Phantom Sunstorm",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "lCMNd1nS": {
+                  "weaponOnly": true,
+                  "always": true,
+                  "first": true,
+                  "once": true,
+                  "note": "maximum damage",
+                  "label": "Phantom Sunstorm"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Phantom_Sunstorm"
+    }
+  }
+}

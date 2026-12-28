@@ -1,0 +1,37 @@
+{
+  "_id": "17p4pgYzqzAyAnnN",
+  "_key": "!items!17p4pgYzqzAyAnnN",
+  "name": "Siphon",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "rvhJENF9fQMsvqM9",
+  "sort": 105000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>As their opponents struggle, a parasite grows in power, harvesting energy from their weakness. When a parasite affects a creature with a strike, counter, or boost-affected attack, they gain 1 point of animus and the affected creature takes a -1 penalty on attack rolls for a number of rounds equal to the parasite's initiation modifier (minimum 2). This ability can be used once per round at 1st level, and this penalty does not stack with itself.</p>\n<p>At 8th level and every 8 levels thereafter, the penalty increases by 1.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Parasite"
+    }
+  }
+}

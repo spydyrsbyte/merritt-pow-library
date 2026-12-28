@@ -1,0 +1,127 @@
+{
+  "_id": "AeQPWGfknAEIlC5j",
+  "_key": "!items!AeQPWGfknAEIlC5j",
+  "name": "Witness to Glory",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "dpmL6rIAEca3V1xs",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "radiant-dawn",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Radiant Dawn (Counter)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Close (25 ft. + 5 ft./2 levels)</p>\n<p><strong>Target</strong> One ally</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>With a surge of akasha, you spur an ally into battle. You may activate this counter when initiative is rolled, after the results are revealed, even if you are ﬂat-footed. One ally within range gains a bonus on their initiative check equal to your initiation modifier, and also gains a number of temporary hit points equal to your initiator level. These temporary hit points last for 1 minute per initiator level or until used.</p>\n<p><strong>Essence:</strong> Each point of essence invested into this counter increases the bonus to initiative by 1 and the temporary hit points granted by 2.</p>",
+      "summary": "Grant a bonus to initiative and temporary HP."
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "24-25",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "xx6r6lafGoEAuHEf": {
+        "_id": "xx6r6lafGoEAuHEf",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "One ally"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "gzy1rFuJ": {
+        "name": "Witness to Glory, minutes",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "@initiator",
+        "buff": {
+          "name": "Witness to Glory",
+          "img": "icons/skills/melee/shield-block-gray-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "minute",
+              "value": "@initiator",
+              "end": "initiative"
+            },
+            "changes": {
+              "9UjkNqie": {
+                "_id": "9UjkNqie",
+                "formula": "@initiation",
+                "target": "init",
+                "type": "untyped"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "UwFsA3Li": {
+        "text": "Essence: +1 initiative and +2 temporary hit points per point.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Witness_to_Glory"
+    }
+  }
+}

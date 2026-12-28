@@ -1,0 +1,26 @@
+{
+  "_id": "sX9NFOYiPG5gOqsZ",
+  "_key": "!items!sX9NFOYiPG5gOqsZ",
+  "name": "Tethering Point",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "sIksUoPKsmq6r5br",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "minute",
+      "value": "1",
+      "end": "initiative"
+    },
+    "tag": "tetheringPointTargetBuff",
+    "description": {
+      "value": "<p>When this creature teleports, the mage hunter can try to stop it with a Will save or go along.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,60 @@
+{
+  "_id": "mrGyTCBEwvtGmjMk",
+  "_key": "!items!mrGyTCBEwvtGmjMk",
+  "name": "Fiendish Empowerment",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "vlsGQG3d5AWFNYOA",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "eres": [
+      {
+        "formula": "10",
+        "types": [
+          "acid"
+        ]
+      },
+      {
+        "formula": "10",
+        "types": [
+          "cold"
+        ]
+      },
+      {
+        "formula": "10",
+        "types": [
+          "electric"
+        ]
+      },
+      {
+        "formula": "10",
+        "types": [
+          "fire"
+        ]
+      }
+    ],
+    "tag": "fiendishEmpowerment",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 8th level, the fiendbound marauder's fiend's grip infects his armor, causing it to grow cruel spikes and blades when her weapon manifests. While her fiend's grip is manifested, the fiendbound marauder's armor grows +1 ghost touch armor spikes that deal piercing and slashing damage. If the armor already had spikes, they grow crueler, dealing damage as if the fiendbound marauder was one size category larger, dealing piercing and slashing damage, and using the enhancement bonus granted by this ability or their original enhancement bonus, whichever is higher, and gaining the benefits of the ghost touch weapon special ability. In addition, the fiendbound marauder gains resistance 10 to two of the following energy types: acid, cold, electricity, or fire. At 14th level, the enhancement bonus of these armor spikes increases to +2, and the fiendbound marauder gains resistance 10 to a third energy type from the above list. At 17th level, the enhancement bonus of these armor spikes increases to +3, and the energy resistances granted by this ability increase to 20.</p><p>If the fiendbound marauder is not wearing armor, she can still manifest her armor spikes and gain the energy resistances granted by this ability while wielding a fiend's grip if she so chooses. If she does so, the spikes grow out of her clothing or skin, as appropriate.</p><p><em>This ability replaces extended defense at 8th, 14th, and 17th levels.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

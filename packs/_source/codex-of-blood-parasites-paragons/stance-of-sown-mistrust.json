@@ -1,0 +1,90 @@
+{
+  "_id": "zU6sUjF2pFZyDuip",
+  "_key": "!items!zU6sUjF2pFZyDuip",
+  "name": "Stance of Sown Mistrust",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "flzdq0gmvWrIf8Jl",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "leaden-hyena",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Leaden Hyena (Stance)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Leaden Hyena Maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>You distill away any sense of camaraderie or trust that your foes possess, replacing it with dread. Enemies within 30 feet of you are no longer treated as allies to other creatures and can't provide or benefit from flanking, use or benefit from teamwork feats or aid another actions, or allow other creatures to move through their space. Any spell or effect that requires a willing target fails if used on an affected creature, and even harmless effects require an attack roll (if applicable) and require affected creatures to attempt a saving throw to resist their effects (if a save is allowed).</p>",
+      "summary": "Creatures within 30 feet treat no other creatures as allies."
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "72",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "j7bn8Z3H7yYAppsW": {
+        "_id": "j7bn8Z3H7yYAppsW",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Stance_of_Sown_Mistrust"
+    }
+  }
+}

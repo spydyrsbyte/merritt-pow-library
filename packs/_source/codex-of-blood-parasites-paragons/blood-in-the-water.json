@@ -1,0 +1,90 @@
+{
+  "_id": "CBzGzI9E7R0EiA7T",
+  "_key": "!items!CBzGzI9E7R0EiA7T",
+  "name": "Blood in the Water",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "SaRA8kMa0cUEmcoG",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "brutal-crocodile",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Brutal Crocodile (Boost)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Brutal Crocodile Maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Melee</p>\n<p><strong>Target</strong> Creature you are Grappling</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>In a flash of adrenaline, you grab hold of a foe and immediately unleash your feral wrath upon it. When you initiate a grapple with a creature, you may activate this boost to initiate a single [G] maneuver as part of performing this boost.</p>",
+      "summary": "Immediately initiate a [G] maneuver upon initiating a grapple"
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "64",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "7kip5nSqAIC5U5Ia": {
+        "_id": "7kip5nSqAIC5U5Ia",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "melee"
+        },
+        "target": {
+          "value": "Creature you are Grappling"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Blood_in_the_Water"
+    }
+  }
+}

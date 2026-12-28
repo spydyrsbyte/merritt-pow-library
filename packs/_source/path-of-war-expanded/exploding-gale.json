@@ -1,0 +1,73 @@
+{
+  "_id": "nkuk8phJkoAl4cVS",
+  "_key": "!items!nkuk8phJkoAl4cVS",
+  "name": "Exploding Gale",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "HYkyFgZDaSH4qPdy",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "tempest-gale",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Tempest Gale (Strike)</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> One Tempest Gale maneuver</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Ranged attack</p>\n<p><strong>Target</strong> One creature and adjacent squares (see text)</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>Even those who hide behind their fellows cannot save themselves from your deadly shots. Make a ranged attack. If it hits, it deals weapon damage as normal plus an additional 4d6 points of damage, and sparks and shrapnel explode from the attack, dealing damage to creatures adjacent to the target equal to your initiation modifier. Creatures other than the primary target can make a Reflex save (DC 14 + your initiation modifier) to avoid the damage.</p>",
+      "summary": "Your ranged attack deals +4d6 damage and explodes outwards, the shrapnel dealing damage to adjacent creatures equal to your initiation modifier."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "167",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "ranged",
+      "attackBonus": "",
+      "damage": "4d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "ref",
+        "dc": "",
+        "description": "adjacent creatures: negates"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "J65k2u2P": {
+        "text": "Adjacent creatures: @Damage[@initiator.mod]{damage}",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Exploding_Gale"
+    }
+  }
+}

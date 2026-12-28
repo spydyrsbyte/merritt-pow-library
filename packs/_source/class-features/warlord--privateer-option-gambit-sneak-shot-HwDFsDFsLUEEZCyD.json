@@ -1,0 +1,82 @@
+{
+  "_id": "HwDFsDFsLUEEZCyD",
+  "_key": "!items!HwDFsDFsLUEEZCyD",
+  "name": "Sneak Shot",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "vHWKBSjla4qeG7Jq",
+  "sort": 6014000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "MzKsn2EfnqWCDMdq": {
+        "_id": "MzKsn2EfnqWCDMdq",
+        "name": "Sneak Shot",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "1",
+            "per": "round"
+          }
+        }
+      }
+    },
+    "tag": "sneakShot",
+    "description": {
+      "value": "<p>Once per round when the privateer makes a full attack using a melee weapon, he can draw and fire a loaded one-handed firearm as a free action. The attack with the firearm must be made against one of the targets of the privateer's full attack, and does not provoke an attack of opportunity.</p>"
+    },
+    "tags": [
+      "Gambit"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.archetypes.Item.bOaJCSQlQ3eSc3fj"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

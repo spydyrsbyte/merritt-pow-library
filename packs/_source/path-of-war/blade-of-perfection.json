@@ -1,0 +1,77 @@
+{
+  "_id": "9a8ZAMl9ZyxP7k8G",
+  "_key": "!items!9a8ZAMl9ZyxP7k8G",
+  "name": "Blade of Perfection",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "Kagt8jFaGOAhhcA4",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "scarlet-throne",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Scarlet Throne (Strike)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Scarlet Throne maneuver</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>In an instant of perfect clarity, the disciple finds his moment to strike true. The disciple simply strikes the opponent with deadly swiftness, penetrating defenses as if they were not even there. This attack automatically hits its target and ignores damage reduction. For the purposes of counters that have systems that oppose an attack roll, treat this attack as if the disciple had rolled a natural 20.</p>",
+      "summary": "Melee attack unerringly hits and ignores damage reduction."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "87",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "BoAS0Qye": {
+        "text": "Hits automatically; counts as a natural 20 against opposing counters.",
+        "type": "footer"
+      },
+      "gKtJIUui": {
+        "text": "Ignores damage reduction.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Blade_of_Perfection"
+    }
+  }
+}

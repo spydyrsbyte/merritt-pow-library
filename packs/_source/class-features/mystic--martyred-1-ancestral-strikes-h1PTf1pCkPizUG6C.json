@@ -1,0 +1,85 @@
+{
+  "_id": "h1PTf1pCkPizUG6C",
+  "_key": "!items!h1PTf1pCkPizUG6C",
+  "name": "Ancestral Strikes",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5142000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 1st level, three times per day as a swift action, you can imbue your melee attacks with a measure of your ancestor’s power. For 1 round, your melee attacks deal 1d6 additional points of good-aligned damage if you are good, or they deal 1d6 additional points of evil-aligned damage if you are evil. If you are neutral, you must choose which type of damage this ability deals when you choose this bloodline, and the decision cannot be changed later.</p>\n<p>At 8th level, you can use this ability up to five times per day.</p>\n<p>At 20th level, all your melee attacks deal this additional damage, and you don’t need to activate this ability.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "uses": {
+      "per": "day",
+      "value": 3,
+      "maxFormula": "ifelse(gte(@class.unlevel, 8), 5, 3)"
+    },
+    "actions": {
+      "sezRfPJXMSUdfT2m": {
+        "_id": "sezRfPJXMSUdfT2m",
+        "sort": 0,
+        "name": "Ancestral Strikes",
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    },
+    "scriptCalls": {
+      "BEuasDP3": {
+        "_id": "BEuasDP3",
+        "name": "Always on from 20th level",
+        "value": "if (![\"mwak\", \"msak\"].includes(actionUse.action.actionType) || rollData.critCount > 0 || (item.$meta.class?.system.level ?? 0) < 20) return;\nparts.push({ base: `1d6[${item.name} (${item.getFlag(\"merritt-pow\", \"alignment\")})]`, extra: [], damageType: [\"untyped\"], type: \"normal\" });",
+        "category": "merritt-qol-damage"
+      },
+      "eFNgHFLF": {
+        "_id": "eFNgHFLF",
+        "name": "Choose the effect",
+        "value": "const { applyAid, alliesWithin } = game.modules.get(\"merritt-pow\").api;\nconst choice = item.getFlag(\"merritt-pow\", \"choices\")?.[action.id];\nif (!choice) return;\nconst text = (key, data = {}) => game.i18n.format(`MERRITT_POW.Bloodline.${key}`, data);\nconst stop = (message) => {\n  if (message) ui.notifications.warn(message);\n  shared.reject = true;\n};\nconst level = item.$meta.class?.system.level ?? item.system.level ?? 0;\nif (level < (choice.level ?? 0)) return stop(text(\"NeedsLevel\", { level: choice.level }));\nconst allies = choice.ally ? alliesWithin(actor, [...game.user.targets], choice.ally) : [];\nif (choice.ally && allies.length !== 1) return stop(game.i18n.format(\"MERRITT_POW.Candle.Ally\", { feet: choice.ally }));\nlet picked = choice.options[0].uuid;\nif (choice.options.length > 1) {\n  const { createFormGroup, createSelectInput } = foundry.applications.fields;\n  const input = createSelectInput({ name: \"effect\", options: choice.options.map(({ uuid, name }) => ({ value: uuid, label: name })), value: picked });\n  picked = await foundry.applications.api.DialogV2.prompt({\n    window: { title: action.name },\n    classes: [\"merritt-pow\"],\n    content: createFormGroup({ label: text(\"Effect\"), input }).outerHTML,\n    ok: { label: text(\"Choose\"), callback: (event, button) => button.form.elements.effect.value },\n    rejectClose: false\n  });\n  if (!picked) return stop();\n}\nconst { name } = choice.options.find(({ uuid }) => uuid === picked);\nconst target = allies[0]?.actor ?? actor;\nconst limit = 1 + (choice.more ?? []).filter((needed) => needed <= level).length;\nconst others = target.itemTypes.buff.filter((buff) => buff.getFlag(\"merritt-pow\", \"placed\")?.by === item.uuid && buff._stats.compendiumSource !== picked && choice.options.some(({ uuid }) => uuid === buff._stats.compendiumSource));\nconst replaces = others.slice(0, Math.max(0, others.length + 1 - limit)).map((buff) => buff._stats.compendiumSource);\nlet duration;\nif (choice.duration) {\n  const roll = await new Roll.defaultImplementation(choice.duration).evaluate({ allowInteractive: false });\n  duration = roll.total;\n}\nawait applyAid({ source: item, target, aid: { replaces, buffs: [{ buff: picked, level, duration }] } });\nif (choice.self) await applyAid({ source: item, target: actor, aid: { buffs: [{ buff: choice.self, level }] } });\n(shared.templateData.footnotes ??= []).push({ text: text(\"Active\", { name: target === actor ? name : `${name} (${target.name})` }) });",
+        "category": "use"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "energy": "untyped",
+      "alignment": "%alignment%",
+      "whileAnimus": 3,
+      "choices": {
+        "sezRfPJXMSUdfT2m": {
+          "options": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.DEdlepmHeAC3Vm5M",
+              "name": "Ancestral Strikes"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "_id": "wUHV3ghawAmAELWH",
+  "_key": "!items!wUHV3ghawAmAELWH",
+  "name": "Sharing the Dark Soul",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "QG3cbad7TCgy4C7Q",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "black-seraph",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [
+      "Evil",
+      "Mind-affecting"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Black Seraph (Strike) [Evil, Mind-affecting]</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Black Seraph maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> One round</p>\n<hr>\n<p>By channeling their own internal despair and anguish, the disciple shares this inner pain with his enemies. A burst of crackling energy accompanies the strike as the inner fiend reaches out and touches the mind of its victim. The initiator makes an attack which deals an additional 8d6 points of profane damage, and the foe is dazed with pain for one round on a failed Fortitude save (DC 15 + initiation modifier negates dazed condition).</p>",
+      "summary": "Make an attack, deals an additional 8d6 profane damage, imposes a -4 penalty on Will saves and level to resist demoralization attempts."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "53",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "8d6",
+      "damageTypes": [
+        "profane"
+      ],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "fort",
+        "dc": "",
+        "description": "negates dazed"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "qUz8FJmq": {
+        "name": "Dazed, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Dazed (Sharing the Dark Soul)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "dazed"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Sharing_the_Dark_Soul"
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "_id": "JMkDjlPYdfRrGwMG",
+  "_key": "!items!JMkDjlPYdfRrGwMG",
+  "name": "Breath of the Moon",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "w71DiFEp1K9dDXI5",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "veiled-moon",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [
+      "Mind-affecting"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Veiled Moon (Strike) [Mind-affecting]</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> One Veiled Moon maneuver</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee or ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> 1d4 rounds</p>\n<p><strong>Saving Throw</strong> Will negates</p>\n<hr>\n<p>The moon is a source of madness, so the legend goes, and by using the principles of lunar cycles on the psyche of mortals, the disciple may temporarily relieve a target of its sanity for a few moments in combat. The initiator must make a melee attack against a target creature, and if successful, in addition to damage the target must make a Will save (DC 14 + initiation modifier) or be confused (as the spell confusion) for 1d4 rounds. After the application of this maneuver, the subject briefly forgets that the initiator exists and thus may not target the initiator while confused.</p>",
+      "summary": "Make an attack against a target, target must make save or be confused for 1d4 rounds."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "119",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "negates confused"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "Ea6hNl3A": {
+        "name": "Confused, 1d4 rounds",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Confused (Breath of the Moon)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1d4",
+              "end": "initiative"
+            },
+            "conditions": [
+              "confused"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Breath_of_the_Moon"
+    }
+  }
+}

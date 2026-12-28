@@ -1,0 +1,112 @@
+{
+  "_id": "5kCJuwFWEPUohe12",
+  "_key": "!items!5kCJuwFWEPUohe12",
+  "name": "Strike of Magic Rending",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "sIksUoPKsmq6r5br",
+  "sort": 911000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The pinnacle combat maneuver taught by the <em>Grimoire Serpentis Ferra</em> to its students is the strike of magic rending. By readying this maneuver, the mage hunter proves his dedication to this ancient art. The strike of magic rending replaces the strike of dispelling. The mage hunter initiating this strike may expend a readied strike to use this strike in its place, and he makes an attack against a target. If the attack hits, the mage hunter may immediately make a dispel check with a caster level equal to his initiator level as if he cast a targeted <em>dispel magic, greater</em> in addition to doing normal damage. Additionally, if the mage hunter chooses to, anyone within 10 ft. of the mage hunter (excluding the mage hunter) is also affected as if they were hit by an area <em>dispel magic</em>. Each effect that is dispelled using this strike inflicts an additional 2d6 points of damage to the target or targets of this ability. This strike is treated as a supernatural ability.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Mage Hunter"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "146-149",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "QTweXoaGEPw89kJp": {
+        "_id": "QTweXoaGEPw89kJp",
+        "name": "Strike of Magic Rending",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "melee"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "Javn6JdfvhXmqAVq": {
+        "_id": "Javn6JdfvhXmqAVq",
+        "name": "Damage for Dispelled Effects",
+        "sort": 100000,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "unlimited"
+        },
+        "target": {
+          "value": "the target"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "actionType": "other",
+        "damage": {
+          "parts": [
+            {
+              "formula": "2d6",
+              "types": [
+                "untyped"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "scriptCalls": {
+      "FGsommuA": {
+        "_id": "FGsommuA",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "strikeOfMagicRending"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Mage_Hunter",
+      "use": {
+        "QTweXoaGEPw89kJp": {
+          "expend": {
+            "types": [
+              "strike"
+            ],
+            "count": 1
+          },
+          "note": "Make an attack. On a hit, dispel check [[1d20 + @initiator]] as <em>greater dispel magic</em>."
+        }
+      }
+    }
+  }
+}

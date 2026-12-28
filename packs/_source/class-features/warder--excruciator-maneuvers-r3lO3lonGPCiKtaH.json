@@ -1,0 +1,77 @@
+{
+  "_id": "r3lO3lonGPCiKtaH",
+  "_key": "!items!r3lO3lonGPCiKtaH",
+  "name": "Maneuvers (Excruciator)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "bVUy5PEAgljo8cBM",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "fhrl7cWGZTT5HEOp": {
+        "_id": "fhrl7cWGZTT5HEOp",
+        "name": "Choose",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "noSpKhG0": {
+        "_id": "noSpKhG0",
+        "name": "Choose",
+        "value": "if (action.name !== \"Choose\") return;\nshared.reject = true;\ngame.modules.get(\"merritt-pow\").api.openChoices(item);",
+        "category": "use"
+      }
+    },
+    "tag": "maneuvers",
+    "description": {
+      "value": "<p>The disciplines of the Excruciator.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "disciplines": {
+        "choice": [
+          {
+            "count": 1,
+            "options": [],
+            "alignment": "",
+            "trade": true
+          }
+        ],
+        "list": []
+      }
+    }
+  }
+}

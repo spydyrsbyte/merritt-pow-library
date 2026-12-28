@@ -1,0 +1,111 @@
+{
+  "_id": "SWF3C3oH6LIeShtF",
+  "_key": "!items!SWF3C3oH6LIeShtF",
+  "name": "Silver Crane's Blessing",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "iwE1L75BbfIrvEjm",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "silver-crane",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [
+      "Good"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Silver Crane (Boost) [Good]</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> One Silver Crane Maneuver</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal or 30-ft</p>\n<p><strong>Target</strong> You or ally</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>By invoking the powers of his celestial patrons upon successfully smiting an enemy of the heavens, the holy power of the Silver Crane disciple's patron flows through him to restore the health of the vessel or the ally of the vessel. Upon a successful attack, the character may initiate this boost to heal himself or an ally within 30-ft of 2d6 points of damage plus his initiation modifier.</p>",
+      "summary": "Upon a successful attack, initiator or ally within 30-ft is healed 2d6 plus initiation modifier points of damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "9LXHWUMQROwRRPvh": {
+        "_id": "9LXHWUMQROwRRPvh",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You or ally"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "yAQzkqia": {
+        "name": "Heal yourself",
+        "to": "self",
+        "feet": "",
+        "auto": false,
+        "healing": "2d6+@initiation",
+        "temporary": "",
+        "buff": {}
+      },
+      "QNsRBzy6": {
+        "name": "Heal an ally",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "2d6+@initiation",
+        "temporary": "",
+        "buff": {}
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Silver_Crane's_Blessing"
+    }
+  }
+}

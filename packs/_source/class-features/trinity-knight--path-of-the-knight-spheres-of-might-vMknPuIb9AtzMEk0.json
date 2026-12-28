@@ -1,0 +1,36 @@
+{
+  "_id": "vMknPuIb9AtzMEk0",
+  "_key": "!items!vMknPuIb9AtzMEk0",
+  "name": "Path of the Knight: Spheres of Might",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Hf86JyvlbMXGqHVD",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Trinity Knight"
+      ]
+    },
+    "sources": [
+      {
+        "title": "City of Seven Seraphs",
+        "pages": "228-229",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "description": {
+      "value": "<p>At 1st level, a trinity knight can select one class to count trinity knight levels in for purposes of the following class features: proficiency Spheres of Might, initiator level, or enhanced mindblade.</p>"
+    },
+    "tag": "pathOfTheKnightSpheresOfMight",
+    "tags": [
+      "Path of the Knight"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

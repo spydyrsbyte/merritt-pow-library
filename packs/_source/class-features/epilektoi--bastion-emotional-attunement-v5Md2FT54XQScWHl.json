@@ -1,0 +1,53 @@
+{
+  "_id": "v5Md2FT54XQScWHl",
+  "_key": "!items!v5Md2FT54XQScWHl",
+  "name": "Emotional Attunement",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "I2ttZGIrZyECDNp7",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "actions": {
+      "gHlRnw980Ev636My": {
+        "_id": "gHlRnw980Ev636My",
+        "name": "Emotional Attunement",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "tag": "emotionalAttunement",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>A bastion's mind contains the incredible psionic power gifted to them through their devotion and training, surging with energies that require strict control lest they become overwhelmed. A bastion learns to take these turbulent forces and unleash them with precision, directing the flow of power with martial katas. When a bastion readies their maneuvers, they may select one of the following emotions to be their active emotional state: anger, compassion, fear, greed, hatred, hope, joy, or tranquility. These emotional states are paired with an active energy type: Anger or Joy with sonic, Fear or Tranquility with cold, Hatred or Compassion with electricity, and finally Greed or Hope with fire.</p><p>After readying maneuvers, a bastion may change this emotional attunement and the associated active energy type by taking a standard action to contemplate on that emotional state, or as a free action as part of using a surge of devotion (see below).</p><p>If the bastion has access to the Elemental Flux discipline, then their emotional attunement from this class feature need not match their active element for Elemental Flux maneuvers (see above). As they are a psionic character, the bastion can change this active energy type whenever they change their active element, and vice versa.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

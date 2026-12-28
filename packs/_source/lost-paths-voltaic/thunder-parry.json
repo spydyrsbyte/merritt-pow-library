@@ -1,0 +1,107 @@
+{
+  "_id": "3mnGbcfUEYp9r0iT",
+  "_key": "!items!3mnGbcfUEYp9r0iT",
+  "name": "Thunder Parry",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "wbzsktBCZItAZ9aH",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "spark-of-battle",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Spark of Battle (Counter)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> See text</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>When an enemy’s melee attack would successfully strike the initiator, they may make a free bull rush attempt against the enemy. If successful, the enemy takes 1d10 sonic damage in addition to the normal results of the bull rush, and the triggering attack is treated as a miss. Bull rush attempts made as part of this maneuver never provoke attacks of opportunity.</p>\n<p><strong>Special: </strong>If the initiator has the Spark of Inspiration feat, they may spend an additional stamina point when activating this maneuver to gain a +4 competence bonus on the CMB check for the granted bull rush maneuver and deal an additional 2 points of sonic damage.</p>",
+      "summary": "You counter a foe’s melee attack with such force that they are blown backward."
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "18",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "gAMECCCqKS5HeNpt": {
+        "_id": "gAMECCCqKS5HeNpt",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "mcman",
+        "maneuverType": "bullRush",
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d10",
+              "types": [
+                "sonic"
+              ]
+            }
+          ]
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "See text"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "6Tm1hKuI": {
+        "text": "Stamina: +4 on the check and +2 damage.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Thunder_Parry"
+    }
+  }
+}

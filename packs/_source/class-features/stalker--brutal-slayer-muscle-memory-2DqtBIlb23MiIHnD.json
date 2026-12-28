@@ -1,0 +1,34 @@
+{
+  "_id": "2DqtBIlb23MiIHnD",
+  "_key": "!items!2DqtBIlb23MiIHnD",
+  "name": "Muscle Memory",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "leAKKl0854ktMsQu",
+  "sort": 6007000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "muscleMemory",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The muscles of a brutal slayer are honed to deadly efficiency, just like his blades. Starting at 2nd level, a brutal slayer may add 1/2 his Strength modifier to his AC and to Reflex saves instead of his Dexterity modifier. At 6th level, the brutal slayer may add his full Strength modifier instead of his Dexterity modifier, rather than 1/2. The brutal slayer's Strength bonus to his AC is still limited by his armor's maximum Dexterity bonus.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

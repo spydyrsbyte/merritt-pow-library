@@ -1,0 +1,39 @@
+{
+  "_id": "OI8nySqklyBcvIgd",
+  "_key": "!items!OI8nySqklyBcvIgd",
+  "name": "Quick Draw",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "SKAGDEZxVx53lWIP",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "quickDraw",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 1st level, an edge lord gains Quick Draw as a bonus feat, even if he does not meet its prerequisites.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

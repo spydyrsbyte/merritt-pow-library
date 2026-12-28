@@ -1,0 +1,69 @@
+{
+  "_id": "6JG0nGBOoT6ufQnJ",
+  "_key": "!items!6JG0nGBOoT6ufQnJ",
+  "name": "Impossible Epiphany",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "nstySrj5J6Qd9QHH",
+  "sort": 6035000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The zealot's strikes draw out the bounty of the universe, causing existence itself to bring forth matter to bind and control his foes. At 8th level, the zealot gains the ability to augment his strikes in one or more of the following ways:</p><ul><li>For every 2 power points the zealot spends, a 10-foot-square Wall of Ectoplasm that lasts for 1 minute appears within 30 feet of one member of the zealot's collective, using his zealot level as his manifester level. Creatures benefiting from the zealot's zeal ability can walk through the wall unimpeded, although the wall still blocks line of sight and line of effect.</li><li>For every 3 power points the zealot spends, he may temporarily suppress one of the following harmful conditions affecting a member of his collective for a number of rounds equal to his initiator level. This does not end the effect causing the condition; it just suspends that condition's effect for the duration. Spells or effects with durations expire normally, even while suppressed. A spell or effect with a duration greater than that of the suppression effect resumes functioning normally when the suppression ends. The zealot can suppress any one of the following conditions: blinded, confused, dazed, dazzled, deafened, fatigued, frightened, paralyzed, shaken, or sickened.</li></ul>"
+    },
+    "tag": "impossibleEpiphany",
+    "tags": [
+      "Mission"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "attackOptions": {
+        "wall": {
+          "label": "Impossible Epiphany: walls of ectoplasm (2 points each)",
+          "maneuver": "strike",
+          "own": true,
+          "amount": "floor((1 + floor(@initiator / 4)) / 2)",
+          "spend": {
+            "tag": "powerPoints",
+            "each": 2
+          },
+          "note": "@amount wall(s) of ectoplasm, 10 ft. square, 1 minute"
+        },
+        "suppress": {
+          "label": "Impossible Epiphany: suppress conditions (3 points each)",
+          "maneuver": "strike",
+          "own": true,
+          "amount": "floor((1 + floor(@initiator / 4)) / 3)",
+          "spend": {
+            "tag": "powerPoints",
+            "each": 3
+          },
+          "note": "@amount condition(s) suppressed for @initiator rounds"
+        }
+      }
+    }
+  }
+}

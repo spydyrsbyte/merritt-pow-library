@@ -1,0 +1,77 @@
+{
+  "_id": "xLXSKE6pMcyImWHu",
+  "_key": "!items!xLXSKE6pMcyImWHu",
+  "name": "Impaling Comet Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "JAiZLBB2NhQyIKqf",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "piercing-thunder",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Piercing Thunder (Strike)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Piercing Thunder maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> See text</p>\n<p><strong>Target</strong> One or more opponents</p>\n<p><strong>Area</strong> Line (see text)</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>You are capable of pressing an incredible assault upon a foe. During this strike, your weapon's reach increases by 10 feet. When you initiate this maneuver, your strike targets every creature in a line with a range equal to your reach. Make a melee attack roll and compare it to the AC of each opponent within the area. If the attack roll hits a target, it deals weapon damage as normal plus an additional 6d6 points of damage, and automatically overcomes damage reduction. Use the same damage roll for each target. This strike can only be initiated with a discipline weapon or a piercing weapon.</p>",
+      "summary": "Increases reach by 10 feet and attacks opponents in a line, dealing +6d6 damage and automatically overcoming damage reduction."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "140",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "6d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "fwJ8w5MR": {
+        "text": "Ignores damage reduction.",
+        "type": "footer"
+      },
+      "HMxmg73Y": {
+        "text": "Reach +10 ft.: compare the attack roll with each opponent in the line.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Impaling_Comet_Strike"
+    }
+  }
+}

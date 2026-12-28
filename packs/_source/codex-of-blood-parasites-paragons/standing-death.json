@@ -1,0 +1,116 @@
+{
+  "_id": "3ANVQyECSRsmmcQP",
+  "_key": "!items!3ANVQyECSRsmmcQP",
+  "name": "Standing Death",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "flzdq0gmvWrIf8Jl",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "leaden-hyena",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Leaden Hyena (Boost)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Leaden Hyena Maneuvers</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> 1 round/level</p>\n<hr>\n<p>You place yourself in a position where you seem to constantly threaten creatures, even if you cannot do anything. When you initiate this boost, make a bluff check. For the duration of this boost, every time a creature damages you, they must make a perception check opposed by the result of your bluff check. If they do not beat your result, they become shaken for one round and think that you have taken no damage from the attack even when you have. While the effects of this counter remain active, you continue to threaten squares as normal for the purpose of flanking.</p>",
+      "summary": "Make bluff check to appear alive and unharmed, even if you are unconscious or dead."
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "71",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "uHnnTLMQdTzRpJfM": {
+        "_id": "uHnnTLMQdTzRpJfM",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "seeText"
+        }
+      }
+    },
+    "check": {
+      "skill": "bluff",
+      "bonus": ""
+    },
+    "effects": {
+      "rooEA3MM": {
+        "name": "Shaken, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Shaken (Standing Death)",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "shaken"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Standing_Death"
+    }
+  }
+}

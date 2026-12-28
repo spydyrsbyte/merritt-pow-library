@@ -1,0 +1,57 @@
+{
+  "_id": "nz5gYGtjbkLrocLD",
+  "_key": "!items!nz5gYGtjbkLrocLD",
+  "name": "Lord's Vassals",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "b74cIioRg7BnXSrY",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "9jBrz6U7TvqJTKcG": {
+        "_id": "9jBrz6U7TvqJTKcG",
+        "name": "Lord's Vassals",
+        "sort": 0,
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "ally"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "tag": "lordsVassals",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 1st level, the lordly champion gains the ability to designate creatures as their vassals, allowing them to channel the powers of both their magic and their might through them. As a full-round action the lordly champion can designate a number of their allies up to their Charisma modifier (minimum 1) within Close range (25 feet + 5 feet per 2 class levels) of them as their vassals. These creatures remain the lordly champions' vassals until the lordly champion uses this ability again, or they choose to revoke a creature's vassalage as a free action (even if it isn't their turn). The lordly champion must be able to perceive their ally to make them a vassal. The lordly champion can always detect the direction and distance of their vassals as long as they are on the same plane as the lordly champion, and the lordly champion can detect whether their vassals are wounded (below maximum hit points, or suffering any nonlethal damage), and if they are in a particularly dangerous or stressful situation (such as combat or a stressful social situation).</p><p>The lordly champion gains the ability to act directly through their vassals. Whenever the lordly champion uses a magic sphere effect, uses a combat sphere effect, uses a combat maneuver as a standard action, or takes an attack action, they can treat themselves as if they were in the space of one of their vassals within Close range of them when determining all of the effects, targets, range, and line of effect of that attack or combat or magic sphere effect. They still use their own senses, and location when determining line of sight and concealment, and use their own statistics and equipment when using this ability. Whenever the lordly champion uses an ability through one of their vassals, they can choose to treat themselves as if they were in that vassal's space instead of their own for the purposes of making and threatening attacks of opportunity as well. Any attack of opportunity made while using this ability is treated as being made using this ability for the purposes of other lordly champion class features. Abilities used through their vassal do not provoke attacks of opportunity.</p><p>If an ability used through a vassal would allow the lordly champion to move, they may instead allow their vassal to move in their place or they may move themselves (their own movement is based on their current location, not their vassals). If their vassal moves using this ability, that movement provokes attacks of opportunity if it would normally for the lordly champion.</p><p>Whenever the lordly champion uses an ability through their vassal the lordly champion appears as a translucent image of themselves floating above and behind their vassal that shares that vassal's space. The image is considered to be in each space of the vassal's space, even if the lordly champion is normally smaller or larger than their vassal. This image persists until the beginning of the lordly champion's next turn, and can be attacked and affected by abilities as if it were the lordly champion themselves. This image shares all of the lordly champion's defenses and gets a deflection bonus to its AC equal to the lordly champion's Charisma modifier. This stacks with other sources of deflection AC. If it is dealt damage the lordly champion suffers half the damage the image would suffer (rounded down minimum 1, after any reduction from damage reduction, resistances, hardness, or other abilities). If the lordly practitioner uses multiple abilities through multiple allies in a single turn, an image appears with each such ally. The lordly practitioner and their images are considered a single creature; an effect that targets multiple creatures can only target one of them, and if the lordly champion and any of their images are affected by the same area of effect ability or effect they are only affected once.</p><p>The exact appearance of this projection differs for each lordly champion, but is immediately recognizable as the lordly champion's current appearance (including any disguises or transformative magic). One lordly champion's image may appear as if forged of gleaming gold, whereas another's may appear to be formed of black smoke, as two examples.</p><p>If one of the lordly champion's class features would function using their vassalage class feature, it instead functions using this class feature instead.</p><p><em>This replaces the rajah's vassalage class feature.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

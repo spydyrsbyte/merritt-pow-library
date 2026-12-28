@@ -1,0 +1,113 @@
+{
+  "_id": "zXud6c8sGtthlDxd",
+  "_key": "!items!zXud6c8sGtthlDxd",
+  "name": "Maneuvers (Privateer)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "vHWKBSjla4qeG7Jq",
+  "sort": 6018000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "vZEql6FVF7UrbWh8": {
+        "_id": "vZEql6FVF7UrbWh8",
+        "name": "Recover a Maneuver",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "x1IB22KH6sjjcNUF": {
+        "_id": "x1IB22KH6sjjcNUF",
+        "name": "Recover Maneuvers",
+        "sort": 100000,
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "z8NzgMLy": {
+        "_id": "z8NzgMLy",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "maneuvers",
+    "showInCombat": true,
+    "description": {
+      "value": "<p><strong>Maneuvers</strong></p><p>The disciplines available to a privateer are Golden Lion, Solar Wind, Steel Serpent, Tempest Gale, and Thrashing Dragon. If the privateer does not have these disciplines' associated skills as class skills, he gains them as class skills. He otherwise learns, readies, initiates maneuvers as a standard member of his base class.</p><p><em>This ability alters maneuvers.</em></p><p><strong>Maneuvers Readied</strong></p><p>Instead of his base class' normal maneuver recovery, a privateer must spend a full-round action laughing intimidatingly. When he does so, he recovers a number of expended maneuvers equal to his privateer initiation modifier (minimum 2) and can make an Intimidate check to demoralize all opponents within 30 feet. This ability counts as the Dazzling Display feat for the purposes of meeting prerequisites and for effects or abilities that augment or alter the Dazzling Display feat. Alternatively, the privateer can recover a single maneuver as a standard action.</p><p><em>This ability alters maneuvers readied.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "disciplines": {
+        "list": [
+          "golden-lion",
+          "solar-wind",
+          "steel-serpent",
+          "tempest-gale",
+          "thrashing-dragon"
+        ]
+      },
+      "use": {
+        "vZEql6FVF7UrbWh8": {
+          "recover": 1,
+          "recoverOnly": true
+        },
+        "x1IB22KH6sjjcNUF": {
+          "recover": "max(2, @initiation)"
+        }
+      }
+    }
+  }
+}

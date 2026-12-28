@@ -1,0 +1,116 @@
+{
+  "_id": "SCiQkaUL5rM8jwtG",
+  "_key": "!items!SCiQkaUL5rM8jwtG",
+  "name": "Phoenix Fire",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5170000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>The power of the phoenix brings righteous destruction to any who oppose it. At 20th level, while bloodraging, you gain the following effects: your melee attacks deal an additional 2d6 points of fire damage, any enemies within 20 feet of you must succeed at a Reflex save (DC = 10 + 1/2 your bloodrager level + your Constitution modifier) or take 4d6 points of fire damage at the start of their turn, and any creature that attacks you with a natural or non-reach weapon takes 1d6 points of fire damage (no save) with each successful hit.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "actions": {
+      "jcba7Kc0xa1JMneb": {
+        "_id": "jcba7Kc0xa1JMneb",
+        "sort": 0,
+        "name": "Burning Aura",
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "ft",
+          "value": "20"
+        },
+        "target": {
+          "value": "enemies at the start of their turn"
+        },
+        "actionType": "save",
+        "save": {
+          "type": "ref",
+          "dc": "10 + floor(@class.unlevel / 2) + @abilities.con.mod",
+          "description": "negates"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "4d6",
+              "types": [
+                "fire"
+              ]
+            }
+          ]
+        }
+      },
+      "VBM68AvlQIx3VG5Z": {
+        "_id": "VBM68AvlQIx3VG5Z",
+        "sort": 100000,
+        "name": "Burn the Attacker",
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "spec"
+        },
+        "target": {
+          "value": "creature hitting you with a natural or non-reach weapon"
+        },
+        "actionType": "other",
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d6",
+              "types": [
+                "fire"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "contextNotes": {
+      "5MS6X5MxDLQYHQca": {
+        "target": "ac",
+        "text": "Hits with natural or non-reach weapons burn the attacker (Phoenix Fire)."
+      }
+    },
+    "scriptCalls": {
+      "v8PoTkhO": {
+        "_id": "v8PoTkhO",
+        "name": "Extra damage",
+        "value": "if (![\"mwak\", \"msak\"].includes(actionUse.action.actionType) || rollData.critCount > 0) return;\nparts.push({ base: `2d6[${item.name}]`, extra: [], damageType: [\"fire\"], type: \"normal\" });",
+        "category": "merritt-qol-damage"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    }
+  }
+}

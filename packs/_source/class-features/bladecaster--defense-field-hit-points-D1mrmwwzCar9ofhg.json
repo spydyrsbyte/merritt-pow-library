@@ -1,0 +1,24 @@
+{
+  "_id": "D1mrmwwzCar9ofhg",
+  "_key": "!items!D1mrmwwzCar9ofhg",
+  "name": "Defense Field Hit Points",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FqozexpMaXYlMZUD",
+  "sort": 6021000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "combat"
+    },
+    "tag": "defenseFieldHitPointsBuff",
+    "description": {
+      "value": "<p>Temporary hit points from casting arcane spells.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

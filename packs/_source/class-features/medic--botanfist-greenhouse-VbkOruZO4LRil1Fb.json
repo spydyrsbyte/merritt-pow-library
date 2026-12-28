@@ -1,0 +1,33 @@
+{
+  "_id": "VbkOruZO4LRil1Fb",
+  "_key": "!items!VbkOruZO4LRil1Fb",
+  "name": "Greenhouse",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "BJXni4pEhwOIY2dq",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ],
+    "tag": "greenhouse",
+    "description": {
+      "value": "<p>Starting at 3rd level, whenever the botanfist initiates a strike, they may also heal an ally as part of that strike. If they do, they may remove any number of sprout stacks from that ally and the ally is healed 1d4 damage for each stack removed. If the strike inflicts sprout, they may also inflict any sprout stacks the maneuver would normally inflict onto the ally after the healing and strike are resolved. At 7th level and every 4 levels thereafter, the healing increases by +1d4 for every sprout stack removed.</p><p><em>This ability replaces cura te ipsum.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

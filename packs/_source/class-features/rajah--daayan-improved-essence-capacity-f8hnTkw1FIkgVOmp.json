@@ -1,0 +1,33 @@
+{
+  "_id": "f8hnTkw1FIkgVOmp",
+  "_key": "!items!f8hnTkw1FIkgVOmp",
+  "name": "Improved Essence Capacity",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "P0eHkmSKPiO0qTwE",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "improvedEssenceCapacity",
+    "description": {
+      "value": "<p>The daayan's mastery over the dark arts of akasha has improved their ability to invest their essence. At 4th, 16th level the maximum essence capacity of all of the daayan's essence receptacles increases by 1.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

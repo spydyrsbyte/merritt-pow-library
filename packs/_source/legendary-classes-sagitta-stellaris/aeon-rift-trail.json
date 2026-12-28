@@ -1,0 +1,122 @@
+{
+  "_id": "Uiy2Zen6KhloVxEF",
+  "_key": "!items!Uiy2Zen6KhloVxEF",
+  "name": "Aeon Rift Trail",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "YDJlZSE7HncZnmpV",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "sagitta-stellaris",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [
+      "Rain",
+      "Trail"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sagitta Stellaris (Strike) [Rain, Trail]</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> One Sagitta Stellaris maneuver</p>\n<p><strong>Initiation Action</strong> 1 standard action, or [Rain]</p>\n<p><strong>Range</strong> Ranged attack, [Trail] 90 ft.</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>Your attack distorts the fabric of spacetime in its wake. Make a 90-foot trail ranged attack. If it hits, it deals weapon damage as normal plus an additional 3d6 points of damage, and the creature hit is affected as if they entered the trail. In addition, enemies entering the trail must make a Will save (DC 14 + your initiation modifier) or immediately end their turn and move their initiative to the bottom of the turn order, changing their initiative to equal the lowest initiative among creatures in combat, minus one. This change persists for the rest of combat. When their turn comes up again that round, they may resume any actions they were in the middle of, and take their remaining actions, but this does not give them another use of any action they already took that round. If an enemy fails their save and their initiative count is not higher than any of your allies, they are instead slowed (as the Slow spell) until the end of their next turn.</p>",
+      "summary": "Creatures passing through this trail have their turn delayed until the end of the round or become slowed."
+    },
+    "sources": [
+      {
+        "title": "Legendary Classes: Sagitta Stellaris",
+        "pages": "9-10",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "strike": {
+      "weapon": "ranged",
+      "attackBonus": "",
+      "damage": "3d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "or the turn ends and initiative drops to the bottom"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "sK4YOVmY": {
+        "name": "Slowed",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Slowed",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "turnEnd"
+            },
+            "description": {
+              "value": "<p>As the slow spell.</p>"
+            },
+            "changes": {
+              "tUYBqJUk": {
+                "_id": "tUYBqJUk",
+                "formula": "-1",
+                "target": "attack",
+                "type": "untyped"
+              },
+              "XiKnT2SR": {
+                "_id": "XiKnT2SR",
+                "formula": "-1",
+                "target": "ac",
+                "type": "dodge"
+              },
+              "uP5wTq2G": {
+                "_id": "uP5wTq2G",
+                "formula": "-1",
+                "target": "ref",
+                "type": "untyped"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "s7pfSKIB": {
+        "text": "Trail 90 ft.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Aeon_Rift_Trail"
+    }
+  }
+}

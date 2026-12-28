@@ -1,0 +1,63 @@
+{
+  "_id": "5ufI3Ge8lTPtRExE",
+  "_key": "!items!5ufI3Ge8lTPtRExE",
+  "name": "Mounted Maneuver Expertise",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "BmkGRdHSPeavY5Uh",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "wAdd6vjzZ2HUAktA": {
+        "_id": "wAdd6vjzZ2HUAktA",
+        "name": "Mounted Maneuver Expertise",
+        "sort": 0,
+        "activation": {
+          "type": "move"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "tag": "mountedManeuverExpertise",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>Starting at 1st level, a hussar and his trusty steed are so in tune with each other that they can work as one when performing maneuvers. Whenever a hussar is mounted and uses a maneuver with a movement component (such as making a charge attack, or taking an extra move action), the hussar can have his mount take the appropriate movement in his place. If the maneuver allows the hussar to make a charge attack, both him and his mount are considered to be charging.</p><p><em>This replaces the share spells ability that normal animal companions gain.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,90 @@
+{
+  "_id": "8DHOxy38S4iCdwSA",
+  "_key": "!items!8DHOxy38S4iCdwSA",
+  "name": "Sanguine Perseverance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "Kagt8jFaGOAhhcA4",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "scarlet-throne",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Scarlet Throne (Counter)</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> One Scarlet Throne maneuver</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>The focus of battle that a disciple of Scarlet Throne has allows him to react to danger before he actively knows it is present, his senses acknowledging peril before his mind would know of it. A disciple may initiate this counter when required to make a saving throw. The disciple makes a Sense Motive check and uses the result of this check in place of his normal saving throw.</p>",
+      "summary": "Use Sense Motive in place of relevant save on saving throw."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "85-86",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "DgpzuQHQP10vrLhp": {
+        "_id": "DgpzuQHQP10vrLhp",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "senseMotive",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Sanguine_Perseverance"
+    }
+  }
+}

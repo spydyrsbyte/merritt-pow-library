@@ -1,0 +1,93 @@
+{
+  "_id": "dwyZu0ZVHgfFoVbC",
+  "_key": "!items!dwyZu0ZVHgfFoVbC",
+  "name": "Disrupt Essence",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "dpmL6rIAEca3V1xs",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "radiant-dawn",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Radiant Dawn (Strike)</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> One Radiant Dawn maneuver</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee or ranged attack.</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous; see text</p>\n<hr>\n<p>A powerful blow that disrupts one’s essence, inhibiting the use of abilities. Make an attack. If it hits, the target must make a Will save (DC 10 + ½ your initiation level + your initiation modifier) or have a single Extraordinary (Ex) or supernatural (Su) ability that requires an action to activate, special sense, or special movement type of your choice disabled for rounds equal to your initiation modifier. You must be aware of the ability in order to disable it (Such as a successful knowledge check, or having seen it in action).</p>\n<p><strong>Essence:</strong> Each point of essence invested into this strike increases the DC by 1 and the number of rounds an ability is disabled by 1. At two essence, and every two essence thereafter, you may choose an additional ability to disable.</p>",
+      "summary": "A strike that inhibits the use of abilities."
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "26",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "10+floor(@initiator.level/2)+@initiator.mod",
+        "description": "negates"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "nVh2AeT0": {
+        "name": "Ability disabled",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Ability disabled",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiation",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>One extraordinary or supernatural ability, sense or movement type is disabled.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Disrupt_Essence"
+    }
+  }
+}

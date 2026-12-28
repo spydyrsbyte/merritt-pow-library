@@ -1,0 +1,73 @@
+{
+  "_id": "Fcsk9nakjitEhFJA",
+  "_key": "!items!Fcsk9nakjitEhFJA",
+  "name": "Hurricane Kick",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "MqX9J6X0ARzAkfTU",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "fools-errand",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Fool's Errand (Strike)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack (see text)</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>With a powerful leap and a twist, you take brief flight, before crashing down with a deadly blow. As part of initiating this strike, you may move up to your land speed as if you had a fly speed with average maneuverability, then make a melee attack against a creature within your reach at the end of this movement. This attack deals weapon damage as normal. If your movement ends in a location that cannot support you, your attack occurs before you fall (you take falling damage as normal). If you have a means to fly, glide, or hover after your movement, you may do so. You can make Climb checks in place of Fly checks during the movement of this strike.</p>",
+      "summary": "Momentarily fly before making a weapon attack."
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Fool's Errand",
+        "pages": "6",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "jaSzskev": {
+        "text": "Move up to your land speed as if flying before the attack.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Hurricane_Kick"
+    }
+  }
+}

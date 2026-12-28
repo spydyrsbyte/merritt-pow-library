@@ -1,0 +1,47 @@
+{
+  "_id": "7wcq8tcmJwxpHsJz",
+  "_key": "!items!7wcq8tcmJwxpHsJz",
+  "name": "Verdant Apotheosis",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5028000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 20th level, verdant power surges throughout your being. While bloodraging, you gain tremorsense out to 30 feet. In addition, you gain immunity to paralysis, poison, sleep, and stunning effects, even while you are not bloodraging.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "changes": {
+      "eoOUd7Ks": {
+        "_id": "eoOUd7Ks",
+        "formula": "30 * gte(@animusPoints, 3)",
+        "target": "sensets",
+        "type": "untyped"
+      }
+    },
+    "contextNotes": {
+      "sKdp8YVBCDVcI8D1": {
+        "target": "fort",
+        "text": "Immune to paralysis, poison, sleep and stunning."
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "w3xZTlLtaJUJqpY9",
+  "_key": "!items!w3xZTlLtaJUJqpY9",
+  "name": "Wrathful",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "05R8EDIqOFxgdOdw",
+  "sort": 6011000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "wrathful",
+    "description": {
+      "value": "<p>This judgment bathes the judge's weapons in a divine sheen of deific rage. The judge's weapons count as magic for the purposes of bypassing damage reduction. At 6th level, the judge's weapons also count as one alignment type (chaotic, evil, good, or lawful) for the purpose of bypassing damage reduction. The type selected must match one of the judge's alignments. If the judge is neutral, he does not receive this bonus. At 10th level, the judge's weapons also count as adamantine for the purpose of overcoming damage reduction (but not for reducing hardness).</p><p><em>This replaces the stalker's deadly strikes class feature. He may not select the deadly ambush, deadly insight, or deadly recovery stalker arts.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

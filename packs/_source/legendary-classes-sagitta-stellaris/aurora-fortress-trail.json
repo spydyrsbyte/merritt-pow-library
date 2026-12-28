@@ -1,0 +1,99 @@
+{
+  "_id": "u5oxtuuwcuASD2zb",
+  "_key": "!items!u5oxtuuwcuASD2zb",
+  "name": "Aurora Fortress Trail",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "YDJlZSE7HncZnmpV",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "sagitta-stellaris",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [
+      "Trail"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sagitta Stellaris (Strike) [Trail]</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Sagitta Stellaris maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Ranged attack, [Trail] 90 ft.</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>Your attack leaves a translucent rainbow trail of light behind that holds back the enemy. Make a 90 ft. trail ranged attack. If it hits, it deals weapon damage as normal plus an additional 5d6 points of damage. Each empty space in the trail is then filled in with a 5-foot cube-shaped cube wall of force, as the spell, except with hardness equal to your initiator level, and 1 hit point. These cubes last as long as the trail does, or until destroyed. As part of any movement, a creature can make a strength check (DC 16 + your initiation modifier) to force through the wall and move through it at half speed for that turn, destroying any cubes it passes through. This Strength check can be made once per separate action.</p>\n<p>Allies that enter the trail's area (assuming a cube of force doesn't block them) are coated with a thin force barrier, gaining DR/- equal to your initiator level against the first attack that hits them afterwards.</p>\n<p>Cubes of force only appear in the original path of the projectile and the associated spaces extending above and below it. Any other ability that would expand the effective area of your trails (such as the Sagitta Stellaris Spotlight feat) does not create more cubes of force, but still grants DR in the new areas. However, effects such as the Sagitta Stellaris Shift feat that change an existing traced trail to this one would cause cubes of force to be created in the original path of the trail as normal.</p>\n<p>Any effect like <em>disintegrate</em> which would destroy a wall of force destroys every cube simultaneously, even if they aren't contiguous.</p>",
+      "summary": "Your trail is like a wall of force."
+    },
+    "sources": [
+      {
+        "title": "Legendary Classes: Sagitta Stellaris",
+        "pages": "13",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "strike": {
+      "weapon": "ranged",
+      "attackBonus": "",
+      "damage": "5d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "G4aLvCi7": {
+        "name": "Force barrier",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Force barrier",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "description": {
+              "value": "<p>DR [[@initiator]]/- against the first attack that hits.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "Z6ffCQZZ": {
+        "text": "Trail 90 ft. of force cubes: hardness [[@initiator.level]], 1 hit point, Strength DC [[16+@initiator.mod]].",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Aurora_Fortress_Trail"
+    }
+  }
+}

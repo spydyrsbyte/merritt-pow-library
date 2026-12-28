@@ -1,0 +1,123 @@
+{
+  "_id": "JuRdzpLroQy4IMoO",
+  "_key": "!items!JuRdzpLroQy4IMoO",
+  "name": "Maneuvers (Bushi)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "MRJQBBlnn6ZFZpRi",
+  "sort": 6013000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "ZYzOYUaWcCyZIOrx": {
+        "_id": "ZYzOYUaWcCyZIOrx",
+        "name": "Choose",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "IYQ1r836jxKi8j1h": {
+        "_id": "IYQ1r836jxKi8j1h",
+        "name": "Sheathe and Recover",
+        "sort": 100000,
+        "activation": {
+          "type": "move"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "JGhzH2gi": {
+        "_id": "JGhzH2gi",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      },
+      "BMwQ0GvA": {
+        "_id": "BMwQ0GvA",
+        "name": "Choose",
+        "value": "if (action.name !== \"Choose\") return;\nshared.reject = true;\ngame.modules.get(\"merritt-pow\").api.openChoices(item);",
+        "category": "use"
+      },
+      "QaC6jLy1": {
+        "_id": "QaC6jLy1",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "maneuvers",
+    "showInCombat": true,
+    "description": {
+      "value": "<p>A bushi trades one of his available disciplines for the Mithral Current discipline, and gains Perform as a class skill. He otherwise learns, readies, and initiates maneuvers as a standard member of his base class.</p><p><em>This ability alters maneuvers.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "disciplines": {
+        "choice": [
+          {
+            "count": 1,
+            "options": [],
+            "alignment": "",
+            "trade": true
+          }
+        ],
+        "list": []
+      },
+      "use": {
+        "IYQ1r836jxKi8j1h": {
+          "recover": 1,
+          "note": "Once per round. Not a maneuver initiated this round."
+        }
+      }
+    }
+  }
+}

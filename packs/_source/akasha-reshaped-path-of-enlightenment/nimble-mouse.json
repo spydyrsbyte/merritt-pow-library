@@ -1,0 +1,128 @@
+{
+  "_id": "Bl3FngmMgDJ1Gej3",
+  "_key": "!items!Bl3FngmMgDJ1Gej3",
+  "name": "Nimble Mouse",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "OZ69GPcKdT6rnoDF",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "roaring-mouse",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Roaring Mouse (Boost)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Prerequisites</strong> None</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> One round</p>\n<hr>\n<p>Armor means nothing, if you know the weak points. After you initiate this boost, the next melee attack you make against a Tricked creature until the start of your next turn is resolved against touch AC.</p>",
+      "summary": "Next attack against a tricked creature targets Touch AC."
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "24",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "mOg9Lf8NM4791FnN": {
+        "_id": "mOg9Lf8NM4791FnN",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "riJaaNJg": {
+        "name": "Nimble Mouse, until the start of your turn",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Nimble Mouse",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "turnStart"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "dgxOQLPd": {
+                  "label": "Next melee attack against a Tricked creature",
+                  "touch": true,
+                  "types": [
+                    "mwak"
+                  ],
+                  "once": true,
+                  "checked": true
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Nimble_Mouse"
+    }
+  }
+}

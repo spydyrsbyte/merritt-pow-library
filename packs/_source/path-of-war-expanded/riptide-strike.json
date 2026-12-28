@@ -1,0 +1,97 @@
+{
+  "_id": "Lx8DvMeJMwa8lODW",
+  "_key": "!items!Lx8DvMeJMwa8lODW",
+  "name": "Riptide Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "KWjzt4OBa1xazN1X",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "mithral-current",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Mithral Current (Strike)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>Like the dangerous tidal swells that pull swimmers out to sea and under the waves, you pull an opponent to the ground with your strike. Make a melee attack. If it hits, it deals weapon damage as normal plus an additional 2d6 points of damage. If you drew your weapon as part of this strike, you may also make a trip attempt against them as a free action with a +2 competence bonus on your combat maneuver check. This trip attempt does not provoke an attack of opportunity.</p>",
+      "summary": "Your melee attack deals +2d6 damage. If you drew your weapon as part of this strike, you can make a trip attempt with a +2 competence bonus."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "130",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "2d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "VtEwGmn2": {
+        "name": "Prone",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Prone (Riptide Strike)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "conditions": [
+              "prone"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "8fQ4a7CJ": {
+        "text": "Weapon drawn: free trip [[1d20+@attributes.cmb.total+2]].",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Riptide_Strike"
+    }
+  }
+}

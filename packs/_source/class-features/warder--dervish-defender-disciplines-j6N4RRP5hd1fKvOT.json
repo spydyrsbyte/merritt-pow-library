@@ -1,0 +1,33 @@
+{
+  "_id": "j6N4RRP5hd1fKvOT",
+  "_key": "!items!j6N4RRP5hd1fKvOT",
+  "name": "Disciplines",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "MH3Rb7qyaD5nD7tg",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "disciplines",
+    "description": {
+      "value": "<p>The dervish defender gains access to Thrashing Dragon and loses access to Iron Tortoise. Bluff is no longer a class skill; Acrobatics is now a class skill. In addition, a dervish defender chooses between Eternal Guardian and Riven Hourglass, rather than Eternal Guardian and Piercing Thunder.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

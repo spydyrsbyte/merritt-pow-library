@@ -1,0 +1,94 @@
+{
+  "_id": "pBOW7n40X5fuakPN",
+  "_key": "!items!pBOW7n40X5fuakPN",
+  "name": "Maneuvers (Senator)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FojrbiF0WBFOuJ3o",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "jWgJ5pt69Lml33sI": {
+        "_id": "jWgJ5pt69Lml33sI",
+        "name": "Recover a Maneuver",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "HvMFpVdsoZuHDviM": {
+        "_id": "HvMFpVdsoZuHDviM",
+        "name": "Recover Maneuvers from the Trigger",
+        "sort": 100000,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "Y36tWDG7": {
+        "_id": "Y36tWDG7",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "maneuvers",
+    "showInCombat": true,
+    "description": {
+      "value": "<p>In order for the senator to recover maneuvers, they must put self inspiration first, by ending an active bardic performance; if the senator has no rounds of bardic performance remaining they can instead take a point of essence burn as a standard action. By doing this a senator recovers a number of expended maneuvers equal to their rajah initiation modifier (minimum 1). Alternately, the rajah may concentrate on the akasha that flows through their body and recover a single maneuver as a standard action.</p><p><em>This alters the rajah's maneuvers readied class feature.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "jWgJ5pt69Lml33sI": {
+          "recover": 1,
+          "recoverOnly": true
+        },
+        "HvMFpVdsoZuHDviM": {
+          "recover": "max(1, @initiation)",
+          "note": "By doing this a senator recovers a number of expended maneuvers equal to their rajah initiation modifier (minimum 1)."
+        }
+      }
+    }
+  }
+}

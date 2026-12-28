@@ -1,0 +1,73 @@
+{
+  "_id": "W9XjXLV15J7nwtq7",
+  "_key": "!items!W9XjXLV15J7nwtq7",
+  "name": "Red Zephyr's Dance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "Kagt8jFaGOAhhcA4",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "scarlet-throne",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Scarlet Throne (Strike)</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> One Scarlet Throne maneuver</p>\n<p><strong>Initiation Action</strong> 1 full round action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>The Red Zephyr’s Dance allows the disciple to step confidently through a battlefield, his blade leading the way in decisive sweeps as a graceful as a ballroom dance. The disciple makes a melee attack at his full attack bonus against a target, and if successful, the disciple moves 10-ft. (no more or no less) and may make another attack at his next highest attack bonus. He may not make more attacks in a round than his maximum main-hand number of attacks, nor may he move farther than his normal maximum speed. For example, if a warlord with a base attack bonus of +13 initiated this maneuver, he would make one attack at +13, move 10-ft., make his second attack at +8, then move 10-ft. again, and make a final attack at +3.</p>",
+      "summary": "Each successful melee attack allows the martial disciple to move 10 ft. and make an additional attack."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "85",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "full",
+      "attacks": "",
+      "fullAttack": true,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "2CSB59lE": {
+        "text": "Move exactly 10 ft. between attacks; stops at the first miss.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Red_Zephyr's_Dance"
+    }
+  }
+}

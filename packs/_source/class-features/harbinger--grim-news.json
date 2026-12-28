@@ -1,0 +1,96 @@
+{
+  "_id": "1DCZxECUPCsFKKAP",
+  "_key": "!items!1DCZxECUPCsFKKAP",
+  "name": "Grim News",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FAwVhvMnE2conGzA",
+  "sort": 307000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>Like a ghost or a rumor, the harbinger moves with supernatural acumen. Starting at 3rd level, a harbinger can move up to her speed as a swift action once per encounter. She can use this ability twice per encounter at 9th level, and three times per encounter at 15th level.</p>\n<p>At 9th level and again at 15th level, the harbinger selects one of the following abilities. One made, her choice is permanent and cannot be changed.</p>\n<ul><li><em>Dark Wings: </em>The harbinger gains a fly speed equal to her base land speed, with good maneuverability. This flight is supernatural in nature; though the harbinger may develop wings or another form of evident propulsion, she flies through supernatural acumen alone.</li><li><em>Omenwalk: </em>The harbinger gains the ability to teleport up to her speed as a move action. The harbinger does not need line of effect or line of sight to her destination, although she still provokes attacks of opportunity for leaving a threatened square when using this ability.</li><li><em>Spider's Boon: </em>The harbinger gains a climb speed equal to her base land speed. In addition, she develops a sticky grip that aids her in battle, granting her a +4 racial bonus on grapple checks and to her CMD.</li><li><em>Water Dweller: </em>The harbinger gains a swim speed equal to her base land speed. In addition, the harbinger no longer needs to breathe and becomes immune to inhaled poisons.</li></ul>"
+    },
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "uses": {
+      "per": "combat",
+      "value": 1,
+      "maxFormula": "min(3, 1 + floor((@class.unlevel - 3) / 6))"
+    },
+    "actions": {
+      "gpFm8DJGIN9ltfjB": {
+        "_id": "gpFm8DJGIN9ltfjB",
+        "name": "Grim News",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    },
+    "tag": "grimNews"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Harbinger"
+    },
+    "merritt-qol": {
+      "picks": [
+        {
+          "id": "q9qICCHs0JttjIQC",
+          "level": 9,
+          "name": "Grim News",
+          "filters": {
+            "tag": [
+              "Grim News"
+            ],
+            "class": [
+              "Harbinger"
+            ],
+            "pack": []
+          }
+        },
+        {
+          "id": "FunmJVfHKkgN9sNE",
+          "level": 15,
+          "name": "Grim News",
+          "filters": {
+            "tag": [
+              "Grim News"
+            ],
+            "class": [
+              "Harbinger"
+            ],
+            "pack": []
+          }
+        }
+      ]
+    }
+  }
+}

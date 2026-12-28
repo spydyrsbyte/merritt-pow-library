@@ -1,0 +1,84 @@
+{
+  "_id": "A5mtnlvnEPcB1T0b",
+  "_key": "!items!A5mtnlvnEPcB1T0b",
+  "name": "Forest Friend",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FXUBousSM7NHrdJF",
+  "sort": 6015000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "UuBABt9MmtzqVWiL": {
+        "_id": "UuBABt9MmtzqVWiL",
+        "name": "Animal Messenger",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "Nk55EvOUowTHOby1": {
+        "_id": "Nk55EvOUowTHOby1",
+        "name": "Calm Animals",
+        "sort": 100000,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": ""
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "3",
+            "per": "day"
+          }
+        },
+        "actionType": "save",
+        "save": {
+          "type": "will",
+          "dc": "10 + 1 + @abilities.cha.mod",
+          "description": "Will negates"
+        }
+      }
+    },
+    "abilityType": "sp",
+    "description": {
+      "value": "<p>You gain the ability to cast <em>animal messenger </em>at will as a spell-like ability, as well as the ability to cast <em>calm animals </em>three times per day as a spell-like ability. In addition, you are under a constant <em>speak with animals</em> and <em>speak with plants</em>.</p>"
+    },
+    "tag": "forestFriend",
+    "tags": [
+      "Heraldry"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

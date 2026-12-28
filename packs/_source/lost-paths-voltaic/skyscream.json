@@ -1,0 +1,100 @@
+{
+  "_id": "KTmkIbKybffbsqPr",
+  "_key": "!items!KTmkIbKybffbsqPr",
+  "name": "Skyscream",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "wbzsktBCZItAZ9aH",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "spark-of-battle",
+    "level": 5,
+    "prerequisite": 0,
+    "descriptors": [
+      "Electricity"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Spark of Battle (Strike) [Electricity]</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>The initiator jumps into the air, twisting their body to bring their weapon crashing down with such speed that the air itself is rent apart, causing the initiator’s successful attack to deal an additional 6d6 points of electricity damage. The initiator may perform this maneuver as part of a charge; if they do so, they may make a DC 20 Acrobatics check to increase the height of their leap when performing this maneuver. If successful, the attack deals 6d10 electricity damage instead of the normal 6d6.</p>\n<p><strong>Special: </strong>If the initiator has the Spark of Inspiration feat, they may spend an additional stamina point when activating this maneuver to increase the damage die of the electricity damage dealt by this attack from d6s to d8s or d10s to d12s.</p>",
+      "summary": "You leap into the air and descend blade first towards your opponent with such speed that the air itself screams in protest."
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "17",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Skyscream",
+      "attackOptions": {
+        "zSxqSemZ": {
+          "any": true,
+          "label": "Normal leap",
+          "dice": {
+            "count": "6",
+            "size": "6"
+          },
+          "damageTypes": [
+            "electric"
+          ],
+          "checked": true
+        },
+        "FROlu5IE": {
+          "any": true,
+          "label": "Charge with a successful DC 20 Acrobatics check",
+          "dice": {
+            "count": "6",
+            "size": "10"
+          },
+          "damageTypes": [
+            "electric"
+          ]
+        },
+        "fgoWXFZh": {
+          "any": true,
+          "label": "Charge",
+          "attack": "2",
+          "checked": true
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "_id": "IBxH179DEAhkoqja",
+  "_key": "!items!IBxH179DEAhkoqja",
+  "name": "Hellfire Charge",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5130000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 16th level, when you charge the attack you make at the end of the charge gains the benefit of your hellfire strike without expending a use of it. If you already have hellfire strike active, the fire damage ignores fire resistance of 10 or lower.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "contextNotes": {
+      "UNQE8lvaZnIqJYRY": {
+        "target": "melee",
+        "text": "An attack at the end of a charge gains Hellfire Strike without spending a use."
+      }
+    },
+    "tags": [
+      "16th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.7QJjMYBmW5k5vuYA"
+        ],
+        "not": []
+      }
+    }
+  }
+}

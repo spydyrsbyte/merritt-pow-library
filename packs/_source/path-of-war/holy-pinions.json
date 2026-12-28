@@ -1,0 +1,95 @@
+{
+  "_id": "pK4ZgXXP2BQhUDkk",
+  "_key": "!items!pK4ZgXXP2BQhUDkk",
+  "name": "Holy Pinions",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "iwE1L75BbfIrvEjm",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "silver-crane",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [
+      "Good"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Silver Crane (Strike) [Good]</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Silver Crane maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee or ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<p><strong>Saving Throw</strong> Will partial</p>\n<hr>\n<p>Using this advanced technique of the Silver Crane, the martial disciple infuses his strike with the pure celestial essence of their heavenly companion and smites the forces of the Lower Planes. Make an attack that inflicts and additional 10d6 points of damage. The disciple may also choose to strike incorporeal foes with this strike as if they were made manifest, including fiends who currently possess a creature. To strike a possessing fiend, the body they inhabit must be also struck, but all damage goes to the possessing fiend without harming the host. If used against a possessing fiend or an incorporeal creature, he may attempt to make this creature corporeal (if used against a possessing fiend, the creature will appear adjacent of the host) temporarily. The creature must make a Will save (DC 16 + initiation modifier) or be made corporeal and stunned for the character's initiation modifier in rounds (minimum of one round).</p>",
+      "summary": "Melee attack deals an additional 10d6 sacred damage, strikes incorporeal or possessing creatures and makes them corporeal for one minute."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "93-94",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "10d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "incorporeal or possessing target: negates corporeal and stunned"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "33lJyRxd": {
+        "name": "Stunned, rounds",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Stunned (Holy Pinions)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "max(1,@initiation)",
+              "end": "initiative"
+            },
+            "conditions": [
+              "stunned"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Holy_Pinions"
+    }
+  }
+}

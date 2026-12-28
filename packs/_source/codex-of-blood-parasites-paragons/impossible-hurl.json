@@ -1,0 +1,108 @@
+{
+  "_id": "CirUuvaSojeXnJF1",
+  "_key": "!items!CirUuvaSojeXnJF1",
+  "name": "Impossible Hurl",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "SaRA8kMa0cUEmcoG",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "brutal-crocodile",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [
+      "G"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Brutal Crocodile (Strike) [G]</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Brutal Crocodile Maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action or [G]</p>\n<p><strong>Range</strong> see text</p>\n<p><strong>Target</strong> See text</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>Drawing upon the might of your entire body, you heft your target as a massive projectile that flies across the battlefield. Make a ranged attack using a grappled creature as a thrown weapon with no penalty for throwing the target two-handed or using an improvised weapon. You may use your strength modifier in place of your dexterity modifier for the attack roll. Make a climb check to determine the range of this attack, with the attack's maximum range being set at 5 ft x the result of the climb check. If the thrown creature hits a target, its base damage is 15d12, with the thrown creature taking the same amount of damage as the target it was thrown at.</p>",
+      "summary": "Make a climb check vs foe's CMD, Hurls grappled target 5 ft/result of climb check. Acts as a projectile that deals 15d12 damage"
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "65-66",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "o4ZAIM8YemNkiZqe": {
+        "_id": "o4ZAIM8YemNkiZqe",
+        "name": "Initiate",
+        "activation": {
+          "type": "standard",
+          "cost": 1,
+          "unchained": {
+            "type": "action",
+            "cost": 2
+          }
+        },
+        "actionType": "other",
+        "damage": {
+          "parts": [
+            {
+              "formula": "15d12",
+              "types": [
+                "untyped"
+              ]
+            }
+          ]
+        },
+        "range": {
+          "units": "spec"
+        },
+        "target": {
+          "value": "See text"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "climb",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "rIJnPRBb": {
+        "text": "Ranged attack: [[1d20+@attributes.bab.total+max(@abilities.str.mod,@abilities.dex.mod)]]",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Impossible_Hurl"
+    }
+  }
+}

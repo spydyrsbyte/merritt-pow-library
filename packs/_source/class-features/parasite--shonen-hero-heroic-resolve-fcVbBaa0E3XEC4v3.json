@@ -1,0 +1,33 @@
+{
+  "_id": "fcVbBaa0E3XEC4v3",
+  "_key": "!items!fcVbBaa0E3XEC4v3",
+  "name": "Heroic Resolve",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "y5dCm2juA2ykXQgG",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "tag": "heroicResolve",
+    "description": {
+      "value": "<p>At 3rd level, the shonen hero gains the resolve class feature as a samurai of their parasite level. They do not have daily uses of this ability, they can only use abilities that call for daily resolve uses by spending two points of animus per usage.</p><p>At 7th level, the shonen hero gains the samurai's greater resolve class feature. At 15th level, they gain the samurai's true resolve class feature.</p><p><em>This ability replaces crippling siphon.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

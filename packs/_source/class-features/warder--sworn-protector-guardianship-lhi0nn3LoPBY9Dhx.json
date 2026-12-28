@@ -1,0 +1,53 @@
+{
+  "_id": "lhi0nn3LoPBY9Dhx",
+  "_key": "!items!lhi0nn3LoPBY9Dhx",
+  "name": "Guardianship",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "51mEQrkGmRxswr26",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "qnJqOj9uhnBEnESV": {
+        "_id": "qnJqOj9uhnBEnESV",
+        "name": "Guardianship",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "tag": "guardianship",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 1st level, the sworn protector may select a ward, a person whom she must protect no matter what the cost. When in combat and the sworn protector's ward is within 10ft of their ward's position, the ward gains a +1 morale bonus to their AC and savings throws. This bonus increases by +1 at 5th level, and every four levels after that (9th, 13th, and 17th level). Additionally, the sworn protector may add her guardianship bonus to her attack and damage rolls as a morale bonus if the ward is within the sworn protector's guardianship range. This radius increases by 10ft at 6th and again at 12th level. A sworn protector may only have one ward at a time at 1st level; they may then select a second ward at 8th level and a 3rd ward at 15th level. To select a ward, the sworn protector must take ten minutes discussing tactics and practicing with his ward so that he may learn how best to protect him, and from there on he practices those tactics when he readies his maneuvers. A sworn protector may dismiss a creature as his ward at anytime as a free action.</p><p><em>This augments and replaces the aegis class feature, and if an ability uses the warder's aegis bonus for anything, then substitute with his guardianship bonus instead.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,54 @@
+{
+  "_id": "3ud7bs0atNQg45SV",
+  "_key": "!items!3ud7bs0atNQg45SV",
+  "name": "Transcendent Path",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "z4eLKBTafVyh2Pyd",
+  "sort": 6024000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "abilityType": "su",
+    "description": {
+      "value": "<p>(requires Path of Dedication, zealot 10th) Whenever the zealot uses the path of dedication or improved path of dedication abilities, he may have the creature teleport up to its movement speed as a move action rather than take a move action normally.</p>"
+    },
+    "tag": "transcendentPath",
+    "tags": [
+      "Conviction"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 10,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.class-features.Item.uTLdKfGEPNlYcruQ"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

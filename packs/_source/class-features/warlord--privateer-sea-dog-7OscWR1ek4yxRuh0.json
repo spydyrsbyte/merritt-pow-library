@@ -1,0 +1,76 @@
+{
+  "_id": "7OscWR1ek4yxRuh0",
+  "_key": "!items!7OscWR1ek4yxRuh0",
+  "name": "Sea Dog",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "vHWKBSjla4qeG7Jq",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "kiETYCqB93hnD9wF": {
+        "target": "skill.profession",
+        "text": "+[[max(1, floor(@class.unlevel / 2))]] on Profession (Sailor)"
+      }
+    },
+    "tag": "seaDog",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 1st level, the privateer gains Knowledge (dungeoneering), Knowledge (geography), Knowledge (local), Profession (sailor), and Swim as class skills if they are not already class skills for the privateer. In addition, he gains a bonus on skill checks with these skills equal to 1/2 his class level.</p>"
+    },
+    "changes": {
+      "oowbb7NC": {
+        "_id": "oowbb7NC",
+        "formula": "max(1, floor(@class.unlevel / 2))",
+        "target": "skill.knowledge.dungeoneering",
+        "type": "untyped"
+      },
+      "pXwLeHc8": {
+        "_id": "pXwLeHc8",
+        "formula": "max(1, floor(@class.unlevel / 2))",
+        "target": "skill.knowledge.geography",
+        "type": "untyped"
+      },
+      "kx9fAMvY": {
+        "_id": "kx9fAMvY",
+        "formula": "max(1, floor(@class.unlevel / 2))",
+        "target": "skill.knowledge.local",
+        "type": "untyped"
+      },
+      "hNx4MzoM": {
+        "_id": "hNx4MzoM",
+        "formula": "max(1, floor(@class.unlevel / 2))",
+        "target": "skill.swim",
+        "type": "untyped"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

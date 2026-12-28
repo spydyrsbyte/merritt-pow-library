@@ -1,0 +1,34 @@
+{
+  "_id": "t6LXuBHq2HsyB4mq",
+  "_key": "!items!t6LXuBHq2HsyB4mq",
+  "name": "Defensive Field",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FqozexpMaXYlMZUD",
+  "sort": 6009000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "changes": {
+      "Wz0Am4fY": {
+        "_id": "Wz0Am4fY",
+        "formula": "@item.level",
+        "target": "ac",
+        "type": "untyped"
+      }
+    },
+    "tag": "defensiveFieldBuff",
+    "description": {
+      "value": "<p>Bonus to AC equal to the spell's level.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

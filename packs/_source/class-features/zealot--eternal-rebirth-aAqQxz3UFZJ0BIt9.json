@@ -1,0 +1,93 @@
+{
+  "_id": "aAqQxz3UFZJ0BIt9",
+  "_key": "!items!aAqQxz3UFZJ0BIt9",
+  "name": "Eternal Rebirth",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "nstySrj5J6Qd9QHH",
+  "sort": 6034000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "O1lJTFB1q4Ul4S4Z": {
+        "_id": "O1lJTFB1q4Ul4S4Z",
+        "name": "Heal a Member",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "unlimited"
+        },
+        "target": {
+          "value": "one member of your collective"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "XYNvPIRS": {
+        "_id": "XYNvPIRS",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The zealot's psyche resists the death of those in his collective, giving them a chance to be reborn after a fatal blow. At 4th level, as long as the zealot maintains psionic focus, creatures in his collective that have died within 1 round can still benefit from healing and remain in the collective for 1 round (though the zealot must still make a Fortitude save a normal for a creature in his collective dying). If the dead creature is healed so that the creature's hit point total is at a negative amount less than its Constitution score, it comes back to life and stabilizes at its new hit point total without leaving the zealot's collective. Creatures brought back to life through this effect gain a temporary negative level that lasts for 1 day. Creatures slain by death effects cannot be saved by this effect. In addition, the zealot can expend his psionic focus as a free action and pay any amount of power points up to his zealot level to heal a member of his collective for 4 hit points for every power point spent; a creature cannot benefit from this ability more than once per round.</p>"
+    },
+    "tag": "eternalRebirth",
+    "tags": [
+      "Mission"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "O1lJTFB1q4Ul4S4Z": {
+          "to": "bearer",
+          "tag": "collectiveMember",
+          "tagName": "Collective",
+          "needs": {
+            "tag": "psionicFocus",
+            "name": "Psionic Focus"
+          },
+          "ends": "psionicFocus",
+          "amount": {
+            "max": "@classLevel",
+            "label": "power points"
+          },
+          "spend": {
+            "tag": "powerPoints",
+            "cost": "@amount"
+          },
+          "healing": "4 * @amount"
+        }
+      }
+    }
+  }
+}

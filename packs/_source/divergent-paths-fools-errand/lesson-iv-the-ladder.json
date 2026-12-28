@@ -1,0 +1,90 @@
+{
+  "_id": "oEzbnnzfT0a895UV",
+  "_key": "!items!oEzbnnzfT0a895UV",
+  "name": "Lesson IV: The Ladder",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "MqX9J6X0ARzAkfTU",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "fools-errand",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Fool's Errand (Stance)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Fool's Errand maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>Your first lesson was how to fall; your fourth lesson is how to not. Your intense training has given you the ability to climb the very air, grasping the world with your hands and kicking off with your feet. While you maintain this stance, you become immune to falling damage and gain a special mode of movement.</p>\n<p>By spending a move action, you gain the ability to make a number of leaps through the air this turn equal to 1/2 your ranks in the Climb skill. Making a leap is a free action, and each leap moves you up to 10 feet in any direction (unlike with a fly speed, you neither gain nor lose distance for moving vertically in this way). You need not jump off of a physical object; you can leap off the air through sheer power and skill. If you end your turn with leaps remaining, these leaps are expended, and you remain hovering in the air until your next turn (at which point you fall unless you must spend another move action to gain leaps). Otherwise, you fall. This movement provokes attacks of opportunity as normal.</p>\n<p>If you initiate a maneuver or use an ability that would allow you to move a distance equal to or greater than your land speed (such as windmill waltz flurry or a strike that includes a charge attack), you may gain leaps as if you had spent a move action rather than making that movement. You still gain any other benefits or penalties from the ability in question (such as a charge attack's bonus on attack rolls and penalty to AC).</p>",
+      "summary": "Your training allows you to climb and leap across the air."
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Fool's Errand",
+        "pages": "8-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "EMAzjwpChfIZ5tBP": {
+        "_id": "EMAzjwpChfIZ5tBP",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Lesson_IV%3A_The_Ladder"
+    }
+  }
+}

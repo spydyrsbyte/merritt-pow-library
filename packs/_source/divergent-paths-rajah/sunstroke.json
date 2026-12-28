@@ -1,0 +1,126 @@
+{
+  "_id": "tKXjCchAWTvbcsjz",
+  "_key": "!items!tKXjCchAWTvbcsjz",
+  "name": "Sunstroke",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "dpmL6rIAEca3V1xs",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "radiant-dawn",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Radiant Dawn (Boost)</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> One Radiant Dawn maneuver</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Close (25 ft. + 5 ft./2 levels)</p>\n<p><strong>Target</strong> One ally</p>\n<p><strong>Duration</strong> 1 round or until discharged</p>\n<hr>\n<p>Your akasha shapes an attack into a powerful solar flare. Choose one ally within range. The next melee or ranged weapon attack made by that ally can be made at any target within long range (400 feet + 40 feet per initiator level) of that ally. When this maneuver is initiated, the initiator may choose to treat the amount of essence invested in this maneuver as any amount of essence equal to or less than the amount of essence invested in this maneuver (minimum 0) for determining the effects of its essence augmentation.</p>\n<p><strong>Essence:</strong> Each point of essence invested into this boost increases the minimum area of the chosen ally’s attack - while at least one point of essence is invested, the attack becomes a burst with a radius of 5 feet per point of essence invested. A single attack roll is made for the attack, and compared against all creatures within the burst, and any damage the attack does is halved. If the attack allows for a save, creatures caught within the burst may roll twice and take the better result.</p>",
+      "summary": "You or an ally strike with an improved Sun’s Gleam."
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "26-27",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "LwsfbUXALlkr0Odh": {
+        "_id": "LwsfbUXALlkr0Odh",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "One ally"
+        },
+        "duration": {
+          "units": "seeText"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "P9Tv4W7a": {
+        "name": "Sunstroke, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Sunstroke",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "lgnGV9Oi": {
+                  "weaponOnly": true,
+                  "always": true,
+                  "first": true,
+                  "once": true,
+                  "note": "reaches long range; essence makes it a burst for half damage",
+                  "label": "Sunstroke"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Sunstroke"
+    }
+  }
+}

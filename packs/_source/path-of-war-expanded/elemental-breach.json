@@ -1,0 +1,125 @@
+{
+  "_id": "nG1F9OXF9YH1Qlcw",
+  "_key": "!items!nG1F9OXF9YH1Qlcw",
+  "name": "Elemental Breach",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "LQ3e0BGYAyYJO70w",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "elemental-flux",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Elemental Flux (Boost)</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Elemental Flux maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> 1 round</p>\n<hr>\n<p>As a master of the Elemental Flux discipline, you know how to overwhelm the defenses of your targets and expose their weaknesses to the elements. After initiating this boost, your attacks for one round ignore all energy resistances and energy immunities and automatically overcome damage reduction. Additionally, any damage you deal of your active element's associated energy type is increased by 50% for the same duration.</p>",
+      "summary": "Your attacks for one round ignore energy resistances and immunities, and overcome damage reduction. Any damage of your active element’s associated energy type is increased by 50%."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "121",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "iFvbence4q58uaoD": {
+        "_id": "iFvbence4q58uaoD",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "ez9XqLjT": {
+        "name": "Elemental Breach, 1 round",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Elemental Breach",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "rMWW17Qd": {
+                  "weaponOnly": true,
+                  "always": true,
+                  "note": "ignores energy resistance, energy immunity and damage reduction; +50% damage of the active element",
+                  "label": "Elemental Breach"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Elemental_Breach"
+    }
+  }
+}

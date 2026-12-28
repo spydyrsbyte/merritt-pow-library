@@ -1,0 +1,130 @@
+{
+  "_id": "GlA4goFNqksnw8R0",
+  "_key": "!items!GlA4goFNqksnw8R0",
+  "name": "Numbing Venom Prana",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "k5IZFUDCtGhbNcQK",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "steel-serpent",
+    "level": 7,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Steel Serpent (Boost)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Two Steel Serpent Maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Melee attack or ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<p><strong>Saving Throw</strong> Fortitude half</p>\n<hr>\n<p>By filling his next attack with chill and numbing ki energies, the Steel Serpent disciple strikes at the nervous energies that cause the body to move, draining away from the victim his grace and motor control. The next attack that the disciple makes inflicts an additional 2d4 points of Dexterity damage. A successful Fortitude save (DC 17 + initiation modifier) halves this. This is a supernatural ability.</p>",
+      "summary": "Next attack inflicts an additional 2d4 Dexterity damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "108",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "sPp33IhpeIM85gjQ": {
+        "_id": "sPp33IhpeIM85gjQ",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "melee"
+        },
+        "target": {
+          "value": "One creature"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "UBPKe9tL": {
+        "name": "Numbing Venom Prana, 1 round",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Numbing Venom Prana",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "NfCAunDI": {
+                  "weaponOnly": true,
+                  "always": true,
+                  "first": true,
+                  "once": true,
+                  "save": {
+                    "type": "fort",
+                    "dc": "10+7+@initiation",
+                    "description": "half [[2d4]] Dexterity damage"
+                  },
+                  "label": "Numbing Venom Prana"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Numbing_Venom_Prana"
+    }
+  }
+}

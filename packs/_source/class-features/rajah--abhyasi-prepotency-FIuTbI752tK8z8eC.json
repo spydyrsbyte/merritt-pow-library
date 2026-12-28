@@ -1,0 +1,33 @@
+{
+  "_id": "FIuTbI752tK8z8eC",
+  "_key": "!items!FIuTbI752tK8z8eC",
+  "name": "Prepotency",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "wdDSsSQFB9vEaCYz",
+  "sort": 6009000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "prepotency",
+    "description": {
+      "value": "<p>At 10th level, the abhyasi has become a master of their magical arts, fortifying their mind and their spirit with magical rituals and mnemonics. They gain immunity to fear effects, and the essence capacity of all of their veils and class feature essence receptacles increases by one (This does not affect akashic items, or other non-listed receptacles).</p><p>The abhyasi may invest essence in this ability. They gain an insight bonus on attack rolls with their spells and spell-like abilities equal to the essence invested. For every odd point of essence invested, the saving throw DCs of their spells and spell-like abilities increase by 1.</p><p><em>This replaces the rajah's regality class feature.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,110 @@
+{
+  "_id": "wSgsCMoA2ktFmP0h",
+  "_key": "!items!wSgsCMoA2ktFmP0h",
+  "name": "Mithral Tortoise Stance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "NYv2Jy0frkHmyirj",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "iron-tortoise",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Iron Tortoise (Stance)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> 2 Iron Tortoise Maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>The Iron Tortoise disciple has become so comfortable in his armor that is like a second skin to him, and he is capable of moving better than most while wearing it. While in this stance, the initiator treats armor he is wearing as one type lighter (i.e. heavy armor is treated as medium armor, and this stacks with the mithral material bonus, treating heavy mithral armor as light armor), increases his maximum Dexterity modifier by +2, and his total armor check penalty is halved while in this stance (any armor check penalty from armor, shields, or encumbrance). Finally, due to being stronger from wearing his burden of metal so much, the initiator moves more freely, and gains a +2 dodge bonus to his AC and to his CMD.</p>",
+      "summary": "Armor worn is considered one category lighter, halve armor check penalty, and gain a +2 dodge bonus to AC and to CMD."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "74",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "gC8eMMlVV6TQ02tr": {
+        "_id": "gC8eMMlVV6TQ02tr",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "changes": {
+      "ur4Qx5Uo": {
+        "_id": "ur4Qx5Uo",
+        "formula": "2",
+        "target": "ac",
+        "type": "dodge"
+      },
+      "itscYWxl": {
+        "_id": "itscYWxl",
+        "formula": "2",
+        "target": "cmd",
+        "type": "dodge"
+      },
+      "5uM7tIgc": {
+        "_id": "5uM7tIgc",
+        "formula": "2",
+        "target": "mDexA",
+        "type": "untyped"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Mithral_Tortoise_Stance"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "_id": "28oNG5LDiVwMUiOZ",
+  "_key": "!items!28oNG5LDiVwMUiOZ",
+  "name": "Alacrity",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U9qxHGiBL6aGnHAq",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "minute",
+      "value": "1",
+      "end": "initiative"
+    },
+    "changes": {
+      "vgMog9Dg": {
+        "_id": "vgMog9Dg",
+        "formula": "30",
+        "target": "landSpeed",
+        "type": "enh"
+      }
+    },
+    "contextNotes": {
+      "dwHAGgaIZVlkblTI": {
+        "target": "landSpeed",
+        "text": "Fatigued for 1d4 minutes when this ends."
+      }
+    },
+    "tag": "alacrityBuff",
+    "description": {
+      "value": "<p>The bonus to land speed rises to 30 feet for one minute. The stalker is fatigued for 1d4 minutes afterward.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

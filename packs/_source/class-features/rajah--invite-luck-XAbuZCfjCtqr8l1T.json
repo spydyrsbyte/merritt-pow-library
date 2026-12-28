@@ -1,0 +1,56 @@
+{
+  "_id": "XAbuZCfjCtqr8l1T",
+  "_key": "!items!XAbuZCfjCtqr8l1T",
+  "name": "Invite Luck",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FXUBousSM7NHrdJF",
+  "sort": 6019000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "yFCVYNTUTKChOLEf": {
+        "_id": "yFCVYNTUTKChOLEf",
+        "name": "Bless a Structure",
+        "sort": 0,
+        "activation": {
+          "type": "minute"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>You may bless a building, land, business, or other permanent structure by gracing it with your presence for at least one minute. The building, land, or other permanent structure is unusually bountiful; it produces an additional 50% of its normal yield as taverns attract more customers, farmland bears extra crops, merchants strike better deals, and so forth. Any given building, piece of land, or permanent structure can only benefit from this bonus once, no matter how many times it's blessed. You can only maintain a number of these blessings equal to your initiation modifier at any given time.</p>"
+    },
+    "tag": "inviteLuck",
+    "tags": [
+      "Heraldry"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,136 @@
+{
+  "_id": "dO1jjyfNqIrQQfKB",
+  "_key": "!items!dO1jjyfNqIrQQfKB",
+  "name": "Shonen Hero",
+  "type": "merritt-qol.archetype",
+  "img": "icons/sundries/books/book-worn-brown-grey.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": {
+      "value": "<p>What makes someone a hero? Is it strength of arms, a clever mind, or powers beyond mortal ken? Shonen heroes know the secret. It's the will to go on, the determination to overcome obstacles, and the stubborn ability to live even if you are killed.</p><p>Bitter Work: At 1st level, the shonen hero gains either the unarmed strike class feature, as a monk of their parasite level, or proficiency with any single weapon of their choice.</p><p>Additionally, they may freely trade one of their disciplines for any other discipline, gaining its associated skill as a class skill if they do.</p><p>This replaces the shonen hero's weapon proficiencies and alters maneuvers, but does not cause the shonen hero archetype to be incompatible with other archetypes that alter the maneuvers class feature.</p><p>Heroic Spirit: The shonen hero's siphon ability does not impose a penalty on creatures. Instead, they may challenge a creature (as the samurai class feature) affected by their siphon. Their samurai level for this ability is equal to their parasite level. They do not have daily uses of this challenge ability, they can only challenge creatures by spending two points of animus. They may use either ranged or melee weapons and still gain the benefits of their challenge. The shonen hero cannot change their challenge target unless that target is defeated. For the purposes of this ability, being defeated means either being brought to zero hit points or fewer, being knocked unconscious, fleeing, or surrendering. Falsely surrendering or fleeing and attacking afterwards allows the shonen hero to immediately reactivate the challenge on the target (allowing for multiple challenge targets at once, if necessary). When attacking a creature who falsely surrendered or fled, the shonen hero deals double damage. Defeating the target of their challenge grants 3 points of animus.</p><p>At 3rd level, the shonen hero gains the challenge ability of a single cavalier or samurai order of their choice. At 11th level, they gain the samurai's demanding challenge class feature.</p><p>This ability alters siphon.</p><p>Bred for Battle: At 2nd level, the shonen hero gains two of the following choices: energy resistance mutation, enhanced biology mutation, hardened body mutation, heightened awareness mutation, redundant physiology mutation, or the Catch These Hands feat.</p><p>This replaces the mutation gained at 2nd level.</p><p>Heroic Resolve: At 3rd level, the shonen hero gains the resolve class feature as a samurai of their parasite level. They do not have daily uses of this ability, they can only use abilities that call for daily resolve uses by spending two points of animus per usage.</p><p>At 7th level, the shonen hero gains the samurai's greater resolve class feature. At 15th level, they gain the samurai's true resolve class feature.</p><p>This ability replaces crippling siphon.</p><p>Determination: At 11th level, the cost of the shonen hero's resolve abilities are halved. They need only spend a single point of animus to equal a daily use of resolve.</p><p>This ability replaces dual siphon.</p><p>Defy Destiny: At 20th level, the shonen hero is not restored to life after being slain. Instead, they gain the samurai's last stand class feature. However, there are no restrictions on weaponry for this ability. The shonen hero can only be killed by the target of their challenge regardless of the method they use, and no other sources of damage can harm them while they are below zero hit points.</p><p>This ability alters ascendant abomination.</p>"
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "class": "parasite",
+    "classSource": {
+      "uuid": "Compendium.merritt-pow-library.classes.Item.qPsaGIlQnzvmqgQm",
+      "name": "Parasite"
+    },
+    "features": [
+      {
+        "id": "xN2vZnl4wpm8Hj7j",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.OrwWFdF3xnoSTCww",
+          "name": "Bitter Work"
+        }
+      },
+      {
+        "id": "vorrjGe0p1fgR5yb",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.HUlfZhFDdZt00snl",
+          "name": "Heroic Spirit"
+        }
+      },
+      {
+        "id": "zTmU4Da2C5LSj1uU",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.lGBvcRMdPGVXWeo8",
+          "name": "Maneuvers (Shonen Hero)"
+        }
+      },
+      {
+        "id": "KQGGwSBlgsDDuF4s",
+        "level": 2,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.WUpCJEj9vT0en7M2",
+          "name": "Mutation",
+          "level": 2,
+          "pick": "MkUX8KUYG0RYxvXD"
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.R3VXYQA1C4y1GZMb",
+          "name": "Bred for Battle"
+        }
+      },
+      {
+        "id": "I0WiEcFGaLg3So9r",
+        "level": 3,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.k7wVwVOcE1NPyKSx",
+          "name": "Crippling Siphon",
+          "level": 3
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.fcVbBaa0E3XEC4v3",
+          "name": "Heroic Resolve"
+        }
+      },
+      {
+        "id": "byBs8GT4FMNcrabH",
+        "level": 11,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.l3w3gyg4vgI0uZtC",
+          "name": "Dual Siphon",
+          "level": 11
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.U0OobzVGlKYMSOap",
+          "name": "Determination"
+        }
+      },
+      {
+        "id": "uhHaXwoVqDaVQx0B",
+        "level": 20,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.28uMGsxJY4zoIF5T",
+          "name": "Defy Destiny"
+        }
+      }
+    ],
+    "statistics": {
+      "removed": {
+        "classSkills": [],
+        "weaponProf": [],
+        "armorProf": []
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "sourcebook": "merritt-pow.codex-of-blood-parasites-paragons"
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "_id": "TEipZWHWHJxXkRAu",
+  "_key": "!items!TEipZWHWHJxXkRAu",
+  "name": "God of the Hourglass Stance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "uhzMCCIjgOj0H18D",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "riven-hourglass",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Riven Hourglass (Stance)</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Riven Hourglass maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>Your control over your own time-stuff allows you to isolate your Hourglass from reality, causing you to move with unparalleled speed and grace and affording you protection from those who would manipulate your quintessence. While you maintain this stance, you may take an additional move or standard action during your turn, you become immune to the <em>slow</em> spell and similar effects, and you cannot become fatigued or exhausted. In addition, can always act during a surprise round, even if you're caught unaware, and if an ally or opponent uses a <em>time stop</em> spell or similar effect while you are within 50 feet of them you can take a single standard action during the duration of that spell or effect.</p>",
+      "summary": "You can act in surprise rounds and within time stop spells, and you gain an additional move or standard action each round."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "147",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "zxeiOB4KO4uSpaeG": {
+        "_id": "zxeiOB4KO4uSpaeG",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/God_of_the_Hourglass_Stance"
+    }
+  }
+}

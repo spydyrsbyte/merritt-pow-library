@@ -1,0 +1,101 @@
+{
+  "_id": "0fFUWRfJvuZN0hEM",
+  "_key": "!items!0fFUWRfJvuZN0hEM",
+  "name": "Endurance of the Strong",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "1EVrH0JljGO6tpWJ",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "golden-lion",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Golden Lion (Counter)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> 2 Golden Lion maneuvers</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> 30-ft.</p>\n<p><strong>Target</strong> One ally</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>Allies falling in combat weakens the core of the unit, so when an ally is injured, it is up to the commanding presence of the Golden Lion disciple to bolster his fallen comrades. When an ally is struck in combat and injured and within 30-ft. of the initiator, he may shout words of inspiration and encouragement to restore some fortitude to his ally. The target of this counter immediately has twice the disciple's initiator level in hit points restored to his total.</p>",
+      "summary": "When an ally within 30 ft. is struck in combat and injured, the disciple may make an immediate shout of inspiration to restore some of the ally's flagging strength, restoring twice the disciple's initiator level in hit points."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "67",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "NYvJA1ZVMTiQWq6b": {
+        "_id": "NYvJA1ZVMTiQWq6b",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "One ally"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "zDQgEV8p": {
+        "name": "Heal",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "2*@initiator",
+        "temporary": "",
+        "buff": {}
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Endurance_of_the_Strong"
+    }
+  }
+}

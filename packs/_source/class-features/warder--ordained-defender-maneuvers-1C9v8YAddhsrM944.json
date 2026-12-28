@@ -1,0 +1,108 @@
+{
+  "_id": "1C9v8YAddhsrM944",
+  "_key": "!items!1C9v8YAddhsrM944",
+  "name": "Maneuvers (Ordained Defender)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "UPwSFfcbhuafI579",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "8Fkaozl2Kn4HhVTq": {
+        "_id": "8Fkaozl2Kn4HhVTq",
+        "name": "Choose",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "PR713Rlt": {
+        "_id": "PR713Rlt",
+        "name": "Choose",
+        "value": "if (action.name !== \"Choose\") return;\nshared.reject = true;\ngame.modules.get(\"merritt-pow\").api.openChoices(item);",
+        "category": "use"
+      }
+    },
+    "tag": "maneuvers",
+    "description": {
+      "value": "<p>A good-aligned ordained defender adds Silver Crane to her list of available disciplines, an evil-aligned ordained defender adds Black Seraph to her list of available disciplines, and an ordained defender who is neither good nor evil adds Eternal Guardian to her list of available disciplines. If the ordained defender does not have this discipline's associated skill as a class skill, she gains it as a class skill. Her initiation modifier is Wisdom, and any warder class features that previously used her Intelligence modifier now use her Wisdom modifier. She otherwise learns, readies, and initiates maneuvers as a standard warder.</p><p><em>This ability alters maneuvers.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "disciplines": {
+        "list": [
+          "broken-blade",
+          "golden-lion",
+          "iron-tortoise",
+          "primal-fury"
+        ],
+        "choice": [
+          {
+            "count": 1,
+            "options": [
+              "eternal-guardian",
+              "piercing-thunder"
+            ],
+            "alignment": ""
+          },
+          {
+            "count": 1,
+            "options": [
+              "silver-crane"
+            ],
+            "alignment": "good",
+            "all": true
+          },
+          {
+            "count": 1,
+            "options": [
+              "black-seraph"
+            ],
+            "alignment": "evil",
+            "all": true
+          },
+          {
+            "count": 1,
+            "options": [
+              "eternal-guardian"
+            ],
+            "alignment": "neutralGoodEvil",
+            "all": true
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "_id": "1FFfCKfXc9xVSPXp",
+  "_key": "!items!1FFfCKfXc9xVSPXp",
+  "name": "Arcane Steel",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FqozexpMaXYlMZUD",
+  "sort": 205000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 2nd level a bladecaster can fortify his body with its very own magic. Whenever a bladecaster casts an arcane spell, he gains a defense field of energy that protects him from harm. The bladecaster gains temporary hit points equal to twice the spell's level. These defensive field hit points stack with those gained from further casting of other spells using this ability and last until the end of the encounter or until depleted by attacks.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Bladecaster"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "141-144",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "arcaneSteel"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Bladecaster",
+      "attackOptions": {
+        "field": {
+          "always": true,
+          "quiet": true,
+          "spells": true,
+          "any": true,
+          "spellKinds": [
+            "arcane"
+          ],
+          "temporary": {
+            "uuid": "Compendium.merritt-pow-library.class-features.Item.D1mrmwwzCar9ofhg",
+            "amount": "2 * @spellLevel",
+            "stacks": true
+          }
+        }
+      }
+    }
+  }
+}

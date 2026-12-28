@@ -1,0 +1,58 @@
+{
+  "_id": "ZoFSzPkFBSgNuR4O",
+  "_key": "!items!ZoFSzPkFBSgNuR4O",
+  "name": "Elemental Eater",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "StYFnC7d359oHJjh",
+  "sort": 3004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "class": "epilektoi",
+    "tags": [
+      "Implacability"
+    ],
+    "description": {
+      "value": "<p><strong>Prerequisites:</strong> Elemental dampening</p>\n<p><strong>Benefit:</strong> When taking elemental damage that they resist, the epilektoi may consume any of the energy that does not affect them, healing 1 hit point for every 5 points of damage they resist. If they have greater elemental dampening, they instead heal half the damage that they resist.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "4-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "scriptCalls": {
+      "FItQhvST": {
+        "_id": "FItQhvST",
+        "name": "Consume resisted energy",
+        "value": "const [, options] = args;\nif (options.value < 0) return;\nconst ratio = options.ratio ?? 1;\nconst resisted = (options.instances ?? [])\n  .filter((instance) => instance.isEnergy && !instance.isPhysical && Number.isFinite(instance.total))\n  .reduce((sum, instance) => sum + Math.max(0, Math.floor(instance.value * ratio) - instance.total), 0);\nconst greater = actor.items.some((other) => other.type === \"feat\" && other.system.tag === \"elementalDampeningGreater\" && other.isActive);\nconst healing = Math.floor(resisted / (greater ? 2 : 5));\nif (!healing) return;\noptions.value = Math.max(0, Math.floor(options.value * ratio) - (options.reduction ?? 0)) - healing;\noptions.ratio = 1;\noptions.reduction = 0;",
+        "category": "merritt-qol-custom"
+      }
+    },
+    "tag": "elementalEater"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Epilektoi_Implacability"
+    },
+    "merritt-qol": {
+      "scriptHooks": {
+        "FItQhvST": {
+          "hook": "pf1.damage.configure",
+          "runOn": "user"
+        }
+      }
+    }
+  }
+}

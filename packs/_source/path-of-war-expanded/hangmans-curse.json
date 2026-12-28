@@ -1,0 +1,98 @@
+{
+  "_id": "dNRFj73S1v6P6aUW",
+  "_key": "!items!dNRFj73S1v6P6aUW",
+  "name": "Hangman's Curse",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "d19tJnpWcrM9RzC3",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "cursed-razor",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [
+      "Curse"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Cursed Razor (Strike) [Curse]</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> One Cursed Razor maneuver</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>This grim curse afflicts its victims with a breathless exhaustion, and a dark bruise forms around their necks. Make a melee attack. If it hits, it deals weapon damage as normal, and the target must succeed at a Fortitude save (DC 14 + your initiation modifier) or become Cursed and exhausted for a number of rounds equal to your initiator level.</p>",
+      "summary": "Your melee attack curses and exhausts the target unless they succeed at a Fortitude save."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "110",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "fort",
+        "dc": "",
+        "description": "negates"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "xyRzZN1O": {
+        "name": "Cursed and exhausted",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Cursed and exhausted",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiator",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Cursed.</p>"
+            },
+            "conditions": [
+              "exhausted"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Hangman's_Curse"
+    }
+  }
+}

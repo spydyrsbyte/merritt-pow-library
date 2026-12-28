@@ -1,0 +1,34 @@
+{
+  "_id": "QcpqRJKpnOhdgNF0",
+  "_key": "!items!QcpqRJKpnOhdgNF0",
+  "name": "Canny Pugilist",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "vlsGQG3d5AWFNYOA",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "cannyPugilist",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>A fiendbound marauder's monstrous fiend's grip is as much a part of her body as it is her mind, allowing her to use it to great advantage. Starting at 4th level, the fiendbound marauder adds her fiendbound marauder initiation modifier as a competence bonus on combat maneuver checks made with her fiend's grip.</p><p><em>This ability replaces tactical acumen.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

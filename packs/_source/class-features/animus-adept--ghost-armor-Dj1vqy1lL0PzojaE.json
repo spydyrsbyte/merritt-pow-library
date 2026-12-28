@@ -1,0 +1,169 @@
+{
+  "_id": "Dj1vqy1lL0PzojaE",
+  "_key": "!items!Dj1vqy1lL0PzojaE",
+  "name": "Ghost Armor",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "RFhNkREHvhUuppkG",
+  "sort": 6042000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Animus Adept"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "64-67",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "x1JzcSqcOfMZfnG3": {
+        "_id": "x1JzcSqcOfMZfnG3",
+        "name": "Cast",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "duration": {
+          "value": "max(1, 1 + @initiation)",
+          "units": "round"
+        }
+      },
+      "T8lPVOQeuuoBkzPl": {
+        "_id": "T8lPVOQeuuoBkzPl",
+        "name": "Cast on a Strike",
+        "sort": 100000,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "1",
+            "per": "round"
+          }
+        },
+        "duration": {
+          "value": "max(1, 1 + @initiation)",
+          "units": "round"
+        }
+      },
+      "tjC8hIXKEAhxoTde": {
+        "_id": "tjC8hIXKEAhxoTde",
+        "name": "Cast on Allies",
+        "sort": 200000,
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "allies within 30 ft."
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "duration": {
+          "value": "max(1, 1 + @initiation)",
+          "units": "round"
+        }
+      }
+    },
+    "scriptCalls": {
+      "tzEjyPVi": {
+        "_id": "tzEjyPVi",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The affected ally’s armor and shield gain the benefits of the ghost touch special ability.</p>"
+    },
+    "tag": "ghostArmor",
+    "tags": [
+      "Martial Glyph"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "x1JzcSqcOfMZfnG3": {
+          "animus": 1,
+          "to": "target",
+          "feet": "25 + 5 * floor(@initiator / 2)",
+          "selfToo": true,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.TXKJCHKRbG4dQiDk",
+              "level": "@initiator",
+              "duration": "max(1, 1 + @initiation)",
+              "unique": true
+            }
+          ]
+        },
+        "T8lPVOQeuuoBkzPl": {
+          "animus": 1,
+          "to": "target",
+          "feet": "25 + 5 * floor(@initiator / 2)",
+          "selfToo": true,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.TXKJCHKRbG4dQiDk",
+              "level": "@initiator",
+              "duration": "max(1, 1 + @initiation)",
+              "unique": true
+            }
+          ]
+        },
+        "tjC8hIXKEAhxoTde": {
+          "animus": 1,
+          "to": "targets",
+          "feet": "30",
+          "selfToo": true,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.TXKJCHKRbG4dQiDk",
+              "level": "@initiator",
+              "duration": "max(1, 1 + @initiation)",
+              "unique": true
+            }
+          ],
+          "level": 4,
+          "max": "max(1, @initiation)"
+        }
+      }
+    }
+  }
+}

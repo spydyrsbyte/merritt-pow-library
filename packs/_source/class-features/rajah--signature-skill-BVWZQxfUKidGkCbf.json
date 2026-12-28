@@ -1,0 +1,55 @@
+{
+  "_id": "BVWZQxfUKidGkCbf",
+  "_key": "!items!BVWZQxfUKidGkCbf",
+  "name": "Signature Skill",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FXUBousSM7NHrdJF",
+  "sort": 6022000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "zCaUoOWx": {
+        "_id": "zCaUoOWx",
+        "formula": "1",
+        "target": "bonusFeats",
+        "type": "untyped"
+      }
+    },
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>You gain the Signature Skill (see <em>Pathfinder Roleplaying Game: Pathfinder Unchained</em>) feat as a bonus feat. You must be at least 5th level before selecting this heraldry.</p>"
+    },
+    "tag": "signatureSkill",
+    "tags": [
+      "Heraldry"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 5,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

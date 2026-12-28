@@ -1,0 +1,34 @@
+{
+  "_id": "8Z8BRPGiGn1wSzhg",
+  "_key": "!items!8Z8BRPGiGn1wSzhg",
+  "name": "Loyal Pupil",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "IM0bC0f0wr19RIwJ",
+  "sort": 6010000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "loyalPupil",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 2nd level, the Shi Fu gains their first fulltime student. Treat this student as a cohort (see the Leadership feat) that starts as a 1st level commoner. When they reach 3rd level, their pupil becomes a 1st level warrior. When they reach level 4th, their pupil becomes a 1st level brawler, guru or unchained monk. Each level thereafter, the Shi Fu’s cohort gains one level in the class chosen at 4th level, and is always three levels lower than you. Alternatively, the Shi Fu can designate another party member as their pupil. If they do so, they have to shape a title veil every day on the chosen member, but both they and their pupil gain an extra point of essence</p><p>and an extra point of ki.</p><p><em>This replaces the rajah’s house of servants class feature.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

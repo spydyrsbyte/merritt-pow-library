@@ -1,0 +1,50 @@
+{
+  "_id": "q5psc0WaQb9uSrat",
+  "_key": "!items!q5psc0WaQb9uSrat",
+  "name": "Medusa Bloodline",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5007000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "tag": "bloodstainedBloodline",
+    "description": {
+      "value": "<p><em>No magical creature is more iconic in Iblydan lore than the medusa. Perhaps your lineage traces back to a medusa, or an ancestor survived a medusa’s petrifying gaze and was forever changed by the experience. However the medusa’s influence entered your bloodline, when you bloodrage, you gain fearsome and ancient powers.</em></p><p>Bonus Feats:</p><ul><li>@UUID[Compendium.pf1.feats.Q1cY8r0Pvb66pMG0]{Alertness}</li><li>@UUID[Compendium.pf1.feats.pmAO1Sni8xx71pLF]{Blind-Fight}</li><li>@UUID[Compendium.pf1.feats.fVRnBIHR4Jq6btvm]{Great Fortitude}</li><li>@UUID[Compendium.pf1.feats.Uuiu3p982omhMEPj]{Improved Initiative}</li><li>@UUID[Compendium.pf1.feats.2aTFNMs3pW6nUBlr]{Improved Unarmed Strike}</li><li>@UUID[Compendium.pf1.feats.O0jbkTJcIji9BNiF]{Intimidating Prowess}</li><li>@UUID[Compendium.pf1.feats.8snLqsJN4LLL00Nq]{Toughness}</li></ul><p>Bonus Spells:</p><ul><li>@UUID[Compendium.pf1.spells.9tww9fc9049h6iqc]{Cause Fear} (7th)</li><li>@UUID[Compendium.pf1.spells.tkjnm3lw7ni82tag]{Resist Energy} (10th)</li><li>@UUID[Compendium.pf1.spells.78kwl5t99j9e8tzh]{Hold Person} (13th)</li><li>@UUID[Compendium.pf1.spells.knyako6zopc1chrv]{Stoneskin} (16th)</li></ul>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "tags": [
+      "Bloodline (Bloodstained Scion)"
+    ],
+    "links": {
+      "supplements": [
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.ZcwCkW7tMn0fNjaQ",
+          "level": 2,
+          "name": "Gaze"
+        },
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.UhCUsc40GGfyLs5n",
+          "level": 20,
+          "name": "True Petrification"
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

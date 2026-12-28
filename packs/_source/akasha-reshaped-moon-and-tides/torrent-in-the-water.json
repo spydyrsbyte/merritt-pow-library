@@ -1,0 +1,119 @@
+{
+  "_id": "xMDYxje0crLh3T2D",
+  "_key": "!items!xMDYxje0crLh3T2D",
+  "name": "Torrent in the Water",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "Qu0StDAIZmUkOrPW",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "surging-shark",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Surging Shark (Stance)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Surging Shark Maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>Adopting a more violent moveset, you are protected by the thrashing of water around you. While in this stance, if the initiator moves 10 ft or more during their turn, attacks made against them have a 20% miss chance. Additionally, attacks as part of Surging Shark maneuvers deal an additional 1d10 damage.</p>\n<p><strong>Call of the Deep:</strong> The miss chance increases to 50% and the damage to 2d10.</p>",
+      "summary": "If you move 10 ft or more, you gain a 20% miss chance. Surging Shark maneuvers deal 1d10 extra damage."
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Moon and Tides",
+        "pages": "9",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "Y1iAebRvoDR3EGcT": {
+        "_id": "Y1iAebRvoDR3EGcT",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "contextNotes": {
+      "694jnHq0": {
+        "target": "ac",
+        "text": "20% miss chance after moving 10 ft. or more (50% in the deep)"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Torrent_in_the_Water",
+      "attackOptions": {
+        "lTENtIu2": {
+          "weaponOnly": true,
+          "label": "Surging Shark maneuver",
+          "maneuver": true,
+          "discipline": "surging-shark",
+          "dice": {
+            "count": "1",
+            "size": "10"
+          },
+          "checked": true
+        },
+        "4ySiVk1a": {
+          "weaponOnly": true,
+          "label": "Surging Shark maneuver in the deep",
+          "maneuver": true,
+          "discipline": "surging-shark",
+          "dice": {
+            "count": "1",
+            "size": "10"
+          }
+        }
+      }
+    }
+  }
+}

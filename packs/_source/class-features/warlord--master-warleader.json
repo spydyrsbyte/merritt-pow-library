@@ -1,0 +1,96 @@
+{
+  "_id": "b1FL20ksqHLCxErK",
+  "_key": "!items!b1FL20ksqHLCxErK",
+  "name": "Master Warleader",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U0EWqhojOpVLboqG",
+  "sort": 1715000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>At 17th level, the warlord's peerless ability in the theater of war has enabled him to utilize the tactical skills of his allies as well as his own with the greatest of speed. The warlord may now use his warleader class feature as a swift action.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "0fb5tKFrZvsDkwNb": {
+        "_id": "0fb5tKFrZvsDkwNb",
+        "name": "Share a Teamwork Feat",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "allies within 30 ft."
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "duration": {
+          "value": "max(1, 3 + @abilities.cha.mod)",
+          "units": "round"
+        }
+      }
+    },
+    "scriptCalls": {
+      "JyxtcF4t": {
+        "_id": "JyxtcF4t",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "masterWarleader"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Warlord",
+      "use": {
+        "0fb5tKFrZvsDkwNb": {
+          "level": 17,
+          "spend": {
+            "tag": "warleader",
+            "cost": 1
+          },
+          "to": "allies",
+          "feet": 30,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.lOnCfi7Y0bDZdhlP",
+              "duration": "3 + @initiation"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

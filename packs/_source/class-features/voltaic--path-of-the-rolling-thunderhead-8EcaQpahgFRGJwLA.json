@@ -1,0 +1,46 @@
+{
+  "_id": "8EcaQpahgFRGJwLA",
+  "_key": "!items!8EcaQpahgFRGJwLA",
+  "name": "Path of the Rolling Thunderhead",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "gtBx8NAgAD1mKqOY",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Voltaic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "4-6",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "description": {
+      "value": "<p>At 4th level and every 4 levels thereafter, a voltaic gains a bonus combat feat in addition to those gained from normal advancement. The voltaic must meet the prerequisites of the selected bonus combat feat.</p><p>Upon reaching 8th level and every 4 levels thereafter, a voltaic can choose to learn a new bonus combat feat in place of a bonus combat feat they have already learned. In effect, the voltaic loses the bonus combat feat in exchange for the new one. The old feat cannot be one that was used as a prerequisite for another feat, prestige class, or other ability. A voltaic can only change one feat at any given level, and must choose whether or not to swap the feat at the time they gain a new bonus combat feat for the level.</p>"
+    },
+    "tag": "pathOfTheRollingThunderhead",
+    "tags": [
+      "Path of the Storm",
+      "Path of the Storm (Voltaic)"
+    ],
+    "links": {
+      "supplements": [
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.nvFNvFGeqYBuwJmF",
+          "level": 4,
+          "name": "Thunderhead Feats"
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

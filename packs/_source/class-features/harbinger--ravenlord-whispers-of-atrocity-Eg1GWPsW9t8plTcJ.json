@@ -1,0 +1,39 @@
+{
+  "_id": "Eg1GWPsW9t8plTcJ",
+  "_key": "!items!Eg1GWPsW9t8plTcJ",
+  "name": "Whispers of Atrocity (Ravenlord)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "XMO8dbtnaJHqCbxq",
+  "sort": 6007000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "whispersOfAtrocity",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>Both the ravenlord and his dark messenger gain the benefits of the ravenlord's whispers of atrocity class feature. This ability otherwise functions as normal.</p><p><em>This ability alters whispers of atrocity.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

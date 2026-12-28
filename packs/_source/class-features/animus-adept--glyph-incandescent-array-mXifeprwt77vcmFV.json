@@ -1,0 +1,32 @@
+{
+  "_id": "mXifeprwt77vcmFV",
+  "_key": "!items!mXifeprwt77vcmFV",
+  "name": "Glyph: Incandescent Array",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "7DcpxXI1BsH1NCwk",
+  "sort": 6032000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "contextNotes": {
+      "tyFE9aNb80OEwcPi": {
+        "target": "ac",
+        "text": "50% miss chance against attackers that rely on sight."
+      }
+    },
+    "tag": "glyphIncandescentArray",
+    "description": {
+      "value": "<p>Bright light and a 50% miss chance against attackers that rely on sight.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

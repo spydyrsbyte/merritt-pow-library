@@ -1,0 +1,33 @@
+{
+  "_id": "zVN2w3DDS6Cf0IQL",
+  "_key": "!items!zVN2w3DDS6Cf0IQL",
+  "name": "Maneuvers (Fiendbound Marauder)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "vlsGQG3d5AWFNYOA",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "maneuvers",
+    "description": {
+      "value": "<p>A fiendbound marauder loses access to the Golden Lion and Iron Tortoise disciplines and adds Black Seraph, Cursed Razor, and Eternal Guardian to her list of available disciplines. She gains Intimidate and Spellcraft as class skills. She otherwise learns, readies, and initiates maneuvers as a standard warder. In addition, the fiendbound marauder's fiend's grip is considered a discipline weapon for the Black Seraph and Cursed Razor disciplines.</p><p><em>This ability alters maneuvers.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

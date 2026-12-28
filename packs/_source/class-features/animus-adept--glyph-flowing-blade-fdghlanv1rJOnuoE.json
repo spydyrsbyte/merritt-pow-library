@@ -1,0 +1,32 @@
+{
+  "_id": "fdghlanv1rJOnuoE",
+  "_key": "!items!fdghlanv1rJOnuoE",
+  "name": "Glyph: Flowing Blade",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "7DcpxXI1BsH1NCwk",
+  "sort": 6014000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "contextNotes": {
+      "aWKIyJFHwzKCRMuJ": {
+        "target": "attack",
+        "text": "Flowing Blade: roll twice against miss chance, take the better result."
+      }
+    },
+    "tag": "glyphFlowingBlade",
+    "description": {
+      "value": "<p>Roll twice against miss chances and use the better result.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

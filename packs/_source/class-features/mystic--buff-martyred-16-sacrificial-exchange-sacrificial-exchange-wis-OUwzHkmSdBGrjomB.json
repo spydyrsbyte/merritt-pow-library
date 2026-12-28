@@ -1,0 +1,31 @@
+{
+  "_id": "OUwzHkmSdBGrjomB",
+  "_key": "!items!OUwzHkmSdBGrjomB",
+  "name": "Sacrificial Exchange (Wis)",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5150000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p>Morale bonus to one ability score.</p>"
+    },
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "KhN8w1lC": {
+        "_id": "KhN8w1lC",
+        "formula": "4 + 2 * gte(@item.level, 20)",
+        "target": "wis",
+        "type": "morale"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

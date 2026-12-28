@@ -1,0 +1,77 @@
+{
+  "_id": "GNHVOLybuFuE9BVM",
+  "_key": "!items!GNHVOLybuFuE9BVM",
+  "name": "Shadow Door",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5187000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 16th level, you can take any part of your movement through shadows, teleporting to another location within 60 feet. This ability functions as @UUID[Compendium.pf1.spells.ojwg1ki98tq8xyh9]{Dimension Door}, except you can’t use shadow door in brightly lit areas. You can teleport in this manner a total of 10 feet per class level each day.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "uses": {
+      "per": "day",
+      "value": 16,
+      "maxFormula": "@class.unlevel"
+    },
+    "actions": {
+      "7WgslCax8skUqH0G": {
+        "_id": "7WgslCax8skUqH0G",
+        "sort": 0,
+        "name": "Shadow Door (10 feet per use)",
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "ft",
+          "value": "60"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    },
+    "tags": [
+      "16th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.g1uHUPFeaD4fmvV3"
+        ],
+        "not": []
+      }
+    }
+  }
+}

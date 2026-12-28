@@ -1,0 +1,90 @@
+{
+  "_id": "LJNCHoE65d0dTD95",
+  "_key": "!items!LJNCHoE65d0dTD95",
+  "name": "Shrug It Off",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "mHv9O2b6nkbBb5Fk",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "primal-fury",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Primal Fury (Counter)</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> One Primal Fury maneuver</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>By relying on his instincts to protect him in the theater of war, the disciple twists and dodges to escape injury in the same manner as an animal can sense danger before it strikes. The initiator makes an opposed Survival check against the attacker's melee or ranged attack roll, including spells or supernatural effects. If the initiator's Survival check equals or exceeds the attack roll, then the attack is negated.</p>",
+      "summary": "Make an opposed Survival check against a foe's attack roll to negate an attack that inflicts hit point damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "79",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "GsvrY7QyvDrURvTU": {
+        "_id": "GsvrY7QyvDrURvTU",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "survival",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Shrug_It_Off"
+    }
+  }
+}

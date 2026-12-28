@@ -1,0 +1,97 @@
+{
+  "_id": "zFgke0hUWbmdncxh",
+  "_key": "!items!zFgke0hUWbmdncxh",
+  "name": "Enduring Zeal",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "z4eLKBTafVyh2Pyd",
+  "sort": 6008000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "NJmIfWKBlSNEXZLq": {
+        "_id": "NJmIfWKBlSNEXZLq",
+        "name": "Zeal (extended)",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "your collective and you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "NkEqIwky": {
+        "_id": "NkEqIwky",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>When the zealot activates his zeal class feature, he can spend up to 1 power point per zealot level to extend the duration of his zeal by a number of rounds equal to the power points spent.</p>"
+    },
+    "tag": "enduringZeal",
+    "tags": [
+      "Conviction"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "NJmIfWKBlSNEXZLq": {
+          "amount": {
+            "max": "@classLevel",
+            "label": "power points"
+          },
+          "spend": {
+            "tag": "powerPoints",
+            "cost": "@amount"
+          },
+          "to": "bearers",
+          "tag": "collectiveMember",
+          "selfToo": true,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.fgiVf27242A01NOG",
+              "level": "1 + floor(@classLevel / 5)",
+              "duration": "1 + @amount"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

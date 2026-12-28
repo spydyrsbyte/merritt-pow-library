@@ -1,0 +1,102 @@
+{
+  "_id": "fXGyRnAGHJB5cVFt",
+  "_key": "!items!fXGyRnAGHJB5cVFt",
+  "name": "Stance of Assured Victory",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "MIrJ6ZrPOFz0pAwu",
+  "sort": 1012000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 10th level, a landsknecht learns the ultimate stance of military combat. As a swift action, he can abandon his current stance to assume the <em>stance of assured victory</em> stance. This ability is considered to be an 8th-level stance of the Mithral Current and Scarlet Throne disciplines. While the landsknecht maintains this stance, he and his allies within 30 feet gain a circumstance bonus on attack rolls equal to his highest initiation modifier. In addition, whenever an opponent within 30 feet of the landsknecht attacks an ally, they provoke an attack of opportunity from any ally other than the target who is also within 30 feet of the landsknecht. This attack of opportunity can be made even if the opponent is not within that ally’s melee reach. An attack can only provoke one such attack of opportunity in this way</p>\n<h3>Silver Crown Strike</h3>\n<p><strong>Discipline:</strong> Scarlet Throne and Mithral Current (Strike)</p>\n<p><strong>Level:</strong> 7</p>\n<p><strong>Prerequisites:</strong> Landsknecht level 7th</p>\n<p><strong>Initiation Action:</strong> 1 standard action</p>\n<p><strong>Range:</strong> Melee attack</p>\n<p><strong>Target:</strong> One creature</p>\n<p><strong>Duration:</strong> Instantaneous</p>\n<p>With a single swing of your blade, you strike your foe with the force of a thousand blows. Although you only swing your sword once, you make a number of attacks with a single weapon against the target as if you had made a full attack against them. These attacks deal weapon damage as normal, except that the damage from all hits is totalled before applying damage reduction, resistances, or immunities. If any of the attacks is a successful critical hit, the total damage from the entire strike is multiplied. You can only confirm one critical hit in this way. If you drew your weapon as part of this strike, you gain a circumstance bonus on critical confirmation rolls for these attacks equal to your initiation modifier.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Landsknecht"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "67-69",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "2uh0rMvZQAy4yLUV": {
+        "_id": "2uh0rMvZQAy4yLUV",
+        "name": "Enter the Stance",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "C89MoAoKhSwnA5go": {
+        "_id": "C89MoAoKhSwnA5go",
+        "name": "Leave the Stance",
+        "sort": 100000,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "WYtS9U42": {
+        "_id": "WYtS9U42",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "stanceOfAssuredVictory"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Landsknecht",
+      "use": {
+        "2uh0rMvZQAy4yLUV": {
+          "stance": true,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.GFEM6EACnKkUIJxb",
+              "level": "@classLevel",
+              "values": {
+                "initiation": "@initiation",
+                "initiator": "@initiator"
+              }
+            }
+          ]
+        },
+        "C89MoAoKhSwnA5go": {
+          "replaces": [
+            "Compendium.merritt-pow-library.class-features.Item.GFEM6EACnKkUIJxb"
+          ]
+        }
+      }
+    }
+  }
+}

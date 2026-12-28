@@ -1,0 +1,120 @@
+{
+  "_id": "uK00CghqI8z4vGKf",
+  "_key": "!items!uK00CghqI8z4vGKf",
+  "name": "Oaken Shield",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "JAiZLBB2NhQyIKqf",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "piercing-thunder",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Piercing Thunder (Counter)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>You shift your weapon's haft into a more defensible position, shielding you from assault. You can initiate this counter in response to a melee or ranged attack being made against you. Your shield bonus to your AC against that attack increases by +4 (if you have no shield bonus to AC, your shield bonus increases to +4).</p>",
+      "summary": "Increase your shield bonus by +4 against one attack."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "136",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "HgTpzv6undtyhHEJ": {
+        "_id": "HgTpzv6undtyhHEJ",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "Kuv73fow": {
+        "name": "Oaken Shield, this turn",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Oaken Shield",
+          "img": "icons/skills/melee/shield-block-gray-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "turn",
+              "end": "turnEnd"
+            },
+            "changes": {
+              "kFEZCzpP": {
+                "_id": "kFEZCzpP",
+                "formula": "@ac.shield.total+4",
+                "target": "sac",
+                "type": "base"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Oaken_Shield"
+    }
+  }
+}

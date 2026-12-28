@@ -1,0 +1,73 @@
+{
+  "_id": "Alx6wfEHOq168QqG",
+  "_key": "!items!Alx6wfEHOq168QqG",
+  "name": "Climactic Butchery",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "flzdq0gmvWrIf8Jl",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "leaden-hyena",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Leaden Hyena (Strike)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee or Ranged</p>\n<p><strong>Target</strong> One creature</p>\n<hr>\n<p>You drive your weapon deep into the foe, ensuring that it won't be getting up any time soon. Make an attack which deals 2d4 additional damage. If the target is reduced to 0 or fewer hit points by this attack, they automatically fail any attempts to stabilize until they are above 1 hp again.</p>",
+      "summary": "Attack deals 2d4 additional damage, target reduced to 0 hit points cannot stabilize."
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "67",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "2d4",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "8BAp5lvh": {
+        "text": "Reduced to 0 or fewer hit points: fails all attempts to stabilize.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Climactic_Butchery"
+    }
+  }
+}

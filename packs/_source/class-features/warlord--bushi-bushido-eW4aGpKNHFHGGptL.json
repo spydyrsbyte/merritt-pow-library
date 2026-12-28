@@ -1,0 +1,133 @@
+{
+  "_id": "eW4aGpKNHFHGGptL",
+  "_key": "!items!eW4aGpKNHFHGGptL",
+  "name": "Bushido",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "MRJQBBlnn6ZFZpRi",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "bushido",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>As a bushi grows in power, he gains access to abilities through the refinement of his spirit and his weapon by adhering to the principles of bushido.</p><p>A stalker bushi can choose to take a bushido in place of a stalker art at 3rd, 7th, 11th, 15th, and 19th levels. This ability does not cause the bushi class template to be incompatible with other archetypes that alter the stalker arts class feature.</p><p>A warlord bushi selects a bushido to gain at 2nd, 5th, 7th, 9th, 11th, and 15th levels.</p><p>A warder bushi selects a bushido to gain at 3rd, 6th, 8th, 13th, 15th, and 19th levels.</p><p>A bushi gains bushidos from the following list:</p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "picks": [
+        {
+          "id": "l6aQHGudBaOEHBqO",
+          "level": 2,
+          "name": "Bushido",
+          "filters": {
+            "tag": [
+              "Bushido"
+            ],
+            "class": [
+              "Warlord"
+            ],
+            "pack": []
+          }
+        },
+        {
+          "id": "NC5rGfAwngKh3GhG",
+          "level": 5,
+          "name": "Bushido",
+          "filters": {
+            "tag": [
+              "Bushido"
+            ],
+            "class": [
+              "Warlord"
+            ],
+            "pack": []
+          }
+        },
+        {
+          "id": "21qHkCN1qAHWPqCL",
+          "level": 7,
+          "name": "Bushido",
+          "filters": {
+            "tag": [
+              "Bushido"
+            ],
+            "class": [
+              "Warlord"
+            ],
+            "pack": []
+          }
+        },
+        {
+          "id": "bZlmDCanLpcbFfsG",
+          "level": 9,
+          "name": "Bushido",
+          "filters": {
+            "tag": [
+              "Bushido"
+            ],
+            "class": [
+              "Warlord"
+            ],
+            "pack": []
+          }
+        },
+        {
+          "id": "UAAPyvVWAjX8BqzX",
+          "level": 11,
+          "name": "Bushido",
+          "filters": {
+            "tag": [
+              "Bushido"
+            ],
+            "class": [
+              "Warlord"
+            ],
+            "pack": []
+          }
+        },
+        {
+          "id": "bHE7IbZZYDAUJODm",
+          "level": 15,
+          "name": "Bushido",
+          "filters": {
+            "tag": [
+              "Bushido"
+            ],
+            "class": [
+              "Warlord"
+            ],
+            "pack": []
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "_id": "lWwlPa4X7BRDUFAk",
+  "_key": "!items!lWwlPa4X7BRDUFAk",
+  "name": "Celestial Warning",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "YDJlZSE7HncZnmpV",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "sagitta-stellaris",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sagitta Stellaris (Counter)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Medium (100 ft. + 10 ft./level)</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> 1 turn</p>\n<hr>\n<p>As a warden of the night sky, you fire an arrow destined to strike those who stray onto the wrong path. You may initiate this counter at any time while a creature you can see within range is taking their turn, as long as they have not already moved more than half their speed. If the creature moves more than half their speed that turn(not including forced movement), or takes any further movement from the charge action after you initiate this counter, you may immediately make a ranged weapon attack against them with a wielded weapon, that automatically hits and deals damage as normal. Alternatively, you may make a ranged trip attempt against them instead of an attack: this is rolled as normal, and does not automatically succeed. Either option takes place during the target's movement, potentially interrupting it. After you initiate this counter, the target creature becomes aware of its effects, and may choose to stop any willing movement, including stopping partway through a charge.</p>",
+      "summary": "Threaten an enemy to stop moving or be struck or tripped."
+    },
+    "sources": [
+      {
+        "title": "Legendary Classes: Sagitta Stellaris",
+        "pages": "5",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "strike": {
+      "weapon": "ranged",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "L3g6e6sV": {
+        "text": "The attack hits automatically, or make a ranged trip attempt.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Celestial_Warning"
+    }
+  }
+}

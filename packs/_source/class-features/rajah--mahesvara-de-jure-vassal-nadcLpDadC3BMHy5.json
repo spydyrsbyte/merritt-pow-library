@@ -1,0 +1,33 @@
+{
+  "_id": "nadcLpDadC3BMHy5",
+  "_key": "!items!nadcLpDadC3BMHy5",
+  "name": "De Jure Vassal",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "KD1zXhaRzf4BGSqX",
+  "sort": 6008000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "deJureVassal",
+    "description": {
+      "value": "<p>At 10th level the mahesvara gains a phantom copy of the treasures they have adorned upon their servants. They treat these copies as if they were attached to a veil invested with essence equal to 1/2 their essence cap (rounded down).</p><p><em>This ability replaces Warrior of the Court.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

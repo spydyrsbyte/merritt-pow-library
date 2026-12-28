@@ -1,0 +1,76 @@
+{
+  "_id": "ZeTmHBryVmmaJCbd",
+  "_key": "!items!ZeTmHBryVmmaJCbd",
+  "name": "Strike Through Shadow",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5186000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 12th level, you can declare a single melee attack as a strike through shadow. This attack moves through its target’s shadow and strikes from below or inside its armor. You make this attack against the target’s touch AC.</p>\n<p>You can use this ability once per day, plus an additional time per day each at 15th and 18th levels.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "uses": {
+      "per": "day",
+      "value": 1,
+      "maxFormula": "1 + gte(@class.unlevel, 15) + gte(@class.unlevel, 18)"
+    },
+    "actions": {
+      "Gk9EJjp9PbnMGdRL": {
+        "_id": "Gk9EJjp9PbnMGdRL",
+        "sort": 0,
+        "name": "Strike Through Shadow",
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "one melee attack against touch AC"
+        }
+      }
+    },
+    "tags": [
+      "12th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.g1uHUPFeaD4fmvV3"
+        ],
+        "not": []
+      }
+    }
+  }
+}

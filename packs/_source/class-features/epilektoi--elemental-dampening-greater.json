@@ -1,0 +1,42 @@
+{
+  "_id": "VKfWBmnFAIEGawPE",
+  "_key": "!items!VKfWBmnFAIEGawPE",
+  "name": "Elemental Dampening, Greater",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "StYFnC7d359oHJjh",
+  "sort": 3003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "class": "epilektoi",
+    "tags": [
+      "Implacability"
+    ],
+    "description": {
+      "value": "<p><strong>Prerequisites:</strong> Elemental dampening, epilektoi level 10th</p>\n<p><strong>Benefit:</strong> One of the resistances from the epilektoi's elemental dampening implacability becomes immunity.</p>\n<p><strong>Special:</strong> This implacability may be taken more than once. Each time, the epilektoi gains immunity to another element.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "4-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "tag": "elementalDampeningGreater"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Epilektoi_Implacability"
+    }
+  }
+}

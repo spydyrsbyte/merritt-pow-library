@@ -1,0 +1,44 @@
+{
+  "_id": "aSY3SrH8rbwBINtf",
+  "_key": "!items!aSY3SrH8rbwBINtf",
+  "name": "Threatening Demeanor",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "MIrJ6ZrPOFz0pAwu",
+  "sort": 102000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>A landsknecht’s fierce reputation and extensive training follows them wherever they go. Even unarmed, they engender fear and awe from those around them. Starting at 1st level, a landsknecht is considered to be threatening all squares within reach of his weapon, even if it is sheathed.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Landsknecht"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "67-69",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "Yn0s7RpgSb7uc8K5": {
+        "target": "effect",
+        "text": "Threatens all squares within reach of a sheathed weapon."
+      }
+    },
+    "tag": "threateningDemeanor"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Landsknecht"
+    }
+  }
+}

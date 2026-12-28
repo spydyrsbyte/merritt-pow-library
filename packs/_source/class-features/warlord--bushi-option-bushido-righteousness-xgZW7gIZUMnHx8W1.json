@@ -1,0 +1,56 @@
+{
+  "_id": "xgZW7gIZUMnHx8W1",
+  "_key": "!items!xgZW7gIZUMnHx8W1",
+  "name": "Righteousness",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "MRJQBBlnn6ZFZpRi",
+  "sort": 6011000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "righteousness",
+    "description": {
+      "value": "<p>The bushi knows right from wrong on an inherent, instinctual level. He can gains the ability to use detect chaos, detect evil, detect good, and detect law as spell-like abilities at-will, with a caster level equal to his initiator level.</p>"
+    },
+    "tags": [
+      "Bushido"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

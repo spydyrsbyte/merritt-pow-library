@@ -1,0 +1,330 @@
+{
+  "_id": "fkuBShpcHbpcGJhr",
+  "_key": "!items!fkuBShpcHbpcGJhr",
+  "name": "Mystic",
+  "type": "class",
+  "img": "icons/skills/melee/weapons-crossed-swords-black-gray.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "base",
+    "tag": "mystic",
+    "hd": 8,
+    "bab": "med",
+    "skillsPerLevel": 4,
+    "savingThrows": {
+      "fort": {
+        "value": "low"
+      },
+      "ref": {
+        "value": "low"
+      },
+      "will": {
+        "value": "high"
+      }
+    },
+    "classSkills": [
+      "acrobatics",
+      "craft",
+      "intimidate",
+      "knowledge.arcana",
+      "knowledge.dungeoneering",
+      "knowledge.engineering",
+      "knowledge.geography",
+      "knowledge.history",
+      "knowledge.local",
+      "knowledge.nature",
+      "knowledge.nobility",
+      "knowledge.planes",
+      "knowledge.religion",
+      "perception",
+      "perform",
+      "profession",
+      "senseMotive",
+      "spellcraft",
+      "stealth",
+      "useMagicDevice"
+    ],
+    "wealth": "4d6 * 10",
+    "description": {
+      "value": "<p>Born with an untamed magical power buried deep within his soul, the mystic is a warrior who, much like a sorcerer, is filled with untapped energies. This power however, is too primal and unstable, and is difficult to be formed effectively into a spell. By following a martial medium to tame this energy, the mystic is able to shape his wild power into martial maneuvers and this allows him to discover the deeper mysteries of his own inborn power.</p>\n<p><strong>Adventures:</strong> Most mystics adventure to stretch the limits of their powers, learning to master the mysteries within their souls. Some do it to express their power in ways that suit their ethics, for good or for ill, and others travel to find others like themselves, to study and train with and hope to eventually learn more about why they are the way they are.</p>\n<p><strong>Characteristics:</strong> Mystics tend to be a very introspective lot, wielding a power so foreign to most with an intuitive sense of understanding. Many mystics follow ascetic lifestyles, hoping that the order and abstaining of life's vices will help them control their power. Others embrace their wild energies and move with the moment, pausing to reflect at the end of the day as to what drives their motivations.</p>\n<p><strong>Alignment:</strong> Any. Mystics do not follow any ethical or moral path, and choose their own destiny. Some cling to lawful alignments to master their powers, and others embrace chaotic alignments to freely express their talents.</p>\n<p><strong>Religion:</strong> Mystics who follow religion often find their faith with gods of battle, nature, magic, or freedom.</p>\n<p><strong>Background:</strong> Mystics universally have one thing in common, and that's a magical creature or magic-using being in their near family history. This power is an inherited consequence of such relation, and while it is not widely understood why it has chosen to manifest in such a way, the mystic's wild power is usually an expression of this relation's own power. Mystics are born, and must train to master their energies.</p>\n<p><strong>Races:</strong> Any member of any race could be a mystic, provided they had the ancestry and proper training available. Most commonly they are of the human, elven, and gnome races. Among monster races, kobolds and their draconic bloodlines are among the first and foremost experts in the realm of mysticism, and many fey or elemental blooded creatures as well.</p>\n<p><strong>Other Classes:</strong> Mystics tend to chafe with sorcerers around, as they see each other as failed expressions of the other. Otherwise, mystics find the most in common with rangers and monks for either their freedom or their discipline. Wizards find them interesting and enjoy studying their powers, and martially inclined characters find them to be steady and useful allies.</p>\n<p>A mystic will often find themselves in the role of both striker and party supporter. The glyphs they manifest will aid themselves and their allies, as their animus builds power and strength. Not as hardy as other warriors, however, mystics will find themselves needing the protection of their more robust allies from time to time.</p>\n<p><strong>Abilities:</strong> Wisdom is the primary attribute for the mystic, and this determines factors of their class features, maneuver saving throws, and their animus. As martial characters, a good Strength or Dexterity will help their ability to fight and a good Constitution score helps with their otherwise modest hit points.</p>\n<p><strong>Starting Age:</strong> Intuitive.</p>\n<p><strong>Starting Wealth:</strong> 4d6 × 10 gp (average 140 gp.) In addition, each character begins play with an outfit worth 10 gp or less.</p>\n<p><strong>Hit Die:</strong> d8.</p>\n<p><strong>Class Skills:</strong> The mystic's class skills are Acrobatics (Dex), Autohypnosis (Wis), Craft (Int), Intimidate (Cha), Knowledge (all) (Int), Perception (Wis), Perform (Cha), Profession (Wis), Sense Motive (Wis), Spellcraft (Int), Stealth (Dex), and Use Magic Device (Cha).</p>\n<p><strong>Skill Ranks per Level:</strong> 4 + Int modifier.</p>\n<p>All of the following are class features of the Mystic.</p><h3>Weapon and Armor Proficiency</h3><p>A mystic is proficient with all simple and martial weapons, katanas and wakizashis, and with light armor and shields (except tower shields).</p>"
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "9-15",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "links": {
+      "supplements": [
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.dvxb97lH8bWrsctv"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.SiUCFUY7zqC0QWtz"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.Ch7oR7UpWGJkZkH5"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.qU3sHd5T1sr8Jn29"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.oxjV2xUR6BckeSq8"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.uS9TDsj4yFoDeKsi"
+        },
+        {
+          "level": 2,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.mixxNeoqFiH5kDaJ"
+        },
+        {
+          "level": 2,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.smE0A0OPSxHbgqqm"
+        },
+        {
+          "level": 3,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.gHwpcQSskpEVCNcu"
+        },
+        {
+          "level": 4,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.EHEnyxSXn0FVj1Kb"
+        },
+        {
+          "level": 5,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.eoGhFWfUjnLXjZvz"
+        },
+        {
+          "level": 6,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.sAAKBIlx4lUX5CTW"
+        },
+        {
+          "level": 9,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.SEy69P0yhrISNTpe"
+        },
+        {
+          "level": 15,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.5vqORyIS35tJGHrE"
+        },
+        {
+          "level": 20,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.Op9ZI1B2dT8e1yfB"
+        }
+      ]
+    },
+    "weaponProf": [
+      "simple",
+      "martial",
+      "Katana",
+      "Wakizashi"
+    ],
+    "armorProf": [
+      "lgt",
+      "shl"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Mystic",
+      "sourcebook": "merritt-pow.path-of-war-expanded",
+      "initiator": {
+        "level": {
+          "delta": {
+            "1": {
+              "maneuvers": {
+                "known": 7,
+                "readied": 5,
+                "stances": 1,
+                "granted": {
+                  "initial": 2,
+                  "total": 2
+                }
+              }
+            },
+            "2": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 1
+              }
+            },
+            "3": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 0,
+                "granted": {
+                  "initial": 0,
+                  "total": 1
+                }
+              }
+            },
+            "4": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "5": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 1
+              }
+            },
+            "6": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 0,
+                "granted": {
+                  "initial": 0,
+                  "total": 1
+                }
+              }
+            },
+            "7": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "8": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "9": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 1,
+                "granted": {
+                  "initial": 0,
+                  "total": 1
+                }
+              }
+            },
+            "10": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "11": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 1
+              }
+            },
+            "12": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 0,
+                "granted": {
+                  "initial": 0,
+                  "total": 1
+                }
+              }
+            },
+            "13": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "14": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "15": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 1,
+                "granted": {
+                  "initial": 0,
+                  "total": 1
+                }
+              }
+            },
+            "16": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "17": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "18": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 1,
+                "granted": {
+                  "initial": 0,
+                  "total": 1
+                }
+              }
+            },
+            "19": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "20": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 0,
+                "granted": {
+                  "initial": 0,
+                  "total": 1
+                }
+              }
+            }
+          }
+        },
+        "modifier": "wis",
+        "access": "granted",
+        "animus": "mystic"
+      }
+    }
+  }
+}

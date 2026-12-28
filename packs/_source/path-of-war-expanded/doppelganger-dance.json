@@ -1,0 +1,90 @@
+{
+  "_id": "FC7ZVFIAz3UBFC28",
+  "_key": "!items!FC7ZVFIAz3UBFC28",
+  "name": "Doppelganger Dance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "5NmXHJgPMtFpEE5C",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "shattered-mirror",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Shattered Mirror (Stance)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>With supernatural alacrity, you mimic your foes' movements, preventing them from escaping you. While you maintain this stance, whenever an adjacent opponent takes a 5-foot step to leave one of your threatened squares, you may immediately take a 5-foot step towards that opponent, even if you have already moved or taken a 5-foot step this round. Whenever you use this ability, your movement speeds during your next turn are reduced by 5 feet.</p>",
+      "summary": "You can follow when opponents make 5-foot steps."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "149",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "2hzWChkKanw58Nmg": {
+        "_id": "2hzWChkKanw58Nmg",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Doppelganger_Dance"
+    }
+  }
+}

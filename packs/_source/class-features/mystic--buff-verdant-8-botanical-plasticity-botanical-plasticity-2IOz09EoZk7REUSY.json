@@ -1,0 +1,33 @@
+{
+  "_id": "2IOz09EoZk7REUSY",
+  "_key": "!items!2IOz09EoZk7REUSY",
+  "name": "Botanical Plasticity",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5024000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p>Reach is 5 feet greater until the end of your turn.</p>"
+    },
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "turnEnd"
+    },
+    "changes": {
+      "F9aSSphB": {
+        "_id": "F9aSSphB",
+        "formula": "5",
+        "target": "reach",
+        "type": "untyped"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,88 @@
+{
+  "_id": "eMtiTfxnCTec5dFp",
+  "_key": "!items!eMtiTfxnCTec5dFp",
+  "name": "Crown of the Moon Queen",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "WhH3Din9HxiA8Tf9",
+  "sort": 6008000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "GQuFSW02EQXyzJW8": {
+        "_id": "GQuFSW02EQXyzJW8",
+        "name": "Expend for the Counter",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "1",
+            "per": "round"
+          }
+        }
+      }
+    },
+    "scriptCalls": {
+      "l1OEcg2x": {
+        "_id": "l1OEcg2x",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>When the rajah readies her maneuvers, she chooses one counter she knows. Once per round, she can expend a readied rajah maneuver of that counter's level or higher to initiate that counter through her vassalage class feature. Using a counter this way does not require an action.</p><p>In addition, a rajah may use her rajah level in place of her base attack bonus for the purposes of meeting requirements and prerequisites.</p>"
+    },
+    "tag": "crownOfTheMoonQueen",
+    "tags": [
+      "The Crossroads"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "GQuFSW02EQXyzJW8": {
+          "initiate": {
+            "types": [
+              "strike",
+              "boost",
+              "counter"
+            ],
+            "count": 1
+          },
+          "note": "The chosen maneuver is expended to initiate the counter picked when maneuvers were readied, through a vassal."
+        }
+      }
+    }
+  }
+}

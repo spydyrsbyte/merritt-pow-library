@@ -1,0 +1,62 @@
+{
+  "_id": "N1w30tpvtDGZiVJT",
+  "_key": "!items!N1w30tpvtDGZiVJT",
+  "name": "Veilsworn Strike",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "YdrctnBAxYx8GL0S",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "peelQJM3dYDDwOZB": {
+        "_id": "peelQJM3dYDDwOZB",
+        "name": "Veilsworn Strike",
+        "sort": 0,
+        "activation": {
+          "type": "immediate"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "tag": "veilswornStrike",
+    "description": {
+      "value": "<p>Starting at 13th level, whenever the veiled lord scores a critical hit with any of his strikes or gambits, he may choose to activate his veiled legion ability as an immediate action. If his veiled legion ability is already active when he scores a critical hit with any of his strikes or gambits, he instead extends its duration for 3 additional rounds.</p><p><em>This replaces the improved warleader ability normally gained at 13th level.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,49 @@
+{
+  "_id": "wPM54xoZqooSene8",
+  "_key": "!items!wPM54xoZqooSene8",
+  "name": "Anointed Form",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "StYFnC7d359oHJjh",
+  "sort": 3000000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "class": "epilektoi",
+    "tags": [
+      "Implacability"
+    ],
+    "description": {
+      "value": "<p><strong>Benefit:</strong> The epilektoi adds their initiation modifier to their Constitution modifier when determining the total amount of hit points they gain when taking levels in the epilektoi class (add this bonus retroactively to previous levels). They may not add their initiation modifier to their hit points more than once (such as by having the Altered Life feat).</p>"
+    },
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "4-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "changes": {
+      "NPNCNWeE": {
+        "_id": "NPNCNWeE",
+        "formula": "max(0, @abilities.wis.mod) * @class.unlevel",
+        "target": "mhp",
+        "type": "untyped"
+      }
+    },
+    "tag": "anointedForm"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Epilektoi_Implacability"
+    }
+  }
+}

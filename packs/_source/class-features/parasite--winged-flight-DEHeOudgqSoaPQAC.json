@@ -1,0 +1,63 @@
+{
+  "_id": "DEHeOudgqSoaPQAC",
+  "_key": "!items!DEHeOudgqSoaPQAC",
+  "name": "Winged Flight",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "X96OD09ELoWLiaVp",
+  "sort": 6103000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "changes": {
+      "XWkLFroo": {
+        "_id": "XWkLFroo",
+        "formula": "@movement.land.base",
+        "target": "flySpeed",
+        "type": "base"
+      },
+      "QH0kAcNS": {
+        "_id": "QH0kAcNS",
+        "formula": "-1",
+        "target": "flyManeuverability",
+        "type": "untyped"
+      }
+    },
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The parasite's wings become adapted for flight, granting them a fly speed equal to their base land speed with poor maneuverability. If you take this mutation a second time, this fly speed doubles and your maneuverability improves to good. You must be at least 10th level and possess the Natural Attacks (wings) mutation to select this mutation.</p>"
+    },
+    "tag": "wingedFlight",
+    "tags": [
+      "Mutation"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 10,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.class-features.Item.GzWXP4fKwMXM6lz0"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "_id": "lyCA8jqj8pxclAJ1",
+  "_key": "!items!lyCA8jqj8pxclAJ1",
+  "name": "Expansive Reading",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "oyU2WgfDQXl2ACED",
+  "sort": 207000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 2nd level, an empathic armsmaster gains the ability to read many creatures quickly and easily. When he reads a creature's emotions as a full-round action, the empathetic armsmaster may read a number of creatures equal to his initiation modifier that he can see within 30 feet. He may also read a single creature as a swift action, but does not regain maneuvers when doing so.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Empathic Armsmaster"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Adepts of the Inward Eye",
+        "pages": "5-8",
+        "publisher": "Total Party Kill Games"
+      }
+    ],
+    "actions": {
+      "jb0uYVQRJx8dcJ4k": {
+        "_id": "jb0uYVQRJx8dcJ4k",
+        "name": "Read Several Creatures",
+        "sort": 0,
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "creatures you can see"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "fCyGfMLxxYCWXEAi": {
+        "_id": "fCyGfMLxxYCWXEAi",
+        "name": "Read One Creature",
+        "sort": 100000,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "unlimited"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "gKDWHqDo": {
+        "_id": "gKDWHqDo",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "expansiveReading"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Empathic_Armsmaster",
+      "use": {
+        "jb0uYVQRJx8dcJ4k": {
+          "to": "targets",
+          "max": "max(1, @initiation)",
+          "feet": 30,
+          "recover": 1,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.GzYOCmyjOHAqjk1I",
+              "duration": "ifelse(gte(@classLevel, 6), 60, 1)",
+              "unique": true
+            }
+          ]
+        },
+        "fCyGfMLxxYCWXEAi": {
+          "to": "target",
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.GzYOCmyjOHAqjk1I",
+              "duration": "ifelse(gte(@classLevel, 6), 60, 1)",
+              "unique": true
+            }
+          ]
+        }
+      }
+    }
+  }
+}

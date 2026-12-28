@@ -1,0 +1,141 @@
+{
+  "_id": "Fg1BcxSkmkqCdQvU",
+  "_key": "!items!Fg1BcxSkmkqCdQvU",
+  "name": "Cornered Rat",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "OZ69GPcKdT6rnoDF",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "roaring-mouse",
+    "level": 4,
+    "prerequisite": 0,
+    "descriptors": [
+      "Trick"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Roaring Mouse (Counter) [Trick]</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> None</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> Two or more creatures</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>You show your true ferocity when backed into a corner. You may initiate this counter whenever you are threatened by at least two opponents. Make an Escape Artist check and compare it to the AC of each opponent threatening you, up to a number of opponents equal to your initiation modifier. If successful, you may deal damage as if you hit them with a normal melee attack and each target is Tricked for a number of rounds equal to your initiation modifier. Additionally, you may perform one of the following actions against every opponent you hit. You may perform a different action against each target if you wish.</p>\n<ul><li>Perform a dirty trick, using the result of your Escape Artist check as your CMB roll when determining the duration and other effects of the dirty tricks.</li><li>Knock the foe prone.</li><li>Perform a disarm or steal maneuver, using the result of your Escape Artist check as your CMB roll when determining the effects of the disarm or steal maneuver.</li></ul>",
+      "summary": "Escape Artist to deal damage to surrounding enemies, trick struck foes, then dirty trick, disarm, steal, or knock prone."
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "26",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "OaAYP3rRCcJlFJBI": {
+        "_id": "OaAYP3rRCcJlFJBI",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "melee"
+        },
+        "target": {
+          "value": "Two or more creatures"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "escapeArtist",
+      "bonus": ""
+    },
+    "effects": {
+      "VbRKQA2E": {
+        "name": "Tricked",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Tricked",
+          "img": "icons/skills/melee/shield-block-gray-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiation",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Tricked.</p>"
+            }
+          },
+          "flags": {}
+        }
+      },
+      "L059myAo": {
+        "name": "Prone",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Prone (Cornered Rat)",
+          "img": "icons/skills/melee/shield-block-gray-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "conditions": [
+              "prone"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Cornered_Rat"
+    }
+  }
+}

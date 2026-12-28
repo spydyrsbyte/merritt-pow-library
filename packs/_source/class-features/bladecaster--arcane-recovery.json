@@ -1,0 +1,88 @@
+{
+  "_id": "w2uRHxN4LFXDL4vE",
+  "_key": "!items!w2uRHxN4LFXDL4vE",
+  "name": "Arcane Recovery",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FqozexpMaXYlMZUD",
+  "sort": 306000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 3rd level, a bladecaster knows how to expend his magic to enhance his fighting and his arcane ability simultaneously. As a free action, the character may expend a prepared spell or spell slot to recover an expended maneuver. The bladecaster sacrifices a prepared arcane spell or spell slot of a level equal to or great than the maneuver level to be recovered, and the maneuver is instantly recovered. While suffused with arcane energies for maneuver recovery, the bladecaster gains a +2 circumstance bonus to his caster level on the next arcane spell he casts (within one minute of using arcane recovery; multiple recoveries do not stack or accrue multiple uses).</p>"
+    },
+    "associations": {
+      "classes": [
+        "Bladecaster"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "141-144",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "TwS5JTT7r9qG3dxN": {
+        "_id": "TwS5JTT7r9qG3dxN",
+        "name": "Recover a Maneuver",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "LqpagYCB": {
+        "_id": "LqpagYCB",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "arcaneRecovery",
+    "showInCombat": true
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Bladecaster",
+      "use": {
+        "TwS5JTT7r9qG3dxN": {
+          "slot": {
+            "kinds": [
+              "arcane"
+            ]
+          },
+          "recover": 1,
+          "recoverOnly": true,
+          "recoverLevel": "@slot",
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.1nVpgwsORmEX8tfo"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

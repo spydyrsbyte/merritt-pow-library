@@ -1,0 +1,46 @@
+{
+  "_id": "iENpDJHAHRcLNNeb",
+  "_key": "!items!iENpDJHAHRcLNNeb",
+  "name": "Stances Known (Umbral Blade)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "GFGdZ9PZ9rGt7LnH",
+  "sort": 101000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>At 3rd level and again at 5th level and 9th level, an umbral blade learns a new stance from any of the disciplines available to him as an umbral blade. He must meet the stance's prerequisites to learn it.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Umbral Blade"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "149-151",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Umbral_Blade"
+    }
+  }
+}

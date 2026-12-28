@@ -1,0 +1,90 @@
+{
+  "_id": "oU9ZoBdDa7MvgFIr",
+  "_key": "!items!oU9ZoBdDa7MvgFIr",
+  "name": "Watch This Idiot",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FXUBousSM7NHrdJF",
+  "sort": 6027000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "m4JETZaobUJGBSlW": {
+        "_id": "m4JETZaobUJGBSlW",
+        "name": "Inform",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "5HyJGRGai9m68Two": {
+        "_id": "5HyJGRGai9m68Two",
+        "name": "Create Popcorn (servants)",
+        "sort": 100000,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "ovNusS7OQWXPHzi0": {
+        "_id": "ovNusS7OQWXPHzi0",
+        "name": "Secluded Recliner (servants)",
+        "sort": 200000,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "abilityType": "sp",
+    "description": {
+      "value": "<p>You gain the ability to cast Inform at will as a spell-like ability. Your <em>unseen servants </em>gain the ability to cast Create Popcorn and Secluded Recliner as a spell like ability at will.</p>"
+    },
+    "tag": "watchThisIdiot",
+    "tags": [
+      "Heraldry"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

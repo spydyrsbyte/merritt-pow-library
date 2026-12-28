@@ -1,0 +1,73 @@
+{
+  "_id": "wnO6YWnNibtGWdN7",
+  "_key": "!items!wnO6YWnNibtGWdN7",
+  "name": "Offensive Roll",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "CxgX2S63C5iu5kxU",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "thrashing-dragon",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Thrashing Dragon (Strike)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 full round action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>As the disciple moves by his opponent, he may drop into a tumbling roll and strike at it from a surprising angle. The initiator must move at least 10 ft. alongside an enemy (which provokes attacks of opportunity unless the initiator is using Acrobatics to tumble) and make a Acrobatics check with a DC equal to the target's Armor Class. If successful, the target is considered flat-footed and the strike inflicts an additional 1d6 points of damage. The character initiating this maneuver may move up to his full base speed, making the attack along any point of the moment.</p>",
+      "summary": "Move by an opponent and make a Acrobatics check against target’s AC, if successful, the target is flat-footed and the strike inflicts +1d6 points of damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "110",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "1d6",
+      "damageTypes": [],
+      "activation": "full",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "acrobatics",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "WhqSxq7F": {
+        "text": "Resolves against the flat-footed armor class.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Offensive_Roll"
+    }
+  }
+}

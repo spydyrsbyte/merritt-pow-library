@@ -1,0 +1,34 @@
+{
+  "_id": "MlhQQGEKp8QAf1pm",
+  "_key": "!items!MlhQQGEKp8QAf1pm",
+  "name": "Superior Reach",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "MIrJ6ZrPOFz0pAwu",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "turnStart"
+    },
+    "changes": {
+      "96vbbEPZ": {
+        "_id": "96vbbEPZ",
+        "formula": "5",
+        "target": "reach",
+        "type": "untyped"
+      }
+    },
+    "tag": "superiorReachBuff",
+    "description": {
+      "value": "<p>5 more feet of melee reach with one weapon wielded in one hand.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

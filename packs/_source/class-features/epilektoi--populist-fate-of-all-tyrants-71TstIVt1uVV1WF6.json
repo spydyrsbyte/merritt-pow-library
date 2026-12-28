@@ -1,0 +1,57 @@
+{
+  "_id": "71TstIVt1uVV1WF6",
+  "_key": "!items!71TstIVt1uVV1WF6",
+  "name": "Fate of All Tyrants",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "fMg2I5jnlya7ViFW",
+  "sort": 6009000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "actions": {
+      "59XVN6Ct9FF4c7OD": {
+        "_id": "59XVN6Ct9FF4c7OD",
+        "name": "Fate of All Tyrants",
+        "sort": 0,
+        "activation": {
+          "type": "immediate"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "1"
+        }
+      }
+    },
+    "uses": {
+      "per": "combat",
+      "value": 3,
+      "maxFormula": "1"
+    },
+    "tag": "fateOfAllTyrants",
+    "description": {
+      "value": "<p>At 5th level, when a blood bonded ally is reduced to 0 hit points, the populist may use an immediate action to move up to their speed and initiate a strike. The strike deals double damage and has its DC (if any) increased by 4. The populist may use this ability once per encounter.</p><p><em>This ability replaces patient counterpoint.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

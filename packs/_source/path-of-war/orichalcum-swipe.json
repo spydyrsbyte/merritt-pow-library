@@ -1,0 +1,73 @@
+{
+  "_id": "wZkjnL8NU5pXYXOQ",
+  "_key": "!items!wZkjnL8NU5pXYXOQ",
+  "name": "Orichalcum Swipe",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "1EVrH0JljGO6tpWJ",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "golden-lion",
+    "level": 7,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Golden Lion (Strike)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> 3 Golden Lion maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>A Golden Lion disciple shapes the very nature of war, and this technique allows him to direct his foes through his allies' blades as easily as a knife through bread. With a mighty cry and a tremendously potent attack, the disciple ruins his foe. The initiator makes a melee attack inflicting an additional 12d6 points of damage, and forces the foe to move up to twice the target's base speed in the direction of the initiator's choosing in a straight line. If the target is incapable of movement, then the target simply takes the damage as normal. This movement provokes attacks of opportunity to all those capable of making them against the target except for the initiator of this maneuver.</p>",
+      "summary": "Melee attack inflicts an additional 12d6 points of damage, target makes up to a full move in a direction of your choosing."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "68",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "12d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "LZyNpV4r": {
+        "text": "The target moves up to twice its speed in a straight line and provokes.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Orichalcum_Swipe"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "_id": "AE94E3T4QloMP8KT",
+  "_key": "!items!AE94E3T4QloMP8KT",
+  "name": "Powers Known",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "uKZ4B2u7gVOYTfUl",
+  "sort": 102000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>At every level but 1st and 6th, an awakened blade gains additional power points per day and access to new powers as if he had also gained a level in whatever manifesting class he belonged to before he added the prestige class. He does not, however, gain any other benefit a character of that class would have gained (bonus feats, metapsionic or item creation feats, and so on). This essentially means that he adds the level of awakened blade to the level of whatever manifesting class the character has, and then determines power points per day, powers known, and manifester level accordingly.</p>\n<p>If a character had more than one manifesting class before he became an awakened blade, he must decide to which class he adds the new level of awakened blade for the purpose of determining power points per day, powers known, and manifester level.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Awakened Blade"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "137-139",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Awakened_Blade"
+    }
+  }
+}

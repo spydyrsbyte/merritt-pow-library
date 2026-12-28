@@ -1,0 +1,115 @@
+{
+  "_id": "uOZq8RxAcOw8EMoA",
+  "_key": "!items!uOZq8RxAcOw8EMoA",
+  "name": "Decree of Mercy",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "dpmL6rIAEca3V1xs",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "radiant-dawn",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Radiant Dawn (Counter)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Prerequisites</strong> None</p>\n<p><strong>Initiation Action</strong> immediate action</p>\n<p><strong>Range</strong> Close (25 ft. + 5 ft./2 levels)</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> 1 round or until discharged</p>\n<hr>\n<p>A simple look and gesture can weaken one’s resolve to kill. You can initiate this counter in response to a creature making any action within close range (25 feet + 5 feet per 2 initiator levels). The next time the target uses an eﬀect which deals hit point damage, the damage is nonlethal. If the effect targets or includes a creature that is immune to nonlethal, the effect instead deals half damage to that creature.</p>\n<p><strong>Essence:</strong> Each point of essence invested into this counter causes another instance of damage from your target to deal nonlethal damage.</p>",
+      "summary": "Cause an attack to become nonlethal."
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "tjW1088HwtE9NFXi": {
+        "_id": "tjW1088HwtE9NFXi",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "One creature"
+        },
+        "duration": {
+          "units": "seeText"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "4BGe4quH": {
+        "name": "Nonlethal damage",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Nonlethal damage",
+          "img": "icons/skills/melee/shield-block-gray-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>The next damaging effect used deals nonlethal damage.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Decree_of_Mercy"
+    }
+  }
+}

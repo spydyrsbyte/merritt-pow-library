@@ -1,0 +1,44 @@
+{
+  "_id": "gVe61KFvkl4lKYxO",
+  "_key": "!items!gVe61KFvkl4lKYxO",
+  "name": "Mount",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "BmkGRdHSPeavY5Uh",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "mount",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 1st level, a hussar gains the service of a loyal and trusty steed to carry him into battle. This mount functions as a druid's animal companion, using the hussar's level as his effective druid level. The creature must be one that he is capable of riding and is suitable as a mount. A Medium-sized hussar can select a camel or a horse. A Small-sized hussar can select a pony or wolf, but can also select a boar or a dog if he is at least 4th level. At the GM's options, other animals may be suitable mounts for a hussar to select.</p><p>A hussar's bond with his mount is strong, with the pair learning to anticipate each other's moods and moves. A hussar does not take an armor check penalty on Ride checks while riding his mount. The mount is always considered combat trained and begins play with Light Armor Proficiency as a bonus feat.</p><p>Should a hussar's mount die, he may find another mount to serve him after 1 week of mourning.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

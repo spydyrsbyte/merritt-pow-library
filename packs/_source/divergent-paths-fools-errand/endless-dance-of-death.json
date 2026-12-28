@@ -1,0 +1,73 @@
+{
+  "_id": "ga72H3RNNDC7q1pY",
+  "_key": "!items!ga72H3RNNDC7q1pY",
+  "name": "Endless Dance of Death",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "MqX9J6X0ARzAkfTU",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "fools-errand",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Fool's Errand (Strike)</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Fool's Errand maneuvers</p>\n<p><strong>Initiation Action</strong> 1 full-round action</p>\n<p><strong>Range</strong> Melee or ranged attack (see text)</p>\n<p><strong>Target</strong> See text</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>There is seemingly no end to your assault. As part of this strike, make three attacks with weapons you are wielding and three unarmed strike attacks. You take a –2 penalty on your attack rolls during this strike. These attacks can be made against any valid targets for an attack (such as creatures, objects, or squares), and can be made in any order. After each attack, you may move up to 10 feet without provoking attacks of opportunity. In addition, you may move up to your speed before or after resolving this strike. Unlike the previous movement, this movement provokes attacks of opportunity as normal.</p>",
+      "summary": "Make three weapon attacks and three unarmed strikes, moving before, after, or between attacks."
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Fool's Errand",
+        "pages": "11",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "-2",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "full",
+      "attacks": "6",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "Gqr2oLW7": {
+        "text": "Three attacks with weapons and three unarmed strikes.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Endless_Dance_of_Death"
+    }
+  }
+}

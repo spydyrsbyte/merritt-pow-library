@@ -1,0 +1,46 @@
+{
+  "_id": "X9H2KxMqdSoKHa6r",
+  "_key": "!items!X9H2KxMqdSoKHa6r",
+  "name": "Staff of the Sky Sovereign",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "wdDSsSQFB9vEaCYz",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "staffOfTheSkySovereign",
+    "description": {
+      "value": "<p>When making an attack with a spell cast through their arcane vassalage class feature, the abhyasi may use their casting modifier in place of their Strength or Dexterity modifiers on their attack rolls. Spells cast by the abhyasi through their arcane vassalage class feature deal an additional 1 point of damage per damage die of the spell. This damage is of the same type as the spell.</p>"
+    },
+    "tags": [
+      "Abhyasi's Crossroads"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

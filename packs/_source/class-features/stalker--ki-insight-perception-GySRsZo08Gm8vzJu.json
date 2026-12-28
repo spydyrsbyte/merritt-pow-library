@@ -1,0 +1,34 @@
+{
+  "_id": "GySRsZo08Gm8vzJu",
+  "_key": "!items!GySRsZo08Gm8vzJu",
+  "name": "Ki Insight (Perception)",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U9qxHGiBL6aGnHAq",
+  "sort": 6037000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "changes": {
+      "plobykdS": {
+        "_id": "plobykdS",
+        "formula": "4",
+        "target": "skill.perception",
+        "type": "insight"
+      }
+    },
+    "tag": "kiInsightPerceptionBuff",
+    "description": {
+      "value": "<p>+4 insight bonus on one Perception check.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,83 @@
+{
+  "_id": "scNHDVUp29yk9S78",
+  "_key": "!items!scNHDVUp29yk9S78",
+  "name": "Read Opponent",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U9qxHGiBL6aGnHAq",
+  "sort": 6041000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "04EOD6bur2LWWtj8": {
+        "_id": "04EOD6bur2LWWtj8",
+        "name": "Read Opponent",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "unlimited"
+        },
+        "target": {
+          "value": "one opponent"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "duration": {
+          "value": "max(1, @abilities.wis.mod)",
+          "units": "round"
+        }
+      }
+    },
+    "scriptCalls": {
+      "j8WhuRd2": {
+        "_id": "j8WhuRd2",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 5th level, the stalker may use his deadly strikes in conjunction with his combat insight to “read” his opponent's defenses and deliver devastating blows beyond his foe's guard. The stalker spends one point of ki as a swift action to read his target opponent, and may apply his deadly strike to all martial strikes initiated by the stalker for a number of rounds equal to his stalker initiation modifier against this target. If the stalker scores a successful critical hit against the target while this ability is active, then he activates deadly strike as normal.</p>"
+    },
+    "tag": "readOpponent"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "04EOD6bur2LWWtj8": {
+          "spend": {
+            "tag": "kiPool",
+            "cost": 1
+          },
+          "to": "target",
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.CtG3XaMtC5I5aIfW",
+              "duration": "@initiation"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

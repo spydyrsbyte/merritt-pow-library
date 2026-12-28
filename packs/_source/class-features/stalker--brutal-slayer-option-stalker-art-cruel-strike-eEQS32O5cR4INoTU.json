@@ -1,0 +1,49 @@
+{
+  "_id": "eEQS32O5cR4INoTU",
+  "_key": "!items!eEQS32O5cR4INoTU",
+  "name": "Cruel Strike",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "leAKKl0854ktMsQu",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "cruelStrike",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>When the brutal slayer hits with a melee attack while under the effect of his brutal strikes ability, he can reduce the damage he deals by 1/4 (rounded down) to sicken the target for a number of rounds equal to his brutal slayer initiation modifier.</p><p><em>This ability alters stalker arts, but does not cause the brutal slayer archetype to be incompatible with other archetypes that alter the stalker arts class feature.</em></p>"
+    },
+    "tags": [
+      "Stalker Art"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.archetypes.Item.uHxWkAfjFvoijm52"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

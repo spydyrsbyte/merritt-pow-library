@@ -1,0 +1,81 @@
+{
+  "_id": "RDhSyaG1A5lF3JOd",
+  "_key": "!items!RDhSyaG1A5lF3JOd",
+  "name": "Surprising Strike",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "MIrJ6ZrPOFz0pAwu",
+  "sort": 306000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 3rd level, a landsknecht’s combat prowess is such that he can initiate strikes even with only the barest amount of preparation. Once per day, the landsknecht can use a strike with an initiation action of 1 standard action in place of an attack of opportunity. He can use this ability twice per day at 6th level, and three times per day at 9th level.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Landsknecht"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "67-69",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "bFb3ok54eMZhdVwe": {
+        "_id": "bFb3ok54eMZhdVwe",
+        "name": "Surprising Strike",
+        "sort": 0,
+        "activation": {
+          "type": "aoo"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "1"
+        }
+      }
+    },
+    "scriptCalls": {
+      "oRVUO0Vk": {
+        "_id": "oRVUO0Vk",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "uses": {
+      "per": "day",
+      "value": 1,
+      "maxFormula": "max(1, floor(@class.unlevel / 3))"
+    },
+    "tag": "surprisingStrike"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Landsknecht",
+      "use": {
+        "bFb3ok54eMZhdVwe": {
+          "initiate": {
+            "types": [
+              "strike"
+            ],
+            "standard": true,
+            "count": 1
+          }
+        }
+      }
+    }
+  }
+}

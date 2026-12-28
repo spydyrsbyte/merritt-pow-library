@@ -1,0 +1,44 @@
+{
+  "_id": "W76dnDKb9yUf9qdB",
+  "_key": "!items!W76dnDKb9yUf9qdB",
+  "name": "Gunfighter",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "gKEo8unJt6ltNzCr",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "gunfighter",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 1st level, a desperado gains his choice of a blunderbuss, musket, or pistol. His starting weapon is battered, and only he knows how to use it properly. All other creatures treat his gun as if it had the broken condition. If the weapon already has the broken condition, it does not work at all for anyone else trying to use it. This starting weapon can only be sold for scrap (it's worth 4d10 gp when sold). The desperado also gains Gunsmithing as a bonus feat, and can upgrade this gun to masterwork quality for 300gp and one day of work, as if he were a gunslinger. In addition, he gains Amateur Gunslinger as a bonus feat. He uses his desperado initiation modifier instead of his Wisdom modifier to determine the maximum amount of grit points he can have.</p><p><em>This ability replaces the bonus feat gained at 1st level.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

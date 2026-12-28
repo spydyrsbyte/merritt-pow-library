@@ -1,0 +1,83 @@
+{
+  "_id": "vJAJdAtWW3BMRNHM",
+  "_key": "!items!vJAJdAtWW3BMRNHM",
+  "name": "Elemental Form (Air)",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5110000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p>The form of a Huge air elemental.</p>"
+    },
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "0zwCDwpJ": {
+        "_id": "0zwCDwpJ",
+        "formula": "2",
+        "target": "size",
+        "type": "untyped"
+      },
+      "Q2uo9TuD": {
+        "_id": "Q2uo9TuD",
+        "formula": "4",
+        "target": "str",
+        "type": "size"
+      },
+      "v6p0RA09": {
+        "_id": "v6p0RA09",
+        "formula": "6",
+        "target": "dex",
+        "type": "size"
+      },
+      "C0vzJzv2": {
+        "_id": "C0vzJzv2",
+        "formula": "4",
+        "target": "nac",
+        "type": "untyped"
+      },
+      "yer5j8Fj": {
+        "_id": "yer5j8Fj",
+        "formula": "120",
+        "target": "flySpeed",
+        "type": "base"
+      },
+      "GD0dw1RM": {
+        "_id": "GD0dw1RM",
+        "formula": "max(2, @movement.fly.maneuverability)",
+        "target": "flyManeuverability",
+        "type": "untyped",
+        "operator": "set",
+        "priority": -1
+      },
+      "RBS6MG24": {
+        "_id": "RBS6MG24",
+        "formula": "max(60, @traits.senses.dv.total)",
+        "target": "sensedv",
+        "type": "untyped",
+        "operator": "set",
+        "priority": -1
+      }
+    },
+    "contextNotes": {
+      "oBBr4thcWHZDUMNP": {
+        "target": "ac",
+        "text": "Immune to bleed, critical hits and sneak attacks."
+      }
+    },
+    "dr": [
+      {
+        "formula": "5",
+        "types": []
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

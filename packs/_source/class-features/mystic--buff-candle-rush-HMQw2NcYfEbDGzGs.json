@@ -1,0 +1,43 @@
+{
+  "_id": "HMQw2NcYfEbDGzGs",
+  "_key": "!items!HMQw2NcYfEbDGzGs",
+  "name": "Bonfire Rush",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 5230000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "tag": "candleRush",
+    "description": {
+      "value": "<p>Move up to twice the affected ally's speed as a swift action without provoking attacks of opportunity.</p>"
+    },
+    "duration": {
+      "units": "perm"
+    },
+    "actions": {
+      "14Y5oyQvOvYug8C0": {
+        "_id": "14Y5oyQvOvYug8C0",
+        "sort": 0,
+        "name": "Move up to Twice Speed",
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

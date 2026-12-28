@@ -1,0 +1,41 @@
+{
+  "_id": "M1BsUOppm4HFWxCb",
+  "_key": "!items!M1BsUOppm4HFWxCb",
+  "name": "Spells per Day",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "sIksUoPKsmq6r5br",
+  "sort": 102000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>A mage hunter has the ability to cast a small number of arcane spells learned through his training and his advancement and growth through the martial medium of his training. To cast a mage hunter spell, he must have a primary initiator attribute score of at least 10 + the spell’s level, so if he has a primary initiator attribute of 10 or lower, cannot cast these spells. Bonus spells are based on primary initiator attribute, and saving throws against these spells have a DC of 10 + spell level + his primary initiator attribute modifier. He has access to any spell on the Magus Spell List. He casts spells just as a sorcerer does, including the ability to replace a known mage hunter spell with a new spell at every even-numbered class level beginning at 4th level. 0th level spells, or cantrips, may be cast unlimitedly from his spells known. Mage hunters use their initiator level to determine their caster level for their mage hunter spells. If the character qualified for this class using Martial Training feats, then his spellcasting is considered Intelligence-based.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Mage Hunter"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "146-149",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Mage_Hunter"
+    }
+  }
+}

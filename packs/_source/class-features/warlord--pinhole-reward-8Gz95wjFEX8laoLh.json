@@ -1,0 +1,34 @@
+{
+  "_id": "8Gz95wjFEX8laoLh",
+  "_key": "!items!8Gz95wjFEX8laoLh",
+  "name": "Pinhole Gambit",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U0EWqhojOpVLboqG",
+  "sort": 6010000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "turnStart"
+    },
+    "changes": {
+      "xibJ42vN": {
+        "_id": "xibJ42vN",
+        "formula": "@item.level",
+        "target": "ac",
+        "type": "untyped"
+      }
+    },
+    "tag": "pinholeRewardBuff",
+    "description": {
+      "value": "<p>Bonus to Armor Class.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

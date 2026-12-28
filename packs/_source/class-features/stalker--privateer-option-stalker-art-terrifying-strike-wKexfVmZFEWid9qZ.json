@@ -1,0 +1,80 @@
+{
+  "_id": "wKexfVmZFEWid9qZ",
+  "_key": "!items!wKexfVmZFEWid9qZ",
+  "name": "Terrifying Strike",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "iN560S1AlZZdkRi0",
+  "sort": 6016000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "vnUuBXHKUY1UecBs": {
+        "_id": "vnUuBXHKUY1UecBs",
+        "name": "Terrifying Strike",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "actionType": "save",
+        "save": {
+          "type": "will",
+          "dc": "10 + floor(@class.unlevel / 2) + @abilities.wis.mod",
+          "description": "negates"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "tag": "terrifyingStrike",
+    "description": {
+      "value": "<p>Whenever the privateer successfully hits an opponent with a deadly strike, that creature must succeed at a Will save (DC 10 + 1/2 the privateer's class level + the privateer's initiation modifier) or become shaken for one round. If the target is already shaken or demoralized, they instead become frightened for one round. This is a mind-affecting fear effect.</p>"
+    },
+    "tags": [
+      "Stalker Art"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.archetypes.Item.xPmYqaTFGsxgn6iW"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

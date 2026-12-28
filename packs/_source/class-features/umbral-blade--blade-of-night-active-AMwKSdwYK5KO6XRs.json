@@ -1,0 +1,45 @@
+{
+  "_id": "AMwKSdwYK5KO6XRs",
+  "_key": "!items!AMwKSdwYK5KO6XRs",
+  "name": "Blade of Night",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "GFGdZ9PZ9rGt7LnH",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "turn",
+      "end": "turnEnd"
+    },
+    "tag": "bladeOfNightActiveBuff",
+    "description": {
+      "value": "<p>Every attack this round deals extra cold damage.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "attackOptions": {
+        "night": {
+          "always": true,
+          "quiet": true,
+          "types": [
+            "mwak",
+            "rwak"
+          ],
+          "dice": {
+            "count": "@item.level",
+            "size": "8"
+          },
+          "damageTypes": [
+            "cold"
+          ]
+        }
+      }
+    }
+  }
+}

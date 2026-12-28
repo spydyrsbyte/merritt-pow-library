@@ -1,0 +1,63 @@
+{
+  "_id": "t8m5k3GVqDt9eyWS",
+  "_key": "!items!t8m5k3GVqDt9eyWS",
+  "name": "Reminiscence",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FZGr2gWUuIXg6C8s",
+  "sort": 6008000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "nPdqF5BSGaxdbAYw": {
+        "_id": "nPdqF5BSGaxdbAYw",
+        "name": "Reminiscence",
+        "sort": 0,
+        "activation": {
+          "type": "immediate"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "1"
+        }
+      }
+    },
+    "uses": {
+      "per": "combat",
+      "value": 3,
+      "maxFormula": "1"
+    },
+    "tag": "reminiscence",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 11th level, the rosethorn princess gains the ability to teleport to any free space adjacent to one of her blossoms in medium range (100 feet + 10 feet per level) as an immediate action once per encounter.</p><p><em>This ability replaces black omen.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

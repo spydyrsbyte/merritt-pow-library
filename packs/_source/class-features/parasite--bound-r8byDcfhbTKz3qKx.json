@@ -1,0 +1,88 @@
+{
+  "_id": "r8byDcfhbTKz3qKx",
+  "_key": "!items!r8byDcfhbTKz3qKx",
+  "name": "Bound",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "xeCbARVHxStZLSLX",
+  "sort": 6027000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "actions": {
+      "72beORmfABmIDJTL": {
+        "_id": "72beORmfABmIDJTL",
+        "name": "Bound",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "unlimited"
+        },
+        "target": {
+          "value": "creature affected by siphon"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "uw7cp0JF": {
+        "_id": "uw7cp0JF",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "cripplingSiphonBound",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>Any siphon penalties the target is currently suffering have their duration extended by 1 round</p>"
+    },
+    "tags": [
+      "Crippling Siphon"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "72beORmfABmIDJTL": {
+          "to": "target",
+          "extend": {
+            "tag": "parasiteSiphon",
+            "rounds": 1
+          }
+        }
+      }
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 11,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

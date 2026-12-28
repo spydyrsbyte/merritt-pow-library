@@ -1,0 +1,56 @@
+{
+  "_id": "LVXw5JJdAksqlANu",
+  "_key": "!items!LVXw5JJdAksqlANu",
+  "name": "Phalanx",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "rEBRsUg2KNLZcy3A",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "CdJJ0zbaPISAE3HA": {
+        "target": "ac",
+        "text": "Allies in the Phalanx formation gain a +1 bonus to their AC and to Reflex Saves."
+      },
+      "Zv2V5KJv1886k6kj": {
+        "target": "ref",
+        "text": "Allies in the Phalanx formation gain a +1 bonus to their AC and to Reflex Saves."
+      }
+    },
+    "tag": "phalanx",
+    "description": {
+      "value": "<p>Allies in the Phalanx formation gain a +1 bonus to their AC and to Reflex Saves. At 10th level, these bonuses increase to +2, and allies in the formation gain evasion (as the rogue class feature). At 15th level, this bonus to AC increases to +2 for each ally in the formation (up to a maximum of +10) and the bonus to Reflex saves increases to +1 for each ally in the formation (up to a maximum of +5).</p><p>Range: 5 feet.</p>"
+    },
+    "tags": [
+      "Formation"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 5,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

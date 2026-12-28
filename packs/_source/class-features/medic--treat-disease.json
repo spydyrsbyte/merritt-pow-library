@@ -1,0 +1,54 @@
+{
+  "_id": "O6EQfFaMIEwyEOUS",
+  "_key": "!items!O6EQfFaMIEwyEOUS",
+  "name": "Treat Disease",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 4019000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "tag": "treatDisease",
+    "tags": [
+      "Medic's Expertise"
+    ],
+    "description": {
+      "value": "<p>The medic may remove one disease affecting the target of her triage ability as the spell <em>remove disease</em>. The medic uses her initiator level in place of the caster level for the caster level check of the spell. The medic must be at least 4th level to select this ability.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Medic",
+        "pages": "5-6",
+        "publisher": "Dreamscarred Press"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "expertise": "treatDisease",
+      "triageOption": {
+        "scope": "target",
+        "check": true,
+        "note": "@UUID[Compendium.pf1.spells.Item.ocbjt6z7amc3yn8w]{Remove Disease}"
+      }
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 4,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

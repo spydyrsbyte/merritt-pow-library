@@ -1,0 +1,48 @@
+{
+  "_id": "8GESop8YBMCd1KeD",
+  "_key": "!items!8GESop8YBMCd1KeD",
+  "name": "Lingering Spirit",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "StYFnC7d359oHJjh",
+  "sort": 3011000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "class": "epilektoi",
+    "tags": [
+      "Implacability"
+    ],
+    "description": {
+      "value": "<p><strong>Benefit:</strong> The epilektoi gains the Lingering Spirit feat as a bonus feat, even if they do not meet the prerequisites.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "4-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "links": {
+      "supplements": [
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.R9szksymV48b257I"
+        }
+      ]
+    },
+    "tag": "lingeringSpirit"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Epilektoi_Implacability"
+    }
+  }
+}

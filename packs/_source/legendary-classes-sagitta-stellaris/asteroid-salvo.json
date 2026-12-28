@@ -1,0 +1,116 @@
+{
+  "_id": "ewsOsyU32D11Ro27",
+  "_key": "!items!ewsOsyU32D11Ro27",
+  "name": "Asteroid Salvo",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "YDJlZSE7HncZnmpV",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "sagitta-stellaris",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sagitta Stellaris (Boost)</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> One Sagitta Stellaris maneuver</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> 100 ft.</p>\n<p><strong>Target</strong> See text</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>With a flourish, you produce and fire a barrage of swerving energy missiles that seek out enemies and detonate violently. You make four ranged touch attacks against targets within 100 feet - you can pick the same target multiple times. On hit, each attack deals force damage equal to half your initiation modifier (minimum 1) and pushes the target 5 feet in any direction. Targets pushed do not fall until you allow them to, or when the turn ends. These missiles cannot critically hit or gain additional damage from any other source, and do not count as attacks for triggering beneficial abilities that occur when you make or hit with an attack (such as the missiles from celestial hurricane stance).</p>\n<p>For each time this turn a target has been hit by another one of your attacks (not including from this maneuver), you may have one of these fired missiles automatically hit them without an attack roll, and instead deal damage equal to your full initiation modifier (minimum 2). [Rain] strikes made as a full-round action count as three attacks for this purpose.</p>\n<p>You fire an additional missile at 11th initiator level and every 4 initiator levels after.</p>",
+      "summary": "Fire a cluster of missiles that push and damage enemies."
+    },
+    "sources": [
+      {
+        "title": "Legendary Classes: Sagitta Stellaris",
+        "pages": "10",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "9Y5npqUeWzHil5Wb": {
+        "_id": "9Y5npqUeWzHil5Wb",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "rsak",
+        "touch": true,
+        "damage": {
+          "parts": [
+            {
+              "formula": "max(1,floor(@initiator.mod/2))",
+              "types": [
+                "force"
+              ]
+            }
+          ]
+        },
+        "range": {
+          "units": "ft",
+          "value": "100"
+        },
+        "target": {
+          "value": "See text"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "gYliIayx": {
+        "text": "[[4+(0 + max(0, 1 + floor((@initiator.level - 11) / 4)))]] missiles; a target hit by your other attacks this turn takes [[max(2,@initiator.mod)]] without a roll.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Asteroid_Salvo",
+      "attackOptions": {
+        "JCWXHFxS": {
+          "always": true,
+          "any": true,
+          "label": "Missiles",
+          "attacks": "(3 + max(0, 1 + floor((@initiator - 11) / 4)))"
+        }
+      }
+    }
+  }
+}

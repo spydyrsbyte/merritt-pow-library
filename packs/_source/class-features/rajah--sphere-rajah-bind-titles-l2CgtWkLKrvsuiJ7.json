@@ -1,0 +1,33 @@
+{
+  "_id": "l2CgtWkLKrvsuiJ7",
+  "_key": "!items!l2CgtWkLKrvsuiJ7",
+  "name": "Bind Titles",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "TuKmubBE7ZBIpt8B",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "bindTitles",
+    "description": {
+      "value": "<p>At 4th level, and every 4 levels thereafter, the sphere rajah gains Bind Title as a bonus talent.</p><p><em>This replaces the rajah's empowered titles class feature.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

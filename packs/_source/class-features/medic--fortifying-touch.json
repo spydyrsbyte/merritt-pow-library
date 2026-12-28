@@ -1,0 +1,43 @@
+{
+  "_id": "ldSmoW2pheqxmhzP",
+  "_key": "!items!ldSmoW2pheqxmhzP",
+  "name": "Fortifying Touch",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 4008000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "tag": "fortifyingTouch",
+    "tags": [
+      "Medic's Expertise"
+    ],
+    "description": {
+      "value": "<p>The target of the medic's triage ability gains a bonus to its next saving throw this round equal to the medic's initiation modifier.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Medic",
+        "pages": "5-6",
+        "publisher": "Dreamscarred Press"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "expertise": "fortifyingTouch",
+      "triageOption": {
+        "scope": "target"
+      }
+    }
+  }
+}

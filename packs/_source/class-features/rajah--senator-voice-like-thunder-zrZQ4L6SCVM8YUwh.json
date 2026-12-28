@@ -1,0 +1,33 @@
+{
+  "_id": "zrZQ4L6SCVM8YUwh",
+  "_key": "!items!zrZQ4L6SCVM8YUwh",
+  "name": "Voice Like Thunder",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FojrbiF0WBFOuJ3o",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "voiceLikeThunder",
+    "description": {
+      "value": "<p>The senator has the ability to deliver speeches, and other performances, with such passion and conviction that it stirs the hearts of those around her, and with such potency as to be supernatural. This ability functions like and counts as the bard's bardic performance ability, using the senator's level -4 (minimum 1) as their effective bard level.</p><p>When the senator ends a performance, they can reallocate their essence.</p><p><em>This replaces royal mandate.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

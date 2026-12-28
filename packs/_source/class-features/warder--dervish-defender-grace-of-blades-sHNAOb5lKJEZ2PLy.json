@@ -1,0 +1,34 @@
+{
+  "_id": "sHNAOb5lKJEZ2PLy",
+  "_key": "!items!sHNAOb5lKJEZ2PLy",
+  "name": "Grace of Blades",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "MH3Rb7qyaD5nD7tg",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "graceOfBlades",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 15th level the dervish defender gains mastery over her two-weapon style. Whenever the dervish defender makes an attack with one weapon while holding two or more weapons or using a double weapon (such as during a full attack during which she is not two-weapon fighting, or using a strike that includes a melee attack) she increases that attack's damage by an amount equal to one of her off-hand weapons' damage (including any extraordinary and magical enhancements) plus one-half her Strength modifier. Whenever the dervish defender makes an attack with more than one weapon (such as when making a full attack while two-weapon fighting or a strike that includes an attack with two or more weapons) she increases the damage of her weapons (and their enhancements) by one die step (as if increasing in size).</p><p><em>This replaces the steel defense class feature.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

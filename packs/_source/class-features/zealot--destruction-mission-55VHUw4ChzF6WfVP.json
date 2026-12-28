@@ -1,0 +1,56 @@
+{
+  "_id": "55VHUw4ChzF6WfVP",
+  "_key": "!items!55VHUw4ChzF6WfVP",
+  "name": "Destruction Mission",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "nstySrj5J6Qd9QHH",
+  "sort": 6039000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "destructionMission",
+    "description": {
+      "value": "<p>The zealot's mission. It gives Crushing Blows at 4th level and Storm of Steel at 8th level.</p>"
+    },
+    "tags": [
+      "Mission",
+      "Mission (Zealot)"
+    ],
+    "links": {
+      "supplements": [
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.6MndCh8SfBQ0iegp",
+          "level": 4,
+          "name": "Crushing Blows"
+        },
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.QiJGBX8mTMvm2AGv",
+          "level": 8,
+          "name": "Storm of Steel"
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

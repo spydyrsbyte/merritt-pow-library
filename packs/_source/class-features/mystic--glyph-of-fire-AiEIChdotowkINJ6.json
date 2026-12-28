@@ -1,0 +1,60 @@
+{
+  "_id": "AiEIChdotowkINJ6",
+  "_key": "!items!AiEIChdotowkINJ6",
+  "name": "Glyph of Fire",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 4004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "tag": "glyphOfFire",
+    "description": {
+      "value": "<p>The unquenchable flames of passion drive the mystic's allies to feats of glory.</p><p><strong>At 3rd level:</strong> affected allies gain a circumstance bonus on attack rolls equal to 1/4 the mystic's class level (minimum +1).</p><p><strong>At 8th level:</strong> affected allies add 1/2 the mystic's class level as fire damage to attacks they make.</p><p><strong>At 13th level:</strong> affected allies' attacks ignore a number of points of energy resistance equal to the mystic's class level.</p><p><strong>At 19th level:</strong> whenever an affected ally is targeted by a melee attack, the attacker takes fire damage equal to the mystic's class level, regardless of whether or not the attack hits.</p>"
+    },
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "changes": {
+      "pXnkoEnO": {
+        "_id": "pXnkoEnO",
+        "formula": "max(1, floor(@item.level / 4))",
+        "target": "attack",
+        "type": "circumstance"
+      }
+    },
+    "contextNotes": {
+      "8RfhfrC1Hd3o3f6y": {
+        "target": "attack",
+        "text": "Ignores [[@item.level]] points of energy resistance."
+      },
+      "gNmrxtgk6TWXApbE": {
+        "target": "ac",
+        "text": "Melee attackers take [[@item.level]] fire damage, hit or miss."
+      }
+    },
+    "scriptCalls": {
+      "2RsO9y7t": {
+        "_id": "2RsO9y7t",
+        "name": "Fire damage",
+        "value": "if (!actionUse.hasAttack) return;\nconst bonus = Math.floor((item.system.level ?? 0) / 2);\nif (bonus > 0) parts.push({ base: `${bonus}[${item.name}]`, extra: [], damageType: [\"fire\"], type: \"normal\" });",
+        "category": "merritt-qol-damage"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "levelNeeded": {
+        "8RfhfrC1Hd3o3f6y": 13,
+        "gNmrxtgk6TWXApbE": 19,
+        "2RsO9y7t": 8
+      }
+    }
+  }
+}

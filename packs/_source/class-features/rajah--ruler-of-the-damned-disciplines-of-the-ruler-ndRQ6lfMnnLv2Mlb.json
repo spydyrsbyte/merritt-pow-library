@@ -1,0 +1,33 @@
+{
+  "_id": "ndRQ6lfMnnLv2Mlb",
+  "_key": "!items!ndRQ6lfMnnLv2Mlb",
+  "name": "Disciplines of the Ruler",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "xiE2Ex8cBN1Ioqab",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "disciplinesOfTheRuler",
+    "description": {
+      "value": "<p>Rather than disciplines normally available to a rajah, the disciplines available to the ruler of the damned are Black Seraph, Cursed Razor, Eternal Guardian, Unquiet Grave, and one discipline of the ruler of the damned's choice.</p><p><em>This modifies the rajah's maneuvers class feature, but not for the purposes of archetype compatability.'</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

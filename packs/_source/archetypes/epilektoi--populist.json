@@ -1,0 +1,236 @@
+{
+  "_id": "db7YZ6GLjEvmlObZ",
+  "_key": "!items!db7YZ6GLjEvmlObZ",
+  "name": "Populist",
+  "type": "merritt-qol.archetype",
+  "img": "icons/sundries/books/book-worn-brown-grey.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": {
+      "value": "<p>Jackbooted feet march towards the screaming masses, raising their blades to strike. A woman strides forward, a tattered flag clenched in her hand. Her voice cuts through the hurricane of sound, she urges the crowd forward, and the blades fall... but the people do not. Together, they are strong. Together, they are unbreakable!</p><p>This is an Ex-Class Archetype. An epilektoi may take this archetype immediately upon becoming an ex-epilektoi.</p><table><tr><th>The following archetype can be taken by an ex-epilektoi immediately upon becoming an ex-epilektoi, regardless of character level, replacing some or all of the lost class abilities. If another archetype the character had before they became an ex-epilektoi replaces the same ability as the ex-class archetype, they lose the old archetype in favor of the new one; otherwise, they can retain both archetypes as normal. Populists can gain further levels in the epilektoi class, even though becoming an exepilektoi normally prohibits further advancement in the class. While an ex-member of a class can recant their failings and atone for their fall from her original class (typically involving an atonement spell), their acceptance of her ex-class archetype means she must atone both for their initial fall and for further straying from the path. As a result, such a character must be the target of two atonement spells or a similar effect to regain their lost class features. Upon doing so, they immediately lose this archetype and regain their original class (and archetype, if they had one).</th></tr></table><p>No Aura: A populist does not radiate an alignment aura.</p><p>No Gods: The populist has renounced divinity. They lose access to all supernatural Disciplines granted by epilektoi levels, but gain access to Roaring Mouse, if they did not have it already. They may replace any maneuvers from the lost disciplines with those from their remaining disciplines. They additionally lose access to all supernatural implacabilities. If they knew a supernatural implacability, they may replace it with another they meet the prerequisites for.</p><p>No Masters: The populist's initiation modifier is Charisma. If a blood bonded ally is granted the ability to use the populist's maneuvers or stances, use the higher of the ally's initiator level and initiation modifier or half the populist's initiator level and their initiation modifier when determining their effects. These maneuvers and stances count as being Roaring Mouse in addition to their actual disciplines.</p><p>Blood Bond: When the populist readies their maneuvers, they may select a number of allies to form a blood bond with them equal to their initiation modifier. So long as a creature is blood bonded, it cannot be killed by hit point damage so long as another creature in the same blood bond has more than 0 hit points. If a creature would take damage sufficient to kill them, they instead take damage until they are 1 away from their death threshold and another creature in the blood bond must take the remaining damage in their place. This damage may not be further redirected or reduced. If no creatures in the blood bond are above 0 HP, they all die. If a creature is no longer within Medium range (100 ft + 10 ft/ thornbearer level) of the populist, it is no longer blood bonded. If the populist has the ability to remain conscious at negative hit points, they are considered to be at 1 HP for the purposes of this ability as long as they are alive. No other creatures in the blood bond count as having 1 HP if they have the ability to remain conscious. A creature may only be part of one blood bond at a time.</p><p>This ability replaces delayed damage pool.</p><p>Unification Chant: The voice of the populist carries across the battlefield, rallying those who hear it. As a full-round action, the populist may grant themself all of their remaining withheld maneuvers, then immediately expend them in a bolstering shout. As there are no remaining maneuvers to be granted, a new set of maneuvers is granted to the populist at the end of their turn, as normal.</p><p>In addition, until the start of their next turn, each blood bonded ally may initiate one of the populist's 1st level granted strikes, or a granted strike that is one level lower than the highest level maneuver the populist knows. In order to do so, they must pay hit points equal to their Hit Dice plus the level of the strike. If the blood bonded creature can initiate maneuvers, they may expend a readied maneuver of the same or higher level instead of paying hit points.</p><p>This ability replaces battle prayer.</p><p>Retained Will: Starting at 3rd level, the populist adds their initiation modifier to one saving throw of their choice, chosen when they first gain this archetype. Once this choice is made, it cannot be changed.</p><p>This ability replaces will of the gods.</p><p>Aligned Interests: At 3rd level, the populist's blood bond grows in strength. Any creatures in the blood bond may enter a 1st level stance known by the populist. The ally must leave any stance they are currently in in order to enter a new stance, as normal.</p><p>At 7th level, allies may enter any stance known by the populist that is at least one level lower than the highest level stance they know.</p><p>Additionally, when the populist readies their maneuvers, they may grant blood bonded allies access to one of their Teamwork feats. At 6th level and every 6 levels, they may grant their allies an additional Teamwork feat.</p><p>This ability replaces aligned disciplines and the 6th, 12th, and 18th level implacabilities.</p><p>Bonus Feats: The populist may choose from either Combat or Teamwork feats when selecting their bonus feats. They must still meet the prerequisites.</p><p>This ability alters bonus feats.</p><p>Fate of All Tyrants: At 5th level, when a blood bonded ally is reduced to 0 hit points, the populist may use an immediate action to move up to their speed and initiate a strike. The strike deals double damage and has its DC (if any) increased by 4. The populist may use this ability once per encounter.</p><p>This ability replaces patient counterpoint.</p><p>Raise the Flag: At 9th level, each blood bonded ally may initiate one of the populist's granted counters, once per encounter.</p><p>Additionally, the populist may initiate a counter for a blood bonded ally once per encounter. The ally is treated as if they had initiated the counter in response to the attack, but uses any relevant modifiers (initation modifier, base attack bonus, skill bonus, and the like) from the populist instead of the ally.</p><p>This ability replaces aligned defense.</p><p>Indomitable Spirit: Starting at 13th level, once per day as a free action, the populist can be temporarily granted a single readied maneuver of their choice. If this maneuver is from a discipline they have access to, it may be any maneuver up to the highest level maneuver they currently know. If it is from a discipline they do not have access to, it must be at least one level lower than the highest level maneuver they know. The populist may use this ability an additional time per day for every 2 populist levels beyond 13th.</p><p>This ability replaces intervention.</p><h4>Archetype List</h4>"
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "class": "epilektoi",
+    "classSource": {
+      "uuid": "Compendium.merritt-pow-library.classes.Item.gQACMLmHpeRScuiH",
+      "name": "Epilektoi"
+    },
+    "classSkills": [
+      "escapeArtist"
+    ],
+    "features": [
+      {
+        "id": "ZjtkmcsoiusD5vu6",
+        "level": 1,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.xg03GjlcJ6hsu1oX",
+          "name": "Aura",
+          "level": 1
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.bSFMizPZNh20BzbM",
+          "name": "No Aura"
+        }
+      },
+      {
+        "id": "U9SEmjZ76QBO1qTT",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.Y3IhKcRt18SvZ11F",
+          "name": "No Gods"
+        }
+      },
+      {
+        "id": "GAy7GvkviS9QXlsQ",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.F9rXpDDRO96eW5lR",
+          "name": "No Masters"
+        }
+      },
+      {
+        "id": "zDEXlnuAhFQ0yN4s",
+        "level": 1,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.ZtH0trjiwNQnLhuS",
+          "name": "Delayed Damage Pool",
+          "level": 1
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.PAkHSRKoyeDGbOeW",
+          "name": "Blood Bond"
+        }
+      },
+      {
+        "id": "0gJbSPnDAt6LRhDb",
+        "level": 1,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.qr0ZB8eDjEcL7Kq9",
+          "name": "Battle Prayer",
+          "level": 1
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.nABP5kFpmHH9csVT",
+          "name": "Unification Chant"
+        }
+      },
+      {
+        "id": "MbUk9uJzZVfGlO82",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.e2q0dUq0fv9qgOYN",
+          "name": "Bonus Feats"
+        }
+      },
+      {
+        "id": "Lh1dOwKFwrtH6ohZ",
+        "level": 2,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.RM8DRDl8RGVvqGJd",
+          "name": "Implacability",
+          "level": 2
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.WFWhUXzKE3Dr3zAH",
+          "name": "Implacability (Populist)"
+        }
+      },
+      {
+        "id": "CcUWrGmUufnoHf4H",
+        "level": 3,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.uQriakcV2dsf3mvf",
+          "name": "Will of the Gods",
+          "level": 3
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.m9hm1u81VdZdzMS7",
+          "name": "Retained Will"
+        }
+      },
+      {
+        "id": "YGWkSz6lzthOV7HJ",
+        "level": 3,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.wM3uALERho8EsfQe",
+          "name": "Aligned Interests"
+        }
+      },
+      {
+        "id": "sG1SoIi63YehVXLc",
+        "level": 3,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.KHClSCiMy4L9B5dR",
+          "name": "Aligned Disciplines",
+          "level": 3
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.S6t6TYfiVzooMGwt",
+          "name": "Aligned Disciplines (Populist)"
+        }
+      },
+      {
+        "id": "TEZSbb0O5IFCnF9c",
+        "level": 5,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.I9ltBubJ6a9YOx34",
+          "name": "Patient Counterpoint",
+          "level": 5
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.71TstIVt1uVV1WF6",
+          "name": "Fate of All Tyrants"
+        }
+      },
+      {
+        "id": "lWQ6Czg3tWvZxHwJ",
+        "level": 9,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.4dH88xBhgFUinITv",
+          "name": "Aligned Defense",
+          "level": 9
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.dlXDqFBvTSvqBnXI",
+          "name": "Raise the Flag"
+        }
+      },
+      {
+        "id": "v9gcL4LzbXovfVHk",
+        "level": 13,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.VmjA2gdDk14YBe5P",
+          "name": "Intervention",
+          "level": 13
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.AkAqg8FnhtAFqyqU",
+          "name": "Indomitable Spirit"
+        }
+      }
+    ],
+    "statistics": {
+      "removed": {
+        "classSkills": [],
+        "weaponProf": [],
+        "armorProf": []
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "sourcebook": "merritt-pow.akasha-reshaped-path-of-enlightenment",
+      "initiator": {
+        "modifier": "cha",
+        "disciplines": {
+          "added": [
+            "roaring-mouse"
+          ],
+          "removed": [
+            "black-seraph",
+            "cursed-razor",
+            "eternal-guardian",
+            "radiant-dawn",
+            "silver-crane",
+            "sleeping-goddess",
+            "veiled-moon",
+            "elemental-flux",
+            "shattered-mirror",
+            "unquiet-grave"
+          ]
+        }
+      }
+    }
+  }
+}

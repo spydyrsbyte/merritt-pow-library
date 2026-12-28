@@ -1,0 +1,120 @@
+{
+  "_id": "lyqFkcKUBp55Loo1",
+  "_key": "!items!lyqFkcKUBp55Loo1",
+  "name": "Stutter Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "d19tJnpWcrM9RzC3",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "cursed-razor",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [
+      "Curse"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Cursed Razor (Strike) [Curse]</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>With just the faintest edge of dark energies, you can afflict your victims with a word-eating curse. Make a melee attack. If it hits, it deals weapon damage as normal, and the target must succeed at a Will save (DC 11 + your initiation modifier) or take a –4 penalty on language-based skill checks and suffer a 25% chance of failure when casting spells (including divine spells) with a verbal component for a number of rounds equal to your initiator level. In addition, a struck target becomes Cursed for a number of rounds equal to your initiator level, regardless of whether or not it succeeded on its save.</p>",
+      "summary": "Your melee attack curses the target and causes them to take a –4 penalty on language-based skill checks, and suffer a 25% failure chance on spells with verbal components."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "108",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "negates"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "yKrfqrxC": {
+        "name": "Stutter",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Stutter",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiator",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>-4 on language-based skills, 25% failure of verbal spells.</p>"
+            }
+          },
+          "flags": {}
+        }
+      },
+      "XWnkER6u": {
+        "name": "Cursed",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Cursed",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiator",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Cursed.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Stutter_Strike"
+    }
+  }
+}

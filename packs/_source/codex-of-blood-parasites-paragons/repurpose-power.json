@@ -1,0 +1,90 @@
+{
+  "_id": "CSiq0O0DTT2KrOhB",
+  "_key": "!items!CSiq0O0DTT2KrOhB",
+  "name": "Repurpose Power",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "hkqz3Yhqfmk1d5cT",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "mangled-gear",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Mangled Gear (Counter)</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> One Mangled Gear Maneuver</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> instantaneous</p>\n<hr>\n<p>As energy flows towards you, you attempt to redirect it into your equipment. When you would be damaged by an effect which deals any sort of energy damage, you may attempt a disable device check. The amount of energy damage is reduced by the result of your disable device roll, and for every 5 points of damage negated in this way one object on your person which uses charges gains a single charge.</p>",
+      "summary": "Made a disable device check to negate a certain amount of energy damage, may direct it into an item to grant it extra charges."
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "77",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "XzTMP7QS44818wQh": {
+        "_id": "XzTMP7QS44818wQh",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "disableDevice",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Repurpose_Power"
+    }
+  }
+}

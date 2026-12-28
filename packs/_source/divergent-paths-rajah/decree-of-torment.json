@@ -1,0 +1,97 @@
+{
+  "_id": "AWeeEtLpXetuhWAE",
+  "_key": "!items!AWeeEtLpXetuhWAE",
+  "name": "Decree of Torment",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "dpmL6rIAEca3V1xs",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "radiant-dawn",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Radiant Dawn (Strike)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee or ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>You strike with an akashic brand that imbalances a creature. Make an attack. If it hits, it deals weapon damage as normal and the target becomes branded with a number of akashic brands equal to your initiation modifier. These brands last for one minute or until otherwise consumed.</p>\n<p>When a creature attacks another creature that has been branded this way, they may remove one of the brands as a part of the attack to attempt a combat maneuver of their choice against the branded creature. Ranged attackers may not choose to grapple or move with the target if the combat maneuver would normally allow it (such as if using a bull rush), but may otherwise freely select combat maneuvers. When determining their combat maneuver bonus for this strike, creatures may use your initiator level in place of their base attack bonus, and may choose to use your initiation modifier in place of their Strength modifier. Each creature may remove only one brand per round. These combat maneuvers do not provoke an attack of opportunity.</p>\n<p><strong>Essence:</strong> Each point of essence invested into this strike lowers the branded creature’s CMD by 1 for a number of rounds equal to your initiation modifier.</p>",
+      "summary": "Unbalance an enemy to set them up for failure."
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "24",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "oictIsUl": {
+        "name": "Akashic brands",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Akashic brands",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "description": {
+              "value": "<p>[[@initiation]] akashic brands.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "yLMFlrh7": {
+        "text": "A brand may be removed for a combat maneuver.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Decree_of_Torment"
+    }
+  }
+}

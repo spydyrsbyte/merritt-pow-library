@@ -1,0 +1,155 @@
+{
+  "_id": "cWDcY0j5VxKb4xAX",
+  "_key": "!items!cWDcY0j5VxKb4xAX",
+  "name": "Royal Mandate",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Zyiy3QcxumEX7dNr",
+  "sort": 104000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>With a word, the rajah spurs on her allies, creating an opportunity to recover her strength. As a standard action, a rajah can issue a command to one of her allies within close range (25 feet plus 5 feet per two rajah levels) that can perceive her. When she does so, she chooses one of the following orders to issue, and the affected ally may obey the command as a free action (even if it isn't their turn).</p>\n<ul><li><em>Attack: </em>The affected ally makes a melee or ranged attack at their highest attack bonus.</li><li><em>Bolster:</em> The affected ally gains a morale bonus equal to the rajah's initiation modifier to their AC or on a saving throw of the rajah's choice (Fortitude, Reﬂex, or Will) for one round. If they are suffering from an ongoing effect that allows for multiple saving throws over time to negate, or if the effect has its duration measured in rounds, they may make a save against that effect's original DC with a morale bonus to that save equal to the rajah's initiation modifier. A successful saving throw ends or reduces this ongoing effect as if they had passed the original saving throw.</li><li><em>Move: </em>The affected ally moves up to their speed, provoking attacks of opportunity as normal.</li></ul>\n<p>In addition, when the rajah uses this ability, she may reallocate her essence, and may swap any single readied maneuver with another maneuver that she knows. A maneuver swapped this way is readied and unexpended.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "hAkBvhOUQOD6P2VV": {
+        "_id": "hAkBvhOUQOD6P2VV",
+        "name": "Royal Mandate",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "one ally"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "CnIWojRAWAKNHC6b": {
+        "_id": "CnIWojRAWAKNHC6b",
+        "name": "Swap a Maneuver",
+        "sort": 100000,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "qsg02lxo": {
+        "_id": "qsg02lxo",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "showInCombat": true,
+    "tag": "royalMandate"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Rajah",
+      "use": {
+        "hAkBvhOUQOD6P2VV": {
+          "to": "target",
+          "feet": "25 + 5 * floor(@classLevel / 2)",
+          "recover": "max(2, @initiation)",
+          "choose": [
+            {
+              "name": "Attack",
+              "note": "the ally makes one attack at the highest attack bonus"
+            },
+            {
+              "name": "Bolster Armor Class",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.5c80we4TvjPRmoRt",
+                  "values": {
+                    "bonus": "max(0, @initiation)"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Bolster Fortitude",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.McELEPcUaCu6i20o",
+                  "values": {
+                    "bonus": "max(0, @initiation)"
+                  }
+                }
+              ],
+              "note": "a new Fortitude save against an ongoing effect, with the bonus"
+            },
+            {
+              "name": "Bolster Reflex",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.eUxLeGcENBHzCoBI",
+                  "values": {
+                    "bonus": "max(0, @initiation)"
+                  }
+                }
+              ],
+              "note": "a new Reflex save against an ongoing effect, with the bonus"
+            },
+            {
+              "name": "Bolster Will",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.e4uO5EqFXGTWi0z3",
+                  "values": {
+                    "bonus": "max(0, @initiation)"
+                  }
+                }
+              ],
+              "note": "a new Will save against an ongoing effect, with the bonus"
+            },
+            {
+              "name": "Move",
+              "note": "the ally moves up to its speed"
+            }
+          ]
+        },
+        "CnIWojRAWAKNHC6b": {
+          "swap": {
+            "max": 1
+          }
+        }
+      }
+    }
+  }
+}

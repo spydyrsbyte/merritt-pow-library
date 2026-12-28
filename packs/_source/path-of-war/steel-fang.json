@@ -1,0 +1,103 @@
+{
+  "_id": "kGeiKxAoLMiZ1NVe",
+  "_key": "!items!kGeiKxAoLMiZ1NVe",
+  "name": "Steel Fang",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "k5IZFUDCtGhbNcQK",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "steel-serpent",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Steel Serpent (Strike)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Steel Serpent Maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> One melee attack or ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<p><strong>Saving Throw</strong> Will partial</p>\n<hr>\n<p>The spiritual <em>ki</em> focus of the disciple is so intense that it gains armor piercing force when applied to a weapon or hand strike. The disciple makes an attack against an opponent, and if successful, the attack deals an additional 8d6 points of damage and bypasses all damage reduction the target may possess. The awesome force of the disciple's <em>ki</em> is so strong that it has the potential to daze the opponent on a failed Will save (DC 15 + initiation modifier) for one round. Additionally, if the disciple is using poison or a prana maneuver with this strike, increase the saving throw DC by +3. This is a supernatural ability.</p>",
+      "summary": "Attack which ignores DR and inflicts an additional 8d6 points of damage, potential to daze an opponent, and increases poison virulence."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "106",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "8d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "negates dazed"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "U75Zju5D": {
+        "name": "Dazed, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Dazed (Steel Fang)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "dazed"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "hgbPb8yl": {
+        "text": "Ignores damage reduction.",
+        "type": "footer"
+      },
+      "7yfcBpaT": {
+        "text": "+3 to the save DC of a poison or prana delivered with this strike.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Steel_Fang"
+    }
+  }
+}

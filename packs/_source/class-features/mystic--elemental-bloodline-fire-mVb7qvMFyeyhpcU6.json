@@ -1,0 +1,88 @@
+{
+  "_id": "mVb7qvMFyeyhpcU6",
+  "_key": "!items!mVb7qvMFyeyhpcU6",
+  "name": "Elemental Bloodline (Fire)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "tag": "elementalBloodlineFire",
+    "tags": [
+      "Element"
+    ],
+    "description": {
+      "value": "<p>The element of the bloodline. Energy type: fire.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "links": {
+      "supplements": [
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.ehYL1fWKY1jhGCSE",
+          "level": 2,
+          "name": "Elemental Strikes"
+        },
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.xwMPzEE2w3PBOBFL",
+          "level": 20,
+          "name": "Elemental Body"
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "tokens": [
+        {
+          "token": "%energy%",
+          "text": "fire"
+        },
+        {
+          "token": "%energyName%",
+          "text": "fire"
+        },
+        {
+          "token": "%movement%",
+          "text": "landSpeed"
+        },
+        {
+          "token": "%speed%",
+          "text": "30"
+        },
+        {
+          "token": "%movementType%",
+          "text": "untyped"
+        },
+        {
+          "token": "%movementNote%",
+          "text": "Elemental Movement."
+        }
+      ],
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.0MCO9LinP1NeLv3y"
+        ],
+        "not": []
+      }
+    }
+  }
+}

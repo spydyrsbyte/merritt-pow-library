@@ -1,0 +1,117 @@
+{
+  "_id": "o5i3fZ8RcYmGYy1n",
+  "_key": "!items!o5i3fZ8RcYmGYy1n",
+  "name": "Blade of Night",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "GFGdZ9PZ9rGt7LnH",
+  "sort": 204000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>As the umbral blade's shadow blade becomes a conduit for darkness and shadow, he is capable of opening a dread gateway within his soul to cause this darkness to surge through him and through the open conduit that is his weapon. The umbral blade may charge his shadow blade (be it a single weapon, double weapon, or paired weapons) with this power as a move action, and later when needed, he may release this power as a free action as part of an attack or martial strike. This hungry and chilling darkness inflicts cold damage, and Blade of Night's bonus cold damage is added to each attack that the character makes during the round it is activated on.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Umbral Blade"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "149-151",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "UozbghOvYeoGtNJZ": {
+        "_id": "UozbghOvYeoGtNJZ",
+        "name": "Charge the Blade",
+        "sort": 0,
+        "activation": {
+          "type": "move"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "jqeXTSN2K4gRQlzB": {
+        "_id": "jqeXTSN2K4gRQlzB",
+        "name": "Release the Power",
+        "sort": 100000,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "LvlOAyp5": {
+        "_id": "LvlOAyp5",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "bladeOfNight"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Umbral_Blade",
+      "use": {
+        "UozbghOvYeoGtNJZ": {
+          "needs": {
+            "tag": "shadowBladeActive",
+            "name": "Shadow Blade"
+          },
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.kUI3a84lGFpoq6Jt"
+            }
+          ]
+        },
+        "jqeXTSN2K4gRQlzB": {
+          "needs": {
+            "tag": "bladeOfNightCharged",
+            "name": "Blade of Night (charged)"
+          },
+          "ends": "bladeOfNightCharged",
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.AMwKSdwYK5KO6XRs",
+              "level": "1 + gte(@classLevel, 6) + gte(@classLevel, 10)"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

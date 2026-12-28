@@ -1,0 +1,63 @@
+{
+  "_id": "dm1Ev8sWhvq4aAmA",
+  "_key": "!items!dm1Ev8sWhvq4aAmA",
+  "name": "Cherished Moment",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FZGr2gWUuIXg6C8s",
+  "sort": 6010000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "zOQ2UttzuHNN7gZB": {
+        "_id": "zOQ2UttzuHNN7gZB",
+        "name": "Cherished Moment",
+        "sort": 0,
+        "activation": {
+          "type": "move"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "1"
+        }
+      }
+    },
+    "uses": {
+      "per": "combat",
+      "value": 3,
+      "maxFormula": "1"
+    },
+    "tag": "cherishedMoment",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>Starting 18th level, once per encounter as a move action, the rosethorn princess can draw on an idealized memory of a fallen enemy. She erases a blossom in range of her Claim ability, and in its space conjures a phantasmal copy of the creature that was linked to that blossom at full hit points, and with copies of all its equipment except artifacts. The copy is loyal to the rosethorn princess but has no true will of its own. The copy can immediately take a full turn of actions following directions from the rosethorn princess, and then disappears along with all its possessions when its turn ends. However, this copy can only use abilities or personal possessions that the rosethorn princess observed the original creature performing, and the original creature is immune to being directly affected by anything its copy does.</p><p><em>This ability replaces voices in the dark.</em></p><table><tr><th>The rosethorn princess is a ranged-attack harbinger archetype that is not centered on the Sagitta Stellaris discipline, but still has high mechanical synergy with it. While beauty of the night sky isn't an uncommon thing for a rosethorn princess to wish to emulate, players may still prefer to not have to reconcile such a distinct pair of thematics on a single character. Here are some official suggestions to adapt one to match the other:</th></tr></table>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

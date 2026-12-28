@@ -1,0 +1,63 @@
+{
+  "_id": "T1b1T6HbSiZT1llF",
+  "_key": "!items!T1b1T6HbSiZT1llF",
+  "name": "Elemental Resistance",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5107000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 4th level, you gain energy resistance 10 against your energy type.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "eres": [
+      {
+        "formula": "10",
+        "types": [
+          "%energy%"
+        ]
+      }
+    ],
+    "tags": [
+      "4th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.5iWXewCHuCVOr7qJ",
+          "Compendium.merritt-pow-library.class-features.Item.G4n2XRjA53vLOwqO",
+          "Compendium.merritt-pow-library.class-features.Item.mVb7qvMFyeyhpcU6",
+          "Compendium.merritt-pow-library.class-features.Item.w977cIogAIIA3QjH"
+        ],
+        "not": []
+      }
+    }
+  }
+}

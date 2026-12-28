@@ -1,0 +1,165 @@
+{
+  "_id": "AEJlfcjhS1oXFcEU",
+  "_key": "!items!AEJlfcjhS1oXFcEU",
+  "name": "Parasitic Recovery",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "X96OD09ELoWLiaVp",
+  "sort": 6057000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "actions": {
+      "URPpIrVnzivK22oS": {
+        "_id": "URPpIrVnzivK22oS",
+        "name": "Recover from Fatigued",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "Ku0CVU8j3NEjpxkC": {
+        "_id": "Ku0CVU8j3NEjpxkC",
+        "name": "Recover from Shaken",
+        "sort": 100000,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "PTtzrs5A6DF8qnVG": {
+        "_id": "PTtzrs5A6DF8qnVG",
+        "name": "Recover from Sickened",
+        "sort": 200000,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "vf7TsCvJDUH6QBSV": {
+        "_id": "vf7TsCvJDUH6QBSV",
+        "name": "Recover from Staggered",
+        "sort": 300000,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "Rm3ueZ4U": {
+        "_id": "Rm3ueZ4U",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>When the parasite uses their Life Drain ability, they may spend an additional point of animus to recover from one of the following conditions they are affected by: fatigued, shaken, sickened, or staggered. A parasite must be at least 10th level to select this mutation.</p>"
+    },
+    "tag": "parasiticRecovery",
+    "tags": [
+      "Mutation"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "URPpIrVnzivK22oS": {
+          "animus": 1,
+          "removeConditions": [
+            "fatigued"
+          ]
+        },
+        "Ku0CVU8j3NEjpxkC": {
+          "animus": 1,
+          "removeConditions": [
+            "shaken"
+          ]
+        },
+        "PTtzrs5A6DF8qnVG": {
+          "animus": 1,
+          "removeConditions": [
+            "sickened"
+          ]
+        },
+        "vf7TsCvJDUH6QBSV": {
+          "animus": 1,
+          "removeConditions": [
+            "staggered"
+          ]
+        }
+      }
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 10,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

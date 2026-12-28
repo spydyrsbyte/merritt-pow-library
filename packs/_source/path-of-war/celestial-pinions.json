@@ -1,0 +1,69 @@
+{
+  "_id": "RM3VaH8gUdflsyWZ",
+  "_key": "!items!RM3VaH8gUdflsyWZ",
+  "name": "Celestial Pinions",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "iwE1L75BbfIrvEjm",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "silver-crane",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [
+      "Good"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Silver Crane (Strike) [Good]</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Silver Crane maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee or ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>Martial disciples with this technique have learned to strike through the ether and destroy the very essence of their infernal foes in a blazing torrent of holy light. Make an attack against a foe that inflicts an additional 15d6 points of damage. The disciple may also choose to strike incorporeal foes with this strike as if they were made manifest, including fiends who currently possess a creature. To strike a possessing fiend, the body they inhabit must be also struck, but all damage goes to the possessing fiend without harming the host. If used against a possessing fiend or an incorporeal creature, the creature must make a Will save (DC 18 + initiation modifier) or be instantly slain.</p>",
+      "summary": "Melee attack that strikes incorporeal creatures, inflicts an additional 15d6 points of sacred damage or slays incorporeal creatures."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "95",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "15d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "incorporeal or possessing target: or slain"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Celestial_Pinions"
+    }
+  }
+}

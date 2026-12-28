@@ -1,0 +1,34 @@
+{
+  "_id": "McELEPcUaCu6i20o",
+  "_key": "!items!McELEPcUaCu6i20o",
+  "name": "Royal Mandate (Fortitude)",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Zyiy3QcxumEX7dNr",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "turnStart"
+    },
+    "changes": {
+      "bQwJj5d5": {
+        "_id": "bQwJj5d5",
+        "formula": "@item.dFlags.bonus",
+        "target": "fort",
+        "type": "morale"
+      }
+    },
+    "tag": "royalMandateFortitudeBuff",
+    "description": {
+      "value": "<p>Bolstered by a rajah's command: morale bonus to Fortitude.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

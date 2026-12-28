@@ -1,0 +1,89 @@
+{
+  "_id": "tBlXYc0OYLbuknUt",
+  "_key": "!items!tBlXYc0OYLbuknUt",
+  "name": "Hag Transformation",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5010000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 12th level, your form grows more twisted and powerful while bloodraging, but clumsy, blind aggression clouds your mind. Your morale bonus to Strength increases by 2, and you gain low-light vision and darkvision (60 feet), but you take a –2 penalty to both Dexterity and Wisdom for the duration of your bloodrage.</p>\n<p>At 16th level, you apply your morale bonus on Will saving throws while bloodraging to Fortitude and Reflex saving throws against spells and spell-like abilities.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "changes": {
+      "jYRTKCks": {
+        "_id": "jYRTKCks",
+        "formula": "2",
+        "target": "str",
+        "type": "morale"
+      },
+      "aoEY0i3Z": {
+        "_id": "aoEY0i3Z",
+        "formula": "-2",
+        "target": "dex",
+        "type": "untyped"
+      },
+      "hF7mKB9y": {
+        "_id": "hF7mKB9y",
+        "formula": "-2",
+        "target": "wis",
+        "type": "untyped"
+      },
+      "BkXeJmZV": {
+        "_id": "BkXeJmZV",
+        "formula": "max(60, @traits.senses.dv.total)",
+        "target": "sensedv",
+        "type": "untyped",
+        "operator": "set",
+        "priority": -1
+      }
+    },
+    "contextNotes": {
+      "D3M1QhlkmNyU8cNi": {
+        "target": "allSavingThrows",
+        "text": "From 16th level, the morale bonus on Will saves from a bloodrage also applies to Fortitude and Reflex saves against spells."
+      }
+    },
+    "changeFlags": [
+      "lowLightVision"
+    ],
+    "tags": [
+      "12th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.gKPnWZl4aNTUFlO1"
+        ],
+        "not": []
+      }
+    }
+  }
+}

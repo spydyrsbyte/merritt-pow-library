@@ -1,0 +1,90 @@
+{
+  "_id": "tWRCSD5Sm5AUCZz9",
+  "_key": "!items!tWRCSD5Sm5AUCZz9",
+  "name": "Scavenger's Leer",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "flzdq0gmvWrIf8Jl",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "leaden-hyena",
+    "level": 6,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Leaden Hyena (Counter)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Close (25 ft + 5 ft/level)</p>\n<p><strong>Target</strong> 1 creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>You grin mirthfully at your opponent, making them second-guess their action. When a creature within range attempts to attack, cast a spell, or use a spell-like or psi-like ability, you may make a bluff check opposed by their sense motive check or their AC, whichever is higher. On a success, the target's attack automatically misses or the spell they are casting fails.</p>",
+      "summary": "When a foe makes an attack roll or casts a spell, make a bluff check to negate it."
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "71",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "DzAC223mMWGm7nn5": {
+        "_id": "DzAC223mMWGm7nn5",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "1 creature"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "bluff",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Scavenger's_Leer"
+    }
+  }
+}

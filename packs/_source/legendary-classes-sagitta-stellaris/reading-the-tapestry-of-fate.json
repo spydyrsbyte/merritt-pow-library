@@ -1,0 +1,148 @@
+{
+  "_id": "hnBZe1LxtgoWjvgh",
+  "_key": "!items!hnBZe1LxtgoWjvgh",
+  "name": "Reading the Tapestry of Fate",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "YDJlZSE7HncZnmpV",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "sagitta-stellaris",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sagitta Stellaris (Boost)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Sagitta Stellaris maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Medium (100 ft. + 10 ft./level)</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> 1 round</p>\n<hr>\n<p>You see through the fortune of an enemy and divine their fate. A creature you choose within range must make a will save (DC 16 + your initiation modifier), with a -2 penalty if you hit them with a ranged attack this turn. If they fail, they must immediately commit to a general plan of what they intend to do on their next turn (choice of maneuvers, spells, or abilities to use, who they plan to target, roughly what they will move towards, and any objects they will interact with), and you learn their plan. If on their turn they deviate from that plan of their own volition (as opposed to new circumstances making their plan impossible), they are staggered and take a -4 penalty to all d20 rolls they make for 1 round as the backlash from defying fate affects them. Creatures taking this penalty must also make concentration checks to cast defensively for 1 round whenever they try to cast spells, use spell-like abilities, or equivalent, losing the action if the check fails.</p>",
+      "summary": "Enemy must make a will save or you learn their plan for their next turn, and they suffer if they deviate from the plan."
+    },
+    "sources": [
+      {
+        "title": "Legendary Classes: Sagitta Stellaris",
+        "pages": "13",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "xalCLDKADjvk44Tv": {
+        "_id": "xalCLDKADjvk44Tv",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "save",
+        "range": {
+          "units": "medium"
+        },
+        "target": {
+          "value": "One creature"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        },
+        "save": {
+          "type": "will",
+          "dc": "16+@initiator.mod",
+          "description": "negates (-2 if hit by your ranged attack this turn)"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "u8xxU3mR": {
+        "name": "Defied fate",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Defied fate",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "changes": {
+              "xjBv7Ahb": {
+                "_id": "xjBv7Ahb",
+                "formula": "-4",
+                "target": "attack",
+                "type": "untyped"
+              },
+              "SqVW3qZv": {
+                "_id": "SqVW3qZv",
+                "formula": "-4",
+                "target": "allSavingThrows",
+                "type": "untyped"
+              },
+              "MtVkQtFD": {
+                "_id": "MtVkQtFD",
+                "formula": "-4",
+                "target": "skills",
+                "type": "untyped"
+              },
+              "Gk8YLWk1": {
+                "_id": "Gk8YLWk1",
+                "formula": "-4",
+                "target": "allChecks",
+                "type": "untyped"
+              }
+            },
+            "conditions": [
+              "staggered"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Reading_the_Tapestry_of_Fate"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "_id": "xwvCEKZb6hAsrD68",
+  "_key": "!items!xwvCEKZb6hAsrD68",
+  "name": "Staff of the Moon Queen",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "wdDSsSQFB9vEaCYz",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "staffOfTheMoonQueen",
+    "description": {
+      "value": "<p>Whenever the abhyasi casts a spell through one of their entitled allies using their arcane vassalage class feature, a blend of akasha and arcana infuses that creature and ward them from harm. Until the end of the abhyasi's next turn, the entitled ally they cast the spell through gains a +2 shield bonus to their AC. This bonus stacks with their existing shield AC, and is considered a force effect that applies against incorporeal attacks. This bonus increases by an additional +1 at 3rd level, and every 3 levels thereafter.</p>"
+    },
+    "tags": [
+      "Abhyasi's Crossroads"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

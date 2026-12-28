@@ -1,0 +1,108 @@
+{
+  "_id": "9GvMCCY6lHD0pT2z",
+  "_key": "!items!9GvMCCY6lHD0pT2z",
+  "name": "Self Beyond the Self",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "tJX3JozhJy3RlEeE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "sleeping-goddess",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [
+      "Compulsion",
+      "Mind-affecting"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sleeping Goddess (Strike) [Compulsion, Mind-affecting]</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Sleeping Goddess maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee or ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>With your studied understanding of the mind and its motivations, beliefs, and ideals, you can temporarily subvert the spirit of a foe, briefly making them into a staunch ally. Make an attack. If it hits, it deals weapon damage as normal, and the target must succeed at a Will save (DC 18 + your initiation modifier) or fall under your complete control for one round, as if you had manifested a Mind Control, Geth's power on them, although it can affect any creature type, not just humanoids.</p>\n<p><strong>Augment:</strong> You can augment this maneuver in one or more of the following ways:</p>\n<ul><li>For every power point you spend, this strike deals an additional 1d6 points of damage. For every 2d6 you increase the damage by, the save DC of this strike increases by +1.</li><li>If you spend 6 power points, the target is controlled for an additional round.</li><li>If you expend your psionic focus while initiating this strike, you ignore any immunity to mind-affecting effects the target possesses. Instead, a normally-immune target gains a +5 resistance bonus on its saving throw.</li></ul>",
+      "summary": "Your attack allows you to take control of the target's mind temporarily, as if by a Geth's mind control power."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "163",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "negates"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "nZjCDrhk": {
+        "name": "Controlled",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Controlled",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Under the complete control of the initiator.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Self_Beyond_the_Self",
+      "attackOptions": {
+        "77NGYoP6": {
+          "any": true,
+          "label": "Power points",
+          "amount": "@initiator",
+          "dice": {
+            "count": "(@amount)",
+            "size": "6"
+          },
+          "dc": "floor(@amount/2)"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "_id": "xOaWnD7tQP6pPmwq",
+  "_key": "!items!xOaWnD7tQP6pPmwq",
+  "name": "Abyssal Drive",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "QG3cbad7TCgy4C7Q",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "black-seraph",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Black Seraph (Strike)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Black Seraph maneuvers</p>\n<p><strong>Initiation Action</strong> 1 full round action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>The path of the conqueror demands satisfaction, and the disciple of the Black Seraph learns perfection in conquest by the ever progressing tide of battle. Pressing forward with infernally enhanced power, the disciple moves to devastate his next foe with the rage within his soul. The disciple makes a charge attack which does not provoke attacks of opportunity, and this inflicts an additional 8d6 points of damage and leaves his foe sickened for 1d4 rounds. If the victim successfully makes a Fortitude save (DC 16 + initiation modifier), he negates the sickened condition. When making a charge attack with this strike, he does not suffer the standard -2 Armor Class penalty.</p>",
+      "summary": "Charging attack, deals an additional 8d6 points of damage, leaves foe sickened for 1d4 rounds."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "53",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "8d6",
+      "damageTypes": [],
+      "activation": "full",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "fort",
+        "dc": "",
+        "description": "negates sickened"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "dSORRMXG": {
+        "name": "Sickened, 1d4 rounds",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Sickened (Abyssal Drive)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1d4",
+              "end": "initiative"
+            },
+            "conditions": [
+              "sickened"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Abyssal_Drive",
+      "attackOptions": {
+        "t3q0N3Pz": {
+          "any": true,
+          "label": "Charge",
+          "attack": "2",
+          "checked": true,
+          "note": "no attacks of opportunity and no armor class penalty"
+        }
+      }
+    }
+  }
+}

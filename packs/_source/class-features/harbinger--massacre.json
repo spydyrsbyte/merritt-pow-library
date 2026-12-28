@@ -1,0 +1,69 @@
+{
+  "_id": "2McT9t8XvF2kWn9m",
+  "_key": "!items!2McT9t8XvF2kWn9m",
+  "name": "Massacre",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FAwVhvMnE2conGzA",
+  "sort": 408000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The scent of blood in the air and the gentle throb of fading life force impels the Harbinger to further heights of violence. Starting at 4th level, a harbinger can initiate one of her readied strikes against an adjacent creature as an immediate action when she reduces an opponent to 0 or fewer hit points. She can only initiate strikes with an initiation action of one standard action with this ability. The harbinger can use this ability once per encounter at 4th level, twice per encounter at 10th level, and three times per encounter at 16th level.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "uses": {
+      "per": "combat",
+      "value": 1,
+      "maxFormula": "min(3, 1 + floor((@class.unlevel - 4) / 6))"
+    },
+    "actions": {
+      "CAnL8uQs93g3NktT": {
+        "_id": "CAnL8uQs93g3NktT",
+        "name": "Massacre",
+        "sort": 0,
+        "activation": {
+          "type": "immediate"
+        },
+        "target": {
+          "value": "one adjacent creature"
+        }
+      }
+    },
+    "scriptCalls": {
+      "jCiNPTLJ": {
+        "_id": "jCiNPTLJ",
+        "name": "Initiate a strike",
+        "value": "const { chooseManeuvers, isStandardStrike } = game.modules.get(\"merritt-pow\").api;\nconst anyAction = item.system.tag === \"rumorsOfWar\";\nconst strikes = (item.$meta.initiator?.system.usableManeuvers ?? []).filter((maneuver) => maneuver.system.subType === \"strike\" && (anyAction || isStandardStrike(maneuver)));\nif (!strikes.length) {\n  ui.notifications.warn(\"MERRITT_POW.Harbinger.NoStrikes\", { localize: true });\n  shared.reject = true;\n  return;\n}\nconst chosen = await chooseManeuvers({\n  title: item.name,\n  confirm: \"MERRITT_POW.Harbinger.Initiate\",\n  choices: [{ name: \"strike\", label: \"MERRITT_POW.Harbinger.Strike\", items: strikes }]\n});\nconst used = chosen ? await actor.items.get(chosen.strike).use() : null;\nif (!used || used.error) shared.reject = true;",
+        "category": "use"
+      }
+    },
+    "tag": "massacre"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Harbinger"
+    }
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "_id": "Xq5oa2J2IM76UoWT",
+  "_key": "!items!Xq5oa2J2IM76UoWT",
+  "name": "Assistive Gambit",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "O517YkK93RRxjKa2",
+  "sort": 6036000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "ajONJarSC9CSDtpT": {
+        "_id": "ajONJarSC9CSDtpT",
+        "name": "Begin the Gambit",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "2kZMJ3PZJE8svjTl": {
+        "_id": "2kZMJ3PZJE8svjTl",
+        "name": "Success",
+        "sort": 100000,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "FBazNoVL7SYpxXre": {
+        "_id": "FBazNoVL7SYpxXre",
+        "name": "Failure (Rake)",
+        "sort": 200000,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "kNLtUZ1N": {
+        "_id": "kNLtUZ1N",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "showInCombat": true,
+    "description": {
+      "value": "<p><em>Risk:</em> The warlord attempts an aid another check.</p><p><em>Reward:</em> The bonus from aid another lasts for one additional round.</p>"
+    },
+    "tag": "assistiveGambit",
+    "tags": [
+      "Gambit"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "ajONJarSC9CSDtpT": {
+          "combat": true,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.sPLfUhgV07SJZ0sE",
+              "level": "max(0, floor(@initiation / 2))"
+            }
+          ]
+        },
+        "2kZMJ3PZJE8svjTl": {
+          "recover": "max(2, @initiation)",
+          "note": "The bonus from aid another lasts one more round. A maneuver initiated as part of the gambit cannot be recovered."
+        },
+        "FBazNoVL7SYpxXre": {
+          "recover": 1,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.nAUMMV6KqLFs1hXV"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

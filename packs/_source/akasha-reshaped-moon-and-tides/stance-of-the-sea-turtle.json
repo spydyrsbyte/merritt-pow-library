@@ -1,0 +1,98 @@
+{
+  "_id": "sOdAIWCNKF9wMcsZ",
+  "_key": "!items!sOdAIWCNKF9wMcsZ",
+  "name": "Stance of the Sea Turtle",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "Qu0StDAIZmUkOrPW",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "surging-shark",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Surging Shark (Stance)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>You have learned breathing exercises and special movements to emulate amphibious creatures. While maintaining this stance, you can hold your breath for a number of minutes equal to your Constitution score. At initiator level 5th, this increases to 10 minutes times your Constitution score. At initiator level 10th, it increases to a number of hours equal to your Constitution score. Additionally, you gain a swim speed equal to your base speed. Unlike most swim speeds, this does not grant you a +8 racial bonus to the Swim skill.</p>\n<p><strong>Call of the Deep:</strong> Instead of a swim speed, you gain a land speed of 30 feet, or half your swim speed, whichever is greater. You may hold your breath outside of the water just as an air-breathing creature can hold their breath underwater. Unlike most call of the deep abilities, this may be used while not underwater.</p>",
+      "summary": "Gain a swim speed and hold your breath for long periods of time."
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Moon and Tides",
+        "pages": "5-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "wDxpZNVEV6dUJyT5": {
+        "_id": "wDxpZNVEV6dUJyT5",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "changes": {
+      "GIYxf8nN": {
+        "_id": "GIYxf8nN",
+        "formula": "@attributes.speed.land.base",
+        "target": "swimSpeed",
+        "type": "untyped"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Stance_of_the_Sea_Turtle"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "_id": "c1TlHfAUuICSkZJ8",
+  "_key": "!items!c1TlHfAUuICSkZJ8",
+  "name": "Martial Arcanist",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "sIksUoPKsmq6r5br",
+  "sort": 104000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 1st level, a mage hunter’s practice merging spellcasting and swordplay allows him to cast spells without arcane spell failure wearing light armor or bucklers. At 8th level, this ability improves further to allow unhindered spellcasting in medium armor. This class feature only functions when the character is casting a mage hunter spell. Lastly, a mage hunter gains the Disruptive feat at 1st level. At 8th level, the mage hunter also gains the Spellbreaker feat. He does not need to meet the prerequisites for these feats.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Mage Hunter"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "146-149",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "RyBGgrEBHstnAnLP": {
+        "target": "concentration",
+        "text": "No arcane spell failure for mage hunter spells in light armor or with a buckler; from 8th level in medium armor."
+      }
+    },
+    "tag": "martialArcanist"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Mage_Hunter"
+    }
+  }
+}

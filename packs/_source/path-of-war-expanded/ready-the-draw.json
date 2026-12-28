@@ -1,0 +1,90 @@
+{
+  "_id": "mpiiJfshXzytT3rW",
+  "_key": "!items!mpiiJfshXzytT3rW",
+  "name": "Ready the Draw",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "KWjzt4OBa1xazN1X",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "mithral-current",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Mithral Current (Stance)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>You have the ability to draw your weapon with blinding speed, channeling that motion into deadly attacks. While you maintain this stance, you are considered to be threatening all squares within reach of your weapon even if it is sheathed, and can draw your weapon when making any type of maneuver or attack (including attacks of opportunity), even while flat-footed. In addition, you gain the benefits of the Combat Reflexes feat, even if you do not meet the normal prerequisites. You use your initiation modifier instead of your Dexterity modifier when determining the number of additional attacks of opportunity you can make each round.</p>",
+      "summary": "You threaten squares as if you were wielding sheathed weapons on your person, and can draw weapons as part of any type of attack (even while flat-footed). In addition, you gain the benefits of the Combat Reflexes feat, using your initiation modifier in place of your Dexterity modifier to determine the number of attacks of opportunity you can make."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "129",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "pvqOXAxIuBaYrkMB": {
+        "_id": "pvqOXAxIuBaYrkMB",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Ready_the_Draw"
+    }
+  }
+}

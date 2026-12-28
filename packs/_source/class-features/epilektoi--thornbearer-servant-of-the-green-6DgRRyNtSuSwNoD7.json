@@ -1,0 +1,33 @@
+{
+  "_id": "6DgRRyNtSuSwNoD7",
+  "_key": "!items!6DgRRyNtSuSwNoD7",
+  "name": "Servant of the Green",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "YHVG86DhTGpDvHGe",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "tag": "servantOfTheGreen",
+    "description": {
+      "value": "<p>A thornbearer must worship a nature deity. They must trade out one of their disciplines with Intoxicating Petal. The thornbearer cannot trade out Intoxicating Petal.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

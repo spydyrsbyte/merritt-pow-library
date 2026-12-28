@@ -1,0 +1,65 @@
+{
+  "_id": "SxaRgWCaIEH4raVK",
+  "_key": "!items!SxaRgWCaIEH4raVK",
+  "name": "Orichalcum Flesh",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "StYFnC7d359oHJjh",
+  "sort": 3025000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "class": "epilektoi",
+    "tags": [
+      "Deific Implacability"
+    ],
+    "description": {
+      "value": "<p><strong>Prerequisites:</strong> Bladeturn</p>\n<p><strong>Benefit:</strong> The epilektoi gains DR 20/epic. Any damage negated by their DR is inflicted upon their attacker.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "4-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "dr": [
+      {
+        "formula": "20",
+        "types": [
+          "epic"
+        ]
+      }
+    ],
+    "scriptCalls": {
+      "rhizUFXt": {
+        "_id": "rhizUFXt",
+        "name": "Return negated damage",
+        "value": "const [, options] = args;\nconst ratio = options.ratio ?? 1;\nconst negated = (options.instances ?? [])\n  .filter((instance) => instance.isPhysical && !instance.immune && Number.isFinite(instance.total))\n  .reduce((sum, instance) => sum + Math.max(0, Math.floor(instance.value * ratio) - instance.total), 0);\nconst attacker = options.message ? options.message.itemSource?.actor ?? ChatMessage.getSpeakerActor(options.message.speaker) : null;\nif (!negated || !attacker || attacker === actor) return;\nif (attacker.isOwner) return attacker.applyDamage(negated);\nreturn ChatMessage.create({\n  speaker: ChatMessage.getSpeaker({ actor }),\n  content: `<p>${foundry.utils.escapeHTML(item.name)}: ${foundry.utils.escapeHTML(attacker.name)} takes ${negated} damage.</p>`\n});",
+        "category": "merritt-qol-custom"
+      }
+    },
+    "tag": "orichalcumFlesh"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Epilektoi_Implacability"
+    },
+    "merritt-qol": {
+      "scriptHooks": {
+        "rhizUFXt": {
+          "hook": "pf1.damage.configure",
+          "runOn": "user"
+        }
+      }
+    }
+  }
+}

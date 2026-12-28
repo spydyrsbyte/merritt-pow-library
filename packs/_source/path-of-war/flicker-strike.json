@@ -1,0 +1,79 @@
+{
+  "_id": "mTmldH4hjaFT1wI0",
+  "_key": "!items!mTmldH4hjaFT1wI0",
+  "name": "Flicker Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "w71DiFEp1K9dDXI5",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "veiled-moon",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [
+      "Teleportation"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Veiled Moon (Strike) [Teleportation]</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> One Veiled Moon maneuver</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack, movement speed</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>In a flickering blur of teleportation and movement, the Veiled Moon disciple may disappear, blink into existence to strike a foe, and then disappear again to appear a safe distance away. The initiator may teleport up to his movement speed to a target enemy, make an attack or a combat maneuver (such as disarm or trip) against the foe using its flat-footed armor class or CMD (denying the target his Dexterity bonus due to the surprising nature of the attack), then teleport away up to his movement speed, all without drawing attacks of opportunity for the movement or attack.</p>",
+      "summary": "Teleport to strike an opponent’s flat-footed AC and then teleport away."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "120",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "vXyHq30B": {
+        "text": "Resolves against the flat-footed armor class.",
+        "type": "footer"
+      },
+      "h20ATIok": {
+        "text": "Teleport up to your speed before and after the attack.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Flicker_Strike"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "_id": "hVLl7KS9SGWLZiuo",
+  "_key": "!items!hVLl7KS9SGWLZiuo",
+  "name": "Sting",
+  "type": "attack",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "rvhJENF9fQMsvqM9",
+  "sort": 6042000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "natural",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "actions": {
+      "BQioYj22XV7EBl4i": {
+        "_id": "BQioYj22XV7EBl4i",
+        "name": "Sting",
+        "sort": 0,
+        "activation": {
+          "type": "attack"
+        },
+        "range": {
+          "units": "melee"
+        },
+        "target": {
+          "value": ""
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "actionType": "mwak",
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 4, @size + @dFlags.largerSting.step)",
+              "types": [
+                "piercing"
+              ]
+            }
+          ]
+        },
+        "ability": {
+          "attack": "str",
+          "damage": "str",
+          "critMult": 2
+        }
+      }
+    },
+    "description": {
+      "value": "<p>Natural attack from the Natural Attacks mutation. Untick the primary attack box for a secondary attack.</p>"
+    },
+    "tag": "naturalAttackSting"
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,44 @@
+{
+  "_id": "LefzF3jIqMkAa7XQ",
+  "_key": "!items!LefzF3jIqMkAa7XQ",
+  "name": "Pain's Gain",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "VyVzkJmLbC61gBcX",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ],
+    "contextNotes": {
+      "lzKLgHwNbGxObPDn": {
+        "target": "attack",
+        "text": "the sanguinist gains a +1 bonus to attack and damage rolls made with natural attacks or unarmed strikes."
+      },
+      "LOEnVhtTFTUKWmar": {
+        "target": "damage",
+        "text": "the sanguinist gains a +1 bonus to attack and damage rolls made with natural attacks or unarmed strikes."
+      }
+    },
+    "tag": "painsGain",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The sanguinist knows how to put her instinct to cause harm to good use. Starting at 3rd level, the sanguinist gains a +1 bonus to attack and damage rolls made with natural attacks or unarmed strikes. This bonus increases by +1 at 7th level and every four levels thereafter.</p><p><em>This ability replaces cura te ipsum.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

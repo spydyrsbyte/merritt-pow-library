@@ -1,0 +1,38 @@
+{
+  "_id": "dCGNH5YPpSu0fcJI",
+  "_key": "!items!dCGNH5YPpSu0fcJI",
+  "name": "Maneuvers (Edge Lord)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "SKAGDEZxVx53lWIP",
+  "sort": 6008000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "maneuvers",
+    "description": {
+      "value": "<p>An edge lord loses access to the Riven Hourglass and Scarlet Throne disciplines and adds Unquiet Grave and Mithral Current to his list of available disciplines. He otherwise learns, readies, and initiates maneuvers as a standard Harbinger.</p><p><em>This ability alters maneuvers.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

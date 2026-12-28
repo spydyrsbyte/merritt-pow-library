@@ -1,0 +1,121 @@
+{
+  "_id": "iyAJf9COxe14JEFw",
+  "_key": "!items!iyAJf9COxe14JEFw",
+  "name": "Mirror Demon's Waltz",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "5NmXHJgPMtFpEE5C",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "shattered-mirror",
+    "level": 7,
+    "prerequisite": 3,
+    "descriptors": [
+      "Curse"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Shattered Mirror (Boost) [Curse]</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Three Shattered Mirror maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Long (400 ft. + 40 ft./ level)</p>\n<p><strong>Target</strong> You and adjacent opponents (see text)</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>You step through reflected light, vanishing into the splash of light off of a blade and emerging from a mirror, a prism, or even the reflection in an enemy's eye. When you initiate this boost, you can teleport to any unoccupied space within long range (400 feet + 40 feet per initiator level). Opponents adjacent to the square you leave and the square you arrive in become Cursed and flat-footed for one round.</p>",
+      "summary": "You teleport to an unoccupied space within long range, cursing opponents adjacent to you and rendering them flatfooted."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "153",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "0nGr6yoh0BCObDrg": {
+        "_id": "0nGr6yoh0BCObDrg",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "long"
+        },
+        "target": {
+          "value": "You and adjacent opponents (see text)"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "JwmhXAgi": {
+        "name": "Cursed and flat-footed",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Cursed and flat-footed",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Cursed.</p>"
+            },
+            "conditions": [
+              "flatFooted"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Mirror_Demon's_Waltz"
+    }
+  }
+}

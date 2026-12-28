@@ -1,0 +1,69 @@
+{
+  "_id": "t2fEr2u5yEvOCOL8",
+  "_key": "!items!t2fEr2u5yEvOCOL8",
+  "name": "Elemental Form (Fire)",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5112000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p>The form of a Huge fire elemental.</p>"
+    },
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "wNsaH7ZT": {
+        "_id": "wNsaH7ZT",
+        "formula": "2",
+        "target": "size",
+        "type": "untyped"
+      },
+      "14tAMx5u": {
+        "_id": "14tAMx5u",
+        "formula": "6",
+        "target": "dex",
+        "type": "size"
+      },
+      "6vD7lfjQ": {
+        "_id": "6vD7lfjQ",
+        "formula": "4",
+        "target": "con",
+        "type": "size"
+      },
+      "VlUDWTl9": {
+        "_id": "VlUDWTl9",
+        "formula": "4",
+        "target": "nac",
+        "type": "untyped"
+      },
+      "MD51fscg": {
+        "_id": "MD51fscg",
+        "formula": "max(60, @traits.senses.dv.total)",
+        "target": "sensedv",
+        "type": "untyped",
+        "operator": "set",
+        "priority": -1
+      }
+    },
+    "contextNotes": {
+      "WVzozqxvj9QbJBf7": {
+        "target": "ac",
+        "text": "Immune to bleed, critical hits and sneak attacks."
+      }
+    },
+    "dr": [
+      {
+        "formula": "5",
+        "types": []
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

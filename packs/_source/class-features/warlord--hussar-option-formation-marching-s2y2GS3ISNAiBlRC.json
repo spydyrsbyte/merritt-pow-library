@@ -1,0 +1,56 @@
+{
+  "_id": "s2y2GS3ISNAiBlRC",
+  "_key": "!items!s2y2GS3ISNAiBlRC",
+  "name": "Marching",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "BmkGRdHSPeavY5Uh",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "marching",
+    "description": {
+      "value": "<p>Allies in the Marching formation gain a +10- foot bonus to their movement speeds. At 7th level, allies in the formation gain the benefits of the Endurance and Diehard feats. At 15th level, allies in the formation cannot become fatigued or exhausted for as long as they remain in this formation. If an ally is already fatigued or exhausted when they join the formation, they ignore the effects of the condition while they remain in the formation.</p><p>Range: 10 feet.</p>"
+    },
+    "tags": [
+      "Formation"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 5,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

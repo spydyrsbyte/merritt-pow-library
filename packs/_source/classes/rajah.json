@@ -1,0 +1,300 @@
+{
+  "_id": "XRxYpO4bFAkl8txA",
+  "_key": "!items!XRxYpO4bFAkl8txA",
+  "name": "Rajah",
+  "type": "class",
+  "img": "icons/skills/melee/weapons-crossed-swords-black-gray.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "base",
+    "tag": "rajah",
+    "hd": 6,
+    "bab": "low",
+    "skillsPerLevel": 6,
+    "savingThrows": {
+      "fort": {
+        "value": "high"
+      },
+      "ref": {
+        "value": "low"
+      },
+      "will": {
+        "value": "high"
+      }
+    },
+    "classSkills": [
+      "appraise",
+      "bluff",
+      "climb",
+      "craft",
+      "diplomacy",
+      "handleAnimal",
+      "heal",
+      "intimidate",
+      "knowledge.arcana",
+      "knowledge.dungeoneering",
+      "knowledge.engineering",
+      "knowledge.geography",
+      "knowledge.history",
+      "knowledge.local",
+      "knowledge.nature",
+      "knowledge.nobility",
+      "knowledge.planes",
+      "knowledge.religion",
+      "linguistics",
+      "perception",
+      "perform",
+      "profession",
+      "ride",
+      "senseMotive",
+      "spellcraft",
+      "swim"
+    ],
+    "wealth": "3d6 * 10",
+    "description": {
+      "value": "<p>King. Pharaoh. Empress. Ruler. These are the natural aliases of the Rajah. Rising above their peers on both the battlefield and off, the rajah blends their Akashic might with martial prowess to control the tide of battle. No single mortal can win a war, and the rajah knows this better than anyone. With their unique akashic gifts, they bring out the potential of their allies, turning even the most inexperienced soldier into a dervish of steel and death. These few marked by fate are destined to be remembered by history—either as benevolent kings, or conquering tyrants.</p>\n<p>A Rajah's primary role is that of a support. The Rajah uses titles to empower her allies by both complimenting their abilities and enabling her own. Her vassalage class feature allows for protection of her allies through counters, or striking down those who would approach her or her allies.</p>\n<p><strong>Alignment: </strong>Any</p>\n<p><strong>Hit Die: </strong>d6</p>\n<p><strong>Starting Age: </strong>Intuitive</p>\n<p><strong>Starting Wealth: </strong>3d6 x 10gp (average 105 gp.) In addition, each character begins play with an outfit worth 10gp or less.</p>\n<p><strong>Class Skills: </strong>The rajah's class skills are Appraise (Int), Bluff (Cha), Climb (Str), Craft (Int), Diplomacy (Cha), Handle Animal (Cha), Heal (Wis), Intimidate (Cha), Knowledge (All) (Int), Linguistics (Int), Perception (Wis), Perform (Cha), Profession (Wis), Ride (Dex), Sense Motive (Wis), Spellcraft (Int) and Swim (Str).</p>\n<p><strong>Skill Ranks per level: </strong>6 + Intelligence Modifier.</p>\n<p>The following are the rajah's class features. Some rajah class features refer to entitled creatures; an entitled creature is one with one or more of the rajah's titles shaped onto them. Unless otherwise noted, these class features only refer to creatures the rajah herself has entitled, not those entitled by other veilweavers.</p><h3>Weapon and Armor Proficiency</h3><p>A rajah is proficient with all simple and martial weapons, with light armor, and with shields (except tower shields).</p>"
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "links": {
+      "supplements": [
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.Gw99UbqCd1ALW82r"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.MsTM4CSjatXY6hI4"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.TpSblWIWZWS0Q0mi"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.kU2BD5VofVriBOfx"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.cWDcY0j5VxKb4xAX"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.wCCZsNTEXWyDTO3s"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.d3BDFGVrdfyxwGev"
+        },
+        {
+          "level": 2,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.TGTfWAT1DT633lUl"
+        },
+        {
+          "level": 3,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.Cm6V5NjwhGYmZmVZ"
+        },
+        {
+          "level": 4,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.4sxuheFVVosv38Uo"
+        },
+        {
+          "level": 4,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.RllWtCiivaCaIhYh"
+        },
+        {
+          "level": 6,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.C2I7Pj8mHhl7OYjh"
+        },
+        {
+          "level": 10,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.PxUzckoLKSFSWJ2e"
+        },
+        {
+          "level": 12,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.DJYDbO8qWgVHJugB"
+        },
+        {
+          "level": 14,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.1DSj5OCZNdGzF6pE"
+        },
+        {
+          "level": 20,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.pTAApbHBBBn913OD"
+        }
+      ]
+    },
+    "weaponProf": [
+      "simple",
+      "martial"
+    ],
+    "armorProf": [
+      "lgt",
+      "shl"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Rajah",
+      "sourcebook": "merritt-pow.divergent-paths-rajah",
+      "initiator": {
+        "level": {
+          "delta": {
+            "1": {
+              "maneuvers": {
+                "known": 5,
+                "readied": 3,
+                "stances": 1
+              }
+            },
+            "2": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 1
+              }
+            },
+            "3": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "4": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "5": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 1
+              }
+            },
+            "6": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "7": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "8": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 0
+              }
+            },
+            "9": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 1
+              }
+            },
+            "10": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "11": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 1
+              }
+            },
+            "12": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "13": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "14": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 0
+              }
+            },
+            "15": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 1
+              }
+            },
+            "16": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "17": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 0
+              }
+            },
+            "18": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 1
+              }
+            },
+            "19": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "20": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 0
+              }
+            }
+          }
+        },
+        "modifier": "cha",
+        "access": "readied"
+      }
+    }
+  }
+}

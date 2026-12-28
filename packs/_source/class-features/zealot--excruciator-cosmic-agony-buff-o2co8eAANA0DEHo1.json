@@ -1,0 +1,58 @@
+{
+  "_id": "o2co8eAANA0DEHo1",
+  "_key": "!items!o2co8eAANA0DEHo1",
+  "name": "Cosmic Agony",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "0QoyAFa4DkfkzCm7",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "minute",
+      "value": "1",
+      "end": "initiative"
+    },
+    "changes": {
+      "3S1UVeYL": {
+        "_id": "3S1UVeYL",
+        "formula": "1 + 5 * gte(@item.level, 11)",
+        "target": "damage",
+        "type": "untyped"
+      },
+      "WXqoSSTH": {
+        "_id": "WXqoSSTH",
+        "formula": "1 + 5 * gte(@item.level, 11)",
+        "target": "cmb",
+        "type": "untyped"
+      },
+      "RVAoHZhk": {
+        "_id": "RVAoHZhk",
+        "formula": "1 + 5 * gte(@item.level, 11)",
+        "target": "cmd",
+        "type": "untyped"
+      },
+      "JclxlTKc": {
+        "_id": "JclxlTKc",
+        "formula": "1 + 5 * gte(@item.level, 11)",
+        "target": "attack",
+        "type": "untyped"
+      },
+      "ENixNdko": {
+        "_id": "ENixNdko",
+        "formula": "1 + 5 * gte(@item.level, 11)",
+        "target": "ac",
+        "type": "untyped"
+      }
+    },
+    "tag": "excruciatorCosmicAgonyBuff",
+    "description": {
+      "value": "<p>From Cosmic Agony.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

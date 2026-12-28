@@ -1,0 +1,89 @@
+{
+  "_id": "wCCZsNTEXWyDTO3s",
+  "_key": "!items!wCCZsNTEXWyDTO3s",
+  "name": "Vassalage",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Zyiy3QcxumEX7dNr",
+  "sort": 105000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>When the rajah grants a title to one of her allies, her akashic essence lingers on the entitled. As long as the entitled remain under her watchful eye, none may strike them without fear of retaliation. This akashic essence takes many forms, from an akashic aura to a condensed akashic insignia, but the threat and its origin is unmistakable.</p>\n<p>A rajah can initiate boosts, counters, and strikes through any ally (other than herself) within close range (25 feet plus 5 feet per two rajah levels) that she has shaped a veil with the title descriptor onto. The rajah uses special rules, listed here, when using these maneuvers through this class feature.</p>\n<p>When initiating a maneuver that allows for an attack, the rajah may use that ally's space and reach as if it were her own for this attack, but uses her own weapons. She cannot make more attacks than she normally could, nor does she gain additional actions while using this ability, nor does it allow her to make other sorts of attacks through her allies; it merely allows her to initiate maneuvers using her allies as a medium. She still suffers any penalties for attacking a creature she cannot see.</p>\n<p>Attacks made using this ability are treated in all ways as if the rajah had made the attack (for the purposes of attack bonus, weapon used, feats, the effects of boosts or spells, and the like). Ranged attacks made through allies with this ability do not provoke attacks of opportunity.</p>\n<p>The rajah uses that ally's space and reach as if it were her own during this attack or maneuver, and uses her own weapons. She may also attack creatures she has entitled. She still suffers any penalties for attacking a creature she cannot see.</p>\n<p>If the rajah initiates a maneuver through an ally that has additional effects on its initiator (such as allowing movement, teleporting the initiator, or granting bonuses), the rajah is the one who gains such effects. If a maneuver includes a charge attack, the rajah does not charge, and instead may move up to her speed as part of the maneuver. She is not treated as having charged.</p>\n<p>Otherwise, when initiating a maneuver, a rajah may treat herself in the position of the ally she is using her vassalage class feature through, or in a space adjacent to that ally.</p>\n<p>When a rajah initiates a counter through an ally, the rajah treats herself as if she were that ally for the purposes of how the counter's effect resolves (allowing her to stop attacks against that ally, use the counter in place of an ally's saving throw, and the like). If the counter normally allows the initiator to attack or move, the rajah takes that movement (as noted above), and can either make the attack herself or make it through the ally in question.</p>\n<p>Finally, the rajah gains a bonus on attack rolls made when using her vassalage class feature equal to one-half her veilweaving level (rounding up). If the rajah already gains a bonus to attack based off their veilweaver level, or substitutes their veilweaver level for their base attack bonus (such as the <em>Hand Cannon </em>or <em>Loyal Paladin's Spear of Light.</em>), the rajah only takes the highest value. She also gains a bonus on the damage rolls of such attacks equal to the number of title veils she has shaped onto other creatures.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "PVlbiH46EbqvBZEV": {
+        "_id": "PVlbiH46EbqvBZEV",
+        "name": "Mark an Entitled Ally",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "unlimited"
+        },
+        "target": {
+          "value": "ally with one of your title veils"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "84rLaVl0": {
+        "_id": "84rLaVl0",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "vassalage"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Rajah",
+      "use": {
+        "PVlbiH46EbqvBZEV": {
+          "to": "targets",
+          "max": 20,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.UfAtirLzV5IKZIC5"
+            }
+          ]
+        }
+      },
+      "attackOptions": {
+        "through": {
+          "label": "Vassalage (through an ally)",
+          "types": [
+            "mwak",
+            "rwak"
+          ],
+          "attack": "ceil(@classLevel / 2)",
+          "damage": "@bearers",
+          "bearers": "rajahVassal",
+          "note": "made through the space of an entitled ally"
+        }
+      }
+    }
+  }
+}

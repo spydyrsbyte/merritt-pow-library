@@ -1,0 +1,121 @@
+{
+  "_id": "1XjmjHAE9vC4U5lv",
+  "_key": "!items!1XjmjHAE9vC4U5lv",
+  "name": "Rushing Wake",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "KWjzt4OBa1xazN1X",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "mithral-current",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Mithral Current (Boost)</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> One Mithral Current maneuver</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> 1 round</p>\n<hr>\n<p>With a sudden burst of speed, you charge towards a foe, skillfully knocking aside any others in your path. After initiating this boost, when you make a charge attack this round, you can make a trip attempt as a free action against each opponent adjacent to you at any point in your movement. These trip attempts do not provoke attacks of opportunity, although your movement still does as normal.</p>",
+      "summary": "When you charge this round, you can trip each opponent adjacent to you during your movement."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "131",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "fVyu66EZBsnylW4U": {
+        "_id": "fVyu66EZBsnylW4U",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "R0a6HsKM": {
+        "name": "Prone",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Prone (Rushing Wake)",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "conditions": [
+              "prone"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "x9ZGsyl2": {
+        "text": "Free trip against each opponent passed: [[1d20+@attributes.cmb.total]].",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Rushing_Wake"
+    }
+  }
+}

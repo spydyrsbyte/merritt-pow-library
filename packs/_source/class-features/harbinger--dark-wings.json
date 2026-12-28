@@ -1,0 +1,46 @@
+{
+  "_id": "GJXVrhLdZeFYglgp",
+  "_key": "!items!GJXVrhLdZeFYglgp",
+  "name": "Dark Wings",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FAwVhvMnE2conGzA",
+  "sort": 4003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The harbinger gains a fly speed equal to her base land speed, with good maneuverability. This flight is supernatural in nature; though the harbinger may develop wings or another form of evident propulsion, she flies through supernatural acumen alone.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "changes": {
+      "CcjhWyn0": {
+        "_id": "CcjhWyn0",
+        "formula": "@movement.land.base",
+        "target": "flySpeed",
+        "type": "base"
+      },
+      "bP4xdUTj": {
+        "_id": "bP4xdUTj",
+        "formula": "1",
+        "target": "flyManeuverability",
+        "type": "base"
+      }
+    },
+    "tag": "darkWings",
+    "tags": [
+      "Grim News"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {}
+  }
+}

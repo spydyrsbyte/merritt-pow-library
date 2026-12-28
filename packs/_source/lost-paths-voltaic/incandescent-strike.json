@@ -1,0 +1,119 @@
+{
+  "_id": "5QV2aB8FdBWV2q0A",
+  "_key": "!items!5QV2aB8FdBWV2q0A",
+  "name": "Incandescent Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "wbzsktBCZItAZ9aH",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "spark-of-battle",
+    "level": 4,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Spark of Battle (Strike)</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>Charging their attack with the raw power of a lightning bolt, the initiator can strike their opponent while unleashing a blinding bolt of electricity. In addition to its normal damage, the initiator’s successful melee attack deals an extra 3d6 electricity damage and blinds the opponent for 1d4+1 rounds unless the succeed on a Fortitude save (DC 14 + initiation modifier). A successful save negates the blinding effect but not the electric damage. This is a supernatural maneuver.</p>\n<p><strong>Special: </strong>If the initiator has the Spark of Inspiration feat, they may spend an additional stamina point when activating this maneuver to increase the electricity damage dealt by 2d6 and increase the duration of the blinding effect by an additional 1d4 rounds.</p>",
+      "summary": "Your energized blow blinds nearby foes."
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "16",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "fort",
+        "dc": "",
+        "description": "negates blinded"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "yfMJDH4S": {
+        "name": "Blinded, rounds",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Blinded (Incandescent Strike)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1d4+1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "blind"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Incandescent_Strike",
+      "attackOptions": {
+        "wdfbLoja": {
+          "always": true,
+          "any": true,
+          "dice": {
+            "count": "3",
+            "size": "6"
+          },
+          "damageTypes": [
+            "electric"
+          ],
+          "label": "Incandescent Strike"
+        },
+        "ugtSIkW5": {
+          "any": true,
+          "label": "Stamina",
+          "dice": {
+            "count": "2",
+            "size": "6"
+          },
+          "damageTypes": [
+            "electric"
+          ],
+          "note": "blinded for 1d4 more rounds"
+        }
+      }
+    }
+  }
+}

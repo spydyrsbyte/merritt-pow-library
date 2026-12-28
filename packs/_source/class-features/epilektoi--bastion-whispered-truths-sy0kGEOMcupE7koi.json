@@ -1,0 +1,34 @@
+{
+  "_id": "sy0kGEOMcupE7koi",
+  "_key": "!items!sy0kGEOMcupE7koi",
+  "name": "Whispered Truths",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "I2ttZGIrZyECDNp7",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "tag": "whisperedTruths",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 3rd level, a bastion discovers a link between the whisperings of the sleeping goddess and one of their other disciplines, combining them into a single flawless style. They may choose one of their available disciplines. From now on, the bastion may treat the chosen discipline and the sleeping goddess discipline as one. Their associated weapon groups are combined, their maneuvers count towards each one's prerequisites for the other, feats which grant a bonus to one grant it to the other, etc. When the bastion makes a skill check with the associated skill of either discipline, they may make the check with the bonus of the other's discipline skill instead.</p><p>The bastion can augment maneuvers from their chosen discipline by spending power points, gaining benefits as follows:</p><ul><li>1pp: Gain a +2 insight bonus to any damage dealt by the maneuver, healing caused by the maneuver, or skill check required by the maneuver for every power point spent. If the damage or healing effect occurs over time, it is only applied once at the beginning of the effect.</li><li>2pp: Increase the DC of any saving throw required by the maneuver by +1 for every 2 power points spent.</li><li>3pp: Increase any bonus or penalty granted by the maneuver by +1 for every 3 power points spent.</li></ul><p><em>This ability alters Aligned Disciplines.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

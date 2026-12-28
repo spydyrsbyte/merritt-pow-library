@@ -1,0 +1,61 @@
+{
+  "_id": "2gBs16f70wVmWhld",
+  "_key": "!items!2gBs16f70wVmWhld",
+  "name": "Situational Awareness",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "uKZ4B2u7gVOYTfUl",
+  "sort": 103000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 1st level, awakened blades open their minds to the myriad of potential futures that could lead to his victory in battle and to his continued defense. Similar in effect to the Danger Sense psionic power, the character adds half his class level (rounded down, minimum of +1) to his initiative rolls as an insight bonus. He may also add this bonus to his AC as a dodge bonus or Reflex saves to avoid traps and their attacks. This bonus stacks with bonuses gained from the trap sense class feature. At 3rd level, the character gains the benefits of the uncanny dodge ability. At 9th level, the character gains the improved uncanny dodge ability.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Awakened Blade"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "137-139",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "s6GxHCYG": {
+        "_id": "s6GxHCYG",
+        "formula": "max(1, floor(@class.unlevel / 2))",
+        "target": "init",
+        "type": "insight"
+      }
+    },
+    "contextNotes": {
+      "XQJP9AgZMdCyoFr5": {
+        "target": "ac",
+        "text": "+[[max(1, floor(@class.unlevel / 2))]] dodge against traps."
+      },
+      "QgJLSt2iGyqOKmqW": {
+        "target": "ref",
+        "text": "+[[max(1, floor(@class.unlevel / 2))]] to avoid traps."
+      }
+    },
+    "tag": "situationalAwareness"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Awakened_Blade"
+    }
+  }
+}

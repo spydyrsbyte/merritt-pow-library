@@ -1,0 +1,167 @@
+{
+  "_id": "9htg5aCmhkefmtL6",
+  "_key": "!items!9htg5aCmhkefmtL6",
+  "name": "Strike of Silver Exorcism",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "iwE1L75BbfIrvEjm",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "silver-crane",
+    "level": 9,
+    "prerequisite": 4,
+    "descriptors": [
+      "Good"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Silver Crane (Strike) [Good]</p>\n<p><strong>Level</strong> 9</p>\n<p><strong>Prerequisites</strong> Four Silver Crane maneuvers</p>\n<p><strong>Range</strong> Melee or ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant, 1d4 rounds</p>\n<p><strong>Saving Throw</strong> Will partial</p>\n<hr>\n<p>The ultimate technique of the Silver Crane is a strike that rends the essence of the foes of the heavens asunder and brings them to ruin in one blazing stroke. This strike adds an additional 80 points of sacred damage to the attack and dazzles the foe for one round. Undead or evil outsiders who are struck by this attack suffer 120 points of sacred damage instead and must make a Will save (DC 19 + initiation modifier) or be instantly slain. Creatures that succeed on the saving throw are instead hindered by holy power, being under the effects of a slow spell for the character's initiation modifier in rounds as their very essence quakes with the agonies inflicted by pure celestial energies.</p>",
+      "summary": "Melee attack inflicts +80 sacred damage, or +120 damage to/slays undead or evil outsiders."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "95",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "undead or evil outsider: or slain"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "i8yzzAQ4": {
+        "name": "Dazzled, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Dazzled (Strike of Silver Exorcism)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "dazzled"
+            ]
+          },
+          "flags": {}
+        }
+      },
+      "4wnWDtPf": {
+        "name": "Slowed",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Slowed",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiation",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>As the slow spell.</p>"
+            },
+            "changes": {
+              "egwdNBli": {
+                "_id": "egwdNBli",
+                "formula": "-1",
+                "target": "attack",
+                "type": "untyped"
+              },
+              "XhVxkCWB": {
+                "_id": "XhVxkCWB",
+                "formula": "-1",
+                "target": "ac",
+                "type": "dodge"
+              },
+              "pFbWFLmt": {
+                "_id": "pFbWFLmt",
+                "formula": "-1",
+                "target": "ref",
+                "type": "untyped"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Strike_of_Silver_Exorcism",
+      "attackOptions": {
+        "kr91WgLb": {
+          "any": true,
+          "label": "Undead or evil outsider",
+          "dice": {
+            "count": "",
+            "size": "",
+            "bonus": "120"
+          },
+          "damageTypes": [
+            "sacred"
+          ]
+        },
+        "ei86a6m1": {
+          "any": true,
+          "label": "Any other target",
+          "dice": {
+            "count": "",
+            "size": "",
+            "bonus": "80"
+          },
+          "damageTypes": [
+            "sacred"
+          ],
+          "checked": true
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "_id": "4BEQQwhUPdkDxpXR",
+  "_key": "!items!4BEQQwhUPdkDxpXR",
+  "name": "Magical Assistance",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "NgtNwHM8FWlJdcfQ",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ],
+    "actions": {
+      "89xNPvED5OIH1ouH": {
+        "_id": "89xNPvED5OIH1ouH",
+        "name": "Magical Assistance",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "1"
+        }
+      }
+    },
+    "uses": {
+      "per": "combat",
+      "value": 3,
+      "maxFormula": "3 + floor((@class.unlevel - 1) / 3)"
+    },
+    "tag": "magicalAssistance",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>A 1st level witch doctor begins play with a caster level 1 wand of cure light wounds in addition to her normal equipment. The wand is of an unusual design and only the witch doctor knows how to use it properly. This starting wand can only be sold for scrap (it's worth 4d10 gp when sold). Up to three times per encounter, the witch doctor may move up to her speed as a swift action, ending her movement adjacent to an ally. If she does so, she may use a spell completion or spell trigger item (such as a wand, scroll, or staff) of a spell with the healing descriptor or from her list of witch doctor spells on the ally she ends her movement adjacent to. The witch doctor may use this ability on herself, if she does so she does not move, only heals. She may use her magical assistance ability one additional time per encounter at 4th level and every three levels thereafter.</p><p><em>This ability replaces triage.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

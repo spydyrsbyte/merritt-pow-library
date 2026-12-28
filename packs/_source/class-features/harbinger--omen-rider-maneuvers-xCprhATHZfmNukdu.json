@@ -1,0 +1,82 @@
+{
+  "_id": "xCprhATHZfmNukdu",
+  "_key": "!items!xCprhATHZfmNukdu",
+  "name": "Maneuvers (Omen Rider)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "MEZHTWXrH4fmao98",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "rFCeLYJK2vmV9Bb8": {
+        "_id": "rFCeLYJK2vmV9Bb8",
+        "name": "Choose",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "NLLWTYxv": {
+        "_id": "NLLWTYxv",
+        "name": "Choose",
+        "value": "if (action.name !== \"Choose\") return;\nshared.reject = true;\ngame.modules.get(\"merritt-pow\").api.openChoices(item);",
+        "category": "use"
+      }
+    },
+    "tag": "maneuvers",
+    "description": {
+      "value": "<p>The disciplines of the Omen Rider.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "disciplines": {
+        "choice": [
+          {
+            "count": 1,
+            "options": [],
+            "alignment": "",
+            "trade": true
+          }
+        ],
+        "list": []
+      }
+    }
+  }
+}

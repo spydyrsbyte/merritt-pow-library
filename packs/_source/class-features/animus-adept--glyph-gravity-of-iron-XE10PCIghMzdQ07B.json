@@ -1,0 +1,36 @@
+{
+  "_id": "XE10PCIghMzdQ07B",
+  "_key": "!items!XE10PCIghMzdQ07B",
+  "name": "Glyph: Gravity of Iron",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "7DcpxXI1BsH1NCwk",
+  "sort": 6031000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "contextNotes": {
+      "dQG59yMq3aLQG3N1": {
+        "target": "fort",
+        "text": "A successful save at the end of each turn ends the glyph."
+      }
+    },
+    "conditions": [
+      "paralyzed",
+      "prone"
+    ],
+    "tag": "glyphGravityOfIron",
+    "description": {
+      "value": "<p>Paralyzed and prone. A new save at the end of each turn ends it.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

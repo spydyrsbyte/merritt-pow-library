@@ -1,0 +1,68 @@
+{
+  "_id": "KZPahs9SwHiDrFRw",
+  "_key": "!items!KZPahs9SwHiDrFRw",
+  "name": "Dark Wings",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5129000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 12th level, when entering a bloodrage you can choose to have batlike wings grow from your back, giving you a fly speed of 60 feet with average maneuverability.</p>\n<p>At 16th level, your fly speed increases to 80 feet with good maneuverability.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "changes": {
+      "0u3PbQMk": {
+        "_id": "0u3PbQMk",
+        "formula": "ifelse(gte(@class.unlevel, 16), 80, 60)",
+        "target": "flySpeed",
+        "type": "base"
+      },
+      "Aw3kkasV": {
+        "_id": "Aw3kkasV",
+        "formula": "max(ifelse(gte(@class.unlevel, 16), 1, 0), @movement.fly.maneuverability)",
+        "target": "flyManeuverability",
+        "type": "untyped",
+        "operator": "set",
+        "priority": -1
+      }
+    },
+    "tags": [
+      "12th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.7QJjMYBmW5k5vuYA"
+        ],
+        "not": []
+      }
+    }
+  }
+}

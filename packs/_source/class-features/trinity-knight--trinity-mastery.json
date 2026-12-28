@@ -1,0 +1,62 @@
+{
+  "_id": "vZGlIRG3I1hYURuU",
+  "_key": "!items!vZGlIRG3I1hYURuU",
+  "name": "Trinity Mastery",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "KZKsg0lP0RqpmJCo",
+  "sort": 603000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 6th level, a trinity knight may combine two swift actions to activate abilities from different classes as a single swift action. A trinity knight could switch martial stances and change essence investment, manifest a swift action spell and a swift action power, and so on. A trinity knight can only use trinity mastery once per day per point of their lowest mental ability modifier to a minimum of once per day.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Trinity Knight"
+      ]
+    },
+    "sources": [
+      {
+        "title": "City of Seven Seraphs",
+        "pages": "228-229",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "actions": {
+      "MEasD6dEMsXToC72": {
+        "_id": "MEasD6dEMsXToC72",
+        "name": "Combine Two Swift Actions",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "1"
+        }
+      }
+    },
+    "uses": {
+      "per": "day",
+      "value": 1,
+      "maxFormula": "max(1, min(@abilities.int.mod, @abilities.wis.mod, @abilities.cha.mod))"
+    },
+    "tag": "trinityMastery"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Trinity_Knight"
+    }
+  }
+}

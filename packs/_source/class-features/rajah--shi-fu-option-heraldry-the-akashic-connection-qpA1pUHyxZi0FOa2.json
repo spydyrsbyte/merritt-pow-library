@@ -1,0 +1,49 @@
+{
+  "_id": "qpA1pUHyxZi0FOa2",
+  "_key": "!items!qpA1pUHyxZi0FOa2",
+  "name": "The Akashic Connection",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "IM0bC0f0wr19RIwJ",
+  "sort": 6014000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "theAkashicConnection",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>When shaping veils for the day, the Shi Fu can draw upon martial arts knowledge stored within the Akashic Records and to temporarily learn a ki power. They can choose any ki power from those available to the Unchained Monk, using their rajah level as their unchained monk level. The Shi Fu must be at least 5th level to choose this heraldry and can take it multiple times.</p>"
+    },
+    "tags": [
+      "Heraldry"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 5,
+        "repeat": true,
+        "requires": [
+          "Compendium.merritt-pow-library.archetypes.Item.IwjDo2vb0N44IHWh"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

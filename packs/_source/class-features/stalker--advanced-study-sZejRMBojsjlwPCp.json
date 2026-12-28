@@ -1,0 +1,108 @@
+{
+  "_id": "sZejRMBojsjlwPCp",
+  "_key": "!items!sZejRMBojsjlwPCp",
+  "name": "Advanced Study",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "F74dANMyfMAOHfjW",
+  "sort": 6009000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "fwiYI51fELXVtozt": {
+        "_id": "fwiYI51fELXVtozt",
+        "name": "Choose",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "NSRg0hXr": {
+        "_id": "NSRg0hXr",
+        "name": "Maneuvers learned",
+        "value": "const [initiator, totals] = args;\nconst { initiator: chosen, gain } = item.$meta.choices;\nif (chosen !== initiator.id) return;\nif (gain === \"maneuvers\") totals.push({ known: 2 });\nif (gain === \"stance\") totals.push({ stances: 1 });",
+        "category": "merritt-qol-custom"
+      },
+      "Jek9V2ov": {
+        "_id": "Jek9V2ov",
+        "name": "Choose",
+        "value": "if (action.name !== \"Choose\") return;\nshared.reject = true;\ngame.modules.get(\"merritt-pow\").api.openChoices(item);",
+        "category": "use"
+      }
+    },
+    "description": {
+      "value": "<p>The stalker's knowledge of the martial disciplines expands, imparting new maneuvers as if the character had taken the Advanced Study feat. This art may be selected more than once. The stalker must meet the prerequisites of this feat to select this stalker art.</p>"
+    },
+    "tag": "advancedStudy",
+    "tags": [
+      "Stalker Art"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "scriptHooks": {
+        "NSRg0hXr": {
+          "hook": "merritt-pow.maneuverTotals",
+          "runOn": "user"
+        }
+      },
+      "needs": {
+        "level": 0,
+        "repeat": true,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    },
+    "merritt-pow": {
+      "classChoices": {
+        "fields": [
+          {
+            "key": "initiator",
+            "kind": "initiator",
+            "label": "Initiator"
+          },
+          {
+            "key": "gain",
+            "kind": "options",
+            "label": "Learn",
+            "options": {
+              "maneuvers": "Two maneuvers",
+              "stance": "One stance"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

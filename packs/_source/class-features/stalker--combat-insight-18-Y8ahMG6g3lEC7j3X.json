@@ -1,0 +1,44 @@
+{
+  "_id": "Y8ahMG6g3lEC7j3X",
+  "_key": "!items!Y8ahMG6g3lEC7j3X",
+  "name": "Blindsight",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U9qxHGiBL6aGnHAq",
+  "sort": 6046000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "7zKNLdAu": {
+        "_id": "7zKNLdAu",
+        "formula": "max(30, @traits.senses.bs.total)",
+        "target": "sensebs",
+        "type": "untyped",
+        "operator": "set",
+        "priority": -1
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 18th level, the heightened precognitive abilities of the stalker manifest in his ability to sense things around him that others cannot, granting him blindsight of 30-ft. . This is a supernatural ability.</p>"
+    },
+    "tag": "combatInsight18"
+  },
+  "effects": [],
+  "flags": {}
+}

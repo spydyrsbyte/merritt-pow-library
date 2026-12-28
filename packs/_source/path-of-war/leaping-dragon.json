@@ -1,0 +1,90 @@
+{
+  "_id": "jZQ8cGibOZVEAgPl",
+  "_key": "!items!jZQ8cGibOZVEAgPl",
+  "name": "Leaping Dragon",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "CxgX2S63C5iu5kxU",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "thrashing-dragon",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Thrashing Dragon (Boost)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>As a dragon takes wing, his powerful legs thrust him skyward as his wings spread out to clutch the air. The disciple of the Thrashing Dragon uses this technique to suddenly launch himself into the air as if he were attempting flight. The initiator may make an Acrobatics check to jump as a swift action, and he gains a +10 competence bonus to his Acrobatics check and is treated as if he had a running start.</p>",
+      "summary": "Make an Acrobatics check to jump as a swift action with a +10 bonus."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "109-110",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "VhQizmfXL03sBWCs": {
+        "_id": "VhQizmfXL03sBWCs",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "acrobatics",
+      "bonus": "10"
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Leaping_Dragon"
+    }
+  }
+}

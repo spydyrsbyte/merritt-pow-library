@@ -1,0 +1,179 @@
+{
+  "_id": "gNuN6U1xgdoXamCO",
+  "_key": "!items!gNuN6U1xgdoXamCO",
+  "name": "Eldritch Fang",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "LQ3e0BGYAyYJO70w",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "elemental-flux",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [
+      "Force"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Elemental Flux (Boost) [Force]</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> 1 round</p>\n<hr>\n<p>You fill your strike with eldritch energy that overwhelms the senses of your target. After initiating this boost, the next attack you make this round deals an additional 1d4 points of force damage and automatically overcomes damage reduction. If it hits, the target must succeed at a Fortitude save (DC 12 + your initiation modifier) or become staggered for one round.</p>\n<p><strong>Animus augmentation:</strong> You may spend one point of animus to increase the additional damage of this boost to 2d4.</p>",
+      "summary": "Your next attack this round deals +1d4 force damage, overcomes damage reduction, and may stagger the target."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "116",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "wG71vLqH8wtKpo5M": {
+        "_id": "wG71vLqH8wtKpo5M",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "One creature"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "acAx0rL6": {
+        "name": "Eldritch Fang, 1 round",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Eldritch Fang",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "9akaFm8b": {
+                  "weaponOnly": true,
+                  "always": true,
+                  "dice": {
+                    "count": "1",
+                    "size": "4"
+                  },
+                  "damageTypes": [
+                    "force"
+                  ],
+                  "first": true,
+                  "once": true,
+                  "save": {
+                    "type": "fort",
+                    "dc": "10+2+@initiation",
+                    "description": "negates staggered"
+                  },
+                  "note": "overcomes damage reduction",
+                  "label": "Eldritch Fang"
+                },
+                "rDdZJB3u": {
+                  "weaponOnly": true,
+                  "label": "One animus: 1d4 more",
+                  "dice": {
+                    "count": "1",
+                    "size": "4"
+                  },
+                  "damageTypes": [
+                    "force"
+                  ],
+                  "first": true,
+                  "animus": 1
+                }
+              }
+            }
+          }
+        }
+      },
+      "zXnWSGgf": {
+        "name": "Staggered, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Staggered (Eldritch Fang)",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "staggered"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Eldritch_Fang"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "_id": "czLK9FxFoXt1nhM0",
+  "_key": "!items!czLK9FxFoXt1nhM0",
+  "name": "Maneuvers (Landsknecht)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "MIrJ6ZrPOFz0pAwu",
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>At every even level, a landsknecht gains a new maneuver known. His available disciplines for these maneuvers are Mithral Current, Scarlet Throne, and two of his previously available disciplines, chosen when he takes his first landsknecht level. He must meet a maneuver’s prerequisites to learn it, as normal. He adds his full landsknecht level to his initiator level to determine his total initiator level and his highest-level maneuvers known.</p>\n<p>At 3rd level and again at 6th level and 9th level, a landsknecht gains an additional maneuver readied.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Landsknecht"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "67-69",
+        "publisher": "Dreamscarred Press"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Landsknecht",
+      "disciplines": {
+        "list": [
+          "mithral-current",
+          "scarlet-throne"
+        ]
+      }
+    }
+  }
+}

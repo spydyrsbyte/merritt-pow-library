@@ -1,0 +1,106 @@
+{
+  "_id": "5Ywl5MzJcA0x9fXJ",
+  "_key": "!items!5Ywl5MzJcA0x9fXJ",
+  "name": "Razor Wings of the Black Seraph",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "QG3cbad7TCgy4C7Q",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "black-seraph",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [
+      "Evil"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Black Seraph (Stance) [Evil]</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Black Seraph maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>The graceful hunting techniques of fallen angels lend their strength to the hellish Black Seraph disciple by his adoption of this stance. He becomes preternaturally graceful and deadly, his dark soul assisting his movements in combat by forming an ethereal image of a hellish angelic form and wings of shadow. While in this stance, the character gains a fly speed equal to his movement speed (average maneuverability), a +2 profane bonus to AC, and he gains the use of the Whirlwind Attack feat (he does not need to meet the prerequisites for use of this feat).</p>",
+      "summary": "Gain a fly speed, +2 profane bonus to AC, and gain the use of the Whirlwind Attack feat."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "54",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "UbkHkgkXsaRXjbsu": {
+        "_id": "UbkHkgkXsaRXjbsu",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "changes": {
+      "xIxisf6N": {
+        "_id": "xIxisf6N",
+        "formula": "@attributes.speed.land.base",
+        "target": "skill.fly",
+        "type": "untyped"
+      },
+      "ROBkgoDi": {
+        "_id": "ROBkgoDi",
+        "formula": "2",
+        "target": "ac",
+        "type": "profane"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Razor_Wings_of_the_Black_Seraph"
+    }
+  }
+}

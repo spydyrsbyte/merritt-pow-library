@@ -1,0 +1,73 @@
+{
+  "_id": "jBrJsAkXcFrWtJVh",
+  "_key": "!items!jBrJsAkXcFrWtJVh",
+  "name": "Hunting Party",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "1EVrH0JljGO6tpWJ",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "golden-lion",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Golden Lion (Strike)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature and one adjacent ally</p>\n<p><strong>Duration</strong> 1 round</p>\n<hr>\n<p>When two or more soldiers converge on a single target, the odds of victory increase and the disciple with the knowledge of this strike can assist his comrade's potential lethality. When this strike is initiated, a successful melee attack may grant one adjacent ally who is attacking the same target an attack of opportunity against that target.</p>",
+      "summary": "Make an attack, grant an adjacent ally an attack of opportunity against the same enemy."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "63",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "I00iAQ3Z": {
+        "text": "One adjacent ally may take an attack of opportunity against the target.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Hunting_Party"
+    }
+  }
+}

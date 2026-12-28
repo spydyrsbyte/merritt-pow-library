@@ -1,0 +1,32 @@
+{
+  "_id": "TsKAFT4RFPGq7ufx",
+  "_key": "!items!TsKAFT4RFPGq7ufx",
+  "name": "Maneuvers (Aurora Soul)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 5211000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>The disciplines available to an aurora soul are Broken Blade, Elemental Flux, Riven Hourglass, Steel Serpent, Thrashing Dragon, and Veiled Moon. An aurora soul gains Heal as a class skill. She otherwise learns, readies, and initiates maneuvers as a standard mystic.</p><p><em>This ability alters maneuvers.</em></p>"
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "26",
+        "publisher": "Dreamscarred Press"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

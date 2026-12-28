@@ -1,0 +1,96 @@
+{
+  "_id": "nUMRZbE7DKX652CU",
+  "_key": "!items!nUMRZbE7DKX652CU",
+  "name": "Pacifying Aura",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "nstySrj5J6Qd9QHH",
+  "sort": 6043000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "68AbGVxuWqsJKfLQ": {
+        "_id": "68AbGVxuWqsJKfLQ",
+        "name": "Deepen the Penalty",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "ft",
+          "value": "10"
+        },
+        "target": {
+          "value": "one attacker"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "Onlv6PUo": {
+        "_id": "Onlv6PUo",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 4th level, as long as the zealot maintains psionic focus, enemies within 10 feet take a -2 penalty on attack rolls. By expending psionic focus, the zealot can increase the penalty to -6 for one attack. This is a mind-affecting effect.</p>"
+    },
+    "tag": "pacifyingAura",
+    "tags": [
+      "Mission"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "68AbGVxuWqsJKfLQ": {
+          "to": "target",
+          "feet": 10,
+          "needs": {
+            "tag": "psionicFocus",
+            "name": "Psionic Focus"
+          },
+          "ends": "psionicFocus",
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.SSQHtX3fvUxFPUij"
+            }
+          ]
+        }
+      },
+      "aura": {
+        "uuid": "Compendium.merritt-pow-library.class-features.Item.eHQYVtwccn6DLNQq",
+        "level": 1,
+        "feet": 10,
+        "to": "enemies",
+        "when": "@dFlags.psionicFocus.focused"
+      }
+    }
+  }
+}

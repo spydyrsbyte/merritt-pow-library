@@ -1,0 +1,80 @@
+{
+  "_id": "MyEYuOc1PpTqM2PK",
+  "_key": "!items!MyEYuOc1PpTqM2PK",
+  "name": "Reach of the Divine",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "RoWyA6lRaJ8NpQKR",
+  "sort": 204000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 2nd level, the battle templar is capable of aiding an ally with every strike of his weapon or bash of his shield through the use of his divine magic. Whenever the battle templar initiates a martial strike, he may cast a divine spell (with a level equal to or less than the level of the strike initiated) on himself or an ally within touch range as a move action. He must cast this defensively if he is casting within a threatened area to avoid provoking attacks of opportunity.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Battle Templar"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "139-141",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "fGyshLYlvDhp8wWK": {
+        "_id": "fGyshLYlvDhp8wWK",
+        "name": "Cast a Divine Spell",
+        "sort": 0,
+        "activation": {
+          "type": "move"
+        },
+        "range": {
+          "units": "touch"
+        },
+        "target": {
+          "value": "you or an ally"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "uJbAsylo": {
+        "_id": "uJbAsylo",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "reachOfTheDivine"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Battle_Templar",
+      "use": {
+        "fGyshLYlvDhp8wWK": {
+          "note": "The spell's level cannot be higher than the strike's level."
+        }
+      }
+    }
+  }
+}

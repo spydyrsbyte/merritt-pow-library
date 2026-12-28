@@ -1,0 +1,12 @@
+{
+  ".name": "Merritt POW Library contracts",
+  ".description": "Catalog of contract projects in this module.",
+  ".type": "catalog",
+  "merritt-pow-library": {
+    ".name": "merritt-pow-library",
+    ".description": "Contracts for the Merritt POW Library module.",
+    ".type": "project",
+    ".contract": "scripts/.contracts/merritt-pow-library.jsc",
+    ".sourceCount": 0
+  }
+}

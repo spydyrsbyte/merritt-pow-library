@@ -1,0 +1,116 @@
+{
+  "_id": "58SrSYHcYEV4Izb8",
+  "_key": "!items!58SrSYHcYEV4Izb8",
+  "name": "Sanguine Perfection",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "Kagt8jFaGOAhhcA4",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "scarlet-throne",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Scarlet Throne (Counter)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Scarlet Throne maneuvers</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> 'A number of rounds equal to initiation modifier</p>\n<hr>\n<p>The supreme clarity of mind and focus of form allows a disciple of Scarlet Throne to simply overcome any obstacle placed before him, albeit for the short term. The disciple calls upon his supreme will and focus and may delay or stop a number of negative conditions placed upon him through the use of this maneuver for a number of rounds equal to the disciple’s initiation modifier. Conditions that are subjected to this maneuver are: blinded, confused, cowering, dazed, dazzled, deafened, disabled, dying (though he still suffers hit point damage each round), energy drained, exhausted, fascinated, fatigued, frightened, helpless, nauseated, panicked, paralyzed, petrified, shaken, sickened, staggered, stunned, or unconscious. If the condition has a duration that would expire before the use of this maneuver, then the effect is negated. If the effect would have continue to have effect after the duration of this maneuver expires, then the subject suffers the remaining duration of that effect as normal after the maneuver ends.</p>",
+      "summary": "Temporarily overcome negative condition ailments."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "86",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "K6hrmReu8ldyFDen": {
+        "_id": "K6hrmReu8ldyFDen",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "seeText"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "kkfTEooI": {
+        "name": "Sanguine Perfection, rounds",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Sanguine Perfection",
+          "img": "icons/skills/melee/shield-block-gray-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiation",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Negative conditions are delayed or negated.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Sanguine_Perfection"
+    }
+  }
+}

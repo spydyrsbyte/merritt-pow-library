@@ -1,0 +1,160 @@
+{
+  "_id": "1fNeTquRz5ruX3ng",
+  "_key": "!items!1fNeTquRz5ruX3ng",
+  "name": "Ink Cloud",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "Qu0StDAIZmUkOrPW",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "surging-shark",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Surging Shark (Boost)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Surging Shark maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> 20 ft</p>\n<p><strong>Area</strong> 20 ft sphere, centered on you</p>\n<p><strong>Duration</strong> Initiation modifier rounds</p>\n<hr>\n<p>Like a tricky squid, you exhale a foul cloud of ink. Every enemy in range must make a Fortitude save (DC 16 + initiation modifier) or become nauseated for as long as they stay in the cloud. A successful save means they are sickened instead of nauseated. A creature that leaves and re-enters must save again. The cloud also lowers the light level in its radius by 1. The cloud can be dispersed by anything that would disperse a fog cloud. This is a supernatural maneuver.</p>\n<p><strong>Call of the Deep:</strong> On a failed save the creatures also take 5d6 damage the first round they spend inside the cloud and 2d6 each additional round. A creature can only take the 5d6 damage once per initiation of this maneuver.</p>",
+      "summary": "Exhale a cloud of ink that nauseates your foes."
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Moon and Tides",
+        "pages": "9",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "TwODrowYAMNZn0bJ": {
+        "_id": "TwODrowYAMNZn0bJ",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "save",
+        "areaTemplate": {
+          "type": "circle",
+          "size": "20",
+          "origin": {
+            "self": true
+          }
+        },
+        "range": {
+          "units": "ft",
+          "value": "20"
+        },
+        "target": {
+          "value": "20 ft sphere, centered on you"
+        },
+        "duration": {
+          "units": "seeText"
+        },
+        "save": {
+          "type": "fort",
+          "dc": "@initiator.dc",
+          "description": "reduces nauseated to sickened"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "eJ4OePV5": {
+        "name": "Nauseated, rounds",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Nauseated (Ink Cloud)",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiation",
+              "end": "initiative"
+            },
+            "conditions": [
+              "nauseated"
+            ]
+          },
+          "flags": {}
+        }
+      },
+      "UktAwAsa": {
+        "name": "Sickened, rounds",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Sickened (Ink Cloud)",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiation",
+              "end": "initiative"
+            },
+            "conditions": [
+              "sickened"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "vLscdYDC": {
+        "text": "Call of the Deep: @Damage[5d6]{5d6 damage} the first round, @Damage[2d6]{2d6} each further round",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Ink_Cloud"
+    }
+  }
+}

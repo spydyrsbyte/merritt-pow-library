@@ -1,0 +1,111 @@
+{
+  "_id": "6OzsD7Z4HAu0Bz1a",
+  "_key": "!items!6OzsD7Z4HAu0Bz1a",
+  "name": "Quickling Bloodrage",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5121000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "sp",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 12th level, while bloodraging you’re treated as if you are under the effects of @UUID[Compendium.pf1.spells.s9amdo5398alb5p0]{Haste}.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "changes": {
+      "PnJTL445": {
+        "_id": "PnJTL445",
+        "formula": "1",
+        "target": "attack",
+        "type": "haste"
+      },
+      "FPnlGEOW": {
+        "_id": "FPnlGEOW",
+        "formula": "1",
+        "target": "ac",
+        "type": "haste"
+      },
+      "KO89oysi": {
+        "_id": "KO89oysi",
+        "formula": "1",
+        "target": "ref",
+        "type": "dodge"
+      },
+      "EKENEgL5": {
+        "_id": "EKENEgL5",
+        "formula": "min(@movement.land.base, 30)",
+        "target": "landSpeed",
+        "type": "enh"
+      },
+      "MV5DWSgP": {
+        "_id": "MV5DWSgP",
+        "formula": "min(@movement.climb.base, 30)",
+        "target": "climbSpeed",
+        "type": "enh"
+      },
+      "zcUSAdxX": {
+        "_id": "zcUSAdxX",
+        "formula": "min(@movement.swim.base, 30)",
+        "target": "swimSpeed",
+        "type": "enh"
+      },
+      "eSet4d2U": {
+        "_id": "eSet4d2U",
+        "formula": "min(@movement.burrow.base, 30)",
+        "target": "burrowSpeed",
+        "type": "enh"
+      },
+      "nvgXYGON": {
+        "_id": "nvgXYGON",
+        "formula": "min(@movement.fly.base, 30)",
+        "target": "flySpeed",
+        "type": "enh"
+      }
+    },
+    "contextNotes": {
+      "iPbjsxGisdPCtU4M": {
+        "target": "attack",
+        "text": "One extra attack at the highest base attack bonus on a full attack."
+      }
+    },
+    "changeFlags": [
+      "haste"
+    ],
+    "tags": [
+      "12th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.C5ZM8813T0OFvUCd"
+        ],
+        "not": []
+      }
+    }
+  }
+}

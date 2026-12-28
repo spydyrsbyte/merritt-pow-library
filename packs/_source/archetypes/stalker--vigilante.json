@@ -1,0 +1,196 @@
+{
+  "_id": "JLVHGkNf9bK4J4zf",
+  "_key": "!items!JLVHGkNf9bK4J4zf",
+  "name": "Vigilante",
+  "type": "merritt-qol.archetype",
+  "img": "icons/sundries/books/book-worn-brown-grey.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": {
+      "value": "<p>Vigilantes are warriors who use fear and darkness to their advantage. They rely on keen insight and inspiration to aid them where others would seek to use magic or the supernatural.</p><p>Class Skills: A vigilante gains Knowledge (dungeoneering), Knowledge (history), Knowledge (geography), Knowledge (nobility), and Sleight of Hand as class skills.</p><p>Maneuvers: A vigilante loses access to the Solar Wind and Veiled Moon disciplines and adds Primal Fury, Scarlet Throne, and Tempest Gale to his list of available disciplines. His initiation modifier is Intelligence, and any stalker class features that previously used his Wisdom modifier now use his Intelligence modifier. He otherwise learns, readies, and initiates maneuvers as a standard stalker.</p><p>This ability alters maneuvers.</p><p>Maneuvers Readied: Instead of recovering maneuvers like a standard stalker, a vigilante must open his mind to the flow of battle and the inherent patterns therein as a full-round action. When he does so, he recovers a number of expended maneuvers equal to his vigilante initiation modifier (minimum 2), gains a +4 insight bonus to his AC for one round and can move up to to his speed during the action, provoking attacks of opportunity as normal. In addition, the next attack he makes this encounter adds his sneak attack damage if it hits, regardless of whether or not the target his flanked or flat-footed. Alternately, the vigilante can center his awareness and recover a single maneuver as a standard action.</p><p>This ability alters maneuvers readied.</p><p>Inspiration (Ex): A vigilante relies on his insight to aid him in his mission, using his cunning to augment skill checks and ability checks. The vigilante has an inspiration pool equal to 1/2 his class level + his vigilante initiation modifier (minimum 1). A vigilante's inspiration pool refreshes each day, typically after he gets a restful night's sleep. As a free action, he can expend one use of inspiration from his pool to add 1d6 to the result of that check, including any on which he takes 10 or 20. This choice is made after the check is rolled and before the results are revealed. A vigilante can only use inspiration once per check or roll. The vigilante can use inspiration on any Knowledge, Perception, or Sense Motive skill checks without expending a use of inspiration, provided he's trained in the skill.</p><p>Inspiration can also be used on attack rolls and saving throws, although it costs two points of inspiration rather than one. Using inspiration while making a saving throw is an immediate action, rather than a free action.</p><p>This ability replaces ki pool.</p><p>Trapfinding (Ex): A vigilante adds 1/2 his level as a bonus on Perception checks to locate traps and to Disable Device checks (minimum 1). A vigilante can use Disable Device to disarm magical traps.</p><p>Sneak Attack (Ex): If a vigilante can catch an opponent when he is unable to defend himself effectively from the vigilante's attack, he can strike a vital spot for extra damage.</p><p>The vigilante's attack deals extra damage any time his target would be denied a Dexterity bonus to AC (whether the target actually has a Dexterity bonus or not), or when the vigilante flanks his target. This extra damage is 1d6 at 1st level, and increases by 1d6 every three vigilante levels thereafter (2d6 at 4th level, 3d6 at 7th level, and so on). Ranged attacks can count as sneak attacks only if the target is within 30 feet. This additional damage is precision damage and is not multiplied on a critical hit.</p><p>With a weapon that deals nonlethal damage (such as a sap, unarmed strike, or whip), a vigilante can make a sneak attack that deals nonlethal damage instead of lethal damage. He cannot use a weapon that deals lethal damage to deal nonlethal damage in a sneak attack—not even with the usual –4 penalty.</p><p>The vigilante must be able to see the target well enough to pick out a vital spot and must be able to reach such a spot. A vigilante cannot sneak attack while striking a creature with total concealment.</p><p>This ability replaces deadly strike.</p><p>Stalker Arts (Ex or Su): Instead of selecting a stalker art at the appropriate level, a vigilante can select an Investigator Talent instead, treating his stalker level as his effective investigator level. He must meet the prerequisites for this investigator talent as normal. The vigilante cannot select investigator talents which augment alchemy, nor can he select stalker arts which require a ki pool to function. Any investigator talent which augments studied strike instead affects the vigilante's sneak attacks.</p><p>This ability alters stalker arts, but does not cause the vigilante archetype to be incompatible with other archetypes that alter the stalker arts class feature.</p><p>Inspired Vengeance (Ex): At 20th level, a vigilante has mastered inspiration to such an extent that he instinctively places his attacks in near-perfect paths. The vigilante can use inspiration on any attack roll he makes without spending any points from his pool. In addition, the vigilante can spend one point of inspiration once per round as a free action to to add 1d6 the save DC of a maneuver he initiates.</p><p>This ability replaces retributive ki.</p>"
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "class": "stalker",
+    "classSource": {
+      "uuid": "Compendium.merritt-pow-library.classes.Item.ZqspQ8gvsddGI3Yy",
+      "name": "Stalker"
+    },
+    "classSkills": [
+      "knowledge.dungeoneering",
+      "knowledge.history",
+      "knowledge.geography",
+      "knowledge.nobility",
+      "sleightOfHand",
+      "survival"
+    ],
+    "features": [
+      {
+        "id": "D125eJAXJHwGd9Db",
+        "level": 1,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.pfsO8YrZhBciumP5",
+          "name": "Ki Pool",
+          "level": 1
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.KydHoXNFJi8yKCqT",
+          "name": "Inspiration"
+        }
+      },
+      {
+        "id": "3xKyy63QyymRQKf9",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.zyHGuwMP96OyYTF4",
+          "name": "Trapfinding"
+        }
+      },
+      {
+        "id": "t3hoySNHQYMQk0IQ",
+        "level": 1,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.AH549RFJ2fCu19Kk",
+          "name": "Deadly Strike",
+          "level": 1
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.Pn2NGj2zCI4TWyvd",
+          "name": "Sneak Attack"
+        }
+      },
+      {
+        "id": "qe4hq6VuJzHa2cRE",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.I3pJb7c278ZzO0Xn",
+          "name": "Stalker Arts (Vigilante)"
+        }
+      },
+      {
+        "id": "pDTynxB2on5pygWe",
+        "level": 1,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.37GGTRajYvQUSiKy",
+          "name": "Maneuvers Readied (Stalker)",
+          "level": 1
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.7gfRmKUq1a1x47EG",
+          "name": "Maneuvers (Vigilante)"
+        }
+      },
+      {
+        "id": "SWGFIFo2yQel4R7F",
+        "level": 1,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.TvQv9LPWpZl4jZBa",
+          "name": "Ki Insight",
+          "level": 1
+        },
+        "gained": {
+          "uuid": "",
+          "name": ""
+        }
+      },
+      {
+        "id": "PX9IIEHghCx8Apkk",
+        "level": 5,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.scNHDVUp29yk9S78",
+          "name": "Read Opponent",
+          "level": 5
+        },
+        "gained": {
+          "uuid": "",
+          "name": ""
+        }
+      },
+      {
+        "id": "zQpFqzjXLzN1IDKj",
+        "level": 7,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.XAG30J0TRDj8h9tc",
+          "name": "Ki Resolve",
+          "level": 7
+        },
+        "gained": {
+          "uuid": "",
+          "name": ""
+        }
+      },
+      {
+        "id": "RBOl5fnjrAWMPilT",
+        "level": 9,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.h1m7BzMATZ8scXfp",
+          "name": "Martial Insight",
+          "level": 9
+        },
+        "gained": {
+          "uuid": "",
+          "name": ""
+        }
+      },
+      {
+        "id": "jYvlG0bcjMQ0fFJH",
+        "level": 20,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.j2C3BvqvDm40PT0e",
+          "name": "Retributive Ki",
+          "level": 20
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.lJnv2999lshIsSyY",
+          "name": "Inspired Vengeance"
+        }
+      }
+    ],
+    "statistics": {
+      "removed": {
+        "classSkills": [],
+        "weaponProf": [],
+        "armorProf": []
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "sourcebook": "merritt-pow.path-of-war",
+      "initiator": {
+        "modifier": "int",
+        "disciplines": {
+          "added": [
+            "primal-fury",
+            "scarlet-throne",
+            "tempest-gale"
+          ],
+          "removed": [
+            "solar-wind",
+            "veiled-moon"
+          ]
+        }
+      }
+    }
+  }
+}

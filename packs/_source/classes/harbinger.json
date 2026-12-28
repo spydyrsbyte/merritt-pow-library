@@ -1,0 +1,390 @@
+{
+  "_id": "JzzfoNoXfuPkyYGG",
+  "_key": "!items!JzzfoNoXfuPkyYGG",
+  "name": "Harbinger",
+  "type": "class",
+  "img": "icons/skills/melee/weapons-crossed-swords-black-gray.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "base",
+    "tag": "harbinger",
+    "hd": 8,
+    "bab": "med",
+    "skillsPerLevel": 4,
+    "savingThrows": {
+      "fort": {
+        "value": "high"
+      },
+      "ref": {
+        "value": "low"
+      },
+      "will": {
+        "value": "high"
+      }
+    },
+    "classSkills": [
+      "acrobatics",
+      "bluff",
+      "climb",
+      "craft",
+      "diplomacy",
+      "fly",
+      "heal",
+      "intimidate",
+      "knowledge.arcana",
+      "knowledge.local",
+      "knowledge.nobility",
+      "knowledge.religion",
+      "linguistics",
+      "profession",
+      "senseMotive",
+      "spellcraft",
+      "stealth",
+      "survival"
+    ],
+    "wealth": "4d6 * 10",
+    "description": {
+      "value": "<p>Like rumors of war or plague-ridden winds, harbingers move through battlefields and leave only ruin and sorrow in their wake. Empowered from within by a deep connection to sorrow, grief, and wrath, harbingers channel their negative emotions into a supernatural fighting style that is strange and terrifying to behold. Some accept the darker urges within themselves but leash them, making their wrath serve as a hound might—and others embrace the violence within, becoming killers without restraint or pity.</p>\n<p><strong>Adventures: </strong>Harbingers adventure for many and sundry reasons, ranging from simple greed to revenge to genuine altruism. Many harbingers learn their trade from a mentor or master who sometimes imparts a mission or task to them, or initiates them into an organization that retains the harbinger as its agent. Harbingers aren't any less likely to take to the adventuring life out of friendship than anyone else and may be found in the company of mercenaries they've grown to love, or at least no longer feel like they can live without.</p>\n<p><strong>Characteristics: </strong>Regardless of their alignment, religion, culture of origin, or beliefs, all harbingers have one thing in common: violence. For some anger and sorrow are tools they use to do their jobs, an acknowledgement that all sapients have both good and evil within. For others violence marks and defines their lives, with angry scars and psychological wounds. Some crumble before the anger within, becoming little more than puppets for their hate, and others refuse to give in and display a level of self-control that can only be called saintlike. However, all harbingers live their lives coming to—or failing to come to—terms with the darkness within.</p>\n<p><strong>Alignment: </strong>Any. Though harbingers are marked by their darker urges they are not utterly defined by them, and many brave and noble souls succeed in staring into the abyss until the abyss averts its gaze. It is true that many Harbingers skew towards evil and/or chaos, but nothing stops a harbinger from turning their power to altruistic ends.</p>\n<p><strong>Religion: </strong>Harbingers tend to be on one side or the other of the line between piety and indifference when it comes to religion. Many harbingers that have been scarred by violence or evil shy away from faith, unable to believe that higher powers truly influence their lives. Others embrace gods of violence, vengeance, tyranny or destruction out of a feeling of common sympathy or even obligation. Good-aligned harbingers tend to worship gods of justice or retribution, taking on the role of those who dispense justice to the wicked, or to gravitate towards gods they seek to emulate—gods of peace, love, or beauty that remind the harbingers of the things they choose to defend.</p>\n<p><strong>Background: </strong>At some point in their lives, all harbingers encountered the violence within. Some come from cursed or tainted backgrounds, dragged towards power by fiendish blood or maledictions laid down upon their ancestors. Others have inherent but untapped magical potential that erupts in a moment of wrath or panic, and many harbingers have started on their path with blood dripping from their fingers and a look of shocked panic on their face. Harbingers tend to be from places marked or scarred by strife, and the majority emerge from lands wracked by civil war, military conflict, massive social change, crushing poverty or endemic crime, though this may be because the circumstances that awaken their power are so much more common in such places.</p>\n<p>It is possible to deliberately train a harbinger, though magical potential must be present. Such master-student relationships are less common than attack 'wild' harbingers but can often end up with an harbinger that understands her own power much better. Some teachers use cruel and sadistic training methods to force their student to confront the anger inside of them, while others ask that their pupils meditate on the nature of evil and its role in the multiverse. Both approaches are effective, and produce very different students.</p>\n<p><strong>Races: </strong>Any race capable of feeling anger, sorrow, or grief can potentially become an harbinger. That said, some are certainly more common than others. Savage humanoids such as orcs and gnolls produce a large number of harbingers; their day-to-day lives are marked with violence and maliciousness. Humans and part-humans (but especially tieflings) also make up a large part of harbinger membership, both because of the significant role negative emotions play in their lives and the endemic poverty and crime rates found in their cities. In contrast, races with gentle day-to-day lives such as elves or dwarves produce harbingers more rarely, and even then usually as part of a master-student relationship.</p>\n<p><strong>Other Classes: </strong>Harbingers can often have difficulty around divinely-empowered classes such as clerics and paladins, most often because of the ultimate source of their power. Paladins in particular tend to disapprove of harbingers utilizing evil urges, even for good ends, and the conflicts between the two can run long and deep.</p>\n<p>Control. Harbingers command the battlefield with a combination of superior mobility and debilitating strikes, determining when and how they want to engage and targeting weak enemies while shutting stronger ones out of the battle. Their spread of supernatural maneuvers gives harbingers access to magical and unusual abilities that can shift the tide of battle in their favor.</p>\n<p><strong>Abilities:</strong> Intelligence is pivotal to harbingers; it controls the save DCs of their maneuvers and boosts their accuracy and damage. Constitution helps a harbinger survive the rigors of battle, while Dexterity and Wisdom shore up her defenses.</p>\n<p><strong>Starting Age: </strong>Intuitive.</p>\n<p><strong>Starting Wealth: </strong>4d6 × 10 gp (average 140 gp.) In addition, each character begins play with an outfit worth 10 gp or less.</p>\n<p><strong>Hit Die: </strong>d8.</p>\n<p><strong>Class Skills:</strong> Acrobatics (Dex), Autohypnosis (Wis), Bluff (Cha), Climb (Str), Craft (Int), Diplomacy (Cha), Fly (Dex), Heal (Wis), Intimidate (Cha), Knowledge (arcana) (Int), Knowledge (local) (Int), Knowledge (martial) (Int), Knowledge (nobility) (Int), Knowledge (religion) (Int), Linguistics (Int), Profession (Wis), Sense Motive (Wis), Spellcraft (Int), Stealth (Dex), Survival (Wis).</p>\n<p><strong>Skill Ranks per Level: </strong>4 + Int modifier.</p>\n<p>The following are the class features of the harbinger.</p><h3>Weapon and Armor Proficiency</h3><p>A harbinger is proficient with all simple weapons, martial melee weapons, light armor, and shields (except tower shields).</p>"
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "links": {
+      "supplements": [
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.3gfvOcwwC16ecguh"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.P61xWPetNza780hm"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.Tfm82N5HKpTLKGoS"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.wltyOrbzLLEGHIxW"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.GOSRfFugriV6AWwN"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.5covg7wseliamq7c"
+        },
+        {
+          "level": 2,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.08AWFpclC2je51Go"
+        },
+        {
+          "level": 3,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.1DCZxECUPCsFKKAP"
+        },
+        {
+          "level": 4,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.2McT9t8XvF2kWn9m"
+        },
+        {
+          "level": 5,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.ZsQQgM165eCdXiqj"
+        },
+        {
+          "level": 7,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.UqCoD0H48VptWEVJ"
+        },
+        {
+          "level": 8,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.C6d14MFF2QAkaEbJ"
+        },
+        {
+          "level": 11,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.3Zc0o1RufLblOrT0"
+        },
+        {
+          "level": 12,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.abDohEn8gCeOou29"
+        },
+        {
+          "level": 13,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.MJ60Ek1DTUDLddmV"
+        },
+        {
+          "level": 17,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.GFFhEctTCgqZ5ipb"
+        },
+        {
+          "level": 18,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.6egeui2WTTFawO1V"
+        },
+        {
+          "level": 19,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.9GDXZi4Apv8ybw1L"
+        }
+      ]
+    },
+    "weaponProf": [
+      "simple",
+      "Ankus",
+      "Armor Spikes",
+      "Bardiche",
+      "Battle Axe",
+      "Bec de Corbin",
+      "Bill",
+      "Blade Boot",
+      "Boarding Axe",
+      "Butterfly Sword",
+      "Cat-o'-Nine-Tails",
+      "Combat Scabbard",
+      "Cutlass",
+      "Dagger",
+      "Dogslicer",
+      "Double Chicken Saber",
+      "Dueling Dagger",
+      "Earth Breaker",
+      "Falchion",
+      "Gandasa",
+      "Gladius",
+      "Glaive",
+      "Glaive-Guisarme",
+      "Greataxe",
+      "Greatclub",
+      "Greatsword",
+      "Guisarme",
+      "Halberd",
+      "Handaxe",
+      "Heavy Flail",
+      "Heavy Pick",
+      "Hooked Lance",
+      "Horsechopper",
+      "Iron Brush",
+      "Jutte",
+      "Kerambit",
+      "Kukri",
+      "Lance",
+      "Light Flail",
+      "Light Hammer",
+      "Light Pick",
+      "Lizard King War Trident",
+      "Longsword",
+      "Lucerne Hammer",
+      "Lungchuan Tamo",
+      "Machete",
+      "Manople",
+      "Mattock",
+      "Monk's Spade",
+      "Naginata",
+      "Nine-Ring Broadsword",
+      "Nodachi",
+      "Ogre Hook",
+      "Pickaxe",
+      "Planson",
+      "Punching Dagger",
+      "Ranseur",
+      "Rapier",
+      "Ratfolk Tailblade",
+      "Rhomphaia",
+      "Sansetsukon",
+      "Sap",
+      "Sarissa",
+      "Scimitar",
+      "Scizore",
+      "Scythe",
+      "Sea-Knife",
+      "Shang Gou",
+      "Sharpened Combat Scabbard",
+      "Shield Spikes (Heavy)",
+      "Shield Spikes (Light)",
+      "Shortsword",
+      "Sibat",
+      "Starknife",
+      "Sword Cane",
+      "Syringe Spear",
+      "Tailblade",
+      "Tepoztopilli",
+      "Terbutje",
+      "Throwing Axe",
+      "Tiger Fork",
+      "Tonfa",
+      "Tri-Point Double-Edged Sword",
+      "Trident",
+      "War Razor",
+      "Warhammer",
+      "Wushu Dart"
+    ],
+    "armorProf": [
+      "lgt",
+      "shl"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Harbinger",
+      "sourcebook": "merritt-pow.path-of-war-expanded",
+      "initiator": {
+        "level": {
+          "delta": {
+            "1": {
+              "maneuvers": {
+                "known": 5,
+                "readied": 3,
+                "stances": 1
+              }
+            },
+            "2": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 1
+              }
+            },
+            "3": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "4": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "5": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 1
+              }
+            },
+            "6": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "7": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "8": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 0
+              }
+            },
+            "9": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 1
+              }
+            },
+            "10": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "11": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 1
+              }
+            },
+            "12": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "13": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "14": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 0
+              }
+            },
+            "15": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 1
+              }
+            },
+            "16": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "17": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 0
+              }
+            },
+            "18": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 1
+              }
+            },
+            "19": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "20": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 0
+              }
+            }
+          }
+        },
+        "modifier": "int",
+        "access": "readied"
+      }
+    }
+  }
+}

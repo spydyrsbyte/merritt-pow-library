@@ -1,0 +1,56 @@
+{
+  "_id": "uw8cTqPkpqOUFsRD",
+  "_key": "!items!uw8cTqPkpqOUFsRD",
+  "name": "Lord of War (Scarlet Throne)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "F74dANMyfMAOHfjW",
+  "sort": 6031001,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "description": {
+      "value": "<p>Scarlet Throne is on the stalker's list of available disciplines. Sense Motive, its associated skill, is a class skill, and he gains a +2 competence bonus on Sense Motive checks.</p>"
+    },
+    "tag": "lordOfWarScarletThrone",
+    "tags": [
+      "Lord of War"
+    ],
+    "changes": {
+      "HUVmgAdX": {
+        "_id": "HUVmgAdX",
+        "formula": "2",
+        "target": "skill.senseMotive",
+        "type": "competence"
+      }
+    },
+    "classSkills": [
+      "senseMotive"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "disciplines": {
+        "list": [
+          "scarlet-throne"
+        ]
+      }
+    }
+  }
+}

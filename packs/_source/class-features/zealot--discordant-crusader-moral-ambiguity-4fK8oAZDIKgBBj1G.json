@@ -1,0 +1,39 @@
+{
+  "_id": "4fK8oAZDIKgBBj1G",
+  "_key": "!items!4fK8oAZDIKgBBj1G",
+  "name": "Moral Ambiguity",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Iv376XFHaOAaF8yQ",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "moralAmbiguity",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>A discordant crusader decides the nature of his own path, for good or ill. Starting at 1st level, the discordant crusader can initiate maneuvers with the Good and Evil descriptors regardless of his alignment, and regular use of these maneuver does not threaten to change his alignment.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

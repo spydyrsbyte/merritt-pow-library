@@ -1,0 +1,33 @@
+{
+  "_id": "dxItAdPEwTxMHBrz",
+  "_key": "!items!dxItAdPEwTxMHBrz",
+  "name": "Maneuvers (Ambu-Lancer)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "B1NZPkixknzdJGcp",
+  "sort": 6007000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ],
+    "tag": "maneuvers",
+    "description": {
+      "value": "<p>An ambu-lancer loses access to the Tempest Gale discipline and adds Piercing Thunder to her list of available disciplines. She otherwise learns, readies, and initiates maneuvers as a standard medic.</p><p><em>This ability alters maneuvers.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

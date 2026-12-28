@@ -1,0 +1,134 @@
+{
+  "_id": "sWxuhOfugPXGjPmn",
+  "_key": "!items!sWxuhOfugPXGjPmn",
+  "name": "Underhanded Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "OZ69GPcKdT6rnoDF",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "roaring-mouse",
+    "level": 3,
+    "prerequisite": 0,
+    "descriptors": [
+      "Trick"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Roaring Mouse (Strike) [Trick]</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> None</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>Fair fights are for suckers. Make a melee attack. If successful, you deal damage as normal and the target is Tricked for a number of rounds equal to your initiation modifier. Additionally, make an Escape Artist check with a DC equal to the target's CMD. If successful, this strike gains an extra effect of your choice.</p>\n<ul><li>You may perform two different dirty tricks on them, using the result of your Escape Artist check as your CMB roll when determining the duration and other effects of the dirty tricks.</li><li>You knock the target prone and deal an extra 2d6 damage to them.</li></ul>\n<p><em>Exploit:</em> Gain may use both of the extra effects.</p>",
+      "summary": "Trick struck foe, Escape Artist to dirty trick or knock prone."
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "25-26",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "nUNUou43": {
+        "name": "Tricked",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Tricked",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiation",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Tricked.</p>"
+            }
+          },
+          "flags": {}
+        }
+      },
+      "Q43hPkxI": {
+        "name": "Prone",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Prone (Underhanded Strike)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "conditions": [
+              "prone"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "MhslOIlG": {
+        "text": "@Skill[esc] against the CMD: two dirty tricks, or prone and 2d6 damage",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Underhanded_Strike",
+      "attackOptions": {
+        "rMZGJmIS": {
+          "any": true,
+          "label": "Knock prone",
+          "dice": {
+            "count": "2",
+            "size": "6"
+          }
+        }
+      }
+    }
+  }
+}

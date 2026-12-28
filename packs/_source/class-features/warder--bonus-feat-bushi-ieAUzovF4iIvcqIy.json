@@ -1,0 +1,45 @@
+{
+  "_id": "ieAUzovF4iIvcqIy",
+  "_key": "!items!ieAUzovF4iIvcqIy",
+  "name": "Bonus Feat (Bushi)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "exwi5929zyx8dTbg",
+  "sort": 306000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>At 3rd level and every 5th level thereafter, a warder receives a bonus Combat or Teamwork feat. She must meet all prerequisites for these feats.</p><p><strong>Bushi:</strong> not gained at level 3, 8.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "m6cZNDhz": {
+        "_id": "m6cZNDhz",
+        "formula": "max(0, max(0, floor((@class.unlevel + 2) / 5)) - gte(@class.unlevel, 3) - gte(@class.unlevel, 8))",
+        "target": "bonusFeats",
+        "type": "untyped"
+      }
+    },
+    "tag": "bonusFeat"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Warder"
+    }
+  }
+}

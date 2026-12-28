@@ -1,0 +1,288 @@
+{
+  "_id": "VSkfqb6hhIq20JMt",
+  "_key": "!items!VSkfqb6hhIq20JMt",
+  "name": "Edge Lord",
+  "type": "merritt-qol.archetype",
+  "img": "icons/sundries/books/book-worn-brown-grey.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": {
+      "value": "<p>Edge lords are numbered amongst those harbingers that cope with negative emotions by pretending to be above them; without personal ties or investment, how can they, or anyone else, be hurt by loss? This icy, affected indifference gives them insight into the use of curses, teleportation, and the supremely sharp katana.</p><p>Weapon and Armor Proficiency: An edge lord is proficient with all simple weapons, martial melee weapons, and the katana, but not with any type of armor or shield.</p><p>This ability alters the harbinger’s weapon and armor proficiency.</p><p>Maneuvers: An edge lord loses access to the Riven Hourglass and Scarlet Throne disciplines and adds Unquiet Grave and Mithral Current to his list of available disciplines. He otherwise learns, readies, and initiates maneuvers as a standard Harbinger.</p><p>This ability alters maneuvers.</p><p>Become So Numb (Su): At 1st level, an edge lord dons a floor length black or red leather coat formed from their own affected indifference, often displaying clasps or buttons of bismuth crystal. This coat provides a bonus to the edge lord’s AC equal to the his Intelligence modifier. In addition, an edge lord gains a +1 dodge bonus to his AC at 3rd level, which increases by a further +1 at 8th level and every five levels thereafter. The edge lord loses both of these bonuses while wearing armor of any kind.</p><p>This ability replaces accursed will.</p><p>Quick Draw (Ex): At 1st level, an edge lord gains Quick Draw as a bonus feat, even if he does not meet its prerequisites.</p><p>One Step Closer (Su): Starting at 4th level, an edge lord may teleport up to 25 feet plus 5 feet per 2 class levels as part of initiating a strike. This teleportation takes place either immediately before or immediately after resolving the strike; if he teleports before his strike, the edge lord may make any decisions regarding the strike (such as targets or weapon choice) after his teleport finishes. If the edge lord is unable to initiate his strike after teleporting, he may choose another strike with the same initiation action to use. The edge lord can use this ability once per encounter at 4th level, twice per encounter at 10th level, and three times per encounter at 16th level.</p><p>This ability replaces massacre.</p><p>Nothing Personal (Ex): Starting at 5th level, an edge lord’s affected indifference shields them from unwanted feelings. He becomes immune to emotion effects.</p><p>This ability replaces elusive shadow.</p><p>X-Ecutioner Style (Ex): Starting at 7th level, an edge lord’s mastery of his favored weapon advances. He gains Mixed Combat and Weapon Focus (Katana) as bonus feats, even if he does not meet their prerequisites.</p><p>his ability replaces sorcerous deception.</p><p>Papercut (Ex): At 8th level, an edge lord’s deadly efficiency in combat allows him to increase the critical threat range of any weapon he wields by +1. This bonus is applied after effects such Improved Critical or the keen weapon special ability, and cannot be doubled.</p><p>This ability replaces ill intentions.</p><p>Hit the Floor (Su): At 11th level, an edge lord solidifies his mastery of teleportation. Whenever he confirms a critical hit against a creature, that creature must succeed at a Will save (DC 10 + 1/2 the edge lord’s class level + the edge lord’s initiation modifier) or be teleported to an unoccupied space within 30 feet of the edge lord’s choosing. He need not teleport the target to a location that can support them; he can teleport them into the air, into difficult terrain, or into dangerous situations as he sees fit.</p><p>This ability replaces black omen.</p>"
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "class": "harbinger",
+    "classSource": {
+      "uuid": "Compendium.merritt-pow-library.classes.Item.JzzfoNoXfuPkyYGG",
+      "name": "Harbinger"
+    },
+    "classSkills": [
+      "perform"
+    ],
+    "weaponProf": [
+      "martial",
+      "Katana"
+    ],
+    "features": [
+      {
+        "id": "Wvx7IDOpsU9qxnBh",
+        "level": 1,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.GOSRfFugriV6AWwN",
+          "name": "Accursed Will",
+          "level": 1
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.8QvLDBe2om0U6VX6",
+          "name": "Become So Numb"
+        }
+      },
+      {
+        "id": "dWZViZ6dGIAkL2US",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.OI8nySqklyBcvIgd",
+          "name": "Quick Draw"
+        }
+      },
+      {
+        "id": "A5TxG0RuslgJk5BP",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.pf1.feats.Item.WKIVfdosc5SqYzmP",
+          "name": "Quick Draw"
+        }
+      },
+      {
+        "id": "XRKkS62qgPLUvKRE",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.dCGNH5YPpSu0fcJI",
+          "name": "Maneuvers (Edge Lord)"
+        }
+      },
+      {
+        "id": "JFM71DAD8uj7wFr9",
+        "level": 4,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.2McT9t8XvF2kWn9m",
+          "name": "Massacre",
+          "level": 4
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.FHpG89RIcjk4Htv0",
+          "name": "One Step Closer"
+        }
+      },
+      {
+        "id": "EITehf0aCJNpxnCH",
+        "level": 5,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.ZsQQgM165eCdXiqj",
+          "name": "Elusive Shadow",
+          "level": 5
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.cHEMM5G5WXZt9RKS",
+          "name": "Nothing Personal"
+        }
+      },
+      {
+        "id": "o3wUB6yA5eXVtGns",
+        "level": 7,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.UqCoD0H48VptWEVJ",
+          "name": "Sorcerous Deception",
+          "level": 7
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.QaZtglfxK61jnJwM",
+          "name": "X-Ecutioner Style"
+        }
+      },
+      {
+        "id": "6DiIVMX1Im0LbL7x",
+        "level": 7,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.pf1.feats.Item.n250dFlbykAIAg5Z",
+          "name": "Weapon Focus"
+        }
+      },
+      {
+        "id": "M589irLxQ41Oytf4",
+        "level": 8,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.C6d14MFF2QAkaEbJ",
+          "name": "Ill Intentions",
+          "level": 8
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.QrQK6gLFmhrtyJHx",
+          "name": "Papercut"
+        }
+      },
+      {
+        "id": "nah95gcJ1TgysMCP",
+        "level": 11,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.3Zc0o1RufLblOrT0",
+          "name": "Black Omen",
+          "level": 11
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.PoxQ7E3F2uqlTMcT",
+          "name": "Hit the Floor"
+        }
+      }
+    ],
+    "statistics": {
+      "removed": {
+        "classSkills": [],
+        "weaponProf": [
+          "Ankus",
+          "Armor Spikes",
+          "Bardiche",
+          "Battle Axe",
+          "Bec de Corbin",
+          "Bill",
+          "Blade Boot",
+          "Boarding Axe",
+          "Butterfly Sword",
+          "Cat-o'-Nine-Tails",
+          "Combat Scabbard",
+          "Cutlass",
+          "Dagger",
+          "Dogslicer",
+          "Double Chicken Saber",
+          "Dueling Dagger",
+          "Earth Breaker",
+          "Falchion",
+          "Gandasa",
+          "Gladius",
+          "Glaive",
+          "Glaive-Guisarme",
+          "Greataxe",
+          "Greatclub",
+          "Greatsword",
+          "Guisarme",
+          "Halberd",
+          "Handaxe",
+          "Heavy Flail",
+          "Heavy Pick",
+          "Hooked Lance",
+          "Horsechopper",
+          "Iron Brush",
+          "Jutte",
+          "Kerambit",
+          "Kukri",
+          "Lance",
+          "Light Flail",
+          "Light Hammer",
+          "Light Pick",
+          "Lizard King War Trident",
+          "Longsword",
+          "Lucerne Hammer",
+          "Lungchuan Tamo",
+          "Machete",
+          "Manople",
+          "Mattock",
+          "Monk's Spade",
+          "Naginata",
+          "Nine-Ring Broadsword",
+          "Nodachi",
+          "Ogre Hook",
+          "Pickaxe",
+          "Planson",
+          "Punching Dagger",
+          "Ranseur",
+          "Rapier",
+          "Ratfolk Tailblade",
+          "Rhomphaia",
+          "Sansetsukon",
+          "Sap",
+          "Sarissa",
+          "Scimitar",
+          "Scizore",
+          "Scythe",
+          "Sea-Knife",
+          "Shang Gou",
+          "Sharpened Combat Scabbard",
+          "Shield Spikes (Heavy)",
+          "Shield Spikes (Light)",
+          "Shortsword",
+          "Sibat",
+          "Starknife",
+          "Sword Cane",
+          "Syringe Spear",
+          "Tailblade",
+          "Tepoztopilli",
+          "Terbutje",
+          "Throwing Axe",
+          "Tiger Fork",
+          "Tonfa",
+          "Tri-Point Double-Edged Sword",
+          "Trident",
+          "War Razor",
+          "Warhammer",
+          "Wushu Dart"
+        ],
+        "armorProf": [
+          "lgt",
+          "shl"
+        ]
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "sourcebook": "merritt-pow.path-of-war-expanded",
+      "initiator": {
+        "disciplines": {
+          "added": [
+            "unquiet-grave",
+            "mithral-current"
+          ],
+          "removed": [
+            "riven-hourglass",
+            "scarlet-throne"
+          ]
+        }
+      }
+    }
+  }
+}

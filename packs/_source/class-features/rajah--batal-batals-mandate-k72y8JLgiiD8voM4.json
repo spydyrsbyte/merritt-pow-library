@@ -1,0 +1,77 @@
+{
+  "_id": "k72y8JLgiiD8voM4",
+  "_key": "!items!k72y8JLgiiD8voM4",
+  "name": "Batal's Mandate",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "IRXHamNRxa3bfOGG",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "CezL1GNHxiipdQUb": {
+        "_id": "CezL1GNHxiipdQUb",
+        "name": "Batal's Mandate",
+        "sort": 0,
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "type": "action",
+            "cost": 3
+          }
+        },
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "actionType": "rsak",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@class.unlevel, @expended))d(6 + 2 * min(3, floor(@class.unlevel / 5))) + @initiation",
+              "types": [
+                "untyped"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute"
+        },
+        "touch": true,
+        "ability": {
+          "attack": "cha",
+          "critMult": 2
+        }
+      }
+    },
+    "tag": "batalsMandate",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>As a full round action, the batal may create a flame of raw akasha to strike her enemies with. Treat this as a close range (25 feet + 5 feet per 2 batal levels) range touch attack that deals 1d6 points of damage for each maneuver you have expended (to a maximum number of dice equal to your batal level), plus your initiation modifier. This damage increases by one die step at 5th level and every 5 levels thereafter. You may use your initiation modifier in place of your dexterity modifier when making this ranged touch attack. This range touch attack does not provoke attacks of opportunity, and its damage comes from an akashic pulse of power, and as such is not reduced by damage reduction, hardness, resistances, or immunities.</p><p>When the batal deal damage with this attack, they may grant an ally (to include themselves) within close range temporary hit points equal to the damage dealt. These temporary hit points lasts for 1 minute or until used, and stack with other temporary hit points granted by the batal.</p><p>The summoning of this power becomes quicker as you gain momentum from the flow of battle. By default, Batal's mandate is a full round action, but this time decreases by one step for every two batal maneuvers the batal has initiated since they rolled initiative, or since they last used this ability, whichever was most recent. Steps progress in the following order: full round action, standard action, move action, swift action, and free action. Maneuvers expended for the sake of other abilities (such as the Riven Hourglass Eternity feat) do not count towards reducing the action cost of this class feature.</p><p>Finally, when the batal uses this ability, she may reallocate her essence.</p><p><em>This replaces Royal Mandate.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,72 @@
+{
+  "_id": "Sfc1zOFKVfQvKldx",
+  "_key": "!items!Sfc1zOFKVfQvKldx",
+  "name": "Ki Pool (Soul Hunter)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "zA4pXMDYBxfXtDc0",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "xJhcq2SiY2SmDlcY": {
+        "_id": "xJhcq2SiY2SmDlcY",
+        "name": "Ki Pool",
+        "sort": 0,
+        "activation": {
+          "type": "move"
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "F64fNHiK": {
+        "_id": "F64fNHiK",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "kiPool",
+    "description": {
+      "value": "<p>A soul hunter is more in-tune with his own native rhythms so he may better hunt his chosen prey. The soul hunter stalker's base ki pool is increased by 2 additional points of ki at first level. Additionally, the use of his ki pool affords him several other abilities.</p><p>At 5th level, the soul hunter may use his soulburning on Claimed targets within 30 ft. of his position. The stalker spends 1 point of ki as a move action and all Claimed targets suffer his soulburning damage.</p><p>At 7th level, the stalker may spend 1 point from his ki pool to gain a +4 insight bonus on a saving throw as an immediate action.</p><p>At 9th level, the stalker can delve into his subconscious in battle and remember key lessons from his training. The stalker envisions potential scenarios where martial abilities he has not readied come into play and gains a momentary burst of martial insight. A number of times per day equal to his Wisdom modifier, the character spends one ki point as a swift action to trade an unexpended readied maneuver for a maneuver known of the same level or lower and have it immediately readied and accessible for his use. The character may initiate this maneuver and recover it as if he had prepared at the beginning of the day (or whenever the stalker readied his maneuvers last).</p><p><em>This alters the ki pool class feature of the soul hunter, which otherwise functions identically to a normal stalker.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "xJhcq2SiY2SmDlcY": {
+          "spend": {
+            "tag": "kiPool",
+            "cost": 1
+          }
+        }
+      }
+    }
+  }
+}

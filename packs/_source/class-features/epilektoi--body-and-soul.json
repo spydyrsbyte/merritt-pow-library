@@ -1,0 +1,56 @@
+{
+  "_id": "fmXDeGE9Y7TWpiNM",
+  "_key": "!items!fmXDeGE9Y7TWpiNM",
+  "name": "Body and Soul",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "StYFnC7d359oHJjh",
+  "sort": 3022000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "class": "epilektoi",
+    "tags": [
+      "Deific Implacability"
+    ],
+    "description": {
+      "value": "<p><strong>Benefit:</strong> The epilektoi gains a +4 bonus to their Constitution score as well as their initiation score.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "4-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "changes": {
+      "owxacMfd": {
+        "_id": "owxacMfd",
+        "formula": "4",
+        "target": "con",
+        "type": "untyped"
+      },
+      "Utadj2G6": {
+        "_id": "Utadj2G6",
+        "formula": "4",
+        "target": "wis",
+        "type": "untyped"
+      }
+    },
+    "tag": "bodyAndSoul"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Epilektoi_Implacability"
+    }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "_id": "CpY1mMhWb6dwAT2G",
+  "_key": "!items!CpY1mMhWb6dwAT2G",
+  "name": "Spiritual Anchor",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "RFhNkREHvhUuppkG",
+  "sort": 6051000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Animus Adept"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "64-67",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "RKej5XK7uAmKwpKw": {
+        "_id": "RKej5XK7uAmKwpKw",
+        "name": "Cast",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "duration": {
+          "value": "max(1, 1 + @initiation)",
+          "units": "round"
+        }
+      },
+      "rAEyUC8swQ7D6wpr": {
+        "_id": "rAEyUC8swQ7D6wpr",
+        "name": "Cast on a Strike",
+        "sort": 100000,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "1",
+            "per": "round"
+          }
+        },
+        "duration": {
+          "value": "max(1, 1 + @initiation)",
+          "units": "round"
+        }
+      }
+    },
+    "scriptCalls": {
+      "NbqyQppF": {
+        "_id": "NbqyQppF",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>In order to affect a creature with this glyph, the animus adept must have hit them with a martial strike as part of casting it, or must hit them with a ranged touch attack if he did not cast it during a strike. The target is affected as if by a dimensional anchor spell.</p>"
+    },
+    "tag": "spiritualAnchor",
+    "tags": [
+      "Martial Glyph"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "RKej5XK7uAmKwpKw": {
+          "animus": 1,
+          "to": "target",
+          "feet": "25 + 5 * floor(@initiator / 2)",
+          "selfToo": false,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.afVVJCEtmCoL7UgQ",
+              "level": "@initiator",
+              "duration": "max(1, 1 + @initiation)",
+              "unique": true
+            }
+          ]
+        },
+        "rAEyUC8swQ7D6wpr": {
+          "animus": 1,
+          "to": "target",
+          "feet": "25 + 5 * floor(@initiator / 2)",
+          "selfToo": false,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.afVVJCEtmCoL7UgQ",
+              "level": "@initiator",
+              "duration": "max(1, 1 + @initiation)",
+              "unique": true
+            }
+          ]
+        }
+      }
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 3,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "_id": "JwXPgmlnErHbMlRw",
+  "_key": "!items!JwXPgmlnErHbMlRw",
+  "name": "Cephalapod Surprise",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "Qu0StDAIZmUkOrPW",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "surging-shark",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Surging Shark (Counter)</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> One Surging Shark maneuver</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> 1 round</p>\n<hr>\n<p>Clever and cunning, you trick your foes into futile attacks. You may initiate this counter in response to being struck by a weapon. You gain DR 30 against all attacks made by that kind of weapon (for instance, if you are struck by a longsword, you become resistant to all longsword attacks). It is not immediately obvious that you have initiated a maneuver. Instead, your foes must make a Knowledge (martial) check (DC 14 + your ranks in Swim) to notice that their blows are not harming you. They may, alternatively, make a Perception check, but the DC to do so increases by 5.</p>\n<p><strong>Call of the Deep:</strong> When you initiate this counter, you may instead gain damage resistance to all attacks from weapons in the same weapon group as the one that struck you. If a weapon is in multiple groups, you may choose one to resist.</p>",
+      "summary": "Gain DR 30/- against a specific kind of weapon, which may go unnoticed by your foes."
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Moon and Tides",
+        "pages": "7",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "YTrAelw4ToaWw0oO": {
+        "_id": "YTrAelw4ToaWw0oO",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "ZBCFYM3b": {
+        "name": "DR 30 against that kind of weapon",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "DR 30 against that kind of weapon",
+          "img": "icons/skills/melee/shield-block-gray-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>DR 30 against the kind of weapon that struck you.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Cephalapod_Surprise"
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "_id": "L62DZL4X4vYyCfFF",
+  "_key": "!items!L62DZL4X4vYyCfFF",
+  "name": "Whisper of Undeath",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "eVTOhEgrbvD6VYpE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "unquiet-grave",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Unquiet Grave (Counter)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> 1 round</p>\n<hr>\n<p>You infuse yourself with subtle threads of negative energy. When you initiate this counter, you gain negative energy resistance 5, as well as a +1 bonus to saving throws vs. energy drain and death effects, for 1 round.</p>\n<p><strong>Grave Call:</strong> An undead creature initiating this maneuver instead improves their positive energy resistance by 5 and gains a +1 bonus to saving throws vs. effects with the good and/or light descriptors for 1 round.</p>",
+      "summary": "Gain negative energy resistance 5, +1 bonus on saving throws vs. death effects and energy drain."
+    },
+    "sources": [
+      {
+        "title": "Lords of the Night",
+        "pages": "42",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "6wGYrHjEjvNRDrne": {
+        "_id": "6wGYrHjEjvNRDrne",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "b7Ht3snn": {
+        "name": "Whisper of Undeath, 1 round",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Whisper of Undeath",
+          "img": "icons/skills/melee/shield-block-gray-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Negative energy resistance 5 (undead: positive).</p>"
+            },
+            "contextNotes": {
+              "PPSauErU": {
+                "target": "allSavingThrows",
+                "text": "+1 against energy drain and death effects"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Whisper_of_Undeath"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "_id": "imA5kqS1lMUqRbCE",
+  "_key": "!items!imA5kqS1lMUqRbCE",
+  "name": "Shadowblind",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "GFGdZ9PZ9rGt7LnH",
+  "sort": 507000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The umbral blade pulls concealing shadow to bend perception around him, and may hide in plain sight in areas of dim illumination or darker. This allows the umbral blade to roll a Stealth check in dim illumination or darker, even while being observed.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Umbral Blade"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "149-151",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "2UpEmZP6aEYbQ60B": {
+        "target": "skill.stealth",
+        "text": "Can hide while observed in dim light or darker."
+      }
+    },
+    "tag": "shadowblind"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Umbral_Blade"
+    }
+  }
+}

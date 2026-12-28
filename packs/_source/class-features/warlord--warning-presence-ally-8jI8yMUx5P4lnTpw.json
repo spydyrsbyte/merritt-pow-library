@@ -1,0 +1,34 @@
+{
+  "_id": "8jI8yMUx5P4lnTpw",
+  "_key": "!items!8jI8yMUx5P4lnTpw",
+  "name": "Warning Presence",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U0EWqhojOpVLboqG",
+  "sort": 6048000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "perm"
+    },
+    "contextNotes": {
+      "9DAU1RD8LmyIeRSf": {
+        "target": "ref",
+        "text": "+[[@item.level]] against traps."
+      },
+      "iHXZrngsfsq4iNnT": {
+        "target": "ac",
+        "text": "+[[@item.level]] during a surprise round."
+      }
+    },
+    "tag": "warningPresenceAllyBuff",
+    "description": {
+      "value": "<p>Given by a warlord within 30 feet.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

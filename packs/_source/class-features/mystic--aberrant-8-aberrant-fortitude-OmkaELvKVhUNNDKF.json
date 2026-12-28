@@ -1,0 +1,58 @@
+{
+  "_id": "OmkaELvKVhUNNDKF",
+  "_key": "!items!OmkaELvKVhUNNDKF",
+  "name": "Aberrant Fortitude",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5032000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 8th level, you become immune to the sickened and nauseated conditions.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "contextNotes": {
+      "UD86GcsoIkz1HwiM": {
+        "target": "fort",
+        "text": "Immune to sickened and nauseated."
+      }
+    },
+    "tags": [
+      "8th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.lmN00KIVxMz9dAri"
+        ],
+        "not": []
+      }
+    }
+  }
+}

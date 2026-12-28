@@ -1,0 +1,46 @@
+{
+  "_id": "urt7smtY5jqQUBBy",
+  "_key": "!items!urt7smtY5jqQUBBy",
+  "name": "Spear of the Sky Sovereign",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "CtEIjRe1nM9a8SgA",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "spearOfTheSkySovereign",
+    "description": {
+      "value": "<p>When making an attack, maneuver, or combat sphere ability through their vassalage ability the kshatriya may use their practitioner modifier in place of their Strength or Dexterity modifier. In addition, when making non-vassalage attacks they can use their practitioner modifier in place of their Strength or Dexterity modifier for the roll. If they do, they do not add their Strength modifier (or any ability score substituted for it) to the damage roll, though other abilities that add damage above and beyond the normal modifiers still function normally.</p>"
+    },
+    "tags": [
+      "Kshatriya Crossroads"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

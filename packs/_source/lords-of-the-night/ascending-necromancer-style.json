@@ -1,0 +1,116 @@
+{
+  "_id": "ALQWdgAIuUkwYynX",
+  "_key": "!items!ALQWdgAIuUkwYynX",
+  "name": "Ascending Necromancer Style",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "eVTOhEgrbvD6VYpE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "unquiet-grave",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Unquiet Grave (Counter)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> 2 Unquiet Grave maneuvers</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Special (see text)</p>\n<hr>\n<p>You wrap yourself in armoring layers of negative energy, shielding your life force with the touch of undeath. When you initiate this counter, you become immune to energy drain and Constitution damage until the beginning of your next turn.</p>\n<p><strong>Grave Call:</strong> An undead creature initiating this maneuver instead becomes immune to channeling and positive energy damage until the beginning of its next turn.</p>",
+      "summary": "Gain immunity to energy drain and Constitution damage until the beginning of your next turn."
+    },
+    "sources": [
+      {
+        "title": "Lords of the Night",
+        "pages": "45",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "ErCVn34s3HqUOaJc": {
+        "_id": "ErCVn34s3HqUOaJc",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "seeText"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "bDzbSefm": {
+        "name": "Ascending Necromancer Style, until the start of your turn",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Ascending Necromancer Style",
+          "img": "icons/skills/melee/shield-block-gray-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "turnStart"
+            },
+            "description": {
+              "value": "<p>Immune to energy drain and Constitution damage (undead: channeling and positive energy).</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Ascending_Necromancer_Style"
+    }
+  }
+}

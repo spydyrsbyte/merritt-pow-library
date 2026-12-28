@@ -1,0 +1,41 @@
+{
+  "_id": "8fNpKinKAHn9Qjpy",
+  "_key": "!items!8fNpKinKAHn9Qjpy",
+  "name": "Stances Known (Bladecaster)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FqozexpMaXYlMZUD",
+  "sort": 101000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>At 4th level and again at 6th level and 10th level, a bladecaster learns a new stance from any of the disciplines available to him as a bladecaster. He must meet the stance's prerequisites to learn it.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Bladecaster"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "141-144",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Bladecaster"
+    }
+  }
+}

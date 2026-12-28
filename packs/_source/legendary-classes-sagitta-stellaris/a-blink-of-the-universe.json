@@ -1,0 +1,151 @@
+{
+  "_id": "gEKb2CIUnOiasxdZ",
+  "_key": "!items!gEKb2CIUnOiasxdZ",
+  "name": "A Blink of the Universe",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "YDJlZSE7HncZnmpV",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "sagitta-stellaris",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [
+      "Trail"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sagitta Stellaris (Strike) [Trail]</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Sagitta Stellaris maneuvers</p>\n<p><strong>Initiation Action</strong> 1 full-round action</p>\n<p><strong>Range</strong> Ranged attack, [Trail] 120 ft.</p>\n<hr>\n<p>Imbued in your strike is the immutable fate of the universe, the ordinant song by which the greatest stars in the cosmos live and one day die.</p>\n<p>Make a 120-foot trail ranged attack: if it hits, it deals weapon damage as normal. Immediately after the trail is drawn, it shines fiercely and erupts in a fleeting but brilliant supernova: creatures and objects in the trail's area take 6d6 force damage and become flatfooted for 1 round. A creature that was directly hit by the trail strike is also blinded for 1 round and automatically fails their next reflex save against this trail.</p>\n<p>At the end of your turn, the radiance of the trail fades and darkens, pulling light and space into it as it collapses into the form of a black hole. Whenever an enemy starts their turn within 20 ft. of an unoccupied space in the trail, they must make a Reflex save (DC 18 + your initiation modifier) or be pulled 20 feet in a straight line towards the closest such space - colliding with a stationary obstacle will stop this movement. An enemy that starts their turn in the trail must also make this reflex save: on failure they are treated as having entered the trail even though they didn't move. Enemies and objects that enter the trail are crushed by the immense gravity, taking 6d6 magical bludgeoning damage, and are pinned until the start of your next turn. This trail uses your own combat maneuver bonus and combat maneuver defense for interactions with the pinned condition. A successful Fortitude save (DC 18 + your initiation modifier, affects objects) halves the damage and negates the pinned condition.</p>\n<p>When within 20 feet of the trail, any creature's movement in a direction entirely away from it costs double, and enemies cannot take the 5-foot step action.</p>",
+      "summary": "Your trail detonates like a supernova, then collapses like a black hole, flatfooting, blinding, pulling and pinning enemies."
+    },
+    "sources": [
+      {
+        "title": "Legendary Classes: Sagitta Stellaris",
+        "pages": "17",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "strike": {
+      "weapon": "ranged",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "full",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "ref",
+        "dc": "",
+        "description": "or pulled 20 ft."
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "AUlrWUgk": {
+        "name": "Flat-footed, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Flat-footed (A Blink of the Universe)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "flatFooted"
+            ]
+          },
+          "flags": {}
+        }
+      },
+      "9DEHFAze": {
+        "name": "Blinded, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Blinded (A Blink of the Universe)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "blind"
+            ]
+          },
+          "flags": {}
+        }
+      },
+      "2XIBKOU3": {
+        "name": "Pinned, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Pinned (A Blink of the Universe)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "pinned"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "wQYF0vUt": {
+        "text": "Trail 120 ft.: @Damage[6d6;types=force]{6d6 force damage}; entering it later: @Damage[6d6;types=bludgeoning]{6d6 bludgeoning damage}, @Save[fort;dc=@initiator.dc] half and negates pinned.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/A_Blink_of_the_Universe"
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "_id": "k5PNDCA9etslkjjf",
+  "_key": "!items!k5PNDCA9etslkjjf",
+  "name": "Poisoned Will",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "flzdq0gmvWrIf8Jl",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "leaden-hyena",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Leaden Hyena (Strike)</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Leaden Hyena Maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee or Ranged</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>War is the ultimate desecration of one's mind, and as the bloodshed continues a victim only becomes more unstable. Make an attack roll against a creature. On a success, the target takes 10d6 additional points of damage alongside 2 points of Wisdom Bleed. This wisdom bleed can be stopped with a successful diplomacy check (DC 10 + your initiator level), and any ability that you possess that increases the DC of bleed effects increases this DC.</p>",
+      "summary": "Attack deals 10d6 additional damage and 2 points of Wisdom Bleed."
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "73",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "10d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "ttHgUW93": {
+        "name": "2 Wisdom bleed",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "2 Wisdom bleed",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "description": {
+              "value": "<p>2 points of Wisdom bleed each round. Diplomacy DC [[10+@initiator]] ends it.</p>"
+            },
+            "conditions": [
+              "bleed"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Poisoned_Will"
+    }
+  }
+}

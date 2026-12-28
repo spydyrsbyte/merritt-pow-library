@@ -1,0 +1,115 @@
+{
+  "_id": "yh8F84ymucQ6K5wL",
+  "_key": "!items!yh8F84ymucQ6K5wL",
+  "name": "Spiritual Weapon Stance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "w71DiFEp1K9dDXI5",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "veiled-moon",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [
+      "Force"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Veiled Moon (Stance) [Force]</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Veiled Moon maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>By channeling ethereal energies along his weapons and his body, the initiator becomes immersed in both worlds, being as solid on the Ethereal Plane as he is on the Material. While in this stance, the initiator's weapons, armor, and equipment are treated as if they had the ghost touch property (ammunition retains the property until used), and his attacks inflict an additional 2d6 points or force damage. As a side effect of this empowerment from the Ethereal plane, this energy acts a buffer against magical attacks, and grants the disciple spell resistance equal to 5 + his initiator level. This is an Ethereal plane using stance.</p>\n<h3>Note</h3>\n<p>This martial ability is erroneously listed as \"counter\" in the description, but a stance in the overview.</p>",
+      "summary": "In this stance, the character is treated as having ghost touch on offensive and defensive items and weapons, gains spell resistance, and attacks inflict an additional 2d6 points of force damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "121",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "S68ZAzk5umQiTErN": {
+        "_id": "S68ZAzk5umQiTErN",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "changes": {
+      "7eTg1uyL": {
+        "_id": "7eTg1uyL",
+        "formula": "5+@initiator.level",
+        "target": "spellResist",
+        "type": "untyped"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Spiritual_Weapon_Stance",
+      "attackOptions": {
+        "5oDMKNOx": {
+          "always": true,
+          "weaponOnly": true,
+          "dice": {
+            "count": "2",
+            "size": "6"
+          },
+          "damageTypes": [
+            "force"
+          ],
+          "note": "ghost touch",
+          "label": "Spiritual Weapon Stance"
+        }
+      }
+    }
+  }
+}

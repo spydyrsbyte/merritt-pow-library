@@ -1,0 +1,38 @@
+{
+  "_id": "jCe6gs7z78CBKsmm",
+  "_key": "!items!jCe6gs7z78CBKsmm",
+  "name": "Improved Triage (Angel of Mercy)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "dy2UN6kbfHSrgUqK",
+  "sort": 508000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 5th level, the medic can apply the effect of two medic's expertises of her choice to any use of her Triage ability. At 10th level, she may apply the effect of a third medic's expertise, and at 15th level, a fourth.</p><p><strong>Angel of Mercy:</strong> not gained at level 10.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Medic",
+        "pages": "2-7",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "improvedTriage"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Medic"
+    }
+  }
+}

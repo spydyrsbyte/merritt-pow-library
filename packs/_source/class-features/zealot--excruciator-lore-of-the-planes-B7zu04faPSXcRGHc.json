@@ -1,0 +1,38 @@
+{
+  "_id": "B7zu04faPSXcRGHc",
+  "_key": "!items!B7zu04faPSXcRGHc",
+  "name": "Lore of the Planes",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "q9AtKwTZqtuFDF9j",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "loreOfThePlanes",
+    "description": {
+      "value": "<p>The excruciator may trade one of her available disciplines for the Elemental Flux discipline. This ability does not cause excruciator archetype to be incompatible with other archetypes that alter the maneuvers class feature or her available disciplines. She otherwise learns, readies, initiates maneuvers as a standard member of her base class. In addition, the excruciator may select akashic feats as bonus feats in addition to combat feats</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

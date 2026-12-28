@@ -1,0 +1,105 @@
+{
+  "_id": "iIeinKgicu5xCyXg",
+  "_key": "!items!iIeinKgicu5xCyXg",
+  "name": "Strike of Transfixed Awe",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "tJX3JozhJy3RlEeE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "sleeping-goddess",
+    "level": 6,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sleeping Goddess (Strike)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Three Sleeping Goddess maneuvers</p>\n<p><strong>Initiation Action</strong> 1 Standard action</p>\n<p><strong>Range</strong> Melee or ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>Your strike momentarily alters the flow of magic around your opponent, viciously rending power from their mind. Make an attack. If it hits, it deals weapon damage as normal plus an additional 6d6 points of damage, and the target must succeed at a Will save (DC 16 + your initiation modifier) or become stunned for one round. In addition, if the target fails its save, you learn their caster level or manifester level (if any) and the target loses their highest level unexpended spell slot as if they had cast it (chosen at random) and power points equal to their manifester level. A target that cannot cast spells or does not possess power points is unaffected by this additional effect.</p>\n<p><strong>Augment:</strong> You can augment this maneuver in one or more of the following ways:</p>\n<ul><li>For every power point you spend, this strike deals an additional 1d6 points of damage. For every 2d6 you increase the damage by, the save DC of this strike increases by +1.</li></ul>",
+      "summary": "Your attack deals +6d6 damage and may stun the target. If the target is a spellcaster or manifester, they lose one of their highest- level spell slots and power points."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "162",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "6d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "negates stunned and the lost spell slot or power points"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "Rxn7PPKl": {
+        "name": "Stunned, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Stunned (Strike of Transfixed Awe)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "stunned"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Strike_of_Transfixed_Awe",
+      "attackOptions": {
+        "gA5NzdaU": {
+          "any": true,
+          "label": "Power points",
+          "amount": "@initiator",
+          "dice": {
+            "count": "(@amount)",
+            "size": "6"
+          },
+          "dc": "floor(@amount/2)"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "_id": "lnbznDZ9hdWBkpce",
+  "_key": "!items!lnbznDZ9hdWBkpce",
+  "name": "Courtly Skill (Appraise)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "cEoaeS15ykH0fPvp",
+  "sort": 6029000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "owgoTNg4": {
+        "_id": "owgoTNg4",
+        "formula": "ifelse(gte(@class.unlevel, 12), 3, 2)",
+        "target": "skill.appraise",
+        "type": "untyped"
+      }
+    },
+    "tag": "courtlySkillAppraise",
+    "description": {
+      "value": "<p>Bonus on Appraise checks from Warrior of the Court.</p>"
+    },
+    "tags": [
+      "Warrior of the Court"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

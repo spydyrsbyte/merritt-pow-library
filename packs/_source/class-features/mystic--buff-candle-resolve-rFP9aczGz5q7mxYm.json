@@ -1,0 +1,30 @@
+{
+  "_id": "rFP9aczGz5q7mxYm",
+  "_key": "!items!rFP9aczGz5q7mxYm",
+  "name": "Votive Resolve",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 5220000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "tag": "candleResolve",
+    "description": {
+      "value": "<p>Morale bonus on saving throws against mind-affecting abilities.</p>"
+    },
+    "duration": {
+      "units": "perm"
+    },
+    "contextNotes": {
+      "EbQEA43M2AgDdnpJ": {
+        "target": "allSavingThrows",
+        "text": "+[[@dFlags.candleResolve.modifier]] morale bonus against mind-affecting abilities."
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,51 @@
+{
+  "_id": "YfuBqvhQ7hFUASNa",
+  "_key": "!items!YfuBqvhQ7hFUASNa",
+  "name": "Immortal Hero",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "StYFnC7d359oHJjh",
+  "sort": 3024000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "class": "epilektoi",
+    "tags": [
+      "Deific Implacability"
+    ],
+    "description": {
+      "value": "<p><strong>Benefit:</strong> The epilektoi gains immunity to death effects and effects which would kill them without reducing them to 0 hit points. They become immortal, unable to die from old age, and immune to magical aging. They lose any penalties from age, but continue to gain benefits. If the epilektoi is killed, their corpse becomes completely invulnerable, unaffected by things like disintegration or dismemberment. A follower of their deity may pray over their corpse to bring them back to life as <em>true resurrection</em>. This special revival may not occur sooner than a year and a day after the last, though the epilektoi may still be brought back to life by other means.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "4-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "ci": [
+      "deathEffects"
+    ],
+    "contextNotes": {
+      "3QlAiCEaD8xDvSNF": {
+        "target": "allSavingThrows",
+        "text": "Immune to magical aging and to effects which would kill without reducing hit points to 0."
+      }
+    },
+    "tag": "immortalHero"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Epilektoi_Implacability"
+    }
+  }
+}

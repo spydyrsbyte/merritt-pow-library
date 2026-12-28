@@ -1,0 +1,91 @@
+{
+  "_id": "Db0VmQXOy3UJXKnB",
+  "_key": "!items!Db0VmQXOy3UJXKnB",
+  "name": "Agile Redirection",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "SaRA8kMa0cUEmcoG",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "brutal-crocodile",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Brutal Crocodile (Counter)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Melee</p>\n<p><strong>Target</strong> Attacking Creature</p>\n<p><strong>Duration</strong> 1 round</p>\n<hr>\n<p>You turn a foe's momentum against them and shove them across the field. When a foe makes a melee attack against you, make a climb check opposed by their attack roll. If your result exceeds theirs, the attack is completely negated, and you may move the target 10 feet in any direction of your choice (this movement provokes attack of opportunity).</p>",
+      "summary": "Make a climb check against the attack roll of incoming attack. On success avoid damage and move target 10 feet."
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "61",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "hC6nCj01oTzkiHL6": {
+        "_id": "hC6nCj01oTzkiHL6",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "melee"
+        },
+        "target": {
+          "value": "Attacking Creature"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "climb",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Agile_Redirection"
+    }
+  }
+}

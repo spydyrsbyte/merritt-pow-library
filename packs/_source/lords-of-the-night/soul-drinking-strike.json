@@ -1,0 +1,73 @@
+{
+  "_id": "7L41vpYcml2l65f9",
+  "_key": "!items!7L41vpYcml2l65f9",
+  "name": "Soul Drinking Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "eVTOhEgrbvD6VYpE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "unquiet-grave",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Unquiet Grave (Strike)</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> 3 Unquiet Grave maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> Creature struck</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>You channel the all-consuming void through your axe, brutally rending your victim's soul. Make a melee attack. If it hits, it deals weapon damage as normal, plus an additional 3d4 points of Intelligence, Wisdom, and Charisma damage. A successful Will save halves this damage.</p>",
+      "summary": "Make a melee attack, deal an additional 3d4 Intelligence, Wisdom, and Charisma damage."
+    },
+    "sources": [
+      {
+        "title": "Lords of the Night",
+        "pages": "47",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "half"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "PnwQqBRN": {
+        "text": "[[3d4]] Intelligence, Wisdom and Charisma damage",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Soul_Drinking_Strike"
+    }
+  }
+}

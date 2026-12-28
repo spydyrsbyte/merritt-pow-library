@@ -1,0 +1,33 @@
+{
+  "_id": "xrtsWeVnh9yPuOKm",
+  "_key": "!items!xrtsWeVnh9yPuOKm",
+  "name": "Bloody",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "05R8EDIqOFxgdOdw",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "bloody",
+    "description": {
+      "value": "<p>The judge inflicts horrible, bleeding wounds that gush with his deity's rage. After a successful attack upon the target who has been targeted by this judgment, the target suffers 1d6 points of bleed damage on its turn for a number of rounds equal to 1 + the judge's Wisdom modifier (minimum of 1 rounds). Bleed damage can be stopped by a DC 15 Heal skill check or through any magical healing.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

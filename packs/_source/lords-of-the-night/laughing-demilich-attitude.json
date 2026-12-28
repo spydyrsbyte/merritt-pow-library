@@ -1,0 +1,98 @@
+{
+  "_id": "g3OvmFT06DI2mHia",
+  "_key": "!items!g3OvmFT06DI2mHia",
+  "name": "Laughing Demilich Attitude",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "eVTOhEgrbvD6VYpE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "unquiet-grave",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Unquiet Grave (Stance)</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> 3 Unquiet Grave maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>The skin and muscle of your face pull tightly against your skull when you assume this stance, revealing yellow bone studded with phantasmal gemstones that crackle and dance with negative energy. While you maintain this stance, you gain a 100 ft. fly speed (or improve your existing fly speed by 50 ft.) with Good maneuverability, as well as the immunities enjoyed by creatures with the undead type. You do not gain any of the other benefits or drawbacks of being undead (notably, you are not healed by negative energy, nor are you vulnerable to effects that specifically target undead creatures). Additionally, you may use death knell as a spell-like ability once per round as a free action, though any bonuses gained this way fade when you leave this stance.</p>\n<p><strong>Grave Call:</strong> Undead creatures maintaining this stance do not gain the immunities enjoyed by the undead type; instead, they become immune to positive energy damage and gain DR 20/bludgeoning and good. They still benefit from the other effects of this stance.</p>",
+      "summary": "Gain undead immunities, flight, and death knell fallen enemies."
+    },
+    "sources": [
+      {
+        "title": "Lords of the Night",
+        "pages": "47",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "GUMFiYRDSylCL7Dk": {
+        "_id": "GUMFiYRDSylCL7Dk",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "changes": {
+      "2vF5IdxJ": {
+        "_id": "2vF5IdxJ",
+        "formula": "100",
+        "target": "flySpeed",
+        "type": "untyped"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Laughing_Demilich_Attitude"
+    }
+  }
+}

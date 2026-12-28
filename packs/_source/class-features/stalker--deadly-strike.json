@@ -1,0 +1,139 @@
+{
+  "_id": "AH549RFJ2fCu19Kk",
+  "_key": "!items!AH549RFJ2fCu19Kk",
+  "name": "Deadly Strike",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U9qxHGiBL6aGnHAq",
+  "sort": 104000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The stalker is capable of maximizing his deadliness whenever he lands a critical blow upon his opponent, opening his target up for future punishment as the stalker becomes attuned to his prey. Whenever the stalker scores a successful critical hit against a creature, his deadly strike ability activates against that creature for a number of rounds equal to his stalker initiation modifier. Deadly strike inflicts extra damage, to only this target creature, on all of the stalker's attacks. This extra damage is 1d6 at 1st level, and increases by 1d6 for every four stalker levels thereafter. When the stalker scores a critical hit, this extra damage is not multiplied, it is simply added to the damage. If the stalker scores a successful critical hit during the time his deadly strike is active, the duration of this ability is extended by one round (no more than one extension can be made per round). Ranged attacks can count as deadly strikes only if the target is within 30-ft.. Deadly strike is more effective with weapons with higher critical multipliers, such as scythes and battle axes. Weapons with a x3 critical multiplier inflict damage with deadly strikes using a d8 instead of a d6, and weapons with a critical multiplier of x4 use d10's. Damage multipliers higher than x4 use d10's for deadly strikes damage.</p>\n<p>Deadly strike may not be used with weapons that inflict non-lethal damage. The stalker must be able to see the target well enough to pick out a vital spot and must be able to reach such a spot. Creatures immune to critical hits or precision damage cannot be targeted by a deadly strike. A stalker cannot deadly strike while attacking a creature who has concealment.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "3ekVIujEkvaDrpJW": {
+        "_id": "3ekVIujEkvaDrpJW",
+        "name": "Critical Hit",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "unlimited"
+        },
+        "target": {
+          "value": "creature critically hit"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "duration": {
+          "value": "max(1, @abilities.wis.mod)",
+          "units": "round"
+        }
+      },
+      "39RSPJjj00ITQLBa": {
+        "_id": "39RSPJjj00ITQLBa",
+        "name": "Critical Hit While Active (+1 round)",
+        "sort": 100000,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "unlimited"
+        },
+        "target": {
+          "value": "creature critically hit"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "cT8FkZNa": {
+        "_id": "cT8FkZNa",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "deadlyStrike"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Stalker",
+      "use": {
+        "3ekVIujEkvaDrpJW": {
+          "to": "target",
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.hQ0UIP33DkVlkBrt",
+              "duration": "@initiation"
+            }
+          ]
+        },
+        "39RSPJjj00ITQLBa": {
+          "to": "target",
+          "extend": {
+            "tag": "deadlyStrikeTarget",
+            "rounds": 1
+          }
+        }
+      },
+      "attackOptions": {
+        "strike": {
+          "label": "Deadly Strike",
+          "types": [
+            "mwak",
+            "rwak"
+          ],
+          "target": [
+            "deadlyStrikeTarget",
+            {
+              "tag": "deadlyStrikeRead",
+              "maneuver": "strike"
+            },
+            {
+              "tag": "deadlyStrikeRead",
+              "feature": "deadlyInsight"
+            }
+          ],
+          "dice": {
+            "count": "1 + floor((@classLevel - 1) / 4) + @dFlags.criticalTraining.dice",
+            "size": "ifelse(gte(@critMult, 4), 10, ifelse(eq(@critMult, 3), 8, 6))"
+          },
+          "damageTypes": [
+            "precision"
+          ],
+          "ready": "deadlyStrikeReady",
+          "ends": "deadlyStrikeReady"
+        }
+      }
+    }
+  }
+}

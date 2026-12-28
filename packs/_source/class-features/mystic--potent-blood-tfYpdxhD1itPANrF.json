@@ -1,0 +1,114 @@
+{
+  "_id": "tfYpdxhD1itPANrF",
+  "_key": "!items!tfYpdxhD1itPANrF",
+  "name": "Potent Blood",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 5214000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>Rather than wisdom, a bloodstained scion uses Charisma as her initiation modifier and for determining the effects of her class abilities.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {},
+    "merritt-qol": {
+      "picks": [
+        {
+          "id": "flji2mpidLRhWdMp",
+          "level": 2,
+          "name": "Bloodline",
+          "filters": {
+            "tag": [
+              "Bloodline (Bloodstained Scion)"
+            ],
+            "class": [
+              "Mystic"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "Sr55Wkru9ggmmUwv",
+          "level": 5,
+          "name": "4th-level bloodline power",
+          "filters": {
+            "tag": [
+              "4th-level bloodline power"
+            ],
+            "class": [
+              "Mystic"
+            ],
+            "pack": []
+          },
+          "optional": true
+        },
+        {
+          "id": "xGq01actne24bOYJ",
+          "level": 9,
+          "name": "8th-level bloodline power",
+          "filters": {
+            "tag": [
+              "8th-level bloodline power"
+            ],
+            "class": [
+              "Mystic"
+            ],
+            "pack": []
+          },
+          "optional": true
+        },
+        {
+          "id": "dmwP1esNb9vEr9SG",
+          "level": 13,
+          "name": "12th-level bloodline power",
+          "filters": {
+            "tag": [
+              "12th-level bloodline power"
+            ],
+            "class": [
+              "Mystic"
+            ],
+            "pack": []
+          },
+          "optional": true
+        },
+        {
+          "id": "HWAWlf0DSmSopcUx",
+          "level": 17,
+          "name": "16th-level bloodline power",
+          "filters": {
+            "tag": [
+              "16th-level bloodline power"
+            ],
+            "class": [
+              "Mystic"
+            ],
+            "pack": []
+          },
+          "optional": true
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "_id": "okMzMkZIJZzYqHBg",
+  "_key": "!items!okMzMkZIJZzYqHBg",
+  "name": "Aegis",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "RxdDO0s67G2kHPu4",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "CAVkQfg5": {
+        "_id": "CAVkQfg5",
+        "formula": "@item.level",
+        "target": "ac",
+        "type": "morale"
+      },
+      "PuPe8487": {
+        "_id": "PuPe8487",
+        "formula": "@item.level",
+        "target": "will",
+        "type": "morale"
+      }
+    },
+    "tag": "aegisReceived",
+    "description": {
+      "value": "<p>Morale bonus to Armor Class and Will saves near the warder.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

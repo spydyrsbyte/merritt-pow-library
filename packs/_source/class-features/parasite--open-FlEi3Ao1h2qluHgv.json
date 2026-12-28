@@ -1,0 +1,92 @@
+{
+  "_id": "FlEi3Ao1h2qluHgv",
+  "_key": "!items!FlEi3Ao1h2qluHgv",
+  "name": "Open",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "xeCbARVHxStZLSLX",
+  "sort": 6025000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "actions": {
+      "aK2GaahUfxdM7p2j": {
+        "_id": "aK2GaahUfxdM7p2j",
+        "name": "Open",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "unlimited"
+        },
+        "target": {
+          "value": "creature affected by siphon"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "zvPdBkoz": {
+        "_id": "zvPdBkoz",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "cripplingSiphonOpen",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The target takes a penalty to AC</p>"
+    },
+    "tags": [
+      "Crippling Siphon"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "aK2GaahUfxdM7p2j": {
+          "to": "target",
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.Vd1KBu2tmDydJqx1",
+              "level": "1 + floor(@classLevel / 8)",
+              "duration": "max(2, @initiation)",
+              "unique": true
+            }
+          ]
+        }
+      }
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 7,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

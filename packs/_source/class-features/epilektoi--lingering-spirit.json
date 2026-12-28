@@ -1,0 +1,32 @@
+{
+  "_id": "R9szksymV48b257I",
+  "_key": "!items!R9szksymV48b257I",
+  "name": "Lingering Spirit",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "StYFnC7d359oHJjh",
+  "sort": 4100000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "feat",
+    "description": {
+      "value": "<p><em>Your spirit is unusually tenacious, and death does not become you.</em></p>\n<p><strong>Prerequisites:</strong> Con 13, character level 5th.</p>\n<p><strong>Benefit:</strong> You do not die until reduced to twice your Constitution score, expressed as a negative number (for example, a character with a 13 Constitution does not die until they are reduced to -26 hit points or lower).</p>\n<p><strong>Normal:</strong> A character without this feat dies when reduced to their Constitution score, expressed as a negative number.</p>"
+    },
+    "sources": [
+      {
+        "title": "Psionics Augmented: Seventh Path",
+        "pages": "16",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "lingeringSpirit"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Lingering_Spirit"
+    }
+  }
+}

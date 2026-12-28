@@ -1,0 +1,133 @@
+{
+  "_id": "HbmCyQV7mLoEthTn",
+  "_key": "!items!HbmCyQV7mLoEthTn",
+  "name": "Give Me a Hand",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "OZ69GPcKdT6rnoDF",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "roaring-mouse",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Roaring Mouse (Boost)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Prerequisites</strong> None</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> One round</p>\n<hr>\n<p>You know how to gang up on your enemies, using your allies to your advantage. Upon initiating this boost, you and your allies are considered to be flanking any foe so long as you are adjacent to them, regardless of your actual position. Additionally, if your ally is maintaining a Roaring Mouse stance, you both gain a +2 bonus on attacks against the foe that you are flanking.</p>",
+      "summary": "Flank regardless of position, gain additional bonuses for Roaring Mouse allies."
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "23",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "WWndvyb6MEtHpoKK": {
+        "_id": "WWndvyb6MEtHpoKK",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "DEyaZGvF": {
+        "name": "Give Me a Hand, 1 round",
+        "to": "allies",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Give Me a Hand",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "UdYWkILP": {
+                  "label": "Flanking an adjacent foe",
+                  "attack": "2",
+                  "types": [
+                    "mwak"
+                  ]
+                },
+                "wKmq9Eax": {
+                  "label": "Flanking with an ally in a Roaring Mouse stance",
+                  "attack": "2",
+                  "types": [
+                    "mwak"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Give_Me_a_Hand"
+    }
+  }
+}

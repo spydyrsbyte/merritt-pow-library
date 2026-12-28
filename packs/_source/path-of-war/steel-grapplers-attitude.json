@@ -1,0 +1,128 @@
+{
+  "_id": "oDY5KkJkBeNcbq33",
+  "_key": "!items!oDY5KkJkBeNcbq33",
+  "name": "Steel Grappler's Attitude",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "kWPKj6e88jo0cqTB",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "broken-blade",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Broken Blade (Stance)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Broken Blade maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>By assuming this stance, the disciple of the Broken Blade has learned to shift his mass and balance to his advantage when grappling and running down his foes. While in this stance, the initiator counts as one size category larger when calculating CMB and CMD for grapple, bull rush, and overrun attempts, for use during counters, and he may add his initiation modifier to his CMB checks and to his CMD for grapple, bull rush, and overrun attempts and resisting those that use those combat maneuvers against him.</p>",
+      "summary": "While in this stance, count as one size category larger when calculating CMB and CMD for grapple, bull rush, and overrun attempts, and add initiation modifier to CMB and CMD for grapple, bull rush, and overrun attempts and resistance."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "60",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "EbLEAW0iTHem9jNQ": {
+        "_id": "EbLEAW0iTHem9jNQ",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "changes": {
+      "TdFubWfx": {
+        "_id": "TdFubWfx",
+        "formula": "@initiator.mod+1",
+        "target": "cmb.grapple",
+        "type": "untyped"
+      },
+      "387Cuv8p": {
+        "_id": "387Cuv8p",
+        "formula": "@initiator.mod+1",
+        "target": "cmb.bullRush",
+        "type": "untyped"
+      },
+      "ETdb5zAn": {
+        "_id": "ETdb5zAn",
+        "formula": "@initiator.mod+1",
+        "target": "cmb.overrun",
+        "type": "untyped"
+      },
+      "zL1hC4RV": {
+        "_id": "zL1hC4RV",
+        "formula": "@initiator.mod+1",
+        "target": "cmd.grapple",
+        "type": "untyped"
+      },
+      "p92wnZCJ": {
+        "_id": "p92wnZCJ",
+        "formula": "@initiator.mod+1",
+        "target": "cmd.bullRush",
+        "type": "untyped"
+      },
+      "6oAqieku": {
+        "_id": "6oAqieku",
+        "formula": "@initiator.mod+1",
+        "target": "cmd.overrun",
+        "type": "untyped"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Steel_Grappler's_Attitude"
+    }
+  }
+}

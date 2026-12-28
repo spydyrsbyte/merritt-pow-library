@@ -1,0 +1,52 @@
+{
+  "_id": "p3ZQvynjibwMNl0e",
+  "_key": "!items!p3ZQvynjibwMNl0e",
+  "name": "Clad in Steel",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "RxdDO0s67G2kHPu4",
+  "sort": 609000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>Having improved her skill with her armor, the warder is a more capable combatant in it when protecting her allies or cause. The warder may subtract her aegis bonus from her total armor check penalty and increase the maximum Dexterity bonus on her armor by 1 at 6th level, and by 2 at 12th level.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "DY3GEH5V": {
+        "_id": "DY3GEH5V",
+        "formula": "-(1 + floor((@class.unlevel - 1) / 4))",
+        "target": "acpA",
+        "type": "untyped"
+      },
+      "K6QaCDYr": {
+        "_id": "K6QaCDYr",
+        "formula": "ifelse(gte(@class.unlevel, 12), 2, 1)",
+        "target": "mDexA",
+        "type": "untyped"
+      }
+    },
+    "tag": "cladInSteel"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Warder"
+    }
+  }
+}

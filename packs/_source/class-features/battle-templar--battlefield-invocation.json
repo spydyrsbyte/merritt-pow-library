@@ -1,0 +1,95 @@
+{
+  "_id": "S580SuQkZ1oR031i",
+  "_key": "!items!S580SuQkZ1oR031i",
+  "name": "Battlefield Invocation",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "RoWyA6lRaJ8NpQKR",
+  "sort": 1012000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 10th level, the battle templar has reached a pinnacle of divine power and martial prowess that few ever do, and as such, is capable of amazing feats of skill. The battle templar expends a 4th level or higher spell slot as a free action and initiates a martial strike as normal. Allies (excluding the battle templar) within 60 ft. of his position witnessing this are invigorated by his power, and regain 10 hit points per level of the spell sacrificed to power this ability and a +4 morale bonus to attack and damage rolls for one round. This ability does not combine with the Reach of the Divine or the Shepherd the Flock class features.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Battle Templar"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "139-141",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "T79FTLs7E9X8c2Ll": {
+        "_id": "T79FTLs7E9X8c2Ll",
+        "name": "Battlefield Invocation",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "ft",
+          "value": "60"
+        },
+        "target": {
+          "value": "allies within 60 ft."
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "ZgD5HLCh": {
+        "_id": "ZgD5HLCh",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "battlefieldInvocation"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Battle_Templar",
+      "use": {
+        "T79FTLs7E9X8c2Ll": {
+          "slot": {
+            "kinds": [
+              "divine"
+            ],
+            "min": 4
+          },
+          "to": "allies",
+          "feet": 60,
+          "notSelf": true,
+          "healing": "10 * @slot",
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.RrWPsUJfIIYdb2Wv"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

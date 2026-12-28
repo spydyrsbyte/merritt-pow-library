@@ -1,0 +1,152 @@
+{
+  "_id": "c6dglBrxlUZG9add",
+  "_key": "!items!c6dglBrxlUZG9add",
+  "name": "Fertile Flow",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "TYvJAsSnSLiEsJ5K",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "intoxicating-petal",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [
+      "Sprout"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Intoxicating Petal (Boost) [Sprout]</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> One Intoxicating Petal maneuver</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> 1 round</p>\n<hr>\n<p>Your foe's flesh is like a field before your plow. Until the beginning of your next turn, the next time you hit a foe, your attack inflicts [sprout 2]. The sprout dealt by this attack increases by additional +1 for every 7 initiator levels you possess.</p>",
+      "summary": ""
+    },
+    "sources": [
+      {
+        "title": "Apocryphal Disciplines — Intoxicating Petal",
+        "pages": "4",
+        "publisher": "Studio M—"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "Q94hrBJEPECdnr7b": {
+        "_id": "Q94hrBJEPECdnr7b",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "2GyMaFd4": {
+        "name": "Fertile Flow, 1 round",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Fertile Flow",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "CFWAt3Nw": {
+                  "weaponOnly": true,
+                  "always": true,
+                  "first": true,
+                  "once": true,
+                  "note": "Sprout [[2+floor(@initiator/7)]]",
+                  "label": "Fertile Flow"
+                }
+              }
+            }
+          }
+        }
+      },
+      "5IdBnt9r": {
+        "name": "Sprout 2+fl(L/7)",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Sprout 2+fl(L/7)",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "description": {
+              "value": "<p>Sprout: [[2+floor(@initiator/7)]] stacks.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Fertile_Flow"
+    }
+  }
+}

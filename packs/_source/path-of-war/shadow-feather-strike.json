@@ -1,0 +1,104 @@
+{
+  "_id": "7YKEn1E3dATp4aYv",
+  "_key": "!items!7YKEn1E3dATp4aYv",
+  "name": "Shadow Feather Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "QG3cbad7TCgy4C7Q",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "black-seraph",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [
+      "Evil"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Black Seraph (Strike) [Evil]</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> 30-ft</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>By concentrating dark, spiritual energy within his hand and shaping it into a rough feather-like shape, the disciple may hurl his wrath at a target with a blade of a cutting hate. When initiating this strike, the disciple makes a ranged touch attack against a target that inflicts 4d6 + initiation modifier in profane damage.</p>",
+      "summary": "Ranged touch attack that attacks your foe with feathers of shadow doing 4d6 + initiator level profane damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "51",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "5hk1a3Qhkt6czrTC": {
+        "_id": "5hk1a3Qhkt6czrTC",
+        "name": "Initiate",
+        "activation": {
+          "type": "standard",
+          "cost": 1,
+          "unchained": {
+            "type": "action",
+            "cost": 2
+          }
+        },
+        "actionType": "rsak",
+        "touch": true,
+        "damage": {
+          "parts": [
+            {
+              "formula": "4d6+@initiator.mod",
+              "types": [
+                "profane"
+              ]
+            }
+          ]
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "One creature"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Shadow_Feather_Strike"
+    }
+  }
+}

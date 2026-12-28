@@ -1,0 +1,63 @@
+{
+  "_id": "xyQoZsDZKHwTDTU5",
+  "_key": "!items!xyQoZsDZKHwTDTU5",
+  "name": "Tunneler",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "X96OD09ELoWLiaVp",
+  "sort": 6101000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "changes": {
+      "DizZdNKF": {
+        "_id": "DizZdNKF",
+        "formula": "@movement.land.base",
+        "target": "burrowSpeed",
+        "type": "base"
+      },
+      "4JsHRJG3": {
+        "_id": "4JsHRJG3",
+        "formula": "max(10, @traits.senses.ts.total)",
+        "target": "sensets",
+        "type": "untyped",
+        "operator": "set",
+        "priority": -1
+      }
+    },
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The parasite gains a burrow speed equal to their base land speed and tremorsense out to 10 feet. The parasite may select this mutation a second time to change the burrow speed to an equal earth glide speed and increase the range of their tremorsense to 40 feet. The parasite must be at least 6th level to select this mutation the first time and 10th level to select it the second time.</p>"
+    },
+    "tag": "tunneler",
+    "tags": [
+      "Mutation"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 6,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

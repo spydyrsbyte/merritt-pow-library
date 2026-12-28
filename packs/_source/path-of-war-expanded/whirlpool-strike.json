@@ -1,0 +1,73 @@
+{
+  "_id": "6ydJzfhODD5ifV3H",
+  "_key": "!items!6ydJzfhODD5ifV3H",
+  "name": "Whirlpool Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "KWjzt4OBa1xazN1X",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "mithral-current",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Mithral Current (Strike)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Mithral Current maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> Adjacent opponents or opponents in reach (see text)</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>With a spinning slash, you strike down all foes near you. Make a melee attack roll and compare it to the AC of each adjacent opponent. If the attack roll hits a target, it deals weapon damage as normal plus an additional 3d6 points of damage. Use the same damage roll for each target. If you drew your weapon as part of this strike, you may attack all opponents within your reach in addition to those adjacent to you.</p>",
+      "summary": "You attack all adjacent opponents, dealing +3d6 damage. If you drew your weapon as part of this strike, you can attack all opponents within your reach in addition to those adjacent to you."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "133",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "3d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "BHyJ1BUS": {
+        "text": "Compare the attack roll with each adjacent opponent, or each within reach if you drew the weapon.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Whirlpool_Strike"
+    }
+  }
+}

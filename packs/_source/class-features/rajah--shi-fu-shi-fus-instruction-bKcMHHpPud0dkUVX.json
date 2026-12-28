@@ -1,0 +1,62 @@
+{
+  "_id": "bKcMHHpPud0dkUVX",
+  "_key": "!items!bKcMHHpPud0dkUVX",
+  "name": "Shi Fu's Instruction",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "IM0bC0f0wr19RIwJ",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "6DbSI6BJH2930HEQ": {
+        "_id": "6DbSI6BJH2930HEQ",
+        "name": "Shi Fu's Instruction",
+        "sort": 0,
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "actionType": "save",
+        "save": {
+          "type": "fort",
+          "dc": "10 + floor(@class.unlevel / 2) + @abilities.cha.mod",
+          "description": "half"
+        }
+      }
+    },
+    "tag": "shiFusInstruction",
+    "description": {
+      "value": "<p>Whenever the Shi Fu uses their royal mandate ability, they gain a special benefit rather than being able to swap a readied maneuver. They may still reallocate their essence as part of this ability. This enhanced mandate requires a full-round action.</p><ul><li>Attack: The affected ally gains the benefit of the aid another action, even if the Shi Fu is not within melee range.</li><li>Bolster: If the Shi Fu is at least 2nd level and bolsters an ally's Reflex save, the affected ally is treated as having evasion. If the Shi Fu is at least 13th level and bolsters an ally’s Fortitude or Will saves, if the affected ally makes a successful saving throw against an attack or effect that normally deals half damage on a successful Fortitude or Will save, they instead take no damage.</li><li>Move: The affected ally adds the Shi Fu's Wisdom modifier as a dodge bonus to their AC against attack of opportunity provoked by this movement.</li></ul><p><em>This ability modifies the rajah’s royal mandate class feature, but not for the purposes of archetype compatibility.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

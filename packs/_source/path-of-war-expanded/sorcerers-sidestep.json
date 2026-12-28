@@ -1,0 +1,128 @@
+{
+  "_id": "gvE2tYVBE3N9AJ6b",
+  "_key": "!items!gvE2tYVBE3N9AJ6b",
+  "name": "Sorcerer's Sidestep",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "d19tJnpWcrM9RzC3",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "cursed-razor",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Cursed Razor (Counter)</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> One Cursed Razor maneuver</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> 1 round</p>\n<hr>\n<p>Drawing on your mystical connection with fortune for good and ill, you avoid even magical and unusual attacks. You can initiate this counter at any time to gain a +2 luck bonus on all saving throws for one round. This bonus improves by +1 for each Cursed opponent within medium range (100 feet + 10 feet per initiator level), up to a maximum bonus of +10.</p>",
+      "summary": "You gain a luck bonus on saving throws for one round equal to +2 plus the number of cursed creatures within medium range (maximum +10)"
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "110",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "o9spqHv5rXEhAfzB": {
+        "_id": "o9spqHv5rXEhAfzB",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "vrtyZGCE": {
+        "name": "Sorcerer's Sidestep, 1 round",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Sorcerer's Sidestep",
+          "img": "icons/skills/melee/shield-block-gray-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "changes": {
+              "KbxDz9Mn": {
+                "_id": "KbxDz9Mn",
+                "formula": "2",
+                "target": "allSavingThrows",
+                "type": "luck"
+              }
+            },
+            "contextNotes": {
+              "q82iOZwM": {
+                "target": "allSavingThrows",
+                "text": "+1 per Cursed opponent within medium range (maximum +10 in total)"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Sorcerer's_Sidestep"
+    }
+  }
+}

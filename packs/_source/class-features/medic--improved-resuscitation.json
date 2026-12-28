@@ -1,0 +1,65 @@
+{
+  "_id": "8acQpglvnvlk4QoF",
+  "_key": "!items!8acQpglvnvlk4QoF",
+  "name": "Improved Resuscitation",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 1411000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "sp",
+    "description": {
+      "value": "<p>At 14th level, the medic's ability to stave off the death of her allies broaches on the supernatural. Once per week, she can use <em>raise dead</em> as a spell-like ability, with a caster level equal to her medic initiator level.</p>\n<p>@UUID[Compendium.pf1.spells.Item.c5anior2ysy6s2xy]{Raise Dead}</p>"
+    },
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Medic",
+        "pages": "2-7",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "uses": {
+      "per": "week",
+      "value": 1,
+      "maxFormula": "1"
+    },
+    "actions": {
+      "skRtf6bMlHCDdh8x": {
+        "_id": "skRtf6bMlHCDdh8x",
+        "name": "Raise Dead",
+        "sort": 0,
+        "activation": {
+          "type": "minute",
+          "cost": 1
+        },
+        "range": {
+          "units": "touch"
+        },
+        "target": {
+          "value": "dead creature touched"
+        },
+        "notes": {
+          "effect": [
+            "Caster level [[@initiator]]"
+          ]
+        }
+      }
+    },
+    "tag": "improvedResuscitation"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Medic"
+    }
+  }
+}

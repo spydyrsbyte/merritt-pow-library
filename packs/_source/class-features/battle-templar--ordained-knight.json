@@ -1,0 +1,54 @@
+{
+  "_id": "kmLNjtnvcVu5VbPD",
+  "_key": "!items!kmLNjtnvcVu5VbPD",
+  "name": "Ordained Knight",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "RoWyA6lRaJ8NpQKR",
+  "sort": 103000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>A battle templar fulfills a role special to his religion, and as such, may act both as courageous warriors and as pious priest. He receives a circumstance bonus on Diplomacy checks equal to his class level when dealing with members of his faith. If the character possessed a unique divine ability from a previous class (the class features channel energy, a cleric's Domains, a paladin's lay on hands, an inquisitor's bane or Inquisitions, or an oracle's Curse), he may add his levels in battle templar to that class to determine their effectiveness. Additionally, should the battle templar possess the aegis class feature (see warder class), the battle templar may add his class level to his warder level to determine the bonus of his aegis class feature.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Battle Templar"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "139-141",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "HwO65TjRHqp8STAX": {
+        "target": "skill.diplomacy",
+        "text": "+[[@class.unlevel]] circumstance bonus with members of your faith."
+      }
+    },
+    "tag": "ordainedKnight"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Battle_Templar"
+    }
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "_id": "cIHA6FefqCmpnmcd",
+  "_key": "!items!cIHA6FefqCmpnmcd",
+  "name": "Solar Wind Tsunami",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "O59Ch05sdgm30CsX",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "solar-wind",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Solar Wind (Strike)</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Solar Wind maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> 60-ft.</p>\n<p><strong>Area</strong> Cone shaped</p>\n<p><strong>Duration</strong> Instant</p>\n<p><strong>Saving Throw</strong> Reflex half</p>\n<hr>\n<p>The disciple holds aloft a glowing weapon which burns with the wrath of the Solar Wind, and lets it loose against his foes in a wave of destruction. The initiator creates a 60-ft. cone-shaped burst of quasireal missiles that tear his foes to shreds. The attack inflicts 15d6 + initiator level (max +20) points of damage to all within the area of effect. Targets within may make a Reflex save (DC 18 + initiation modifier) to take half damage. The initiator need not loose his projectile weapon as part of this attack, retaining it to use at a later time. This is a supernatural ability.</p>",
+      "summary": "With a single arrow or thrown weapon, generate a phantom wave of arrows in a 60-ft. cone, inflicts 15d6 + IL (+20 max) points of damage to all in the area of effect."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "102",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "pMmCMNtwS76a9WQW": {
+        "_id": "pMmCMNtwS76a9WQW",
+        "name": "Initiate",
+        "activation": {
+          "type": "standard",
+          "cost": 1,
+          "unchained": {
+            "type": "action",
+            "cost": 2
+          }
+        },
+        "actionType": "other",
+        "damage": {
+          "parts": [
+            {
+              "formula": "15d6+min(20,@initiator.level)",
+              "types": [
+                "untyped"
+              ]
+            }
+          ]
+        },
+        "areaTemplate": {
+          "type": "cone",
+          "size": "60",
+          "origin": {
+            "self": true
+          }
+        },
+        "range": {
+          "units": "ft",
+          "value": "60"
+        },
+        "target": {
+          "value": "Cone shaped"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "save": {
+          "type": "ref",
+          "dc": "@initiator.dc",
+          "description": "half"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Solar_Wind_Tsunami"
+    }
+  }
+}

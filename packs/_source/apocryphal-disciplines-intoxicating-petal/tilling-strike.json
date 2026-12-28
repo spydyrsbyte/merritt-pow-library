@@ -1,0 +1,112 @@
+{
+  "_id": "6e56wGQWDx5I8ADD",
+  "_key": "!items!6e56wGQWDx5I8ADD",
+  "name": "Tilling Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "TYvJAsSnSLiEsJ5K",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "intoxicating-petal",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [
+      "Sprout"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Intoxicating Petal (Strike) [Sprout]</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee or ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>Soil, flesh, it is all the same in the end. Make an attack. If it hits, the target is inflicted with [sprout 2] and takes an additional 1d6 damage. If it is already sprouted it instead takes an additional 3d6 points of damage, and you may tear off up to 1 stack of sprout from the target.</p>",
+      "summary": ""
+    },
+    "sources": [
+      {
+        "title": "Apocryphal Disciplines — Intoxicating Petal",
+        "pages": "3",
+        "publisher": "Studio M—"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "LeefMctT": {
+        "name": "Sprout 2",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Sprout 2",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "description": {
+              "value": "<p>Sprout: [[2]] stacks.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Tilling_Strike",
+      "attackOptions": {
+        "U3ZXAF5r": {
+          "any": true,
+          "label": "Target not sprouted",
+          "dice": {
+            "count": "1",
+            "size": "6"
+          },
+          "checked": true
+        },
+        "pIg5vLrL": {
+          "any": true,
+          "label": "Target sprouted",
+          "dice": {
+            "count": "3",
+            "size": "6"
+          }
+        }
+      }
+    }
+  }
+}

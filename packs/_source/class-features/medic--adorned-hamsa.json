@@ -1,0 +1,51 @@
+{
+  "_id": "u0efnqD338Lvo48u",
+  "_key": "!items!u0efnqD338Lvo48u",
+  "name": "Adorned Hamsa",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 4021000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "tag": "adornedHamsa",
+    "tags": [
+      "Medic's Expertise"
+    ],
+    "description": {
+      "value": "<p>You gain the Adorned Fists feat as a bonus feat. If you possess the Qigong ability you may treat it as if it were an unarmed strike for the purpose of this feat. The medic must possess the Treasures of the Dao medic expertise to learn this medic expertise.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "expertise": "adornedHamsa"
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.class-features.Item.BBjY0HrSC1P48kq1"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

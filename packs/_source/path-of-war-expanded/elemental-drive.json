@@ -1,0 +1,108 @@
+{
+  "_id": "UzM2D4zuNfKUn6uz",
+  "_key": "!items!UzM2D4zuNfKUn6uz",
+  "name": "Elemental Drive",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "LQ3e0BGYAyYJO70w",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "elemental-flux",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Elemental Flux (Strike)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Elemental Flux maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> 30 ft.</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>You charge your weapon with kinetic and elemental energy, driving them back with a wave of elemental power. You fire a ray against an opponent within 30 feet. This ray requires a ranged touch attack to hit and deals 9d6 points of damage of your active element's associated energy type, and you attempt a bull rush against your target, calculating your CMB using your initiation modifier and initiator level in place of your Strength modifier and base attack bonus.</p>\n<p><strong>Animus augmentation:</strong> You may spend one point of animus to gain a +5 bonus on your bull rush attempt.</p>",
+      "summary": "You fire a ray that deals 9d6 points of energy damage and bull rushes the target."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "118-119",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "1",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "DaUJDzl1JDcDA0vf": {
+        "_id": "DaUJDzl1JDcDA0vf",
+        "name": "Initiate",
+        "activation": {
+          "type": "standard",
+          "cost": 1,
+          "unchained": {
+            "type": "action",
+            "cost": 2
+          }
+        },
+        "actionType": "rsak",
+        "touch": true,
+        "damage": {
+          "parts": [
+            {
+              "formula": "9d6",
+              "types": [
+                "activeElement"
+              ]
+            }
+          ]
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "One creature"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "g8p4ypE8": {
+        "text": "Bull rush: [[1d20+@initiator.level+@initiator.mod]] (+5 for one point of animus)",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Elemental_Drive"
+    }
+  }
+}

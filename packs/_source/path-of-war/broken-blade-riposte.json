@@ -1,0 +1,73 @@
+{
+  "_id": "ErXUDvgO3ajPKeGv",
+  "_key": "!items!ErXUDvgO3ajPKeGv",
+  "name": "Broken Blade Riposte",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "kWPKj6e88jo0cqTB",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "broken-blade",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Broken Blade (Counter)</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> One Broken Blade maneuver</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>Sometimes to give, one has to take. This ebb and flow that the disciple has mastered allows him to focus his pain into a forceful counter blow to drive his opponent back. After being struck in melee combat, the initiator may make an immediate counter attack at his full base attack bonus and this attack inflicts an additional 3d6 points of damage and pushes the target away from the initiator 5-ft.; this movement does not provoke attacks of opportunity.</p>",
+      "summary": "After being struck in melee combat, make an immediate counter attack, inflicting an additional 3d6 points of damage and push the target back 5-ft."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "59",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "3d6",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "SyjFBULN": {
+        "text": "The target is pushed 5 ft. away.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Broken_Blade_Riposte"
+    }
+  }
+}

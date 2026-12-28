@@ -1,0 +1,24 @@
+{
+  "_id": "UDYHV191Vd5xTg6g",
+  "_key": "!items!UDYHV191Vd5xTg6g",
+  "name": "Candle's Warmth",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 5215000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "tag": "candleResistance",
+    "description": {
+      "value": "<p>Within 15 feet of the candle: resistance to the energy type of the knight-chandler's active element.</p>"
+    },
+    "duration": {
+      "units": "perm"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

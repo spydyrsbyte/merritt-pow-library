@@ -1,0 +1,132 @@
+{
+  "_id": "FQCMHSzw9a7jSUEB",
+  "_key": "!items!FQCMHSzw9a7jSUEB",
+  "name": "Burning Venom Prana",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "k5IZFUDCtGhbNcQK",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "steel-serpent",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Steel Serpent (Boost)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Steel Serpent Maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> One melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<p><strong>Saving Throw</strong> Fortitude half</p>\n<hr>\n<p>By focusing his <em>ki</em> along the edge of a close combat weapon, the disciple readies his energies to disrupt his foe's mind with burning mental fire. The next attack that the disciple makes inflicts 1d4 points of Wisdom damage to his opponent unless the foe succeeds on a (DC 15 + initiation modifier) Fortitude saving throw. This is a supernatural ability.</p>",
+      "summary": "Next attack inflicts an additional 1d4 Wisdom damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "106",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "TjmdPnBYgjTwGNeX": {
+        "_id": "TjmdPnBYgjTwGNeX",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "melee"
+        },
+        "target": {
+          "value": "One creature"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "LemRQ9n3": {
+        "name": "Burning Venom Prana, 1 round",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Burning Venom Prana",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "PwRyVlgq": {
+                  "always": true,
+                  "first": true,
+                  "once": true,
+                  "types": [
+                    "mwak"
+                  ],
+                  "save": {
+                    "type": "fort",
+                    "dc": "10+5+@initiation",
+                    "description": "negates [[1d4]] Wisdom damage"
+                  },
+                  "label": "Burning Venom Prana"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Burning_Venom_Prana"
+    }
+  }
+}

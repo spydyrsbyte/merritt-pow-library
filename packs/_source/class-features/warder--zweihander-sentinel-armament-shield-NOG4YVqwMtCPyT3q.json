@@ -1,0 +1,34 @@
+{
+  "_id": "NOG4YVqwMtCPyT3q",
+  "_key": "!items!NOG4YVqwMtCPyT3q",
+  "name": "Armament Shield",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "0JnwnTnOeNCcQssA",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "armamentShield",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>When wielding a one-handed weapon in two hands or a two-handed weapon, the weapon is treated as a light shield for the purposes of performing a shield bash attack on an opponent. The warder smashes with the butt of a spear-haft, the pommel of a greatsword, or the broadside of her axe. All are essentially the same and are treated as light shields for the purposes of shield bash attacks or martial maneuvers to be used with a weapon of this type (such as Iron Tortoise maneuvers that require a shield to function).</p><p>The zweihander sentinel may always use her armament shield as an off-hand weapon, even if she has already attacked with her weapon in both hands.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

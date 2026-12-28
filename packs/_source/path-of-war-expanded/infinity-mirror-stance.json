@@ -1,0 +1,96 @@
+{
+  "_id": "ZadzykWGzRgxqBDx",
+  "_key": "!items!ZadzykWGzRgxqBDx",
+  "name": "Infinity Mirror Stance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "5NmXHJgPMtFpEE5C",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "shattered-mirror",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Shattered Mirror (Stance)</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> One Shattered Mirror maneuver</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>By bending the light near yourself, you create a deceptive defense against assault. When you enter this stance, you gain the benefits of a mirror image spell with a caster level equal to your initiator level. Instead of the normal amount of mirror images generated, you create one image for every four initiator levels you possess (minimum 1), and the effect lasts until you enter another stance, at which point any remaining images fade.</p>",
+      "summary": "You create mirror images of yourself."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "150",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "ShPWIlwxhMQFqNY7": {
+        "_id": "ShPWIlwxhMQFqNY7",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "contextNotes": {
+      "1E3ezzAV": {
+        "target": "ac",
+        "text": "[[max(1,floor(@initiator.level/4))]] mirror images"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Infinity_Mirror_Stance"
+    }
+  }
+}

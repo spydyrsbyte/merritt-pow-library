@@ -1,0 +1,55 @@
+{
+  "_id": "HwLAOBBmJIc2CjK2",
+  "_key": "!items!HwLAOBBmJIc2CjK2",
+  "name": "Transformation",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5067000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p>The effects of <em>transformation</em>.</p>"
+    },
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "X2YEoI5X": {
+        "_id": "X2YEoI5X",
+        "formula": "4",
+        "target": "str",
+        "type": "enh"
+      },
+      "lDyNU7WS": {
+        "_id": "lDyNU7WS",
+        "formula": "4",
+        "target": "dex",
+        "type": "enh"
+      },
+      "MADfWSEE": {
+        "_id": "MADfWSEE",
+        "formula": "4",
+        "target": "con",
+        "type": "enh"
+      },
+      "Hs3ptp7T": {
+        "_id": "Hs3ptp7T",
+        "formula": "4",
+        "target": "nac",
+        "type": "untyped"
+      },
+      "JU6bpSZZ": {
+        "_id": "JU6bpSZZ",
+        "formula": "5",
+        "target": "fort",
+        "type": "competence"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

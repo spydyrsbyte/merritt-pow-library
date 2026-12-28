@@ -1,0 +1,57 @@
+{
+  "_id": "HOScjeb7z4OBe1iB",
+  "_key": "!items!HOScjeb7z4OBe1iB",
+  "name": "Votive Vigor",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 5223000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "tag": "candleVigor",
+    "description": {
+      "value": "<p>Tap into the candle's energy as a swift action to gain temporary hit points for up to 1 minute.</p>"
+    },
+    "duration": {
+      "units": "perm"
+    },
+    "scriptCalls": {
+      "rXL69lYx": {
+        "_id": "rXL69lYx",
+        "name": "Temporary hit points",
+        "value": "const text = (key, data = {}) => game.i18n.format(`MERRITT_POW.Candle.${key}`, data);\nconst amount = item.system.flags?.dictionary?.level ?? 0;\nif (amount < 1) {\n  ui.notifications.warn(text(\"NoTemporary\"));\n  shared.reject = true;\n  return;\n}\nawait game.modules.get(\"merritt-pow\").api.applyAid({ source: item, target: actor, aid: { temporary: { buff: item.getFlag(\"merritt-pow\", \"buffs\").pool, amount } } });\n(shared.templateData.footnotes ??= []).push({ text: text(\"Temporary\", { points: amount }) });",
+        "category": "use"
+      }
+    },
+    "actions": {
+      "99P6zbov6yHBzXe7": {
+        "_id": "99P6zbov6yHBzXe7",
+        "sort": 0,
+        "name": "Tap the Candle",
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "buffs": {
+        "pool": "Compendium.merritt-pow-library.class-features.Item.xVFpgl7oOPSTaqFC"
+      }
+    }
+  }
+}

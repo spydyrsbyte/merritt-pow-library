@@ -1,0 +1,48 @@
+{
+  "_id": "zL5KW1Eo33j4iiPv",
+  "_key": "!items!zL5KW1Eo33j4iiPv",
+  "name": "Phoenix's Cunning",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Ymv08isuZBR2bZpU",
+  "sort": 405000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>Starting at 4th level, a phoenix champion adds 1/2 his class level as a bonus on combat maneuver checks made with ranged weapons.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Phoenix Champion"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "69-71",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "phoenixsCunning"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Phoenix_Champion",
+      "attackOptions": {
+        "cunning": {
+          "label": "Phoenix's Cunning",
+          "types": [
+            "rcman"
+          ],
+          "checked": true,
+          "attack": "floor(@classLevel / 2)"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "_id": "SIL6HK1qoJEJgL9E",
+  "_key": "!items!SIL6HK1qoJEJgL9E",
+  "name": "Weapon of Lightning",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "gtBx8NAgAD1mKqOY",
+  "sort": 6011000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Voltaic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "4-6",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "description": {
+      "value": "<p>At 20th level as a free action you may manifest your focus weapon from pure lightning dealing damage as a weapon with a +5 enhancement bonus but with all damage dealt as electricity.</p>"
+    },
+    "tag": "weaponOfLightning",
+    "tags": [
+      "Path of the Storm"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "attackOptions": {
+        "lightning": {
+          "label": "Weapon of Lightning",
+          "types": [
+            "mwak",
+            "rwak"
+          ],
+          "level": 20,
+          "attack": "5",
+          "damage": "5",
+          "type": "enh",
+          "note": "all damage of this weapon is electricity"
+        }
+      }
+    }
+  }
+}

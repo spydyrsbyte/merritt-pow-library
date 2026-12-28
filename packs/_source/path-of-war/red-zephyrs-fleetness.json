@@ -1,0 +1,128 @@
+{
+  "_id": "WRHTSu07xf9sRJlx",
+  "_key": "!items!WRHTSu07xf9sRJlx",
+  "name": "Red Zephyr's Fleetness",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "Kagt8jFaGOAhhcA4",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "scarlet-throne",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Scarlet Throne (Boost)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Scarlet Throne maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> One round</p>\n<hr>\n<p>The combat focus of a Scarlet Throne disciple lends itself to the analogy of the coiled spring; when necessary, the spring can rapidly unfold and launch with incredible celerity. With this principle adapted to the royal court of battle, the disciple may launch himself with alacrity across the field. The disciple may add 30 ft. to his base speed until his next turn, and his opponents suffer a 50% miss chance when attacking him due to his incredible speed.</p>",
+      "summary": "Add +30 ft. to your movement for the round and 50% miss chance on incoming attacks."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "87",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "lzV03E8pitrwtbT6": {
+        "_id": "lzV03E8pitrwtbT6",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "GvOMyFmB": {
+        "name": "Red Zephyr's Fleetness, 1 round",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Red Zephyr's Fleetness",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "changes": {
+              "T7wd6jfG": {
+                "_id": "T7wd6jfG",
+                "formula": "30",
+                "target": "landSpeed",
+                "type": "untyped"
+              }
+            },
+            "contextNotes": {
+              "ELv42fd2": {
+                "target": "ac",
+                "text": "50% miss chance"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Red_Zephyr's_Fleetness"
+    }
+  }
+}

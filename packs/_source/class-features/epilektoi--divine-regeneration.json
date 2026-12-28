@@ -1,0 +1,70 @@
+{
+  "_id": "KYYeThAEMDUSn6xt",
+  "_key": "!items!KYYeThAEMDUSn6xt",
+  "name": "Divine Regeneration",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "StYFnC7d359oHJjh",
+  "sort": 3023000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "class": "epilektoi",
+    "tags": [
+      "Deific Implacability"
+    ],
+    "description": {
+      "value": "<p><strong>Prerequisites:</strong> Vigor</p>\n<p><strong>Benefit:</strong> The epilektoi's fast healing becomes regeneration equal to their level. They select one source to negate their regeneration, either an element or an alignment. If they choose an element, it cannot be one they are immune to. If they choose an alignment, it cannot be on the same axes as their alignment (a Chaotic Good epilektoi could not choose chaos or good, for instance).</p>"
+    },
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "4-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "tag": "divineRegeneration",
+    "flags": {
+      "dictionary": {
+        "negatedBy": ""
+      }
+    },
+    "scriptCalls": {
+      "hTJayIED": {
+        "_id": "hTJayIED",
+        "name": "Regeneration",
+        "value": "if (item.getFlag(\"merritt-pow\", \"regenerationStopped\")) return item.setFlag(\"merritt-pow\", \"regenerationStopped\", false);\nconst healing = item.$meta.class?.system.level ?? 0;\nconst { value, max } = actor.system.attributes.hp;\nconst pool = actor.system.resources.delayedDamagePool?.value ?? 0;\nif (healing && (value < max || pool)) await actor.applyDamage(-healing);",
+        "category": "merritt-qol-turn-start",
+        "priority": 10
+      },
+      "TQWqKMvv": {
+        "_id": "TQWqKMvv",
+        "name": "Stop regeneration",
+        "value": "const [, options] = args;\nconst source = item.system.flags?.dictionary?.negatedBy;\nif (!source || !(options.value > 0)) return;\nif (!options.instances?.some((instance) => [...(instance.types ?? [])].includes(source) && instance.total !== 0)) return;\nreturn item.setFlag(\"merritt-pow\", \"regenerationStopped\", true);",
+        "category": "merritt-qol-custom"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Epilektoi_Implacability"
+    },
+    "merritt-qol": {
+      "scriptHooks": {
+        "TQWqKMvv": {
+          "hook": "pf1.damage.configure",
+          "runOn": "user"
+        }
+      }
+    }
+  }
+}

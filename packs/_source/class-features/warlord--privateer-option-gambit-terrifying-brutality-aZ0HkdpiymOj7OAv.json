@@ -1,0 +1,88 @@
+{
+  "_id": "aZ0HkdpiymOj7OAv",
+  "_key": "!items!aZ0HkdpiymOj7OAv",
+  "name": "Terrifying Brutality",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "vHWKBSjla4qeG7Jq",
+  "sort": 6015000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "FElwVfLBU4hwij3N": {
+        "_id": "FElwVfLBU4hwij3N",
+        "name": "Terrifying Brutality",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "actionType": "save",
+        "save": {
+          "type": "will",
+          "dc": "10 + floor(@class.unlevel / 2) + @abilities.cha.mod",
+          "description": "negates"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "tag": "terrifyingBrutality",
+    "description": {
+      "value": "<p>Whenever the privateer reduces an opponent to 0 hit points, he can terrify another opponent within 30 feet as a swift action. That creature must succeed at a Will save (DC 10 + 1/2 the privateer's class level + the privateer's initiation modifier) or cower for one round. This is a mind-affecting fear effect.</p>"
+    },
+    "tags": [
+      "Gambit"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.archetypes.Item.bOaJCSQlQ3eSc3fj"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

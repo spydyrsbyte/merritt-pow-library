@@ -1,0 +1,109 @@
+{
+  "_id": "pt2sBgA9UJDaBHxv",
+  "_key": "!items!pt2sBgA9UJDaBHxv",
+  "name": "Phase Form II",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "X96OD09ELoWLiaVp",
+  "sort": 6100000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "actions": {
+      "NmCAFglEY8vDG4Rt": {
+        "_id": "NmCAFglEY8vDG4Rt",
+        "name": "Become Incorporeal",
+        "sort": 0,
+        "activation": {
+          "type": "move"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "7oWSV60jAcRSUfaG": {
+        "_id": "7oWSV60jAcRSUfaG",
+        "name": "Become Corporeal",
+        "sort": 100000,
+        "activation": {
+          "type": "move"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "AZtQcJtP": {
+        "_id": "AZtQcJtP",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "phaseFormIi",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The parasite can become incorporeal as a move action. Each day the parasite can remain incorporeal for up to their initiator level in rounds. However, unlike other incorporeal creatures, a parasite does not gain a deflection bonus to Armor Class from their Charisma modifier. During this time, the parasite's body fades into an immaterial form that retains the character's basic likeness. While incorporeal, the parasite gains a fly speed equal to their land speed (perfect maneuverability). A parasite can become corporeal again as a move action and they are free to divide their available rounds per day in any way they choose. When they enter an incorporeal state, a parasite may subsume any equipment they are carrying or wearing into their incorporeal form, rendering it nonfunctional but enabling them to continue carrying it. If you select this mutation a second time, there is no limit to the duration that the parasite can remain incorporeal. The parasite must be at least 10th level to select this mutation the first time and 18th level to select it the second.</p>"
+    },
+    "tags": [
+      "Mutation"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "NmCAFglEY8vDG4Rt": {
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.OrQy1azIHns2vi7a"
+            }
+          ]
+        },
+        "7oWSV60jAcRSUfaG": {
+          "replaces": [
+            "Compendium.merritt-pow-library.class-features.Item.OrQy1azIHns2vi7a"
+          ]
+        }
+      }
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 18,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.class-features.Item.9UsHTgaCLCeXd8dm"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

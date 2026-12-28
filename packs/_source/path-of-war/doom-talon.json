@@ -1,0 +1,130 @@
+{
+  "_id": "cm2Xobg9OItgrbxX",
+  "_key": "!items!cm2Xobg9OItgrbxX",
+  "name": "Doom Talon",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "CxgX2S63C5iu5kxU",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "thrashing-dragon",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Thrashing Dragon (Boost)</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> 3 Thrashing Dragon maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>When a potentially deadly strike occurs, the Thrashing Dragon disciple knows how to make the blow count. When the initiator makes an attack roll that scores a critical threat, as a swift action the initiator may automatically confirm this critical hit and inflict an additional 4d6 points of damage. Creatures immune to critical hits may still be affected by this strike, not taking the normal double damage but still suffering the additional 4d6 points of damage.</p>",
+      "summary": "Upon scoring a critical hit, initiation of this maneuver confirms the critical hit and inflicts an additional 4d6 points of damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "115",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "WXpGVgjDLaQRCTJs": {
+        "_id": "WXpGVgjDLaQRCTJs",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "IQsDOmNB": {
+        "name": "Doom Talon, 1 round",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Doom Talon",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "61fKbWBd": {
+                  "weaponOnly": true,
+                  "always": true,
+                  "first": true,
+                  "once": true,
+                  "dice": {
+                    "count": "4",
+                    "size": "6"
+                  },
+                  "note": "the critical hit is confirmed",
+                  "label": "Doom Talon"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Doom_Talon"
+    }
+  }
+}

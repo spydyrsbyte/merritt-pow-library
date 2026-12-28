@@ -1,0 +1,76 @@
+{
+  "_id": "Bxv9YDFXwlCieMBZ",
+  "_key": "!items!Bxv9YDFXwlCieMBZ",
+  "name": "Silver Crown Strike",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "MIrJ6ZrPOFz0pAwu",
+  "sort": 710000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 7th level, the landsknecht learns one of the most powerful secret techniques known to man. He adds <em>Silver Crown Strike</em> to his maneuvers known, even if he cannot normally learn a maneuver of its level, and can ready and initiate it as normal.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Landsknecht"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "67-69",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "AJSbxRpd887fNHBf": {
+        "_id": "AJSbxRpd887fNHBf",
+        "name": "Silver Crown Strike",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "melee"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "vGulCsMz": {
+        "_id": "vGulCsMz",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "silverCrownStrike"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Landsknecht",
+      "use": {
+        "AJSbxRpd887fNHBf": {
+          "expend": {
+            "types": [
+              "strike"
+            ],
+            "count": 1
+          },
+          "note": "Make a full attack with one weapon and add up all damage before damage reduction."
+        }
+      }
+    }
+  }
+}

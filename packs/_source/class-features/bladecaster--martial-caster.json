@@ -1,0 +1,49 @@
+{
+  "_id": "9kTSCUSJsZnqVkQs",
+  "_key": "!items!9kTSCUSJsZnqVkQs",
+  "name": "Martial Caster",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FqozexpMaXYlMZUD",
+  "sort": 103000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 1st level, the blending of arcane magic and martial maneuvers begins to flower into an effective and unique fighting style. The bladecaster may select one arcane spellcasting class that he possesses; he may now cast its spells in light armor without suffering interference from arcane spell failure chance.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Bladecaster"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "141-144",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "35UJ7l5Y9P4Felpf": {
+        "target": "concentration",
+        "text": "Spells of the chosen arcane class ignore arcane spell failure in light armor."
+      }
+    },
+    "tag": "martialCaster"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Bladecaster"
+    }
+  }
+}

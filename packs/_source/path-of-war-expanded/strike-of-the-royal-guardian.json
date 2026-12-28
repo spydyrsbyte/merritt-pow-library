@@ -1,0 +1,101 @@
+{
+  "_id": "5n4BB5jlB28l1UHk",
+  "_key": "!items!5n4BB5jlB28l1UHk",
+  "name": "Strike of the Royal Guardian",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "TbWeWUeS1PJpvqJe",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "eternal-guardian",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [
+      "Curse"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Eternal Guardian (Strike) [Curse]</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee or ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>Some foes may slip past your guard, but as a disciple of the Eternal Guardian, you have other ways to minimize their threat, afflicting your enemies with an agonizing curse that cripples their attacks. Make an attack. If it hits, it deals weapon damage as normal, and the target becomes Cursed, taking a –2 penalty on damage rolls with weapon attacks for as long as it is cursed. If an affected target does not make an attack during its turn, it can make a Will save (DC 12 + your initiation modifier) to end this effect. If the target prostrates itself (treated as dropping prone) and grovels for a full round, the curse is automatically removed.</p>",
+      "summary": "Your attack reduces your opponent's damage and curses them."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "124",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "after a turn without an attack: ends the effect"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "tUtNDPfl": {
+        "name": "Cursed, weapon damage -2",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Cursed, weapon damage -2",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "description": {
+              "value": "<p>Cursed.</p>"
+            },
+            "changes": {
+              "JMnjx5jE": {
+                "_id": "JMnjx5jE",
+                "formula": "-2",
+                "target": "wdamage",
+                "type": "untyped"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Strike_of_the_Royal_Guardian"
+    }
+  }
+}

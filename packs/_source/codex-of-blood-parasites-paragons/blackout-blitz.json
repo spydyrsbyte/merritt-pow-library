@@ -1,0 +1,73 @@
+{
+  "_id": "pQhJACR1AQH2AoYS",
+  "_key": "!items!pQhJACR1AQH2AoYS",
+  "name": "Blackout Blitz",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "hkqz3Yhqfmk1d5cT",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "mangled-gear",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Mangled Gear (Strike)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Mangled Gear Maneuvers</p>\n<p><strong>Initiation Action</strong> 1 full-round action</p>\n<p><strong>Range</strong> melee or ranged attacks, see text</p>\n<p><strong>Target</strong> objects within range, see text</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>You rush across the battlefield with tools in hand, tearing apart anything in your way. Make a number of sunder attempts equal to the number of attacks you could make in a full attack, using a disable device check in place of an attack roll for each sunder attempt. These sunder attempts do not provoke attacks of opportunity. After each attempt you make, you may move 5 feet without provoking attacks of opportunity.</p>",
+      "summary": "Make a number of disable device checks to sunder equipment equal to the number of attacks you can make, may move 5 feet between checks."
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "78",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "full",
+      "attacks": "",
+      "fullAttack": true,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "disableDevice",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "gCx3LhdF": {
+        "text": "Each attack is a sunder attempt that does not provoke.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Blackout_Blitz"
+    }
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "_id": "Zd4niUCAV9Nl3Jts",
+  "_key": "!items!Zd4niUCAV9Nl3Jts",
+  "name": "Elemental Weapon",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "RFhNkREHvhUuppkG",
+  "sort": 6036000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Animus Adept"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "64-67",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "qBzFx12nV50FXsbq": {
+        "_id": "qBzFx12nV50FXsbq",
+        "name": "Cast",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "duration": {
+          "value": "max(1, 1 + @initiation)",
+          "units": "round"
+        }
+      },
+      "gslp6CcBFAyEYM9u": {
+        "_id": "gslp6CcBFAyEYM9u",
+        "name": "Cast on a Strike",
+        "sort": 100000,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "1",
+            "per": "round"
+          }
+        },
+        "duration": {
+          "value": "max(1, 1 + @initiation)",
+          "units": "round"
+        }
+      },
+      "S6Et7a6WZWfliYbm": {
+        "_id": "S6Et7a6WZWfliYbm",
+        "name": "Cast on Allies",
+        "sort": 200000,
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "allies within 30 ft."
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "duration": {
+          "value": "max(1, 1 + @initiation)",
+          "units": "round"
+        }
+      }
+    },
+    "scriptCalls": {
+      "hRijh79z": {
+        "_id": "hRijh79z",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The affected ally’s attacks deal an additional 1d6 points of damage of your active element’s associated energy type per six initiator levels you possess (up to a maximum of 3d6).</p>"
+    },
+    "tag": "elementalWeapon",
+    "tags": [
+      "Martial Glyph"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "qBzFx12nV50FXsbq": {
+          "animus": 1,
+          "to": "target",
+          "feet": "25 + 5 * floor(@initiator / 2)",
+          "selfToo": true,
+          "choose": [
+            {
+              "name": "Acid",
+              "element": "earth",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.jeL0ZlTgExGS2Anr",
+                  "level": "@initiator",
+                  "duration": "max(1, 1 + @initiation)",
+                  "unique": true
+                }
+              ]
+            },
+            {
+              "name": "Cold",
+              "element": "water",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.gaZfjM0hjozhMENm",
+                  "level": "@initiator",
+                  "duration": "max(1, 1 + @initiation)",
+                  "unique": true
+                }
+              ]
+            },
+            {
+              "name": "Electricity",
+              "element": "air",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.IJuSigkZNVQ3Ekat",
+                  "level": "@initiator",
+                  "duration": "max(1, 1 + @initiation)",
+                  "unique": true
+                }
+              ]
+            },
+            {
+              "name": "Fire",
+              "element": "fire",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.IQC4ROduE55Fhqy5",
+                  "level": "@initiator",
+                  "duration": "max(1, 1 + @initiation)",
+                  "unique": true
+                }
+              ]
+            }
+          ]
+        },
+        "gslp6CcBFAyEYM9u": {
+          "animus": 1,
+          "to": "target",
+          "feet": "25 + 5 * floor(@initiator / 2)",
+          "selfToo": true,
+          "choose": [
+            {
+              "name": "Acid",
+              "element": "earth",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.jeL0ZlTgExGS2Anr",
+                  "level": "@initiator",
+                  "duration": "max(1, 1 + @initiation)",
+                  "unique": true
+                }
+              ]
+            },
+            {
+              "name": "Cold",
+              "element": "water",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.gaZfjM0hjozhMENm",
+                  "level": "@initiator",
+                  "duration": "max(1, 1 + @initiation)",
+                  "unique": true
+                }
+              ]
+            },
+            {
+              "name": "Electricity",
+              "element": "air",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.IJuSigkZNVQ3Ekat",
+                  "level": "@initiator",
+                  "duration": "max(1, 1 + @initiation)",
+                  "unique": true
+                }
+              ]
+            },
+            {
+              "name": "Fire",
+              "element": "fire",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.IQC4ROduE55Fhqy5",
+                  "level": "@initiator",
+                  "duration": "max(1, 1 + @initiation)",
+                  "unique": true
+                }
+              ]
+            }
+          ]
+        },
+        "S6Et7a6WZWfliYbm": {
+          "animus": 1,
+          "to": "targets",
+          "feet": "30",
+          "selfToo": true,
+          "choose": [
+            {
+              "name": "Acid",
+              "element": "earth",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.jeL0ZlTgExGS2Anr",
+                  "level": "@initiator",
+                  "duration": "max(1, 1 + @initiation)",
+                  "unique": true
+                }
+              ]
+            },
+            {
+              "name": "Cold",
+              "element": "water",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.gaZfjM0hjozhMENm",
+                  "level": "@initiator",
+                  "duration": "max(1, 1 + @initiation)",
+                  "unique": true
+                }
+              ]
+            },
+            {
+              "name": "Electricity",
+              "element": "air",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.IJuSigkZNVQ3Ekat",
+                  "level": "@initiator",
+                  "duration": "max(1, 1 + @initiation)",
+                  "unique": true
+                }
+              ]
+            },
+            {
+              "name": "Fire",
+              "element": "fire",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.IQC4ROduE55Fhqy5",
+                  "level": "@initiator",
+                  "duration": "max(1, 1 + @initiation)",
+                  "unique": true
+                }
+              ]
+            }
+          ],
+          "level": 4,
+          "max": "max(1, @initiation)"
+        }
+      }
+    }
+  }
+}

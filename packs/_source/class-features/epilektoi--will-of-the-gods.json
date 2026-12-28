@@ -1,0 +1,52 @@
+{
+  "_id": "uQriakcV2dsf3mvf",
+  "_key": "!items!uQriakcV2dsf3mvf",
+  "name": "Will of the Gods",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "StYFnC7d359oHJjh",
+  "sort": 309000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 3rd level, an epilektoi adds their initiation modifier (if any) as a bonus on Fortitude and Reflex saves. This does not stack with similar abilities, such as a paladin's divine grace.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "changes": {
+      "ndBbYly1": {
+        "_id": "ndBbYly1",
+        "formula": "max(0, @abilities.wis.mod)",
+        "target": "fort",
+        "type": "untyped"
+      },
+      "CXOt3eZw": {
+        "_id": "CXOt3eZw",
+        "formula": "max(0, @abilities.wis.mod)",
+        "target": "ref",
+        "type": "untyped"
+      }
+    },
+    "tag": "willOfTheGods"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Epilektoi"
+    }
+  }
+}

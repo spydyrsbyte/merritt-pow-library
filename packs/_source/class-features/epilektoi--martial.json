@@ -1,0 +1,24 @@
+{
+  "_id": "sMvwGtmZdX0Xevzq",
+  "_key": "!items!sMvwGtmZdX0Xevzq",
+  "name": "Martial",
+  "type": "skill",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "StYFnC7d359oHJjh",
+  "sort": 4002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "identifier": "martial",
+    "grouping": "knowledge",
+    "ability": "int",
+    "rt": true,
+    "custom": true,
+    "sets": [
+      "adventure"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

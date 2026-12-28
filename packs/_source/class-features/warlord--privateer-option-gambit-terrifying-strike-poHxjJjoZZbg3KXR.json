@@ -1,0 +1,90 @@
+{
+  "_id": "poHxjJjoZZbg3KXR",
+  "_key": "!items!poHxjJjoZZbg3KXR",
+  "name": "Terrifying Strike",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "vHWKBSjla4qeG7Jq",
+  "sort": 6016000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "hHOjKg8MbvWSqIxC": {
+        "_id": "hHOjKg8MbvWSqIxC",
+        "name": "Terrifying Strike",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "actionType": "save",
+        "save": {
+          "type": "will",
+          "dc": "10 + floor(@class.unlevel / 2) + @abilities.cha.mod",
+          "description": "negates"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "tag": "terrifyingStrike",
+    "description": {
+      "value": "<p>Whenever the privateer successfully hits an opponent with a deadly strike, that creature must succeed at a Will save (DC 10 + 1/2 the privateer's class level + the privateer's initiation modifier) or become shaken for one round. If the target is already shaken or demoralized, they instead become frightened for one round. This is a mind-affecting fear effect.</p>"
+    },
+    "tags": [
+      "Gambit"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.archetypes.Item.bOaJCSQlQ3eSc3fj"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

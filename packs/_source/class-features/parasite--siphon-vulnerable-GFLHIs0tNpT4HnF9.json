@@ -1,0 +1,32 @@
+{
+  "_id": "GFLHIs0tNpT4HnF9",
+  "_key": "!items!GFLHIs0tNpT4HnF9",
+  "name": "Siphon: Vulnerable",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "rvhJENF9fQMsvqM9",
+  "sort": 6016000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "contextNotes": {
+      "yBEgSjxSOPXxxLPy": {
+        "target": "ac",
+        "text": "Hardness and damage reduction are [[@item.level]] lower."
+      }
+    },
+    "tag": "siphonVulnerable",
+    "description": {
+      "value": "<p>The target takes a penalty to any hardness or DR they possess</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

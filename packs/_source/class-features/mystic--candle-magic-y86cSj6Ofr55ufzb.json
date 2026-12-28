@@ -1,0 +1,135 @@
+{
+  "_id": "y86cSj6Ofr55ufzb",
+  "_key": "!items!y86cSj6Ofr55ufzb",
+  "name": "Candle Magic",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 5232000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "tag": "candleMagic",
+    "description": {
+      "value": "<p>The bright energy that the knight-chandler's candle releases is more than mere light; it is her raw power, infused with her loyalty and devotion. As her illumination builds, the knight-chandler can shape this energy into various effects.</p><p>At 3rd level, the knight-chandler can project a votive effect from her candle. At 8th level, she can also project a lantern effect from her candle. Finally, at 15th level, the knight-chandler can also project a bonfire effect from her candle.</p><p>The knight-chandler may change which effects her candle projects as a swift action, though she can never project more than one effect of the same type at a time. All allies within 15 feet of the knight-chandler's candle gain the benefits of the projected effect.</p><h4>Votive Effects</h4><ul><li>Affected allies gain a morale bonus to saving throws against mind-affecting abilities equal to the knight-chandler's illumination, up to a maximum bonus equal to her knight-chandler initiation modifier.</li><li>Affected allies add energy damage of the knight-chandler's active element's associated energy type equal to the knight-chandler's illumination to their melee and ranged attacks, up to a maximum amount equal to her class level.</li><li>Affected allies gain the ability to move 5 feet as a swift action without provoking attacks of opportunity.</li><li>Affected allies gain the ability to tap into the candle's energy as a swift action, gaining temporary hit points equal to the knight-chandler's illumination, up to a maximum number of temporary hit points equal to her class level. These temporary hit points do not stack with themselves, and last for up to 1 minute.</li></ul><h4>Lantern Effects</h4><ul><li>Affected allies gain the ability to teleport to an unoccupied space adjacent to the knight-chandler as a move action. If there is no such space available, the ally does not spend their move action and does not teleport, instead getting a sense of being impeded. The knight-chandler cannot benefit from this effect when it is projected from her own candle.</li><li>Affected allies gain immunity to death effects, and gain a bonus on saving throws against psi-like abilities, psionic powers, spell-like abilities, spells, and supernatural abilities of undead creatures equal to the knight-chandler's illumination, to a maximum bonus equal to the knight-chandler's initiation modifier.</li><li>Affected allies gain a bonus on caster level checks, manifester level checks, and skill checks equal to the knight-chandler's illumination, up to a maximum bonus equal to her knight-chandler initiation modifier.</li><li>Affected allies gain a deflection bonus to their AC equal to the knight-chandler's illumination, to a maximum bonus equal to her knight-chandler initiation modifier.</li></ul><h4>Bonfire Effects</h4><ul><li>Affected allies gain fast healing equal to the knight-chandler's illumination, to a maximum amount equal to her class level.</li><li>Whenever an affected ally recovers one or more maneuvers, that ally heals up to 2 points of ability damage to a single ability score of their choice. If an ally does not have maneuvers or does not wish to recover maneuvers, they can activate this ability as a standard action.</li><li>Affected allies gain the ability to move up to twice their speed as a swift action without provoking attacks of opportunity.</li><li>If an affected ally would be reduced to 0 or fewer hit points, that ally can trigger the candle's power as an immediate action. If they do, that ally is immediately restored to 1/2 their maximum hit point total, and all of the following adverse conditions affecting that ally (if any) immediately end: ability damage, blinded, confused, dazed, dazzled, deafened, diseased, exhausted, fatigued, feebleminded, insanity, nauseated, poisoned, sickened, and stunned. The damage that would have reduced the ally to 0 or fewer hit points is negated. Triggering the candle's power in this fashion is draining to the knight-chandler; doing so reduces the knight-chandler's illumination pool to one point (even if her minimum is normally higher) and renders her incapable of projecting bonfire effects for the remainder of the encounter.</li></ul><p><em>This ability replaces elemental glyphs.</em></p>"
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "28-30",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "7bgVOTiOnPcyUncC": {
+        "_id": "7bgVOTiOnPcyUncC",
+        "sort": 0,
+        "name": "Shape the Candle",
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "gilLdGXL": {
+        "_id": "gilLdGXL",
+        "name": "Choose effects",
+        "value": "const { bonfireSpent } = game.modules.get(\"merritt-pow\").api;\nconst text = (key, data = {}) => game.i18n.format(`MERRITT_POW.Candle.${key}`, data);\nconst level = item.$meta.class?.system.level ?? 0;\nconst spent = bonfireSpent(actor);\nconst kinds = Object.entries(item.getFlag(\"merritt-pow\", \"candleEffects\")).filter(([kind, { level: needed }]) => needed <= level && (kind !== \"bonfire\" || !spent));\nif (spent) ui.notifications.info(text(\"BonfireSpent\"));\nif (!kinds.length) {\n  shared.reject = true;\n  return;\n}\nconst chosen = item.getFlag(\"merritt-pow\", \"projected\") ?? {};\nconst { createFormGroup, createSelectInput } = foundry.applications.fields;\nconst groups = kinds.map(([kind, { options }]) => createFormGroup({\n  label: text(kind),\n  input: createSelectInput({ name: kind, value: options[chosen[kind]] ? chosen[kind] : \"\", options: [{ value: \"\", label: text(\"NoEffect\") }, ...Object.entries(options).map(([value, { name }]) => ({ value, label: name }))] })\n}).outerHTML);\nconst picked = await foundry.applications.api.DialogV2.prompt({\n  window: { title: item.name },\n  classes: [\"merritt-pow\"],\n  content: groups.join(\"\"),\n  ok: { label: text(\"Choose\"), callback: (event, button) => Object.fromEntries(kinds.map(([kind]) => [kind, button.form.elements[kind].value])) },\n  rejectClose: false\n});\nif (!picked) {\n  shared.reject = true;\n  return;\n}\nawait item.update({ \"flags.merritt-pow.projected\": picked });\nconst names = kinds.map(([kind, { options }]) => options[picked[kind]]?.name).filter(Boolean);\n(shared.templateData.footnotes ??= []).push({ text: names.length ? text(\"Projected\", { names: names.join(\", \") }) : text(\"Nothing\") });",
+        "category": "use"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "candleEffects": {
+        "votive": {
+          "level": 3,
+          "options": {
+            "resolve": {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.rFP9aczGz5q7mxYm",
+              "name": "Bonus on saves against mind-affecting abilities"
+            },
+            "flame": {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.vCJ43cy9tIkKOS9x",
+              "name": "Energy damage on attacks"
+            },
+            "step": {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.mIYSh5GfSWVvfSJh",
+              "name": "Move 5 feet as a swift action"
+            },
+            "vigor": {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.HOScjeb7z4OBe1iB",
+              "name": "Temporary hit points as a swift action"
+            }
+          }
+        },
+        "lantern": {
+          "level": 8,
+          "options": {
+            "beacon": {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.u1PdXH2e63G8ecuw",
+              "name": "Teleport beside you as a move action",
+              "notSelf": true
+            },
+            "ward": {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.SKeYlyRZC8WKrMc6",
+              "name": "Immunity to death effects and saves against the undead"
+            },
+            "guidance": {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.UxWBuaZxYRRJsa3m",
+              "name": "Bonus on skill, caster level and manifester level checks"
+            },
+            "shield": {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.QdcezblHtbjdAxmC",
+              "name": "Deflection bonus to AC"
+            }
+          }
+        },
+        "bonfire": {
+          "level": 15,
+          "options": {
+            "renewal": {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.xwqbWFPFs8gSlj9X",
+              "name": "Fast healing"
+            },
+            "mending": {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.aIUTFyv2XYyWoH5g",
+              "name": "Heal ability damage"
+            },
+            "rush": {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.HMQw2NcYfEbDGzGs",
+              "name": "Move up to twice speed as a swift action"
+            },
+            "rekindling": {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.iERMhOFv5JZ7xWsw",
+              "name": "Restore an ally at 0 or fewer hit points"
+            }
+          }
+        }
+      },
+      "projected": {
+        "votive": "",
+        "lantern": "",
+        "bonfire": ""
+      }
+    }
+  }
+}

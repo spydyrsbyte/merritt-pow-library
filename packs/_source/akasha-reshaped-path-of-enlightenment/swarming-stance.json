@@ -1,0 +1,127 @@
+{
+  "_id": "JPL3mwkSYgEL5kYN",
+  "_key": "!items!JPL3mwkSYgEL5kYN",
+  "name": "Swarming Stance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "OZ69GPcKdT6rnoDF",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "roaring-mouse",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Roaring Mouse (Stance)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> 2 Roaring Mouse maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>You have absolutely no regard for personal space, especially your foe's. While maintaining this stance, you can share the space of any opponent whose size differs from yours and can enter their space without provoking an attack of opportunity. Doing so does not incur the normal penalties for sharing space on you, however, it does incur these penalties on your opponent (for reference, the standard penalties are -4 to attack and AC) even if you or your opponent is small enough that they would not normally incur any penalties for sharing space. While doing so, any opponent whose space you are sharing is considered to be flanked by you as long as one of your allies is threatening them.</p>\n<p>Your opponent is considered to have any Betrayal feats you possess, and you may use them as an abettor. If your opponent is also maintaining a Roaring Mouse stance, however, they may use you as an abettor for any Betrayal feats you possess, though they do not know what those feats are unless they have seen them in action.</p>\n<p>If your opponent moves, you may stay within their space so long as the movement does not exceed your maximum movement. Any movement made to stay with your opponent subtracts from your maximum movement on your turn.</p>",
+      "summary": "Share space with foes, they count as squeezing, flanked, and have your Betrayal feats. Bonus for Roaring Mouse foes."
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "27",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "uX08AYM9pjdeeSlQ": {
+        "_id": "uX08AYM9pjdeeSlQ",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "26fdjGQb": {
+        "name": "Shared space: -4",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Shared space: -4",
+          "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "changes": {
+              "UDVGsSm3": {
+                "_id": "UDVGsSm3",
+                "formula": "-4",
+                "target": "attack",
+                "type": "untyped"
+              },
+              "MnLEFGUB": {
+                "_id": "MnLEFGUB",
+                "formula": "-4",
+                "target": "ac",
+                "type": "untyped"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Swarming_Stance"
+    }
+  }
+}

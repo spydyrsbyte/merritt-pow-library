@@ -1,0 +1,80 @@
+{
+  "_id": "cecSVLvGFtRH3snl",
+  "_key": "!items!cecSVLvGFtRH3snl",
+  "name": "Raging Whirlpool Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "KWjzt4OBa1xazN1X",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "mithral-current",
+    "level": 7,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Mithral Current (Strike)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Two Mithral Current maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> All adjacent enemies</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>With a whirling slash, you carve through all foes that presume to approach you. Make a melee attack roll and compare it to the AC of each adjacent opponent. If the attack roll hits a target, it deals weapon damage as normal plus an additional 5d6 points of damage. Use the same damage roll for each target. If you drew your weapon as part of this strike, you may make a second attack roll identical to the first. If it hits, it deals weapon damage as normal plus an additional 3d6 points of damage.</p>",
+      "summary": "You attack all adjacent opponents, dealing +5d6 damage. If you drew your weapon as part of this strike, you can make a second attack against them for +3d6 damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "134",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "(5-2*min(1,@attackCount))d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": true,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "G6iMJAiH": {
+        "text": "Compare the attack roll with each adjacent opponent.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Raging_Whirlpool_Strike",
+      "attackOptions": {
+        "RJeVr5Pv": {
+          "any": true,
+          "label": "Weapon drawn as part of this",
+          "attacks": "1"
+        }
+      }
+    }
+  }
+}

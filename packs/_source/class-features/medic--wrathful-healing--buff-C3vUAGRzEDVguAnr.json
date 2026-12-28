@@ -1,0 +1,49 @@
+{
+  "_id": "C3vUAGRzEDVguAnr",
+  "_key": "!items!C3vUAGRzEDVguAnr",
+  "name": "Wrathful Healing",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 4034000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "tag": "medicWrathfulHealing",
+    "description": {
+      "value": "<p>The next strike initiated within 1 round deals additional damage equal to the medic's initiation modifier.</p>"
+    },
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "scriptCalls": {
+      "x5GPDrYe": {
+        "_id": "x5GPDrYe",
+        "name": "Damage bonus",
+        "value": "const maneuver = game.modules.get(\"merritt-pow\").api.usedManeuver(options?.shared);\nif (maneuver?.system.subType !== \"strike\") return;\nconst bonus = item.system.level;\nchanges.push(new pf1.models.components.MetaChange({\n  formula: String(bonus),\n  operator: \"add\",\n  target: \"damage\",\n  type: \"untyped\",\n  value: bonus,\n  flavor: item.name\n}));",
+        "category": "merritt-qol-damage"
+      },
+      "XjPCNsbw": {
+        "_id": "XjPCNsbw",
+        "name": "End after a strike",
+        "value": "const [maneuver] = args;\nif (maneuver.system.subType === \"strike\" && item.isActive) await item.setActive(false);",
+        "category": "merritt-qol-custom"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "scriptHooks": {
+        "XjPCNsbw": {
+          "hook": "merritt-pow.maneuverInitiated",
+          "runOn": "user"
+        }
+      }
+    }
+  }
+}

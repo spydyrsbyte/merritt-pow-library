@@ -1,0 +1,58 @@
+{
+  "_id": "lJnv2999lshIsSyY",
+  "_key": "!items!lJnv2999lshIsSyY",
+  "name": "Inspired Vengeance",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HGQOJCpqF0HD8Zgb",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "LmOrmhgZkZmstxQZ": {
+        "_id": "LmOrmhgZkZmstxQZ",
+        "name": "Inspired Vengeance",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "1",
+            "per": "round"
+          }
+        }
+      }
+    },
+    "tag": "inspiredVengeance",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 20th level, a vigilante has mastered inspiration to such an extent that he instinctively places his attacks in near-perfect paths. The vigilante can use inspiration on any attack roll he makes without spending any points from his pool. In addition, the vigilante can spend one point of inspiration once per round as a free action to to add 1d6 the save DC of a maneuver he initiates.</p><p><em>This ability replaces retributive ki.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,130 @@
+{
+  "_id": "ymXpgOvEcyG4rvFj",
+  "_key": "!items!ymXpgOvEcyG4rvFj",
+  "name": "Sand-Bearer's Swiftness",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "uhzMCCIjgOj0H18D",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "riven-hourglass",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Riven Hourglass (Stance)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Riven Hourglass maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>You open a floodgate within your soul, channeling timeaccelerating energies through your body to move at blindingly-fast speeds. While you maintain this stance, you gain the benefits of a <em>haste</em> spell (+1 to attack rolls, AC, and Reflex saves, a +30-foot enhancement bonus to movement speeds, and one extra attack when making a full attack), and are immune to the <em>slow</em> spell and similar effects. In addition, your great speed makes you exceptionally hard to hit; all attacks, powers, psi-like abilities, spells, and spell-like abilities targeting only you suffer a 20% miss chance.</p>",
+      "summary": "You gain the benefits of a haste spell, immunity to slow, and a 20% miss chance against attacks and effects that target you."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "146",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "d8RmUSijgpRvuZvY": {
+        "_id": "d8RmUSijgpRvuZvY",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "contextNotes": {
+      "6aliLdgu": {
+        "target": "ac",
+        "text": "20% miss chance for attacks and effects that target only you"
+      }
+    },
+    "changes": {
+      "6VJPlfx0": {
+        "_id": "6VJPlfx0",
+        "formula": "1",
+        "target": "attack",
+        "type": "untyped"
+      },
+      "t6T5ygQK": {
+        "_id": "t6T5ygQK",
+        "formula": "1",
+        "target": "ac",
+        "type": "dodge"
+      },
+      "2QFNUwH8": {
+        "_id": "2QFNUwH8",
+        "formula": "1",
+        "target": "ref",
+        "type": "dodge"
+      },
+      "hR6xRU1q": {
+        "_id": "hR6xRU1q",
+        "formula": "30",
+        "target": "landSpeed",
+        "type": "enh"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Sand-Bearer's_Swiftness",
+      "attackOptions": {
+        "Ceb1le9g": {
+          "always": true,
+          "weaponOnly": true,
+          "attacks": "(@fullAttack)",
+          "label": "Sand-Bearer's Swiftness"
+        }
+      }
+    }
+  }
+}

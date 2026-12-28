@@ -1,0 +1,33 @@
+{
+  "_id": "apczOGG62XjTdRbX",
+  "_key": "!items!apczOGG62XjTdRbX",
+  "name": "Low Chakra Binding",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "skwjGjte07kPw7SH",
+  "sort": 6009000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ],
+    "tag": "lowChakraBinding",
+    "description": {
+      "value": "<p>At 5th level, the dao healer gains access to a low chakra bind. Each day when they shape their veils, they can choose whether they wish to bind veils to the Feet or Hands slot. At 8th level, they additionally can choose between the Head slot, and can choose two binds rather than one.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

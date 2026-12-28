@@ -1,0 +1,52 @@
+{
+  "_id": "kie4TGNH6A5ThLkk",
+  "_key": "!items!kie4TGNH6A5ThLkk",
+  "name": "Dodge Bonus",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "F3XnHZ0KXO7BcKLq",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "pynWphVL": {
+        "_id": "pynWphVL",
+        "formula": "1 + max(0, 1 + floor((@class.unlevel - 6) / 4))",
+        "target": "ac",
+        "type": "dodge"
+      }
+    },
+    "tag": "dodgeBonus",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 2nd level, the steelfist commando is especially capable of avoiding attacks and gains a +1 dodge bonus to his Armor Class. This improves by +1 at 6th level and every four levels after (to a maximum of +5 at 18th level).</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,90 @@
+{
+  "_id": "wHoBesapaNdkFpGC",
+  "_key": "!items!wHoBesapaNdkFpGC",
+  "name": "Magnificent Bastard",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "OZ69GPcKdT6rnoDF",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "roaring-mouse",
+    "level": 7,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Roaring Mouse (Counter)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> 3 Roaring Mouse maneuvers</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>You magnificent bastard, you read them like a book! You may initiate this counter upon being targeted by an attack or having to make a save as the result of an effect originating from a Tricked foe. Make an Escape Artist check against the attack roll or caster level (or similar level) of the foe. If successful, the attack or effect is negated for you and rebounds upon the tricked foe. If the effect requires a save, the foe is treated as though they failed the save. If the attack was a critical threat, the foe takes the critical damage. Unlike most counters, this maneuver can even negate a natural 20.</p>\n<p><em>Exploit:</em> All variable, numeric effects of the rebounded attack or effect are maximized, inflicting the maximum amount of damage, lasting the maximum number of rounds, and so on, as appropriate. Upon using this exploit, the foe is immune to this exploit for six rounds.</p>",
+      "summary": "Rebound an attack or spell upon a tricked foe."
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "28",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "hQ9VblTGnHIwYDVF": {
+        "_id": "hQ9VblTGnHIwYDVF",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "escapeArtist",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Magnificent_Bastard"
+    }
+  }
+}

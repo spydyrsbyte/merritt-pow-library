@@ -1,0 +1,90 @@
+{
+  "_id": "9Nmmq7f3k9OFZP5B",
+  "_key": "!items!9Nmmq7f3k9OFZP5B",
+  "name": "Guerrilla",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "BmkGRdHSPeavY5Uh",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "FV3JA8RDtV3LFpWW": {
+        "target": "attack",
+        "text": "Allies in the Guerrilla formation gain a +2 bonus on attack and damage rolls against creatures they flank."
+      },
+      "P1vJR79DTxX94Dcb": {
+        "target": "damage",
+        "text": "Allies in the Guerrilla formation gain a +2 bonus on attack and damage rolls against creatures they flank."
+      }
+    },
+    "actions": {
+      "E1RXmozdNNBDZZHO": {
+        "_id": "E1RXmozdNNBDZZHO",
+        "name": "Guerrilla",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "1",
+            "per": "round"
+          }
+        }
+      }
+    },
+    "tag": "guerrilla",
+    "description": {
+      "value": "<p>Allies in the Guerrilla formation gain a +2 bonus on attack and damage rolls against creatures they flank. At 7th level, allies in the formation can take a 5-foot step once per round as a free action (even if it isn't their turn) as long as that 5-foot step would place them in a position to flank an opponent. At 15th level, as long as two allies in the formation are adjacent to the same opponent, they are considered to be flanking that opponent.</p><p>Range: 15 feet.</p>"
+    },
+    "tags": [
+      "Formation"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 5,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

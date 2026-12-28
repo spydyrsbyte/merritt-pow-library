@@ -1,0 +1,58 @@
+{
+  "_id": "3qxj3Uz2OVX1hUGn",
+  "_key": "!items!3qxj3Uz2OVX1hUGn",
+  "name": "Glyph: Elemental Armor (Fire)",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "7DcpxXI1BsH1NCwk",
+  "sort": 6023000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "actions": {
+      "mEkaXHpzAWQ6vHBG": {
+        "_id": "mEkaXHpzAWQ6vHBG",
+        "name": "Strike Back",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "touch"
+        },
+        "target": {
+          "value": "creature that hit you in melee"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "2d6",
+              "types": [
+                "fire"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "tag": "glyphElementalArmorFire",
+    "description": {
+      "value": "<p>Creatures that hit with a melee attack take energy damage.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

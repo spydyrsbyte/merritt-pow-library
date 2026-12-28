@@ -1,0 +1,52 @@
+{
+  "_id": "gaXCuHz6QhiNdpz0",
+  "_key": "!items!gaXCuHz6QhiNdpz0",
+  "name": "Kshatriya Crossroads",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "CtEIjRe1nM9a8SgA",
+  "sort": 6008000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "kshatriyaCrossroads",
+    "description": {
+      "value": "<p>The kshatriya uses their class level in place of their base attack bonus from rajah levels when using any combat sphere abilities that rely on base attack bonus to determine their effects (but not for attacks or combat maneuvers made using those abilities, unless they are made through their vassalage ability), and for the purposes of meeting the prerequisites of feats and combat talents. At 1st level, the kshatriya chooses one of the following benefits. Once the choice is made, it cannot later be changed.</p><p><em>This replaces the rajah's crossroads ability.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "picks": [
+        {
+          "id": "iIseMf1WbthM0BY4",
+          "level": 1,
+          "name": "Kshatriya Crossroad",
+          "filters": {
+            "tag": [
+              "Kshatriya Crossroads"
+            ],
+            "class": [
+              "Rajah"
+            ],
+            "pack": []
+          }
+        }
+      ]
+    }
+  }
+}

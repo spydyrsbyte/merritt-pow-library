@@ -1,0 +1,58 @@
+{
+  "_id": "adlNVpvQWVDYIJab",
+  "_key": "!items!adlNVpvQWVDYIJab",
+  "name": "Glyph of Illumination",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 4005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "tag": "glyphOfIllumination",
+    "description": {
+      "value": "<p>The light of the universe reveals truth wherever it hides.</p><p><strong>At 3rd level:</strong> affected allies' attacks ignore the miss chance from concealment granted to targets by anything less than total concealment.</p><p><strong>At 8th level:</strong> affected allies gain a circumstance bonus on Will saving throws against illusion spells and effects equal to the mystic's initiation modifier.</p><p><strong>At 13th level:</strong> affected allies gain the effects of a true seeing spell out to a range of 30 feet.</p><p><strong>At 19th level:</strong> affected allies are protected from any falsehood, gaining the effects of a mind blank spell.</p>"
+    },
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "changes": {
+      "sXv9sJ9f": {
+        "_id": "sXv9sJ9f",
+        "formula": "max(30, @traits.senses.tr.total)",
+        "target": "sensetr",
+        "type": "untyped",
+        "operator": "set",
+        "priority": -1
+      }
+    },
+    "contextNotes": {
+      "CO42nApa0hFK6ay6": {
+        "target": "attack",
+        "text": "Ignores the miss chance from concealment less than total concealment."
+      },
+      "DP6IC1MgyF8D0snj": {
+        "target": "will",
+        "text": "+[[@item.dFlags.modifier]] circumstance bonus against illusions."
+      },
+      "aqlZb1pwMHmDXKHs": {
+        "target": "will",
+        "text": "Effects of <em>mind blank</em>."
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "levelNeeded": {
+        "sXv9sJ9f": 13,
+        "DP6IC1MgyF8D0snj": 8,
+        "aqlZb1pwMHmDXKHs": 19
+      }
+    }
+  }
+}

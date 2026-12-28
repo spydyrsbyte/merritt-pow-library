@@ -1,0 +1,73 @@
+{
+  "_id": "2dDEmdbRXX6gpF1l",
+  "_key": "!items!2dDEmdbRXX6gpF1l",
+  "name": "Piercing Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "JAiZLBB2NhQyIKqf",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "piercing-thunder",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Piercing Thunder (Strike)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One or two creatures</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>You issue a potent impaling blow with your weapon, battering defenses aside and striking bloodily at your foe. During this strike, your weapon's reach increases by 5 feet. Make a melee attack roll and compare it to the ACs of up to two creatures within your reach that are adjacent to each other. If the attack roll hits a target, it deals weapon damage as normal. Use the same damage roll for each target.</p>",
+      "summary": "Strike through two opponents that are adjacent to each other."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "136",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "hcZAjWoj": {
+        "text": "Reach +5 ft.; compare the attack roll with up to two adjacent creatures.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Piercing_Strike"
+    }
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "_id": "UHtBYPRXGiVHhW33",
+  "_key": "!items!UHtBYPRXGiVHhW33",
+  "name": "Temporal Wave",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "uhzMCCIjgOj0H18D",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "riven-hourglass",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Riven Hourglass (Strike)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Riven Hourglass maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> 30 ft.</p>\n<p><strong>Area</strong> 30-ft. cone</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>You reach deep within your soul and pull forth a handful of quintessence to cast at your foes, wreaking havoc upon their ability to act. When you initiate this maneuver, you create a 30-foot cone of quintessence. Creatures caught within the cone must succeed at a Will save (DC 16 + your initiation modifier) or become nauseated and affected as if by a <em>slow</em> spell for a number of rounds equal to your initiation modifier. Creatures that succeed on their save are instead affected as if by a slow spell for one round.</p>",
+      "summary": "You unleash a 30-foot cone of glimmering temporal energy that slows and may nauseate creatures caught in the area."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "147",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "AVKAN2s3ynDEm9HP": {
+        "_id": "AVKAN2s3ynDEm9HP",
+        "name": "Initiate",
+        "activation": {
+          "type": "standard",
+          "cost": 1,
+          "unchained": {
+            "type": "action",
+            "cost": 2
+          }
+        },
+        "actionType": "save",
+        "areaTemplate": {
+          "type": "cone",
+          "size": "30",
+          "origin": {
+            "self": true
+          }
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "30-ft. cone"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "save": {
+          "type": "will",
+          "dc": "@initiator.dc",
+          "description": "slowed for 1 round instead"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "NcDo67mc": {
+        "name": "Nauseated and slowed",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Nauseated and slowed",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiation",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>As the slow spell.</p>"
+            },
+            "changes": {
+              "FYXMO9tB": {
+                "_id": "FYXMO9tB",
+                "formula": "-1",
+                "target": "attack",
+                "type": "untyped"
+              },
+              "GIHzaD1o": {
+                "_id": "GIHzaD1o",
+                "formula": "-1",
+                "target": "ac",
+                "type": "dodge"
+              },
+              "BSy9FQ0D": {
+                "_id": "BSy9FQ0D",
+                "formula": "-1",
+                "target": "ref",
+                "type": "untyped"
+              }
+            },
+            "conditions": [
+              "nauseated"
+            ]
+          },
+          "flags": {}
+        }
+      },
+      "5Z8UI0S9": {
+        "name": "Slowed",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Slowed",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>As the slow spell.</p>"
+            },
+            "changes": {
+              "E2BUldhw": {
+                "_id": "E2BUldhw",
+                "formula": "-1",
+                "target": "attack",
+                "type": "untyped"
+              },
+              "ErbLS8wl": {
+                "_id": "ErbLS8wl",
+                "formula": "-1",
+                "target": "ac",
+                "type": "dodge"
+              },
+              "upwivE0x": {
+                "_id": "upwivE0x",
+                "formula": "-1",
+                "target": "ref",
+                "type": "untyped"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Temporal_Wave"
+    }
+  }
+}

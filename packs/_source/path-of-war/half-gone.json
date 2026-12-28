@@ -1,0 +1,117 @@
+{
+  "_id": "rPrBV1ngVh6G6PKA",
+  "_key": "!items!rPrBV1ngVh6G6PKA",
+  "name": "Half-Gone",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "w71DiFEp1K9dDXI5",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "veiled-moon",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [
+      "Teleportation"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Veiled Moon (Counter) [Teleportation]</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>By momentarily slipping through the barrier between the Material and the Astral planes, the Veiled Moon disciple may attempt to avoid an attack by being incorporeal. The initiator makes an opposed Stealth check against the attacker's Perception check; if successful the initiator is incorporeal for that attack (resolve the attack against the initiator as normal for striking an incorporeal target). This counter may be attempted to defend against targeted and area of effect spells, making a Stealth check in place of a Reflex save.</p>",
+      "summary": "As an attack targets you, make a Stealth check to become incorporeal to avoid it."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "118",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "s8u60gMaI4wB1cvu": {
+        "_id": "s8u60gMaI4wB1cvu",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "stealth",
+      "bonus": ""
+    },
+    "effects": {
+      "hs23K1Ok": {
+        "name": "Incorporeal, this turn",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Incorporeal (Half-Gone)",
+          "img": "icons/skills/melee/shield-block-gray-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "turn",
+              "end": "turnEnd"
+            },
+            "conditions": [
+              "incorporeal"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Half-Gone"
+    }
+  }
+}

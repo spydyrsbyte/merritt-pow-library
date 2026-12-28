@@ -1,0 +1,112 @@
+{
+  "_id": "cvoVq1cJKWyzpzES",
+  "_key": "!items!cvoVq1cJKWyzpzES",
+  "name": "Brutal Dragon's Stance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "CxgX2S63C5iu5kxU",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "thrashing-dragon",
+    "level": 7,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Thrashing Dragon (Stance)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> 2 Thrashing Dragon maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>A Thrashing Dragon disciple sometimes realizes that the best defense is having a field of lifeless opponents at his feet. By adopting the mannerisms of the rampant dragon, he inflicts heavy, chopping blows that decimate his foes as he wades through their broken forms. While in this stance and wielding two-weapons, the initiator suffers a -2 penalty to AC and gains a damage bonus to all melee attacks and unarmed strikes equal to 2d6 + the initiator's initiation modifier.</p>",
+      "summary": "When two-weapon fighting in this stance, the character suffers a -2 to AC, but all attacks inflict an additional 2d6 + initiation modifier points of damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "115",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "NTahzS1Ah9y5OEur": {
+        "_id": "NTahzS1Ah9y5OEur",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "changes": {
+      "KBLbhAjJ": {
+        "_id": "KBLbhAjJ",
+        "formula": "-2",
+        "target": "ac",
+        "type": "untyped"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Brutal_Dragon's_Stance",
+      "attackOptions": {
+        "QrOJGOI8": {
+          "label": "Two-weapon fighting",
+          "dice": {
+            "count": "2",
+            "size": "6",
+            "bonus": "@initiation"
+          },
+          "types": [
+            "mwak"
+          ],
+          "checked": true
+        }
+      }
+    }
+  }
+}

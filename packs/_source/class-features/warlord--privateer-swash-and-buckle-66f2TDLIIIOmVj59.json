@@ -1,0 +1,44 @@
+{
+  "_id": "66f2TDLIIIOmVj59",
+  "_key": "!items!66f2TDLIIIOmVj59",
+  "name": "Swash and Buckle",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "vHWKBSjla4qeG7Jq",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "swashAndBuckle",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 2nd level, a privateer learns to use the signature fighting style of high seas corsairs, combining a blade with a number of other weapons. As long as the privateer is wearing a buckler or wielding a boarding axe, cutlass, rapier, or one-handed firearm in one hand, he reduces the penalties for fighting with two weapons by 1. He does not need to be wielding the same weapon in each hand to gain this benefit; a single one of the listed weapons is enough. At 12th level, he reduces the penalties for fighting with two weapons by an additional 1.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

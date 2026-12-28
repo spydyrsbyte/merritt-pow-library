@@ -1,0 +1,34 @@
+{
+  "_id": "9ucTtR3sLYtDegA4",
+  "_key": "!items!9ucTtR3sLYtDegA4",
+  "name": "Divine Mandate (Acharya)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Vke3t8aBofE2Fw4h",
+  "sort": 6007000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "divineMandate",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>When the acharya uses their royal mandate ability, instead of swapping a single readied maneuver, the acharya grants the target of his royal mandate a number of temporary hit points equal to the acharya's class level plus their casting modifier. These temporary hit points last until the beginning of the acharya's next turn, and do not stack with themselves.</p><p><em>This modifies the rajah's royal mandate class feature.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

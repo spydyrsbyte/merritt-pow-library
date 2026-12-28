@@ -1,0 +1,41 @@
+{
+  "_id": "SqXyGIG7w4B3IQ8F",
+  "_key": "!items!SqXyGIG7w4B3IQ8F",
+  "name": "Across the Threshold",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "z4eLKBTafVyh2Pyd",
+  "sort": 6018000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "description": {
+      "value": "<p>The zealot gains a single Oracle Curse, using his zealot level as his oracle level for the purpose of determining the effects of the curse. Whenever the curse would grant a bonus spell known, the zealot instead gains a bonus maneuver known of equal level.</p>"
+    },
+    "tag": "acrossTheThreshold",
+    "tags": [
+      "Conviction"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

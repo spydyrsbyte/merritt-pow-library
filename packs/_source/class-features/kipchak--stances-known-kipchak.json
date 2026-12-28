@@ -1,0 +1,36 @@
+{
+  "_id": "iOFIsfl0wlb3LFuW",
+  "_key": "!items!iOFIsfl0wlb3LFuW",
+  "name": "Stances Known (Kipchak)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "VQr0PZe01RNKsgvJ",
+  "sort": 101000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>At 4th level and again at 6th level and 10th level, a kipchak learns a new stance from any of the disciplines available to them as a kipchak. They must meet the stance's prerequisites to learn it.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Kipchak"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Apocryphal Disciplines — Intoxicating Petal",
+        "pages": "15-17",
+        "publisher": "Studio M—"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Kipchak"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "_id": "xCgWSX0omhp7rZwi",
+  "_key": "!items!xCgWSX0omhp7rZwi",
+  "name": "Path of the Storm",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "aVhWdL31PvHeZAtR",
+  "sort": 404000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>At 4th level, the voltaic must commit to one of the of the following Paths:</p>\n<ul><li><em>Path of Echoing Thunder:</em> At 4th level whenever the voltaic's martial flexibility feature's duration ends, the voltaic may select one feat to retain as a bonus feat until the next time they activate that class feature.</li></ul>\n<p>:At 8th level and again at 16th level the voltaic gains Extra Stamina as a bonus feat. :At 12th level and again at 20th the voltaic may retain an additional feat to retain as a bonus feat between each use of martial flexibility.</p>\n<ul><li><em>Path of Focused Strikes:</em> At 4th level may select a weapon and gain Weapon Focus as a bonus feat. Whenever the voltaic's martial flexibility feature's activated, the voltaic may select one additional feat each time they activate that class feature, but lose all temporary feats during any round they make an attack with anything other than their focus weapon.</li></ul>\n<p>:At 8th level the voltaic gains Improved Critical with their focus weapon. :At 12th level the voltaic gains an additional feat during each use of martial flexibility. :At 16th level, you gain Critical Focus as a bonus feat. :At 20th level as a free action you may manifest your focus weapon from pure lightning dealing damage as a weapon with a +5 enhancement bonus but with all damage dealt as electricity.</p>\n<ul><li><em>Path of the Rolling Thunderhead:</em> At 4th level and every 4 levels thereafter, a voltaic gains a bonus combat feat in addition to those gained from normal advancement. The voltaic must meet the prerequisites of the selected bonus combat feat.</li></ul>\n<p>:Upon reaching 8th level and every 4 levels thereafter, a voltaic can choose to learn a new bonus combat feat in place of a bonus combat feat they have already learned. In effect, the voltaic loses the bonus combat feat in exchange for the new one. The old feat cannot be one that was used as a prerequisite for another feat, prestige class, or other ability. A voltaic can only change one feat at any given level, and must choose whether or not to swap the feat at the time they gain a new bonus combat feat for the level.</p>\n<ul><li><em>Path of the Storm's Flurry:</em> At 4th level whenever the voltaic's martial flexibility feature is active, the voltaic increases the size of their High Voltage by one size. Additionally, when taking a full-attack action with a single weapon, the voltaic may take an additional attack to make a ranged touch attack against an enemy within 30 feet. If successful they deal their High Voltage damage to that target. This ranged touch attack does not provoke attacks of opportunity. Any round they choose to take this storm's flurry attack, all attacks are made at a -2 penalty.</li></ul>\n<p>:At 8th level the voltaic's range for the ranged touch attack increases to 60 feet. :At 12th level and again at 20th the voltaic may make an additional ranged touch attack (with a -5 and -10 penalty respectively) during full-attack actions made with this ability. :At 16th level, the High Voltage die increases by two sizes during use of the martial flexibility class feature.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Voltaic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "4-6",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Voltaic"
+    },
+    "merritt-qol": {
+      "picks": [
+        {
+          "id": "Y5uw3g5XOamx6mOn",
+          "level": 4,
+          "name": "Path of the Storm",
+          "filters": {
+            "tag": [
+              "Path of the Storm (Voltaic)"
+            ],
+            "class": [
+              "Voltaic"
+            ],
+            "pack": []
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "_id": "Brtl8F52xp1ifzHm",
+  "_key": "!items!Brtl8F52xp1ifzHm",
+  "name": "Jolly Roger",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "iN560S1AlZZdkRi0",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "Gt5uqGI0av7YuAtv": {
+        "target": "skill.intimidate",
+        "text": "+[[2 + max(0, floor((@class.unlevel - 5) / 5))]] morale while the flag is in view"
+      },
+      "twPW6xMIr2fq22xI": {
+        "target": "skill.profession",
+        "text": "+[[2 + max(0, floor((@class.unlevel - 5) / 5))]] morale on Profession (Sailor) while the flag is in view"
+      },
+      "8vGd6V054f39OCeQ": {
+        "target": "skill.swim",
+        "text": "+[[2 + max(0, floor((@class.unlevel - 5) / 5))]] morale while the flag is in view"
+      },
+      "0wy0sb8NfqqhU7JA": {
+        "target": "allSavingThrows",
+        "text": "+[[2 + max(0, floor((@class.unlevel - 5) / 5))]] morale against fear while the flag is in view"
+      },
+      "uPdpfGN6AIDNxOtU": {
+        "target": "attack",
+        "text": "+[[1 + max(0, floor((@class.unlevel - 5) / 5))]] morale while the flag is in view"
+      }
+    },
+    "tag": "jollyRoger",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 5th level, a privateer gains a specialized flag which represents his ship and his crew. As long as the privateer and his crew are on a ship displaying his flag or otherwise able to see the flag (regardless of whether the flag is on the ship or not), they gain a +2 morale bonus on Intimidate, Profession (sailor), and Swim checks, a +2 morale bonus on saving throws against fear effects, and a +1 morale bonus on attack rolls. At 10th level and every five levels thereafter, these bonuses increase by +1.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

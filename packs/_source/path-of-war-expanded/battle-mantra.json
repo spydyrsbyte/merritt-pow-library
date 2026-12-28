@@ -1,0 +1,181 @@
+{
+  "_id": "pz3JKJ9NHRmYMOMZ",
+  "_key": "!items!pz3JKJ9NHRmYMOMZ",
+  "name": "Battle Mantra",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "tJX3JozhJy3RlEeE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "sleeping-goddess",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sleeping Goddess (Stance)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>In the heat of battle, every second matters, and every blow is crucial. Your focus and psionic abilities allow you to detect subtle movements and mental impressions, reacting to the ever-changing melee before those changes manifest. While you maintain this stance, you gain one of the following benefits.</p>\n<ul><li>You gain a +1 insight bonus to your AC.</li><li>You gain a +1 insight bonus on all attack rolls.</li><li>You gain a +2 insight bonus on combat maneuver checks and to your CMD.</li></ul>\n<p>Once per round as a free action, you can turn your attention to another facet of the combat, losing your current bonus and gaining a different benefit from this stance. These bonuses increase by +1 for every four initiator levels you possess.</p>",
+      "summary": "You gain flexible insight bonuses to aid your combat ability."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "154",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "wdpZj4GowkUcwSMj": {
+        "_id": "wdpZj4GowkUcwSMj",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "30jfHqWr": {
+        "name": "Armor class",
+        "to": "self",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Armor class",
+          "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "changes": {
+              "9k8VC4Df": {
+                "_id": "9k8VC4Df",
+                "formula": "1+floor(@initiator/4)",
+                "target": "ac",
+                "type": "insight"
+              }
+            }
+          },
+          "flags": {}
+        }
+      },
+      "5UcIJVpf": {
+        "name": "Attack rolls",
+        "to": "self",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Attack rolls",
+          "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "changes": {
+              "2dHFUD2l": {
+                "_id": "2dHFUD2l",
+                "formula": "1+floor(@initiator/4)",
+                "target": "attack",
+                "type": "insight"
+              }
+            }
+          },
+          "flags": {}
+        }
+      },
+      "mQ5jzgrH": {
+        "name": "Combat maneuvers",
+        "to": "self",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Combat maneuvers",
+          "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "changes": {
+              "0QIHSdcm": {
+                "_id": "0QIHSdcm",
+                "formula": "2+floor(@initiator/4)",
+                "target": "cmb",
+                "type": "insight"
+              },
+              "95iISG9B": {
+                "_id": "95iISG9B",
+                "formula": "2+floor(@initiator/4)",
+                "target": "cmd",
+                "type": "insight"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Battle_Mantra"
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "_id": "inub3Cg5QVPDzYy4",
+  "_key": "!items!inub3Cg5QVPDzYy4",
+  "name": "Precognitive Defenses",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "uKZ4B2u7gVOYTfUl",
+  "sort": 508000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 5th level, the mind's eye within the awakened blade's defensive senses is capable of reacting to multiple dangerous scenarios at the same time. The character may expend his psionic focus as a free action to initiate a readied counter, even if he has already used his immediate or swift action this round. This specifically allows for the use of a free action on another creature's turn.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Awakened Blade"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "137-139",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "uawBsLwKXS8HOo9k": {
+        "_id": "uawBsLwKXS8HOo9k",
+        "name": "Initiate a Counter",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "LClGEEBb": {
+        "_id": "LClGEEBb",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "precognitiveDefenses"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Awakened_Blade",
+      "use": {
+        "uawBsLwKXS8HOo9k": {
+          "needs": {
+            "tag": "psionicFocus",
+            "name": "Psionic Focus"
+          },
+          "ends": "psionicFocus",
+          "initiate": {
+            "types": [
+              "counter"
+            ],
+            "count": 1
+          }
+        }
+      }
+    }
+  }
+}

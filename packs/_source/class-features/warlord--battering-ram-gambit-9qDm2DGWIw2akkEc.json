@@ -1,0 +1,140 @@
+{
+  "_id": "9qDm2DGWIw2akkEc",
+  "_key": "!items!9qDm2DGWIw2akkEc",
+  "name": "Battering Ram Gambit",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "O517YkK93RRxjKa2",
+  "sort": 6031000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "n3lVdoCLqiR7D37M": {
+        "_id": "n3lVdoCLqiR7D37M",
+        "name": "Begin the Gambit",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "ZWjZLx0Yj7F8jjkZ": {
+        "_id": "ZWjZLx0Yj7F8jjkZ",
+        "name": "Success",
+        "sort": 100000,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "n5PYMQNIl5fTiOsI": {
+        "_id": "n5PYMQNIl5fTiOsI",
+        "name": "Failure (Rake)",
+        "sort": 200000,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "x01GzQ2q": {
+        "_id": "x01GzQ2q",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "showInCombat": true,
+    "description": {
+      "value": "<p><em>Risk:</em> The warlord attempts an overrun combat maneuver against an opponent.</p><p><em>Reward:</em> Other allies adjacent to the overruned opponent may make an attack of opportunity against that creature.</p>"
+    },
+    "tag": "batteringRamGambit",
+    "tags": [
+      "Gambit"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "n3lVdoCLqiR7D37M": {
+          "combat": true,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.sPLfUhgV07SJZ0sE",
+              "level": "max(0, floor(@initiation / 2))"
+            }
+          ]
+        },
+        "ZWjZLx0Yj7F8jjkZ": {
+          "recover": "max(2, @initiation)",
+          "note": "Other allies adjacent to the opponent can make an attack of opportunity against it. A maneuver initiated as part of the gambit cannot be recovered."
+        },
+        "n5PYMQNIl5fTiOsI": {
+          "recover": 1,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.nAUMMV6KqLFs1hXV"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

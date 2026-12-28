@@ -1,0 +1,33 @@
+{
+  "_id": "qffPALbwteHqpezs",
+  "_key": "!items!qffPALbwteHqpezs",
+  "name": "Long Live the Dreamer",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "I2ttZGIrZyECDNp7",
+  "sort": 6012000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "tag": "longLiveTheDreamer",
+    "description": {
+      "value": "<p>At 20th level, the bastion becomes a true instrument for the sleeping goddess. They immediately learn a normal implacability, but also learn an implacability chosen from the list of deific implacabilities, representing their spark of divinity becoming a roaring flame.</p><p>Additionally, when using their touch of the goddess ability they may choose a third emotional attunement, gaining its 3rd level ability when benefiting from their blessing of fervor.</p><p><em>This ability alters Deific Implacability.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,61 @@
+{
+  "_id": "T6opXiYuqN8yPP0Z",
+  "_key": "!items!T6opXiYuqN8yPP0Z",
+  "name": "Resurgence of Faith",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "I2ttZGIrZyECDNp7",
+  "sort": 6010000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "actions": {
+      "xEar5F0HBrBycn1e": {
+        "_id": "xEar5F0HBrBycn1e",
+        "name": "Resurgence of Faith",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "1"
+        }
+      }
+    },
+    "uses": {
+      "per": "combat",
+      "value": 3,
+      "maxFormula": "1 + gte(@class.unlevel, 15)"
+    },
+    "tag": "resurgenceOfFaith",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>Beginning at 10th level the bastion can choose to give themselves over to the will of the sleeping goddess in order to stave off disaster. Once per combat when they would suffer from psychic enervation the bastion may choose to expend all of their maneuvers and release their raw emotional attunement in a blast of psionic power. This not only prevents the effects psychic enervation, but also grants them a new random emotional attunement (roll 1d8: 1-Anger, 2-Compassion, 3-Fear, 4-Greed, 5-Hatred, 6- Hope, 7-Joy, 8-Tranquility) and a new set of completely random maneuvers (with no chosen maneuvers gained). At 15th level the bastion may use this ability twice per combat.</p><p><em>This replaces the Implacability normally gained at 10th level.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

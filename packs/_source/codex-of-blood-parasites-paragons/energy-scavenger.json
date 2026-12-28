@@ -1,0 +1,73 @@
+{
+  "_id": "jNQdAk1huCbtEpcr",
+  "_key": "!items!jNQdAk1huCbtEpcr",
+  "name": "Energy Scavenger",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "hkqz3Yhqfmk1d5cT",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "mangled-gear",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Mangled Gear (Strike)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Mangled Gear Maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> melee or ranged attack, see text</p>\n<p><strong>Target</strong> one creature or object, see text</p>\n<p><strong>Duration</strong> instantaneous, see text</p>\n<hr>\n<p>Your attack disrupts the energies around your target, releasing them and enabling you to use them for yourself. Make an attack roll against a creature, object, or location. On a success, you may make a dispel check against an effect affecting your target as per <em>Dispel Magic</em>, using your initiator level as your caster level and your initiation modifier as your spellcastng ability modifier. If you succeed on dispelling a spell, you may cast that same spell as a spell-like ability as a free action as part of initiating this maneuver, using the original caster level and spellcasting ability modifier.</p>",
+      "summary": "Attack and make a dispel attempt on a creature or effect, deal 4d6 additional damage and cast whatever you just dispelled."
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "78",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "MJzhBUPJ": {
+        "text": "Dispel check: [[1d20+@initiator.level]]",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Energy_Scavenger"
+    }
+  }
+}

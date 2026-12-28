@@ -1,0 +1,47 @@
+{
+  "_id": "XUN6QpJprt6wlhGT",
+  "_key": "!items!XUN6QpJprt6wlhGT",
+  "name": "Medals of War",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "IRXHamNRxa3bfOGG",
+  "sort": 6007000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "ovONEKHa": {
+        "_id": "ovONEKHa",
+        "formula": "ceil(@class.unlevel / 2)",
+        "target": "attack",
+        "type": "untyped"
+      },
+      "NSTyti2v": {
+        "_id": "NSTyti2v",
+        "formula": "ceil(@class.unlevel / 2)",
+        "target": "cmd",
+        "type": "untyped"
+      }
+    },
+    "tag": "medalsOfWar",
+    "description": {
+      "value": "<p>The batal gains a bonus on attack rolls and CMD equal to one-half her veilweaving level (rounding up). If the batal already gains a bonus to attack based off their veilweaver level, or substitutes their veilweaver level for their base attack bonus (such as the Hand Cannon or Loyal Paladin's Spear of Light veils.), the batal only takes the highest value. In addition, a batal may use her rajah level in place of her base attack bonus for the purposes of meeting requirements and prerequisites.</p><p><em>This ability replaces vassalage.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

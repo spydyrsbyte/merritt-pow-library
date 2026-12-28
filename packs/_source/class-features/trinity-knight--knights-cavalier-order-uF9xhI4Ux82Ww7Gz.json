@@ -1,0 +1,36 @@
+{
+  "_id": "uF9xhI4Ux82Ww7Gz",
+  "_key": "!items!uF9xhI4Ux82Ww7Gz",
+  "name": "Knight's Cavalier Order",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "rwmFP9n4Q8vGxGAX",
+  "sort": 6007000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Trinity Knight"
+      ]
+    },
+    "sources": [
+      {
+        "title": "City of Seven Seraphs",
+        "pages": "228-229",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "description": {
+      "value": "<p>Alternatively, the trinity knight may progress a Cavalier Order as though trinity knight levels were cavalier levels.</p>"
+    },
+    "tag": "knightsCavalierOrder",
+    "tags": [
+      "Path of the Knight (each odd level)"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

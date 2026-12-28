@@ -1,0 +1,48 @@
+{
+  "_id": "pAR0QzsIAPjrzRG8",
+  "_key": "!items!pAR0QzsIAPjrzRG8",
+  "name": "Will to Live",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "StYFnC7d359oHJjh",
+  "sort": 3021000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "class": "epilektoi",
+    "tags": [
+      "Implacability"
+    ],
+    "description": {
+      "value": "<p><strong>Benefit:</strong> The epilektoi adds their initiation score to their Constitution score to determine when they die of negative hit points. This does not stack with any other ability which would allow you to add two ability scores together to determine when you die of negative hit points. If an epilektoi has the Lingering Spirit feat, they also double their initiation score when determining its effects.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "4-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "contextNotes": {
+      "SMBoPbaBCedHHjDV": {
+        "target": "conChecks",
+        "text": "Dies at -[[@abilities.con.total + @abilities.wis.total]] hit points; with Lingering Spirit, at -[[2 * @abilities.con.total + 2 * @abilities.wis.total]]."
+      }
+    },
+    "tag": "willToLive"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Epilektoi_Implacability"
+    }
+  }
+}

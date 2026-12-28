@@ -1,0 +1,127 @@
+{
+  "_id": "dZZuixtKoRlo9sK0",
+  "_key": "!items!dZZuixtKoRlo9sK0",
+  "name": "Form of Thunder",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "wbzsktBCZItAZ9aH",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "spark-of-battle",
+    "level": 6,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Spark of Battle (Stance)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>The initiator learns to unlock their body’s natural limiters, unleashing a roiling surge of energy that suffuses their entire being. While in this stance, the initiator’s body is dangerous to be near, dealing 2d6 electricity and 2d6 sonic damage to any enemy who enters a square adjacent to the initiator. In addition, all melee attacks made by the initiator deal an additional 1d6 electricity damage and 1d6 sonic damage. This is a supernatural maneuver.</p>",
+      "summary": "Enter a stance that causes your body to vibrate with the power of an unleashed thunderstorm."
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "15",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "ioHB4QnwA3Zm43sW": {
+        "_id": "ioHB4QnwA3Zm43sW",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "qhc3uvFR": {
+        "text": "Enemies entering an adjacent square take @Damage[2d6;types=electric]{2d6 electricity} and @Damage[2d6;types=sonic]{2d6 sonic damage}.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Form_of_Thunder",
+      "attackOptions": {
+        "DmeREsiD": {
+          "always": true,
+          "label": "Electricity",
+          "dice": {
+            "count": "1",
+            "size": "6"
+          },
+          "damageTypes": [
+            "electric"
+          ],
+          "types": [
+            "mwak"
+          ]
+        },
+        "uGijQpLR": {
+          "always": true,
+          "label": "Sonic",
+          "dice": {
+            "count": "1",
+            "size": "6"
+          },
+          "damageTypes": [
+            "sonic"
+          ],
+          "types": [
+            "mwak"
+          ],
+          "quiet": true
+        }
+      }
+    }
+  }
+}

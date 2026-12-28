@@ -1,0 +1,175 @@
+{
+  "_id": "uhw9pXD2GeMf3tW9",
+  "_key": "!items!uhw9pXD2GeMf3tW9",
+  "name": "Kipchak",
+  "type": "class",
+  "img": "icons/skills/melee/weapons-crossed-swords-black-gray.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "prestige",
+    "tag": "kipchak",
+    "hd": 10,
+    "bab": "high",
+    "skillsPerLevel": 4,
+    "savingThrows": {
+      "fort": {
+        "value": "low"
+      },
+      "ref": {
+        "value": "low"
+      },
+      "will": {
+        "value": "high"
+      }
+    },
+    "classSkills": [
+      "acrobatics",
+      "diplomacy",
+      "intimidate",
+      "knowledge.arcana",
+      "spellcraft",
+      "stealth"
+    ],
+    "description": {
+      "value": "<p>Thundering through the battlefield with glowing essence and shining steel, the kipchak is a force to be reckoned with. Clad in mystical veils, they walk the path of war with wellearned arrogance, knowing that few foes can stand up to their akashic might.</p>\n<p><strong>Hit Die:</strong> d10</p>\n<p><strong>Requirements:</strong></p>\n<ul><li><strong>Skills:</strong> Acrobatics 5 ranks, Knowledge (Martial) 3 ranks, Knowledge (Arcana) 3 ranks</li><li><strong>Feats:</strong> Clashing Essence, Flow of Battle</li><li><strong>Veilweaving:</strong> Ability to shape two Enhanced veil Enhanced (weapon) veils.</li><li><strong>Maneuvers:</strong> Ability to initiate 2nd level maneuvers, including at least one stance.</li></ul>\n<p><strong>Class Skills:</strong> The kipchak's class skills (and the key ability for each skill) are Acrobatics (Dex), Diplomacy (Cha), Intimidate (Cha), Knowledge (arcana) (Int), Spellcraft (Int), and Stealth (Dex).</p>\n<p><strong>Skill Points per Level:</strong> 4 + Int modifier.</p><h3>Weapon and Armor Proficiency</h3><p>The kipchak gains no new weapon or armor proficiencies.</p>"
+    },
+    "sources": [
+      {
+        "title": "Apocryphal Disciplines — Intoxicating Petal",
+        "pages": "15-17",
+        "publisher": "Studio M—"
+      }
+    ],
+    "links": {
+      "supplements": [
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.eaeV3jBs5t4Vib0S"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.iOFIsfl0wlb3LFuW"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.1Gc84RkbaSNgVTS0"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.DIvsARd5Xf2KCjWE"
+        },
+        {
+          "level": 2,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.L20X5SIdNMnPOtiT"
+        },
+        {
+          "level": 3,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.d9cD5pa9TRqIPZXV"
+        },
+        {
+          "level": 5,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.nUFTD0w5jYKCTHRb"
+        },
+        {
+          "level": 6,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.u9tcYEkT9dDAhMBN"
+        },
+        {
+          "level": 9,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.FKKLbBTK0Cw4Q8bH"
+        },
+        {
+          "level": 10,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.y84aFr9oqF3HOQhc"
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Kipchak",
+      "sourcebook": "merritt-pow.apocryphal-disciplines-intoxicating-petal",
+      "initiator": {
+        "level": {
+          "delta": {
+            "1": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "2": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "3": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 0
+              }
+            },
+            "4": {
+              "maneuvers": {
+                "known": 2,
+                "readied": 1,
+                "stances": 1
+              }
+            },
+            "5": {
+              "maneuvers": {
+                "known": 2,
+                "readied": 1,
+                "stances": 1
+              }
+            },
+            "6": {
+              "maneuvers": {
+                "known": 3,
+                "readied": 2,
+                "stances": 2
+              }
+            },
+            "7": {
+              "maneuvers": {
+                "known": 3,
+                "readied": 2,
+                "stances": 2
+              }
+            },
+            "8": {
+              "maneuvers": {
+                "known": 4,
+                "readied": 2,
+                "stances": 2
+              }
+            },
+            "9": {
+              "maneuvers": {
+                "known": 4,
+                "readied": 3,
+                "stances": 2
+              }
+            },
+            "10": {
+              "maneuvers": {
+                "known": 5,
+                "readied": 3,
+                "stances": 3
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

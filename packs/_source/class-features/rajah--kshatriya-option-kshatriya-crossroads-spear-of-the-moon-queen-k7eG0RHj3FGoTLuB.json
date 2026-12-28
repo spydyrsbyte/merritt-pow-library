@@ -1,0 +1,46 @@
+{
+  "_id": "k7eG0RHj3FGoTLuB",
+  "_key": "!items!k7eG0RHj3FGoTLuB",
+  "name": "Spear of the Moon Queen",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "CtEIjRe1nM9a8SgA",
+  "sort": 6007000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "spearOfTheMoonQueen",
+    "description": {
+      "value": "<p>Once per round when one of the kshatriya's entitled allies is targeted by an attack, make an attack of opportunity against that target before the attack is rolled. If the kshatriya burns their martial focus as part of using this ability, it does not count against their once per round use of this ability and does not require a use of one of their attacks of opportunity. This attack is made through the entitled ally, and is treated as if it was made using the kshatriya's vassalage ability. The kshatriya must be able to legally attack the target with whatever weapons they are wielding at the time they use this ability. A target must be within the allies reach to retaliate with a melee weapon, or within the range of the kshatriya's ranged weapon. If the kshatriya hits with this attack, in addition to the attack's normal effects, the target must roll twice when making the provoking attack, taking the lower result. If this result is a critical threat, they must roll twice and take the lowest result on the confirmation roll as well.</p>"
+    },
+    "tags": [
+      "Kshatriya Crossroads"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

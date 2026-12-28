@@ -1,0 +1,49 @@
+{
+  "_id": "1nVpgwsORmEX8tfo",
+  "_key": "!items!1nVpgwsORmEX8tfo",
+  "name": "Arcane Recovery",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FqozexpMaXYlMZUD",
+  "sort": 6022000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "minute",
+      "value": "1",
+      "end": "initiative"
+    },
+    "changes": {
+      "hmCvUx4T": {
+        "_id": "hmCvUx4T",
+        "formula": "2",
+        "target": "cl",
+        "type": "circumstance"
+      }
+    },
+    "tag": "arcaneRecoveryBuff",
+    "description": {
+      "value": "<p>+2 circumstance bonus to caster level on the next arcane spell.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "attackOptions": {
+        "next": {
+          "always": true,
+          "quiet": true,
+          "spells": true,
+          "any": true,
+          "spellKinds": [
+            "arcane"
+          ],
+          "once": true
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "_id": "8587qW6VM71H0ejV",
+  "_key": "!items!8587qW6VM71H0ejV",
+  "name": "Beastskin",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5203000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 12th level, when entering a bloodrage, you can cause your skin to grow thicker and more bestial. Your damage reduction from your bloodrager levels increases by 2, but it can be bypassed with silver weapons. Your natural attacks (including unarmed strikes) are then treated as silver for the purpose of overcoming damage reduction.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "contextNotes": {
+      "iJLE76ivz0YVz0Zb": {
+        "target": "melee",
+        "text": "Natural attacks and unarmed strikes count as silver."
+      }
+    },
+    "dr": [
+      {
+        "formula": "2",
+        "types": [
+          "silver"
+        ]
+      }
+    ],
+    "tags": [
+      "12th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.iTkQBvvymCzZeyCR"
+        ],
+        "not": []
+      }
+    }
+  }
+}

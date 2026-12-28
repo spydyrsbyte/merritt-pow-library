@@ -1,0 +1,102 @@
+{
+  "_id": "8xSkpzSCJjW73Yiv",
+  "_key": "!items!8xSkpzSCJjW73Yiv",
+  "name": "Shepherd the Flock",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "RoWyA6lRaJ8NpQKR",
+  "sort": 608000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>Those under his care must be protected; a credo of the battle templar. At 6th level, the battle templar's spells take on a defensive nature as he casts them to protect himself and his allies. Whenever he casts a spell through his Reach of the Divine class feature, the target also gains a +4 sacred or profane (alignment dependent) bonus to their AC for one minute (multiple uses of this ability do not increase the duration or the protection of this ability).</p>"
+    },
+    "associations": {
+      "classes": [
+        "Battle Templar"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "139-141",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "1MfwjxWgI2LFLSNc": {
+        "_id": "1MfwjxWgI2LFLSNc",
+        "name": "Shepherd the Flock",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "touch"
+        },
+        "target": {
+          "value": "target of Reach of the Divine"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "ahpCDNgK": {
+        "_id": "ahpCDNgK",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "shepherdTheFlock"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Battle_Templar",
+      "use": {
+        "1MfwjxWgI2LFLSNc": {
+          "to": "target",
+          "selfToo": true,
+          "choose": [
+            {
+              "name": "Sacred",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.DnLn2vlk3yPZcGyN"
+                }
+              ]
+            },
+            {
+              "name": "Profane",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.2cFu939VQfdCxNVD"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

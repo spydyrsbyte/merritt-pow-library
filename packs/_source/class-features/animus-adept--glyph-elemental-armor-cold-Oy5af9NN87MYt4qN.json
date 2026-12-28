@@ -1,0 +1,58 @@
+{
+  "_id": "Oy5af9NN87MYt4qN",
+  "_key": "!items!Oy5af9NN87MYt4qN",
+  "name": "Glyph: Elemental Armor (Cold)",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "7DcpxXI1BsH1NCwk",
+  "sort": 6021000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "actions": {
+      "iIu9weupT6VX8Evs": {
+        "_id": "iIu9weupT6VX8Evs",
+        "name": "Strike Back",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "touch"
+        },
+        "target": {
+          "value": "creature that hit you in melee"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "2d6",
+              "types": [
+                "cold"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "tag": "glyphElementalArmorCold",
+    "description": {
+      "value": "<p>Creatures that hit with a melee attack take energy damage.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

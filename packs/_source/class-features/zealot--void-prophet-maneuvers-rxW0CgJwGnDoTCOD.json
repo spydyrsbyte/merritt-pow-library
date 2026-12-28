@@ -1,0 +1,123 @@
+{
+  "_id": "rxW0CgJwGnDoTCOD",
+  "_key": "!items!rxW0CgJwGnDoTCOD",
+  "name": "Maneuvers (Void Prophet)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Ycpy5Uh4mFORBh5V",
+  "sort": 6007000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "WcYIAECQyICJwJMT": {
+        "_id": "WcYIAECQyICJwJMT",
+        "name": "Recover a Maneuver",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "Lf70HBydj3gaqoZr": {
+        "_id": "Lf70HBydj3gaqoZr",
+        "name": "Recover Maneuvers from the Trigger",
+        "sort": 100000,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "TEs7HZatLubkWsEA": {
+        "_id": "TEs7HZatLubkWsEA",
+        "name": "Recover on an Unwilling Creature",
+        "sort": 200000,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "NlC9jbCy": {
+        "_id": "NlC9jbCy",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "maneuvers",
+    "showInCombat": true,
+    "description": {
+      "value": "<p><strong>Maneuvers</strong></p><p>A void prophet loses access to the Golden Lion and Solar Wind disciplines and adds Cursed Razor and Riven Hourglass to her list of available disciplines. She gains Spellcraft as a class skill. She otherwise learns, readies, and initiates maneuvers as a standard zealot.</p><p><em>This ability alters maneuvers.</em></p><p><strong>Maneuvers Readied</strong></p><p>Instead of recovering maneuvers like a standard zealot, a void prophet recovers one expended maneuver whenever she adds an unwilling creature to her collective, and recovers expended maneuvers equal to her void prophet initiation modifier (minimum 2) whenever a member of her collective is reduced to 0 or fewer hit points. Alternately, the void prophet may focus inwards, meditating and recovering a single maneuver as a standard action.</p><p><em>This ability alters maneuvers readied.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "WcYIAECQyICJwJMT": {
+          "recover": 1,
+          "recoverOnly": true
+        },
+        "Lf70HBydj3gaqoZr": {
+          "recover": "max(2, @initiation)",
+          "note": "Instead of recovering maneuvers like a standard zealot, a void prophet recovers one expended maneuver whenever she adds an unwilling creature to her collective, and recovers expended maneuvers equal to her void prophet initiation modifier (minimum 2) whenever "
+        },
+        "TEs7HZatLubkWsEA": {
+          "recover": 1,
+          "note": "When you add an unwilling creature to your collective."
+        }
+      }
+    }
+  }
+}

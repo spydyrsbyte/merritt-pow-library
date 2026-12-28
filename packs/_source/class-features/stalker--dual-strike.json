@@ -1,0 +1,86 @@
+{
+  "_id": "lcDKpDc5aEhTx6bN",
+  "_key": "!items!lcDKpDc5aEhTx6bN",
+  "name": "Dual Strike",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U9qxHGiBL6aGnHAq",
+  "sort": 1009000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>Once per day at 10th level, the stalker's deadly skill in combat improves, allowing him to initiate two martial strikes as a full round action. The strikes the stalker initiates must have an initiation action of one standard action, and he must have both strikes readied. Boosts may not be applied to a dual strike due to the need to concentrate on two separate martial movements. When a dual strike is used, the action must be declared beforehand when used, both strikes are resolved separately and are expended. At 14th level the character may use dual strike twice per day, and three times per day at 18th level.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "p8FImbQwS0KSlbrW": {
+        "_id": "p8FImbQwS0KSlbrW",
+        "name": "Dual Strike",
+        "sort": 0,
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "1"
+        }
+      }
+    },
+    "scriptCalls": {
+      "CnehGUBW": {
+        "_id": "CnehGUBW",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "uses": {
+      "per": "day",
+      "value": 1,
+      "maxFormula": "1 + gte(@class.unlevel, 14) + gte(@class.unlevel, 18)"
+    },
+    "tag": "dualStrike"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Stalker",
+      "use": {
+        "p8FImbQwS0KSlbrW": {
+          "initiate": {
+            "types": [
+              "strike"
+            ],
+            "standard": true,
+            "count": 2
+          },
+          "note": "Boosts cannot be applied to a dual strike."
+        }
+      }
+    }
+  }
+}

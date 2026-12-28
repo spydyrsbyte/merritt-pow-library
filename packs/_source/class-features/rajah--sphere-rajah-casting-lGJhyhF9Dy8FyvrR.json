@@ -1,0 +1,33 @@
+{
+  "_id": "lGJhyhF9Dy8FyvrR",
+  "_key": "!items!lGJhyhF9Dy8FyvrR",
+  "name": "Casting",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "TuKmubBE7ZBIpt8B",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "casting",
+    "description": {
+      "value": "<p>The sphere rajah may combine spheres and talents to create magical effects. The sphere rajah is considered a Mid-Caster. (Note: All casters gain 2 bonus talents and may select a Casting Tradition the first time they gain the casting class feature.)</p><p><em>This replaces the rajah's veilweaving and essence pool class features.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

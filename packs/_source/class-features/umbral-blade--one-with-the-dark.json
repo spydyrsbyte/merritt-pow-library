@@ -1,0 +1,123 @@
+{
+  "_id": "OHi3WHoyqGeYM5Ta",
+  "_key": "!items!OHi3WHoyqGeYM5Ta",
+  "name": "One with the Dark",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "GFGdZ9PZ9rGt7LnH",
+  "sort": 1009000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>Upon reaching 10th level, the umbral blade's bond to the Plane of Shadow is complete, as the shadow that he controls consumes him, reshaping him as a being of that world. The shadowy, alien force that has been intruding into his own mind has formed an understanding at last, and the danger to the umbral blade's sanity is gone. The character's type changes to Outsider (native), and he gains the benefits of being in his <em>Embrace the Shadows</em> stance at all times (he loses <em>Embrace the Shadows</em> as a stance and gains its abilities and his shadow consumption abilities as racial traits instead, without fear of sanity loss). Additionally, he gains cold resistance of 10 and DR 10/silver. He is considered a native of both his home plane and of the Plane of Shadow.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Umbral Blade"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "149-151",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "6TXnjNgv": {
+        "_id": "6TXnjNgv",
+        "formula": "2 * @class.unlevel * eq(@dFlags.embraceTheShadows.initiator, 0)",
+        "target": "skill.intimidate",
+        "type": "profane"
+      },
+      "C4W3woP8": {
+        "_id": "C4W3woP8",
+        "formula": "2 * eq(@dFlags.embraceTheShadows.initiator, 0)",
+        "target": "nac",
+        "type": "untyped"
+      },
+      "Nvr8rzkm": {
+        "_id": "Nvr8rzkm",
+        "formula": "2 * eq(@dFlags.embraceTheShadows.initiator, 0)",
+        "target": "allSavingThrows",
+        "type": "profane"
+      },
+      "TTpdyZeE": {
+        "_id": "TTpdyZeE",
+        "formula": "2 * @class.unlevel * eq(@dFlags.embraceTheShadows.initiator, 0)",
+        "target": "skill.stealth",
+        "type": "profane"
+      },
+      "NhXAHRNt": {
+        "_id": "NhXAHRNt",
+        "formula": "gte(@class.unlevel, 4) * (@initiation - @abilities.con.mod) * @attributes.hd.total * eq(@dFlags.embraceTheShadows.initiator, 0)",
+        "target": "mhp",
+        "type": "untyped"
+      },
+      "BiyXEzQR": {
+        "_id": "BiyXEzQR",
+        "formula": "gte(@class.unlevel, 4) * (@initiation - @abilities.con.mod) * eq(@dFlags.embraceTheShadows.initiator, 0)",
+        "target": "fort",
+        "type": "untyped"
+      }
+    },
+    "contextNotes": {
+      "CHiBBz7EezFSeB6S": {
+        "target": "skill.handleAnimal",
+        "text": "Fails automatically."
+      }
+    },
+    "eres": [
+      {
+        "formula": "10",
+        "types": [
+          "cold"
+        ]
+      }
+    ],
+    "dr": [
+      {
+        "formula": "10",
+        "types": [
+          "silver"
+        ]
+      }
+    ],
+    "scriptCalls": {
+      "q5snnw4g": {
+        "_id": "q5snnw4g",
+        "name": "Save DC",
+        "value": "if (actor.itemTypes.buff.some((buff) => buff.isActive && buff.system.tag === \"embraceTheShadows\")) return;\nconst [, maneuver, bonuses] = args;\nif (maneuver.actor === actor && [\"steel-serpent\", \"thrashing-dragon\", \"veiled-moon\"].includes(maneuver.system.discipline)) bonuses.push(2);",
+        "category": "merritt-qol-custom"
+      }
+    },
+    "tag": "oneWithTheDark"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Umbral_Blade"
+    },
+    "merritt-qol": {
+      "scriptHooks": {
+        "q5snnw4g": {
+          "hook": "merritt-pow.maneuverDC",
+          "runOn": "user"
+        }
+      }
+    }
+  }
+}

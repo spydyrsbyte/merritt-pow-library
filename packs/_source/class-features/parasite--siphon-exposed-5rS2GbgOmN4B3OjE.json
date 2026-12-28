@@ -1,0 +1,34 @@
+{
+  "_id": "5rS2GbgOmN4B3OjE",
+  "_key": "!items!5rS2GbgOmN4B3OjE",
+  "name": "Siphon: Exposed",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "rvhJENF9fQMsvqM9",
+  "sort": 6010000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "changes": {
+      "p8AwZ9Ar": {
+        "_id": "p8AwZ9Ar",
+        "formula": "-@item.level",
+        "target": "fort",
+        "type": "untyped"
+      }
+    },
+    "tag": "siphonExposed",
+    "description": {
+      "value": "<p>The target takes a penalty to fortitude saving throws</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

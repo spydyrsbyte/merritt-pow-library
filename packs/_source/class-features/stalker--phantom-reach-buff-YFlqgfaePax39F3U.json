@@ -1,0 +1,25 @@
+{
+  "_id": "YFlqgfaePax39F3U",
+  "_key": "!items!YFlqgfaePax39F3U",
+  "name": "Phantom Reach",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U9qxHGiBL6aGnHAq",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "turn",
+      "end": "turnEnd"
+    },
+    "tag": "phantomReach",
+    "description": {
+      "value": "<p>The next melee martial strike this turn has a range of close (25 feet + 5 feet per 2 levels).</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

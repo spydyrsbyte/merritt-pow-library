@@ -1,0 +1,143 @@
+{
+  "_id": "JarAlNvPfQ4o99Ig",
+  "_key": "!items!JarAlNvPfQ4o99Ig",
+  "name": "Soaring Falcon Flurry",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "wbzsktBCZItAZ9aH",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "spark-of-battle",
+    "level": 7,
+    "prerequisite": 0,
+    "descriptors": [
+      "Sonic"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Spark of Battle (Strike) [Sonic]</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>Leaping into the air, the initiator unleashes a flurry of attacks that rend the air with such force they launch a concussive blast of energy outwards. The initiator must make a DC 20 Acrobatics check as part of this maneuver; if successful, they may make a single ranged touch attack against an opponent within 30 feet, dealing 5d6 sonic damage and staggering the opponent for 1d4 rounds unless the opponent succeeds at a Fortitude save (DC 17 + initiation modifier). For every 5 points by which they exceed the Acrobatics DC to perform this maneuver, the initiator can make an additional such ranged touch attack against a different target (to a maximum of 6 total attacks against 6 targets). Succeeding at the saving throw to resist this maneuver negates the staggered condition and reduces the damage dealt by half. Multiple instances of this effect overlap, but do not stack.</p>\n<p><strong>Special: </strong>If the initiator has the Spark of Inspiration feat, they may spend an additional stamina point when activating this maneuver to treat the result of the d20 roll on the Acrobatics check as a 15.</p>",
+      "summary": "Leaping into the air, you unleash a flurry of attacks that send rippling shockwaves through the air."
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "17",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "xDz01Wx8mdNvwt7b": {
+        "_id": "xDz01Wx8mdNvwt7b",
+        "name": "Initiate",
+        "activation": {
+          "type": "standard",
+          "cost": 1,
+          "unchained": {
+            "type": "action",
+            "cost": 2
+          }
+        },
+        "actionType": "rsak",
+        "touch": true,
+        "damage": {
+          "parts": [
+            {
+              "formula": "5d6",
+              "types": [
+                "sonic"
+              ]
+            }
+          ]
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "One creature"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "save": {
+          "type": "fort",
+          "dc": "@initiator.dc",
+          "description": "half and negates staggered"
+        }
+      }
+    },
+    "check": {
+      "skill": "acrobatics",
+      "bonus": ""
+    },
+    "effects": {
+      "aPUmsFHl": {
+        "name": "Staggered, 1d4 rounds",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Staggered (Soaring Falcon Flurry)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1d4",
+              "end": "initiative"
+            },
+            "conditions": [
+              "staggered"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Soaring_Falcon_Flurry",
+      "attackOptions": {
+        "N7r2RzGP": {
+          "any": true,
+          "label": "Additional attacks (one per 5 points above DC 20)",
+          "amount": "5",
+          "attacks": "@amount"
+        }
+      }
+    }
+  }
+}

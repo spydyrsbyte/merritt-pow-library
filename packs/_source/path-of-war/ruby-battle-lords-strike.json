@@ -1,0 +1,67 @@
+{
+  "_id": "dBV0AKRx1jomNFGy",
+  "_key": "!items!dBV0AKRx1jomNFGy",
+  "name": "Ruby Battle Lord's Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "Kagt8jFaGOAhhcA4",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "scarlet-throne",
+    "level": 7,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Scarlet Throne (Strike)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Two Scarlet Throne maneuver</p>\n<p><strong>Initiation Action</strong> 1 full round action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>Perfection in combat is the true goal of any disciple of Scarlet Throne, and to become a true master of this discipline is to know how to strike perfectly with each and every attack. The disciple initiating Ruby Battle Lord’s Strike must make a full attack against a target, each attack using his full base attack bonus with a +2 insight bonus instead of the normal -5 reduction of each consecutive attacks (i.e. an initiator with a base attack bonus of +16, who normally has four attacks in a full attack action, would make each attack using this maneuver using his full +16 base attack bonus with a +2 insight bonus in addition).</p>",
+      "summary": "Make a full attack at a single target using full base attack bonus for each attack with a +2 insight bonus."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "88",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "2",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "full",
+      "attacks": "",
+      "fullAttack": true,
+      "sameBonus": true,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Ruby_Battle_Lord's_Strike"
+    }
+  }
+}

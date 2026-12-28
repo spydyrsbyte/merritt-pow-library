@@ -1,0 +1,46 @@
+{
+  "_id": "CTDc1PAJEwX7uSPB",
+  "_key": "!items!CTDc1PAJEwX7uSPB",
+  "name": "Maneuvers (Gunsmoke Mystic)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "2acOrB2cPdbM2b7H",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "tag": "maneuvers",
+    "description": {
+      "value": "<p>The disciplines available to a gunsmoke mystic are Elemental Flux, Riven Hourglass, Shattered Mirror, Solar Wind, Tempest Gale, and Veiled Moon. In addition, she always treats firearms as discipline weapons for the disciplines available to her as a gunsmoke mystic. A gunsmoke mystic gains Sleight of Hand as a class skill. She otherwise learns, readies, and initiates maneuvers as a standard mystic.</p><p><em>This ability alters maneuvers.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "disciplines": {
+        "list": [
+          "elemental-flux",
+          "riven-hourglass",
+          "shattered-mirror",
+          "solar-wind",
+          "tempest-gale",
+          "veiled-moon"
+        ]
+      }
+    }
+  }
+}

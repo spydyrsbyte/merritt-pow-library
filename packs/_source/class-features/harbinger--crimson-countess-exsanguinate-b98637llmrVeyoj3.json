@@ -1,0 +1,79 @@
+{
+  "_id": "b98637llmrVeyoj3",
+  "_key": "!items!b98637llmrVeyoj3",
+  "name": "Exsanguinate",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "uxiPmECGmwJQOljC",
+  "sort": 6007000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "wf9gnt0zkB5saqsv": {
+        "_id": "wf9gnt0zkB5saqsv",
+        "name": "Exsanguinate",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "1"
+        },
+        "actionType": "save",
+        "save": {
+          "type": "fort",
+          "dc": "10 + floor(@class.unlevel / 2) + @abilities.int.mod",
+          "description": "negates"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "13d6",
+              "types": [
+                "untyped"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "uses": {
+      "per": "combat",
+      "value": 3,
+      "maxFormula": "1"
+    },
+    "tag": "exsanguinate",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>Starting at 20th level, if the crimson countess has at least 10 Vitae points stored, she can activate this ability as a standard action, choosing a single creature she has Claimed. That creature must succeed at a Fortitude save (DC 10 + 1/2 the crimson countess' class level + the crimson countess' initiation modifier) or die. On a successful save, the target instead takes 13d6 points of damage. If the target dies from this ability, the crimson countess heals a number of hit points equal to 1/2 her normal hp maximum. This ability is a death effect. A crimson countess may only use this ability once per encounter.</p><p><em>This ability replaces dark focus.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

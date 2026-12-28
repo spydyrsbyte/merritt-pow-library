@@ -1,0 +1,101 @@
+{
+  "_id": "mBq0Cit9EjyWzke5",
+  "_key": "!items!mBq0Cit9EjyWzke5",
+  "name": "Tactical Assistance",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U0EWqhojOpVLboqG",
+  "sort": 811000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 8th level, the warlord's gift for helping his allies in combat improves. The character may use the Aid Another action for any single ally within 30-ft. of his position as a move action, and when he successfully uses the aid another action, it affects all allies within 30 feet.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "ZF7wXvSJTWA8m7fl": {
+        "_id": "ZF7wXvSJTWA8m7fl",
+        "name": "Aid Another",
+        "sort": 0,
+        "activation": {
+          "type": "move"
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "allies within 30 ft."
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "XLeDqB42": {
+        "_id": "XLeDqB42",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "tacticalAssistance"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Warlord",
+      "use": {
+        "ZF7wXvSJTWA8m7fl": {
+          "to": "allies",
+          "feet": 30,
+          "notSelf": true,
+          "choose": [
+            {
+              "name": "Attack",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.KZSZy0x70lTR1djs"
+                }
+              ]
+            },
+            {
+              "name": "Armor Class",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.b8nWsBuaJPazldG0"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

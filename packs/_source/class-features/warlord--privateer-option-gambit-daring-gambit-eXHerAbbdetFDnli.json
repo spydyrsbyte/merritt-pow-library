@@ -1,0 +1,58 @@
+{
+  "_id": "eXHerAbbdetFDnli",
+  "_key": "!items!eXHerAbbdetFDnli",
+  "name": "Daring Gambit",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "vHWKBSjla4qeG7Jq",
+  "sort": 6017000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "daringGambit",
+    "description": {
+      "value": "<p>The privateer learns one warlord gambit (see the warlord class feature), using his privateer initiation modifier instead of his Charisma modifier for any relevant bonuses. In addition, whenever the privateer succeeds on a gambit, he and each other ally within 30 feet recover one expended maneuver. This ploy can be taken multiple times; each additional time it is taken, the privateer learns one new gambit.</p>"
+    },
+    "tags": [
+      "Gambit"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": true,
+        "requires": [
+          "Compendium.merritt-pow-library.archetypes.Item.bOaJCSQlQ3eSc3fj"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

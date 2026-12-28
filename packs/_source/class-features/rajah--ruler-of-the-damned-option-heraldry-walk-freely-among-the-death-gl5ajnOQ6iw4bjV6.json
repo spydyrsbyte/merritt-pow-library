@@ -1,0 +1,59 @@
+{
+  "_id": "gl5ajnOQ6iw4bjV6",
+  "_key": "!items!gl5ajnOQ6iw4bjV6",
+  "name": "Walk Freely Among The Death",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "xiE2Ex8cBN1Ioqab",
+  "sort": 6007000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "iIYRCrqDBBKqSiFJ": {
+        "target": "skill.diplomacy",
+        "text": "They are less likely to openly attack you without reason and you gain a +5 bonus on Diplomacy and Intimidate checks made against them."
+      },
+      "49XxitumZGAIMnDe": {
+        "target": "skill.intimidate",
+        "text": "They are less likely to openly attack you without reason and you gain a +5 bonus on Diplomacy and Intimidate checks made against them."
+      }
+    },
+    "tag": "walkFreelyAmongTheDeath",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>Benefit: Mindless undead have their starting attitudes towards you and your allies within your presence increased to Indifferent and will not actively try to attack you or inflict harm upon you unless threatened by you or your allies or if ordered to by an intelligent creature that controls them. If you leave the presence of your allies, mindless undead return to their normal starting attitude towards that ally (normally Hostile).</p><p>Additionally, intelligent undead notice and respect your divine right to rule. They are less likely to openly attack you without reason and you gain a +5 bonus on Diplomacy and Intimidate checks made against them.</p><table><tr><th>If the ruler of the dead shapes The Risen Dead veil, when they entitle a corpse using that veil the corpse risen by that veil follows the rules for that veil rather than those of their entitle the damned class feature. The created undead can be still entitled with their other veils, as per the entitle the damned feature, but if The Risen Dead is removed or suppressed the undead creature stops being animated, as per the effects of that veil.</th></tr></table>"
+    },
+    "tags": [
+      "Heraldry"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.archetypes.Item.xIJI82m6aT83T6qr"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

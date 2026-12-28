@@ -1,0 +1,44 @@
+{
+  "_id": "32ElUGmPVbyYVN8c",
+  "_key": "!items!32ElUGmPVbyYVN8c",
+  "name": "Tactical Presence (Bannerman)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "XgjpP8QBGHq11XzD",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "tacticalPresence",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>This class feature functions as normal, but the bannerman gains additional presence choices.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

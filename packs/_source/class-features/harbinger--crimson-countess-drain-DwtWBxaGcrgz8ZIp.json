@@ -1,0 +1,58 @@
+{
+  "_id": "DwtWBxaGcrgz8ZIp",
+  "_key": "!items!DwtWBxaGcrgz8ZIp",
+  "name": "Drain",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "uxiPmECGmwJQOljC",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "dju2vxFog1fdlyT2": {
+        "_id": "dju2vxFog1fdlyT2",
+        "name": "Drain",
+        "sort": 0,
+        "activation": {
+          "type": "move"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "tag": "drain",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>If the crimson countess has at least 1 Vitae point stored, she can deal damage equal to her class level to each creature she has Claimed as a move action. If she has at least 2 Vitae points stored, she also heals 1d6 hp per creature she has Claimed when she uses this ability.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

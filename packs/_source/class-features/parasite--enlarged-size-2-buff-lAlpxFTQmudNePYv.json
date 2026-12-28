@@ -1,0 +1,44 @@
+{
+  "_id": "lAlpxFTQmudNePYv",
+  "_key": "!items!lAlpxFTQmudNePYv",
+  "name": "Enlarged Size II",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "rvhJENF9fQMsvqM9",
+  "sort": 6032000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "qrxy0jva": {
+        "_id": "qrxy0jva",
+        "formula": "2",
+        "target": "size",
+        "type": "untyped"
+      },
+      "UhaJy9CK": {
+        "_id": "UhaJy9CK",
+        "formula": "4",
+        "target": "str",
+        "type": "size"
+      },
+      "KT63zjmV": {
+        "_id": "KT63zjmV",
+        "formula": "-4",
+        "target": "dex",
+        "type": "size"
+      }
+    },
+    "tag": "enlargedSize2Buff",
+    "description": {
+      "value": "<p>Size category +2.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

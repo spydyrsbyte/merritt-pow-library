@@ -1,0 +1,33 @@
+{
+  "_id": "rCNQQaBVHfJlwFP4",
+  "_key": "!items!rCNQQaBVHfJlwFP4",
+  "name": "Grandiloquent Speech",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FojrbiF0WBFOuJ3o",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "grandiloquentSpeech",
+    "description": {
+      "value": "<p>At 3nd level the senator can select a veil that occupies the Voice slot from the list available to the fisherking. That veil is added to their class list and the senator gains the ability to shape it to the Voice slot. At 13th level they gain the ability to bind this veil. If the senator already has the ability to bind Voice veils from another source they instead select a second Voice veil and add it to their class list.</p><p><em>This ability replaces the heraldries gained at 3rd and 13th levels.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

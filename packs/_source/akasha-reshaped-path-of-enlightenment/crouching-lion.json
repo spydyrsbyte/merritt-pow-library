@@ -1,0 +1,118 @@
+{
+  "_id": "tkeA55mC6UMucUpZ",
+  "_key": "!items!tkeA55mC6UMucUpZ",
+  "name": "Crouching Lion",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "OZ69GPcKdT6rnoDF",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "roaring-mouse",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [
+      "Trick"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Roaring Mouse (Stance) [Trick]</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Prerequisites</strong> None</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>You move with a strange grace, befuddling your enemies. While maintaining this stance, any Roaring Mouse maneuvers with durations greater than instantaneous last for 1 round longer than normal (including the duration of effects or conditions imparted by these maneuvers). This increases by 1 additional round for every 6 initiator levels you have. The maneuver must be performed while you are in this stance, and if you leave it, this effect immediately ends.</p>\n<p>In addition, any creature you hit with a melee weapon (including natural weapons) becomes Tricked for a number of rounds equal to your initiation modifier. This stance's effect resolves after other effects relating to the attack (such as strikes or weapon properties).</p>",
+      "summary": "Increase the duration of your Roaring Mouse maneuvers, trick struck foes."
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "23",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "lfcCzahMDGCxPX37": {
+        "_id": "lfcCzahMDGCxPX37",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "TE3LPrAN": {
+        "name": "Tricked",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Tricked",
+          "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiation",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Tricked.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Crouching_Lion"
+    }
+  }
+}

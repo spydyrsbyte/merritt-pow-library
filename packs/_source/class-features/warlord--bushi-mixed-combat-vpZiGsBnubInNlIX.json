@@ -1,0 +1,44 @@
+{
+  "_id": "vpZiGsBnubInNlIX",
+  "_key": "!items!vpZiGsBnubInNlIX",
+  "name": "Mixed Combat",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "MRJQBBlnn6ZFZpRi",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "mixedCombat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 6th level, a bushi gains Mixed Combat as a bonus feat, even if he does not meet the prerequisites. In addition, the bushi is considered to be threatening all adjacent squares even if his weapon is sheathed, and can draw his weapon when making any attack (including attacks of opportunity).</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

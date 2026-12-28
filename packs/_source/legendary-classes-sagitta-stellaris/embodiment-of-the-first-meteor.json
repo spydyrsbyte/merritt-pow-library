@@ -1,0 +1,121 @@
+{
+  "_id": "dKvQOgdSDj4DgBqD",
+  "_key": "!items!dKvQOgdSDj4DgBqD",
+  "name": "Embodiment of the First Meteor",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "YDJlZSE7HncZnmpV",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "sagitta-stellaris",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sagitta Stellaris (Stance)</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Sagitta Stellaris maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>You are set ablaze with pure white light, and small shockwaves constantly emanate from you. You gain a fly speed of 60 feet with perfect maneuverability, or you can increase an existing fly speed by 30 feet with perfect maneuverability. At the start of each of your turns, you gain the ability to soar a number of times equal to half your initiation modifier (minimum 3), until the start of your next turn. Soaring makes you fly up to 30 feet in a straight line in any direction without provoking attacks of opportunity and is a free action. You can also soar without using an action immediately before the start of any creature's turn in initiative. Soaring extends one of your active trails, filling each space you move through with the effect of the trail which also spreads upwards and downwards as normal - these extensions from soaring only last 1 round, or when the trail they are extending ends, whichever comes first.</p>\n<p>Whenever one of your trails would end, a chain of explosions ripples along it, and all creatures and unattended objects of your choice in the trail take force damage equal to your initiator level before the trail dissipates.</p>\n<p>Finally, all your ranged attacks deal an additional 1d8 points of force damage, and when you initiate a [Rain] strike as a full-round action, you may make one additional ranged attack at your highest base attack bonus as part of it.</p>",
+      "summary": "Gain supreme flight, and the ability to fly in bursts between turns, leaving more trails in your wake. Your trails explode before they disappear, and your Rain strikes gain an extra attack."
+    },
+    "sources": [
+      {
+        "title": "Legendary Classes: Sagitta Stellaris",
+        "pages": "17",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "1GTHuUBNK0k8KSrW": {
+        "_id": "1GTHuUBNK0k8KSrW",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "changes": {
+      "XNEH13O1": {
+        "_id": "XNEH13O1",
+        "formula": "60",
+        "target": "flySpeed",
+        "type": "untyped"
+      }
+    },
+    "notes": {
+      "UssG0QXq": {
+        "text": "Ending trails deal @Damage[@initiator.level;types=force]{force damage}.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Embodiment_of_the_First_Meteor",
+      "attackOptions": {
+        "k69CCxkM": {
+          "always": true,
+          "dice": {
+            "count": "1",
+            "size": "8"
+          },
+          "damageTypes": [
+            "force"
+          ],
+          "types": [
+            "rwak",
+            "twak"
+          ],
+          "label": "Embodiment of the First Meteor"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "_id": "1w2rFYts78EEy7SO",
+  "_key": "!items!1w2rFYts78EEy7SO",
+  "name": "Dragon Rush",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "CxgX2S63C5iu5kxU",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "thrashing-dragon",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Thrashing Dragon (Boost)</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> 1 Thrashing Dragon maneuver</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> One round</p>\n<hr>\n<p>With the ferocity of a dragon, the disciple follows through a successful attack with a vicious kick to his foe to keep punishing the fool who would stand before the might of a Thrashing Dragon. Upon successfully striking a foe as part of an attack, martial strike, or a full attack, he may as a swift action use this maneuver to deliver a vicious kick at his full attack bonus with his unarmed strike. This attack inflicts an additional 3d6 points of damage.</p>",
+      "summary": "Upon a successful attack, make an immediate kick which inflicts an additional 3d6 points of damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "113",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "3d6",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Dragon_Rush"
+    }
+  }
+}

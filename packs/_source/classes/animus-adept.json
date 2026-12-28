@@ -1,0 +1,141 @@
+{
+  "_id": "FmMFPfsRXRiwpxOf",
+  "_key": "!items!FmMFPfsRXRiwpxOf",
+  "name": "Animus Adept",
+  "type": "class",
+  "img": "icons/skills/melee/weapons-crossed-swords-black-gray.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "prestige",
+    "tag": "animusAdept",
+    "hd": 8,
+    "bab": "med",
+    "skillsPerLevel": 2,
+    "savingThrows": {
+      "fort": {
+        "value": "low"
+      },
+      "ref": {
+        "value": "low"
+      },
+      "will": {
+        "value": "high"
+      }
+    },
+    "classSkills": [
+      "craft",
+      "knowledge.arcana",
+      "knowledge.dungeoneering",
+      "knowledge.engineering",
+      "knowledge.geography",
+      "knowledge.history",
+      "knowledge.local",
+      "knowledge.nature",
+      "knowledge.nobility",
+      "knowledge.planes",
+      "knowledge.religion",
+      "profession",
+      "spellcraft",
+      "useMagicDevice"
+    ],
+    "description": {
+      "value": "<p>Some martial disciples seek the power of raw arcane energies, known to those in martial circles as animus, and learn methods to channel it. Others are born with it and choose to bend it inwards for martial pursuits and become animus adepts, others dally with it while maintaining other professions before coming to embrace it as a source of raw arcane talent. Whatever the path that led to their discovery and mastery over their power, animus adepts are skilled warriors that are able to blend their talents with glyph manipulation and martial maneuver to produce a variety of wild effects that blur the line between what is magic and what is pure martial skill.</p>\n<p><strong>Hit Die: </strong>d8.</p>\n<p><strong>Requirements:</strong></p>\n<ul><li><strong>Skills: </strong>Knowledge (martial) 5 ranks, Spellcraft 5 ranks.</li><li><strong>Feats: </strong>Animus Healing.</li><li><strong>Initiating: </strong>Ability to initiate maneuvers, initiator level 5th.</li><li><strong>Special: </strong>Must possess an animus pool (either by a class feature or the Tap Animus feat).</li></ul>\n<p><strong>Class Skills:</strong> The animus adept's class skills are Craft (Int), Knowledge (all) (Int), Profession (Wis), Spellcraft (Int), and Use Magic Device (Cha).</p>\n<p><strong>Skill Ranks per Level: </strong>2 + Int modifier.</p>\n<p>The following are the class features of the animus adept.</p><h3>Weapon and Armor Proficiency</h3><p>Animus adepts gain no additional weapon or armor proficiencies.</p>"
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "64-67",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "links": {
+      "supplements": [
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.mBKUuqW4h6dnoWKj"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.IAoLkCA6rdAlZlVC"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.2wNfm4yjOwqEHN9Q"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.pietz5J0q7bF5RQ3"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.O2EfqBFJeASVKIf2"
+        },
+        {
+          "level": 2,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.4gCoEl6okSiiblRB"
+        },
+        {
+          "level": 4,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.KsSWcqTg4g0hgjBq"
+        },
+        {
+          "level": 5,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.8kKbKt5rO0eNDb7C"
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Animus_Adept",
+      "sourcebook": "merritt-pow.path-of-war-expanded",
+      "initiator": {
+        "level": {
+          "delta": {
+            "1": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "2": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 0
+              }
+            },
+            "3": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "4": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 1
+              }
+            },
+            "5": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 0
+              }
+            }
+          }
+        },
+        "animus": "mystic"
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "_id": "IEAf7WDPUIj2c2ts",
+  "_key": "!items!IEAf7WDPUIj2c2ts",
+  "name": "Arcane Edge",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FqozexpMaXYlMZUD",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "changes": {
+      "3R50tp41": {
+        "_id": "3R50tp41",
+        "formula": "@item.level",
+        "target": "attack",
+        "type": "insight"
+      }
+    },
+    "tag": "arcaneEdgeBuff",
+    "description": {
+      "value": "<p>Insight bonus on attack rolls equal to the spell's level.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

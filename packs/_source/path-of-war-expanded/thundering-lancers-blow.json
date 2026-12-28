@@ -1,0 +1,97 @@
+{
+  "_id": "WBgxBaAQblaogJeB",
+  "_key": "!items!WBgxBaAQblaogJeB",
+  "name": "Thundering Lancer's Blow",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "JAiZLBB2NhQyIKqf",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "piercing-thunder",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Piercing Thunder (Strike)</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> 3 Piercing Thunder maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>By leveling a heavy blow from your powerful weapon, you strike so hard to as to bring your opponent to their knees with this strike. Make a melee attack. If it hits, it deals weapon damage as normal plus an additional 12d6 points of damage, and you can make a bull rush attempt against the target as a free action. This bull rush attempt does not provoke an attack of opportunity, and you gain a bonus on your combat maneuver check equal to 1/2 your initiator level. If your bull rush attempt is successful, the target is knocked prone at the end of their movement.</p>",
+      "summary": "Your attack deals +12d6 damage, and you can make a bull rush attempt that also knocks the target prone."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "142",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "12d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "5Nup6dYp": {
+        "name": "Prone",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Prone (Thundering Lancer's Blow)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "conditions": [
+              "prone"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "O3ppNnQt": {
+        "text": "Free bull rush: [[1d20+@attributes.cmb.total+floor(@initiator.level/2)]]",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Thundering_Lancer's_Blow"
+    }
+  }
+}

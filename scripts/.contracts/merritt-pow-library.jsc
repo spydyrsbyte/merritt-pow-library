@@ -1,0 +1,9 @@
+{
+  ".name": "merritt-pow-library",
+  ".description": "First-party source contracts for Merritt POW Library. The module holds compendium packs and no source files.",
+  ".type": "project",
+  ".dependencies": [
+    "merritt-pow"
+  ],
+  ".sources": []
+}

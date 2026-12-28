@@ -1,0 +1,93 @@
+{
+  "_id": "89U0eeYaK5seycAr",
+  "_key": "!items!89U0eeYaK5seycAr",
+  "name": "Altered Penumbra",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "w71DiFEp1K9dDXI5",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "veiled-moon",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [
+      "Figment",
+      "Teleportation"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Veiled Moon (Counter) [Figment, Teleportation]</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> One Veiled Moon maneuver</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>Position is relative to the Veiled Moon disciple's thinking, and his position in the universe is mutable. Using these principles, the disciple may circumvent reality to remove himself from harms way when necessary. The initiator makes a Stealth check opposing the attacker's Perception check. If successful then the initiator may teleport to any spot within 10ft. away from his current position and leave a minor image duplicate of himself behind to take the attack of his foe in his place. Minor images created by this counter last for 1d4 rounds or until dispersed. This ability may be used to defend against spells and effects that directly target the initiator with an attack roll (such as ranged touch effects) or for those that allow for a Reflex save. If the attack would still encompass an area to where the initiator is teleporting (such as with the fireball spell he has not vacated), the initiator would still be struck by the attack.</p>",
+      "summary": "Make an opposed Stealth check opposing your attackers Perception check after their attack roll, if you are successful, teleport to any spot within 10-ft. away and leave a minor image to be hit in your place."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "118",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "l2GNKjxD8an6zN01": {
+        "_id": "l2GNKjxD8an6zN01",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "stealth",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Altered_Penumbra"
+    }
+  }
+}

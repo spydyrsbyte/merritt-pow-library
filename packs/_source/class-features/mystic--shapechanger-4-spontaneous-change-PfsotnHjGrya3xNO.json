@@ -1,0 +1,68 @@
+{
+  "_id": "PfsotnHjGrya3xNO",
+  "_key": "!items!PfsotnHjGrya3xNO",
+  "name": "Spontaneous Change",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5196000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "sp",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 4th level, when entering a bloodrage, you can cast a transmutation spell that affects only you as a swift action, provided that the spell’s normal casting time is 1 round or shorter. The spell lasts for as long as you continue bloodraging, regardless of the spell’s normal duration. You can use this ability only to cast bloodrager spells you know.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "actions": {
+      "Uo9yG1hbBKxOpnJV": {
+        "_id": "Uo9yG1hbBKxOpnJV",
+        "sort": 0,
+        "name": "Cast a Transmutation Spell",
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    },
+    "tags": [
+      "4th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.iTkQBvvymCzZeyCR"
+        ],
+        "not": []
+      }
+    }
+  }
+}

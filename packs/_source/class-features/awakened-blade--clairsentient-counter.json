@@ -1,0 +1,83 @@
+{
+  "_id": "mIM2URS1pQmGtkZn",
+  "_key": "!items!mIM2URS1pQmGtkZn",
+  "name": "Clairsentient Counter",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "uKZ4B2u7gVOYTfUl",
+  "sort": 710000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>By anticipating the attack before the attacker ever considers making it, the awakened blade using this martial technique may act faster than his opponent can even think. To use this ability, the character expends a readied maneuver and his psionic focus as an immediate action; the clairsentient counter is used in response to attack against him of any sort (be it a melee or ranged attack, spell, power, or other spell-like or supernatural effect) and grants the character a standard or move action that he must use as part of this counter. This movement occurs before the attack is resolved but after the attack is made.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Awakened Blade"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "137-139",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "Obg27QtJZbNCy3cJ": {
+        "_id": "Obg27QtJZbNCy3cJ",
+        "name": "Clairsentient Counter",
+        "sort": 0,
+        "activation": {
+          "type": "immediate"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "GNrus4qN": {
+        "_id": "GNrus4qN",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "clairsentientCounter"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Awakened_Blade",
+      "use": {
+        "Obg27QtJZbNCy3cJ": {
+          "needs": {
+            "tag": "psionicFocus",
+            "name": "Psionic Focus"
+          },
+          "ends": "psionicFocus",
+          "expend": {
+            "count": 1
+          },
+          "note": "A standard or move action, taken before the attack is resolved."
+        }
+      }
+    }
+  }
+}

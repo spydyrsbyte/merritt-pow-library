@@ -1,0 +1,48 @@
+{
+  "_id": "LFtxrcRMEhfBkGFA",
+  "_key": "!items!LFtxrcRMEhfBkGFA",
+  "name": "Stalwart (Warder)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "RxdDO0s67G2kHPu4",
+  "sort": 1211000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 12th level, a warder can use mental and physical resiliency to avoid certain attacks. If she makes a successful Fortitude or Will saving throw against an attack that has a reduced effect on a successful save, she instead avoids the effect entirely. A helpless warder does not gain the benefit of the stalwart ability.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "OEEteL0IryeiuMYM": {
+        "target": "fort",
+        "text": "Stalwart: a successful save against a reduced effect avoids it entirely."
+      },
+      "useOTeoaiHy8WLen": {
+        "target": "will",
+        "text": "Stalwart: a successful save against a reduced effect avoids it entirely."
+      }
+    },
+    "tag": "stalwart"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Warder"
+    }
+  }
+}

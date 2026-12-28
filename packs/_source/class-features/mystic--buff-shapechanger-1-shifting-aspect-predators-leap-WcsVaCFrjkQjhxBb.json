@@ -1,0 +1,29 @@
+{
+  "_id": "WcsVaCFrjkQjhxBb",
+  "_key": "!items!WcsVaCFrjkQjhxBb",
+  "name": "Predator's Leap",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5193000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p>A running jump needs no run-up.</p>"
+    },
+    "duration": {
+      "units": "perm"
+    },
+    "contextNotes": {
+      "ceROrTE8Joq6OJz9": {
+        "target": "skill.acrobatics",
+        "text": "Running jumps need no 10-foot run."
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

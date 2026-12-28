@@ -1,0 +1,69 @@
+{
+  "_id": "gcPGhsWqcnho8iWK",
+  "_key": "!items!gcPGhsWqcnho8iWK",
+  "name": "Lord of War",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "F74dANMyfMAOHfjW",
+  "sort": 6031000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The stalker adds Scarlet Throne or Piercing Thunder to his list of available disciplines. If he does not have that discipline's associated skill as a class skill, he gains it as a class skill. In addition, he gains a +2 competence bonus on checks with that skill. A stalker may select this stalker art once for each discipline.</p>"
+    },
+    "tag": "lordOfWar",
+    "tags": [
+      "Stalker Art"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {},
+    "merritt-qol": {
+      "picks": [
+        {
+          "id": "RwbZGkSQBx0Kkvey",
+          "level": null,
+          "name": "Discipline",
+          "filters": {
+            "tag": [
+              "Lord of War"
+            ],
+            "class": [
+              "Stalker"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        }
+      ],
+      "needs": {
+        "level": 0,
+        "repeat": [
+          1,
+          1
+        ],
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

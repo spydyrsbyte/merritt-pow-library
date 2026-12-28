@@ -1,0 +1,104 @@
+{
+  "_id": "FUXuaDKyH3dxVeLt",
+  "_key": "!items!FUXuaDKyH3dxVeLt",
+  "name": "Turtle Knight's Stance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "NYv2Jy0frkHmyirj",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "iron-tortoise",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Iron Tortoise (Stance)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> 2 Iron Tortoise Maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>By planting his feet, staying low to the ground with his shield at the ready, the martial disciple roots himself firmly in place, immoveable. While in this stance, the initiator may not move from his spot, but gains several benefits for doing so. He gains a circumstance bonus equal to his initiator level to CMD, he gains the improved uncanny dodge special ability (with a rogue level equal to his initiator level), and his shield bonus to AC improves by +4. Voluntarily moving beyond a 5-ft. step per round ends this stance automatically, but should he be moved not of his own violation, he retains the stance.</p>",
+      "summary": "Stance that makes you difficult to move, grants improved uncanny dodge, and improves shield bonus by +4 so long as you do not move."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "73",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "JXocnaFlCzc8uLi5": {
+        "_id": "JXocnaFlCzc8uLi5",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "changes": {
+      "StHDMqXr": {
+        "_id": "StHDMqXr",
+        "formula": "@initiator.level",
+        "target": "cmd",
+        "type": "circumstance"
+      },
+      "QDGN2Bl2": {
+        "_id": "QDGN2Bl2",
+        "formula": "4",
+        "target": "sac",
+        "type": "base"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Turtle_Knight's_Stance"
+    }
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "_id": "8mVp5XJiYWRFSi2T",
+  "_key": "!items!8mVp5XJiYWRFSi2T",
+  "name": "Medic's Expertise",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 105000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>As the medic gains experience, she picks up various useful tricks to help her be more effective at the job of saving her friends. At first level, the medic learns two expertises, and she learns a new expertise at second level and every even numbered level thereafter. Medic's expertise that apply to her use of her triage ability are marked with an asterisk *.</p>\n<p>Medic Expertise</p>\n<ul><li>@UUID[Compendium.merritt-pow-library.class-features.Item.u0efnqD338Lvo48u]{Adorned Hamsa}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.URhniCjZEnPZhBdP]{Agile Runner}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.AeuuLVqlgK0ZTy6y]{Applied Expertise}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.EaDqr8TGbgxricg9]{Bolstering Treatment}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.4JGfkF8AIAKQ0w6O]{Careful Healer}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.om6g5kpsliyeZA8f]{Combat Training}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.5AHLQXJsdQ6EJTQg]{Developed Immunity}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.aCDA61VTBPfPcyBC]{Distant Qi}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.M2aR6087QnwYRoXR]{Doctor's Advice}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.dkt2jFViUFBPvas8]{Emboldening Boost}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.ibyja38hAxSY9vM7]{First Responder}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.ldSmoW2pheqxmhzP]{Fortifying Touch}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.SEaOyKDFWjOI83Ag]{Greater Qi Control}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.wLT3r4YuiBQb6yqB]{Greater Qigong}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.eYJElwjgXLYqcMrE]{Invigorating Touch}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.EJjAXeHyCzPUm52B]{Martial Healer}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.ztyfuAZgcpiwE7EC]{Minor Veils}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.pqcji8n0WpWGt7E5]{Miracle Surgeon}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.JJKSFNYBD9XG60i1]{Neutralize Poison}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.Vos7FCbwkTABEsGB]{Poison Knowledge}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.ujCmEtp50CN5oNpj]{Pump Up}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.MOtwqcwEcuzYBoIM]{Recovering Touch}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.qzlQg8BPOWGnx9ld]{Recovering Touch, Improved}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.ZqfPI08XVf8FgT14]{Regroup}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.4XUbqCly66rfEgpj]{Revitalizing Touch}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.IxZErSLeTkOxzSXK]{Touch of the Dao}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.BBjY0HrSC1P48kq1]{Treasures of the Dao}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.IOdJix01k0UnK09e]{Treat Curse}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.O6EQfFaMIEwyEOUS]{Treat Disease}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.Z1nD2qGB5LSsCCMP]{Wrathful Healing}</li></ul>"
+    },
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Medic",
+        "pages": "2-7",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "medicsExpertise"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Medic"
+    },
+    "merritt-qol": {
+      "picks": [
+        {
+          "id": "06lTbyESlo4DAlcG",
+          "level": 1,
+          "name": "Medic's Expertise",
+          "filters": {
+            "tag": [
+              "Medic's Expertise"
+            ],
+            "class": [
+              "Medic"
+            ],
+            "pack": []
+          }
+        },
+        {
+          "id": "klH9g5eTR6fGEoVw",
+          "level": 1,
+          "name": "Medic's Expertise",
+          "filters": {
+            "tag": [
+              "Medic's Expertise"
+            ],
+            "class": [
+              "Medic"
+            ],
+            "pack": []
+          }
+        },
+        {
+          "id": "6Av5HMWHjyXHlFoz",
+          "level": 2,
+          "name": "Medic's Expertise",
+          "filters": {
+            "tag": [
+              "Medic's Expertise"
+            ],
+            "class": [
+              "Medic"
+            ],
+            "pack": []
+          }
+        },
+        {
+          "id": "gfJEXTTYQGPvPV0B",
+          "level": 4,
+          "name": "Medic's Expertise",
+          "filters": {
+            "tag": [
+              "Medic's Expertise"
+            ],
+            "class": [
+              "Medic"
+            ],
+            "pack": []
+          }
+        },
+        {
+          "id": "lCi6uFlgRiZIpNAe",
+          "level": 6,
+          "name": "Medic's Expertise",
+          "filters": {
+            "tag": [
+              "Medic's Expertise"
+            ],
+            "class": [
+              "Medic"
+            ],
+            "pack": []
+          }
+        },
+        {
+          "id": "AQ3BYoB7JbHGseaQ",
+          "level": 8,
+          "name": "Medic's Expertise",
+          "filters": {
+            "tag": [
+              "Medic's Expertise"
+            ],
+            "class": [
+              "Medic"
+            ],
+            "pack": []
+          }
+        },
+        {
+          "id": "mzMB8u4taNFAjI22",
+          "level": 10,
+          "name": "Medic's Expertise",
+          "filters": {
+            "tag": [
+              "Medic's Expertise"
+            ],
+            "class": [
+              "Medic"
+            ],
+            "pack": []
+          }
+        },
+        {
+          "id": "tQalEKeiGYCsEtkF",
+          "level": 12,
+          "name": "Medic's Expertise",
+          "filters": {
+            "tag": [
+              "Medic's Expertise"
+            ],
+            "class": [
+              "Medic"
+            ],
+            "pack": []
+          }
+        },
+        {
+          "id": "vCc0Fry2yoB6ISGW",
+          "level": 14,
+          "name": "Medic's Expertise",
+          "filters": {
+            "tag": [
+              "Medic's Expertise"
+            ],
+            "class": [
+              "Medic"
+            ],
+            "pack": []
+          }
+        },
+        {
+          "id": "PUYVlDONKe2Xyt8H",
+          "level": 16,
+          "name": "Medic's Expertise",
+          "filters": {
+            "tag": [
+              "Medic's Expertise"
+            ],
+            "class": [
+              "Medic"
+            ],
+            "pack": []
+          }
+        },
+        {
+          "id": "DsEPz1rVhvBOPhFZ",
+          "level": 18,
+          "name": "Medic's Expertise",
+          "filters": {
+            "tag": [
+              "Medic's Expertise"
+            ],
+            "class": [
+              "Medic"
+            ],
+            "pack": []
+          }
+        },
+        {
+          "id": "uuA7bp1YTrHDeMbO",
+          "level": 20,
+          "name": "Medic's Expertise",
+          "filters": {
+            "tag": [
+              "Medic's Expertise"
+            ],
+            "class": [
+              "Medic"
+            ],
+            "pack": []
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "_id": "rj9BKeut5IoShT6t",
+  "_key": "!items!rj9BKeut5IoShT6t",
+  "name": "Hellfire Strike",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5126000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 1st level, as a swift action up to three times a day you can infuse your attacks with hellfire. When you do, your melee attacks gain the <em>flaming</em> weapon special ability for 1 round.</p><p>At 12th level, you can use this ability five times per day, and the effect is treated as <em>flaming burst</em>.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "uses": {
+      "per": "day",
+      "value": 3,
+      "maxFormula": "ifelse(gte(@class.unlevel, 12), 5, 3)"
+    },
+    "actions": {
+      "vnIolsAcA7IvZWRY": {
+        "_id": "vnIolsAcA7IvZWRY",
+        "sort": 0,
+        "name": "Hellfire Strike",
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    },
+    "scriptCalls": {
+      "wl806Mtl": {
+        "_id": "wl806Mtl",
+        "name": "Choose the effect",
+        "value": "const { applyAid, alliesWithin } = game.modules.get(\"merritt-pow\").api;\nconst choice = item.getFlag(\"merritt-pow\", \"choices\")?.[action.id];\nif (!choice) return;\nconst text = (key, data = {}) => game.i18n.format(`MERRITT_POW.Bloodline.${key}`, data);\nconst stop = (message) => {\n  if (message) ui.notifications.warn(message);\n  shared.reject = true;\n};\nconst level = item.$meta.class?.system.level ?? item.system.level ?? 0;\nif (level < (choice.level ?? 0)) return stop(text(\"NeedsLevel\", { level: choice.level }));\nconst allies = choice.ally ? alliesWithin(actor, [...game.user.targets], choice.ally) : [];\nif (choice.ally && allies.length !== 1) return stop(game.i18n.format(\"MERRITT_POW.Candle.Ally\", { feet: choice.ally }));\nlet picked = choice.options[0].uuid;\nif (choice.options.length > 1) {\n  const { createFormGroup, createSelectInput } = foundry.applications.fields;\n  const input = createSelectInput({ name: \"effect\", options: choice.options.map(({ uuid, name }) => ({ value: uuid, label: name })), value: picked });\n  picked = await foundry.applications.api.DialogV2.prompt({\n    window: { title: action.name },\n    classes: [\"merritt-pow\"],\n    content: createFormGroup({ label: text(\"Effect\"), input }).outerHTML,\n    ok: { label: text(\"Choose\"), callback: (event, button) => button.form.elements.effect.value },\n    rejectClose: false\n  });\n  if (!picked) return stop();\n}\nconst { name } = choice.options.find(({ uuid }) => uuid === picked);\nconst target = allies[0]?.actor ?? actor;\nconst limit = 1 + (choice.more ?? []).filter((needed) => needed <= level).length;\nconst others = target.itemTypes.buff.filter((buff) => buff.getFlag(\"merritt-pow\", \"placed\")?.by === item.uuid && buff._stats.compendiumSource !== picked && choice.options.some(({ uuid }) => uuid === buff._stats.compendiumSource));\nconst replaces = others.slice(0, Math.max(0, others.length + 1 - limit)).map((buff) => buff._stats.compendiumSource);\nlet duration;\nif (choice.duration) {\n  const roll = await new Roll.defaultImplementation(choice.duration).evaluate({ allowInteractive: false });\n  duration = roll.total;\n}\nawait applyAid({ source: item, target, aid: { replaces, buffs: [{ buff: picked, level, duration }] } });\nif (choice.self) await applyAid({ source: item, target: actor, aid: { buffs: [{ buff: choice.self, level }] } });\n(shared.templateData.footnotes ??= []).push({ text: text(\"Active\", { name: target === actor ? name : `${name} (${target.name})` }) });",
+        "category": "use"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "energy": "fire",
+      "whileAnimus": 3,
+      "choices": {
+        "vnIolsAcA7IvZWRY": {
+          "options": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.sUmcDvWCtHSWoiNt",
+              "name": "Hellfire Strike"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

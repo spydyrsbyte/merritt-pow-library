@@ -1,0 +1,91 @@
+{
+  "_id": "aYjpUmyNyyhlvsUs",
+  "_key": "!items!aYjpUmyNyyhlvsUs",
+  "name": "Deflecting Shot",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "HYkyFgZDaSH4qPdy",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "tempest-gale",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Tempest Gale (Counter)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> 30 ft. (see text)</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>You know well that a sudden shot can disrupt the enemy and remove a potential threat. You can initiate this counter in response to an attack being made against you or an ally within 30 feet of you. Make a ranged disarm attempt against the attacker, using a Sleight of Hand check in place of your combat maneuver check. If your disarm attempt is successful, the attack is negated (even if the weapon cannot actually be disarmed). This disarm attempt does not provoke an attack of opportunity.</p>",
+      "summary": "Make a Sleight of Hand check to disarm an opponent attacking an ally within 30 feet."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "165-166",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "gmhYTu9FWK9qwT2o": {
+        "_id": "gmhYTu9FWK9qwT2o",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "One creature"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "sleightOfHand",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Deflecting_Shot"
+    }
+  }
+}

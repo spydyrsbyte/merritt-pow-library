@@ -1,0 +1,52 @@
+{
+  "_id": "PwOgdx5Y56yVVEKB",
+  "_key": "!items!PwOgdx5Y56yVVEKB",
+  "name": "Stances",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "skwjGjte07kPw7SH",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ],
+    "actions": {
+      "HxCouLIEhapzs571": {
+        "_id": "HxCouLIEhapzs571",
+        "name": "Stances",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "tag": "stances",
+    "description": {
+      "value": "<p>Dao healers begin play with knowledge of one stance from any discipline open to them. At 4th, 7th, 11th, and 13th levels, the dao healer selects an additional new stance from their chosen martial disciplines. Unlike maneuvers, stances are not expended and need not be readied. All the stances they know are available at all times, and the stance they are currently using can be changed as a swift action. A stance is an extraordinary ability unless otherwise stated in the stance description. Unlike with maneuvers, the dao healer cannot learn a new stance at higher levels in place of one they already know.</p><p><em>This alters and otherwise replaces the Maneuvers, Maneuvers Readied, and Stances abilities.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

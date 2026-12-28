@@ -1,0 +1,90 @@
+{
+  "_id": "JFGW3tWjHyLDg7mI",
+  "_key": "!items!JFGW3tWjHyLDg7mI",
+  "name": "Four Leaf Clover Stance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "TYvJAsSnSLiEsJ5K",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "intoxicating-petal",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Intoxicating Petal (Stance)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Intoxicating Petal maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>The clover signifies luck, and you have a limitless supply. While maintaining this stance, you may treat all natural 1s on damage dice as 2s instead. In addition, your d20 rolls that land on a natural 1 do not automatically fail (though they may still fail due to being too low to beat the target DC). Finally, once per round, you may reroll a single attack you made that missed the target. If the attack was negated by a counter's opposed roll, use the new roll for the opposed roll. If an effect such as concealment or a mirror image spell caused the miss, you may reroll that effect instead.</p>",
+      "summary": ""
+    },
+    "sources": [
+      {
+        "title": "Apocryphal Disciplines — Intoxicating Petal",
+        "pages": "5",
+        "publisher": "Studio M—"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "D1LXsxZv4by19DhK": {
+        "_id": "D1LXsxZv4by19DhK",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Four_Leaf_Clover_Stance"
+    }
+  }
+}

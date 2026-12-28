@@ -1,0 +1,37 @@
+{
+  "_id": "WFWhUXzKE3Dr3zAH",
+  "_key": "!items!WFWhUXzKE3Dr3zAH",
+  "name": "Implacability (Populist)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "fMg2I5jnlya7ViFW",
+  "sort": 207000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>At 2nd level and every 2 levels thereafter (up to 18th level), an epilektoi advances upon their journey to become an unstoppable force. They gain an implacability of their choice. Unless otherwise noted, an epilektoi cannot select an individual implacability more than once. Some implacabilities can only be gained if the epilektoi has met certain prerequisites first, such as gaining other implacabilities. The DC of any saving throw called for by an implacability is equal to 10 + 1/2 the epilektoi's level + the epilektoi's initiation modifier.</p>\n<p>Epilektoi Implacability</p>\n<ul><li>@UUID[Compendium.merritt-pow-library.class-features.Item.wPM54xoZqooSene8]{Anointed Form}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.iZD9tzDRrWIhtFny]{Bladeturn}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.KEm9Sr6Fv4PtFrWB]{Elemental Dampening}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.VKfWBmnFAIEGawPE]{Elemental Dampening, Greater}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.ZoFSzPkFBSgNuR4O]{Elemental Eater}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.PUBSG7xFvGbjrjk3]{Defer Death}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.fEGhe1nwWO67ILsz]{Get Behind Me}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.LErmlpl9ztYh088z]{Juggernaut}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.IWZjOfBZlJp0j3uf]{Juggernaut, Greater}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.6F8mCLFESEPs4dfr]{Immunity}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.qdn6uh4gMD8kGGyI]{Immunity, Greater}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.8GESop8YBMCd1KeD]{Lingering Spirit}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.JMlMPfsRSgBvy00h]{Magebane}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.58nAUHHGzEUba2Jf]{Not Today}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.ItyXDm2Pue8f9Xog]{Patient Riposte}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.nbdmGGpF8JR7kvoO]{Resilient Form}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.0yCuGGdd1xMR5FDj]{Sight Beyond Sight}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.KpS2QkzAPzgLYOSy]{Stalwart}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.G1oRjmE4RihIRhVL]{Stalwart, Improved}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.bcOBKb0PfZxvDZwV]{Unstoppable}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.uHDGQlhgGdHrdjOF]{Vigor}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.pAR0QzsIAPjrzRG8]{Will to Live}</li></ul><p><strong>Populist:</strong> not gained at level 18.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "tag": "implacability"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Epilektoi"
+    }
+  }
+}

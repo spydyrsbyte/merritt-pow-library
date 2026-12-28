@@ -1,0 +1,40 @@
+{
+  "_id": "YOCwCtjInw5jUjSS",
+  "_key": "!items!YOCwCtjInw5jUjSS",
+  "name": "Glyph: Death Shield",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "7DcpxXI1BsH1NCwk",
+  "sort": 6019000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "contextNotes": {
+      "nWhefTeDvGtHEJpN": {
+        "target": "allSavingThrows",
+        "text": "+4 against energy drain and negative energy effects."
+      }
+    },
+    "eres": [
+      {
+        "formula": "@item.level",
+        "types": [
+          "negative"
+        ]
+      }
+    ],
+    "tag": "glyphDeathShield",
+    "description": {
+      "value": "<p>Resistance to negative energy.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

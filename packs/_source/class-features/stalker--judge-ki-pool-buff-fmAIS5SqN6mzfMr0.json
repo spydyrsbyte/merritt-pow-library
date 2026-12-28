@@ -1,0 +1,40 @@
+{
+  "_id": "fmAIS5SqN6mzfMr0",
+  "_key": "!items!fmAIS5SqN6mzfMr0",
+  "name": "Ki Pool",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U9qxHGiBL6aGnHAq",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "max(1, floor(@class.unlevel / 2))",
+      "end": "initiative"
+    },
+    "changes": {
+      "2AhDcLhx": {
+        "_id": "2AhDcLhx",
+        "formula": "4",
+        "target": "skill.bluff",
+        "type": "insight"
+      },
+      "Dg2UaD1H": {
+        "_id": "Dg2UaD1H",
+        "formula": "4",
+        "target": "skill.senseMotive",
+        "type": "insight"
+      }
+    },
+    "tag": "judgeKiPoolBuff",
+    "description": {
+      "value": "<p>From Ki Pool.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

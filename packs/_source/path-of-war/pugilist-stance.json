@@ -1,0 +1,102 @@
+{
+  "_id": "vF7WR6TUsCX0EHme",
+  "_key": "!items!vF7WR6TUsCX0EHme",
+  "name": "Pugilist Stance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "kWPKj6e88jo0cqTB",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "broken-blade",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Broken Blade (Stance)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>By adopting a powerful kickboxing stance, the initiator positions himself for lightning fast, potent strikes with his hands and feet. While in this stance, unarmed or discipline weapon strikes inflict an additional 1d6 points of damage.</p>",
+      "summary": "While in this stance, unarmed or discipline weapon strikes inflict an additional 1d6 points of damage, +1d6 additional damage / eight initiator levels."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "57",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "bge2MLWJhnodTyoE": {
+        "_id": "bge2MLWJhnodTyoE",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Pugilist_Stance",
+      "attackOptions": {
+        "nhVZ6Vpi": {
+          "always": true,
+          "weaponOnly": true,
+          "dice": {
+            "count": "1",
+            "size": "6"
+          },
+          "disciplineWeapon": "broken-blade",
+          "label": "Pugilist Stance"
+        }
+      }
+    }
+  }
+}

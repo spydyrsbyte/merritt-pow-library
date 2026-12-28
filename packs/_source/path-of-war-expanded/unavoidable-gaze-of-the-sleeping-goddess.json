@@ -1,0 +1,103 @@
+{
+  "_id": "Fo3NUdt4vprHBoNm",
+  "_key": "!items!Fo3NUdt4vprHBoNm",
+  "name": "Unavoidable Gaze of the Sleeping Goddess",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "tJX3JozhJy3RlEeE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "sleeping-goddess",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sleeping Goddess (Stance)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Sleeping Goddess maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal (see text)</p>\n<p><strong>Target</strong> You (see text)</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>You open your senses, gaining perfect awareness of the world around you with your enhanced perception. While you maintain this stance, you gain a bonus on initiative checks equal to your initiation modifier. You do not need to make Perception checks to notice creatures; you can detect and pinpoint all creatures within 60 feet. You also ignore miss chances granted by concealment, darkness, and invisibility, although you still must have line of effect to a creature or an object to discern it.</p>\n<p>In addition, you can expend your psionic focus as a move action to pierce creatures’ minds as easily as your senses pierce darkness. For a number of rounds equal to your initiation modifier after activating this ability, you can read the surface thoughts of all creatures within 60 feet as if you had manifested the read thoughts power. A creature can make a Will save (DC 16 + your initiation modifier) to keep you from reading their thoughts. A creature that successfully saves against this effect is immune to having its surface thoughts read by this stance for 24 hours. You do not need to concentrate on this ability to maintain it. This use of this stance is considered a mind-affecting effect.</p>",
+      "summary": "You do not need to make Perception checks to notice creatures within 60 feet, gain a bonus on initiative checks, and can read the thoughts of those around you by expending psionic focus."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "161-162",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "move",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "1Cxou1aDZSDFhBvX": {
+        "_id": "1Cxou1aDZSDFhBvX",
+        "name": "Read thoughts",
+        "activation": {
+          "type": "move",
+          "cost": 1,
+          "unchained": {
+            "type": "action",
+            "cost": 1
+          }
+        },
+        "actionType": "save",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You (see text)"
+        },
+        "duration": {
+          "units": "spec"
+        },
+        "save": {
+          "type": "will",
+          "dc": "16+@initiator.mod",
+          "description": "negates"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "changes": {
+      "CczPGPGZ": {
+        "_id": "CczPGPGZ",
+        "formula": "@initiator.mod",
+        "target": "init",
+        "type": "untyped"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Unavoidable_Gaze_of_the_Sleeping_Goddess"
+    }
+  }
+}

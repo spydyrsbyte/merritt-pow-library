@@ -1,0 +1,95 @@
+{
+  "_id": "PArze0rCWgABIDe9",
+  "_key": "!items!PArze0rCWgABIDe9",
+  "name": "Phantom Reach",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "F74dANMyfMAOHfjW",
+  "sort": 6025000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "9osRcmV4IbHGAJxm": {
+        "_id": "9osRcmV4IbHGAJxm",
+        "name": "Phantom Reach",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "Q3i1a7VG": {
+        "_id": "Q3i1a7VG",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "phantomReachArt",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The stalker is capable of extending the reach of melee range martial strikes by infusing <em>ki</em> into the maneuver, causing a phantom echo to rush towards the enemy and initiate the attack. The stalker can activate this ability by spending one point of <em>ki</em> as a swift action; if he does, the next melee martial strike he initiates this turn is is treated as if it instead had a range of close (25-ft. + 5-ft. / 2 levels). Strikes with a range greater than melee attack do not function with this art.</p>"
+    },
+    "tags": [
+      "Stalker Art"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "9osRcmV4IbHGAJxm": {
+          "spend": {
+            "tag": "kiPool",
+            "cost": 1
+          },
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.YFlqgfaePax39F3U",
+              "duration": 1
+            }
+          ]
+        }
+      },
+      "attackOptions": {
+        "reach": {
+          "label": "Phantom Reach",
+          "always": true,
+          "maneuver": "strike",
+          "own": true,
+          "types": [
+            "mwak"
+          ],
+          "needs": "phantomReach",
+          "ends": "phantomReach",
+          "note": "range [[25 + 5 * floor(@classLevel / 2)]] feet"
+        }
+      }
+    }
+  }
+}

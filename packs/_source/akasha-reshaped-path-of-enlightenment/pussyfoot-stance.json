@@ -1,0 +1,124 @@
+{
+  "_id": "Gle2ygCApPTtF0xC",
+  "_key": "!items!Gle2ygCApPTtF0xC",
+  "name": "Pussyfoot Stance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "OZ69GPcKdT6rnoDF",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "roaring-mouse",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [
+      "Trick"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Roaring Mouse (Stance) [Trick]</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> 1 Roaring Mouse maneuver</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>You are always just out of sight, striking where your foes least expect it. While maintaining this stance you can share the space of allies. Doing so does not incur the normal penalties for sharing space on either you or your ally. While doing so, you gain concealment (20% miss chance) against opponents and count as flanking with that ally. This concealment allows you to use Stealth and other abilities that depend on concealment, so long as that ally is visible and not using Stealth themself. If your ally is also maintaining a Roaring Mouse stance, your concealment cannot be pierced by effects that allow foes to ignore concealment.</p>\n<p>Finally, regardless of whether you are sharing space with an ally, any foes hit by your attacks are Tricked for a number of rounds equal to your initiation modifier.</p>",
+      "summary": "Share ally spaces, gain concealment, trick struck foes, gain additional bonus for Roaring Mouse allies."
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "25",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "KWxZ3EkpqvQjyvC5": {
+        "_id": "KWxZ3EkpqvQjyvC5",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "uj08L0SM": {
+        "name": "Tricked",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Tricked",
+          "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiation",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Tricked.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    },
+    "contextNotes": {
+      "22oFBBGN": {
+        "target": "ac",
+        "text": "20% concealment while sharing the space of an ally"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Pussyfoot_Stance"
+    }
+  }
+}

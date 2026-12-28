@@ -1,0 +1,74 @@
+{
+  "_id": "tAc7bryDS7JCFRy7",
+  "_key": "!items!tAc7bryDS7JCFRy7",
+  "name": "Primal Wrath",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "mHv9O2b6nkbBb5Fk",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "primal-fury",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Primal Fury (Strike)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>A wild but powerful strike is better than a frail and accurate one, says the disciple of Primal Fury. By sacrificing accuracy for potency, the disciple achieves his desired result. The initiator inflicts an additional 4 points of damage upon a successful attack, or an additional 6 points of damage if the initiator is wielding the weapon in two hands.</p>",
+      "summary": "A forceful strike that adds +4 to damage, or +6 to damage if used with a two-handed weapon."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "76",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "4",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Primal_Wrath",
+      "attackOptions": {
+        "1ki5VI9m": {
+          "any": true,
+          "label": "Wielded in two hands",
+          "damage": "2"
+        }
+      }
+    }
+  }
+}

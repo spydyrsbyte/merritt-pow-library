@@ -1,0 +1,66 @@
+{
+  "_id": "7ZU4yCE0sI8eeQTQ",
+  "_key": "!items!7ZU4yCE0sI8eeQTQ",
+  "name": "Heart of Fire",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5165000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 4th level, you gain fire resistance 5. Whenever you are subjected to a magical healing effect from a cure spell, you regain 1 additional hit point per die rolled.</p>\n<p>At 8th level, your fire resistance increases to 10, and you regain 2 additional hit points per die rolled when you are healed by a cure spell.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "contextNotes": {
+      "1PPChirJuzJ1EIgb": {
+        "target": "fort",
+        "text": "Cure spells heal [[ifelse(gte(@class.unlevel, 8), 2, 1)]] more hit points per die."
+      }
+    },
+    "eres": [
+      {
+        "formula": "ifelse(gte(@class.unlevel, 8), 10, 5)",
+        "types": [
+          "fire"
+        ]
+      }
+    ],
+    "tags": [
+      "4th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.OevK84qABFMPk4o1"
+        ],
+        "not": []
+      }
+    }
+  }
+}

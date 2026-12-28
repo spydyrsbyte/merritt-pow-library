@@ -1,0 +1,52 @@
+{
+  "_id": "I9ltBubJ6a9YOx34",
+  "_key": "!items!I9ltBubJ6a9YOx34",
+  "name": "Patient Counterpoint",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "StYFnC7d359oHJjh",
+  "sort": 510000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 5th level, an epilektoi reaches a new level of inspiration, returning a measure of the pain inflicted by their foes. During their turn, they gain an insight bonus to damage rolls equal to their initiation modifier whenever their delayed damage pool has points in it.</p>\n<p>Starting at 10th level, for every 5 points in their pool beyond 5 (10, 15, 20, etc) they gain an additional +1 improvement to this bonus damage. Additionally, they add half of their bonus to damage as a bonus to their attack rolls. The maximum attack bonus this ability can provide is capped at half the epilektoi's class level, rounded down.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "scriptCalls": {
+      "khfZQx0x": {
+        "_id": "khfZQx0x",
+        "name": "Damage bonus",
+        "value": "if (actionUse.isHealing) return;\nif (!game.combat?.started || game.combat.combatant?.actor !== actor) return;\nconst pool = actor.system.resources.delayedDamagePool?.value ?? 0;\nif (!pool) return;\nconst level = item.$meta.class?.system.level ?? 0;\nconst modifier = item.$meta.initiator?.system.settings.modifier.value ?? actor.system.abilities.wis.mod;\nconst improved = level >= 10;\nconst base = Math.max(0, modifier) + (improved ? Math.max(0, Math.floor(pool / 5) - 1) : 0);\nconst riposte = actor.items.some((other) => other.type === \"feat\" && other.system.tag === \"patientRiposte\" && other.isActive);\nconst multiplier = riposte && actor.system.attributes.hp.value < 0 ? 2 : 1;\nconst attacking = hook === \"pf1.action.attack.configure\";\nconst bonus = multiplier * (attacking ? (improved ? Math.min(Math.floor(base / 2), Math.floor(level / 2)) : 0) : base);\nif (!bonus) return;\nchanges.push(new pf1.models.components.MetaChange({\n  formula: String(bonus),\n  operator: \"add\",\n  target: attacking ? \"~attackCore\" : \"damage\",\n  type: \"insight\",\n  value: bonus,\n  flavor: item.name\n}));",
+        "category": "merritt-qol-damage"
+      },
+      "WiPvNIPx": {
+        "_id": "WiPvNIPx",
+        "name": "Attack bonus",
+        "value": "if (actionUse.isHealing) return;\nif (!game.combat?.started || game.combat.combatant?.actor !== actor) return;\nconst pool = actor.system.resources.delayedDamagePool?.value ?? 0;\nif (!pool) return;\nconst level = item.$meta.class?.system.level ?? 0;\nconst modifier = item.$meta.initiator?.system.settings.modifier.value ?? actor.system.abilities.wis.mod;\nconst improved = level >= 10;\nconst base = Math.max(0, modifier) + (improved ? Math.max(0, Math.floor(pool / 5) - 1) : 0);\nconst riposte = actor.items.some((other) => other.type === \"feat\" && other.system.tag === \"patientRiposte\" && other.isActive);\nconst multiplier = riposte && actor.system.attributes.hp.value < 0 ? 2 : 1;\nconst attacking = hook === \"pf1.action.attack.configure\";\nconst bonus = multiplier * (attacking ? (improved ? Math.min(Math.floor(base / 2), Math.floor(level / 2)) : 0) : base);\nif (!bonus) return;\nchanges.push(new pf1.models.components.MetaChange({\n  formula: String(bonus),\n  operator: \"add\",\n  target: attacking ? \"~attackCore\" : \"damage\",\n  type: \"insight\",\n  value: bonus,\n  flavor: item.name\n}));",
+        "category": "merritt-qol-attack"
+      }
+    },
+    "tag": "patientCounterpoint"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Epilektoi"
+    }
+  }
+}

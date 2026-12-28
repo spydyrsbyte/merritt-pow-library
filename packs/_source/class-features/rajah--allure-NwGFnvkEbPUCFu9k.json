@@ -1,0 +1,100 @@
+{
+  "_id": "NwGFnvkEbPUCFu9k",
+  "_key": "!items!NwGFnvkEbPUCFu9k",
+  "name": "Allure",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FXUBousSM7NHrdJF",
+  "sort": 6011000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "oWOvSswAV9dcsS3F": {
+        "target": "chaSkills",
+        "text": "+2 circumstance bonus against creatures attracted to you."
+      }
+    },
+    "actions": {
+      "lD51Fj1hsMBq0rOr": {
+        "_id": "lD51Fj1hsMBq0rOr",
+        "name": "Enthrall",
+        "sort": 0,
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "actionType": "save",
+        "save": {
+          "type": "will",
+          "dc": "10 + 2 + @abilities.cha.mod",
+          "description": "Will negates"
+        }
+      },
+      "WvJj32zgv28Ll8LO": {
+        "_id": "WvJj32zgv28Ll8LO",
+        "name": "Lock Gaze",
+        "sort": 100000,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": ""
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "3",
+            "per": "day"
+          }
+        },
+        "actionType": "save",
+        "save": {
+          "type": "will",
+          "dc": "10 + 1 + @abilities.cha.mod",
+          "description": "Will negates"
+        }
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>You gain a +2 circumstance bonus to all Charisma-based skill or ability checks against creatures that would be attracted to you. You gain the ability to cast <em>enthrall</em> at will as a spell-like ability, as well as the ability to cast <em>lock gaze</em> three times per day as a spell-like ability.</p>"
+    },
+    "tag": "allure",
+    "tags": [
+      "Heraldry"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

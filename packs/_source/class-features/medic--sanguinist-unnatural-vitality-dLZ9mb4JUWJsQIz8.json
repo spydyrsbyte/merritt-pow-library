@@ -1,0 +1,62 @@
+{
+  "_id": "dLZ9mb4JUWJsQIz8",
+  "_key": "!items!dLZ9mb4JUWJsQIz8",
+  "name": "Unnatural Vitality",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "VyVzkJmLbC61gBcX",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ],
+    "actions": {
+      "WYhSrAoeBVlSvCOK": {
+        "_id": "WYhSrAoeBVlSvCOK",
+        "name": "Unnatural Vitality",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "actionType": "save",
+        "save": {
+          "type": "fort",
+          "dc": "10 + floor(@class.unlevel / 2) + @abilities.wis.mod",
+          "description": "negates"
+        }
+      }
+    },
+    "tag": "unnaturalVitality",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 4th level, the sanguinist becomes immune to all poisons and diseases. Whenever the sanguinist uses her blood transfusion or triage ability, she may choose to absorb any poison or disease currently affecting the target. The target is immediately cured of that affliction, and the sanguinist may choose to the poison or disease within the sanguinist's blood reserve. If the sanguinist has a poison or disease stored in her blood reserve which deals only ability score damage (with no additional effects such as unconsciousness, paralysis or sleep), she may choose to inflict it upon the target of her blood transfusion or triage. The target must succeed on a Fortitude save (DC 10 + 1/2 the sanguinist's class level + the sanguinist's initiation modifier) or be subject to the disease/poison's effects as if they had failed their save against that poison or disease. If the disease or poison would have an onset that is not immediate, treat the onset as if it were immediate. The sanguinist cannot store more diseases or poisons than her initiation modifier at any given time, however these remain in the blood reserve until used, unlike hit points.</p><p><em>This ability replaces the medic's expertise gained at 4th level.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

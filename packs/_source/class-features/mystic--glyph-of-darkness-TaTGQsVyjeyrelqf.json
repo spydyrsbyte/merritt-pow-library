@@ -1,0 +1,62 @@
+{
+  "_id": "TaTGQsVyjeyrelqf",
+  "_key": "!items!TaTGQsVyjeyrelqf",
+  "name": "Glyph of Darkness",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 4002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "tag": "glyphOfDarkness",
+    "description": {
+      "value": "<p>Though darkness often connotates evil, for the mystic its shroud offers both protection and insight, allowing the mystic's allies tactical avenues that they would otherwise be unable to access.</p><p><strong>At 3rd level:</strong> allies affected by the glyph of darkness gain concealment (20% miss chance).</p><p><strong>At 8th level:</strong> affected allies gain darkvision and the effects of a see invisibility spell out to a range of 60 feet.</p><p><strong>At 13th level:</strong> affected allies are shrouded in a pitch-black veil, gaining total concealment (50% miss chance).</p><p><strong>At 19th level:</strong> affected allies gain the blindsight trait with a range of 30 feet.</p>"
+    },
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "changes": {
+      "lv8zaIPO": {
+        "_id": "lv8zaIPO",
+        "formula": "max(60, @traits.senses.dv.total)",
+        "target": "sensedv",
+        "type": "untyped",
+        "operator": "set",
+        "priority": -1
+      },
+      "Cd2ArfHm": {
+        "_id": "Cd2ArfHm",
+        "formula": "max(30, @traits.senses.bs.total)",
+        "target": "sensebs",
+        "type": "untyped",
+        "operator": "set",
+        "priority": -1
+      }
+    },
+    "contextNotes": {
+      "r7C8U6nM5H5OyOgs": {
+        "target": "ac",
+        "text": "[[ifelse(gte(@item.level, 13), 50, 20)]]% miss chance from concealment."
+      },
+      "F4yBNhOXDGw5PicA": {
+        "target": "skill.perception",
+        "text": "Sees invisible creatures and objects within 60 feet."
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "levelNeeded": {
+        "lv8zaIPO": 8,
+        "Cd2ArfHm": 19,
+        "F4yBNhOXDGw5PicA": 8
+      }
+    }
+  }
+}

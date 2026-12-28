@@ -1,0 +1,110 @@
+{
+  "_id": "djnLeWvzDQCatjZT",
+  "_key": "!items!djnLeWvzDQCatjZT",
+  "name": "Harmony-Shattering Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "tJX3JozhJy3RlEeE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "sleeping-goddess",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sleeping Goddess (Strike)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee or ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>You strike at both your enemy's body and his spirit, creating a destructive link between them and your allies. Make an attack. If it hits, it deals weapon damage as normal, and the target must succeed at a Will save (DC 11 + your initiation modifier) or for one round, any attacks from your allies against the target deal an additional 1d6 points of damage.</p>\n<p><strong>Augment:</strong> You can augment this maneuver in one or more of the following ways:</p>\n<ul><li>For every 2 power points you spend, the additional damage your allies deal to the target increases by 1d6.</li><li>If you expend your psionic focus while initiating this strike, your target does not get a saving throw against it.</li></ul>",
+      "summary": "Your attack may increase the damage the target takes by your allies by +1d6."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "156",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "negates"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "ufBhA8DM": {
+        "name": "Attacks against the target",
+        "to": "others",
+        "feet": "60",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Attacks against the target",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "H3qbyDsl": {
+                  "weaponOnly": true,
+                  "label": "Target of Harmony-Shattering Strike",
+                  "dice": {
+                    "count": "1",
+                    "size": "6"
+                  },
+                  "checked": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "notes": {
+      "b6XJpp7a": {
+        "text": "Power points: +1d6 per 2 spent.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Harmony-Shattering_Strike"
+    }
+  }
+}

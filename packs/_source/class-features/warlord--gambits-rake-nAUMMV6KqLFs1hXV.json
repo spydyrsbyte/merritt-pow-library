@@ -1,0 +1,58 @@
+{
+  "_id": "nAUMMV6KqLFs1hXV",
+  "_key": "!items!nAUMMV6KqLFs1hXV",
+  "name": "Gambit's Rake",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U0EWqhojOpVLboqG",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "changes": {
+      "UIz8D4bs": {
+        "_id": "UIz8D4bs",
+        "formula": "-2",
+        "target": "attack",
+        "type": "untyped"
+      },
+      "QKmydDfk": {
+        "_id": "QKmydDfk",
+        "formula": "-2",
+        "target": "allSavingThrows",
+        "type": "untyped"
+      },
+      "9RHIUfgU": {
+        "_id": "9RHIUfgU",
+        "formula": "-2",
+        "target": "skills",
+        "type": "untyped"
+      },
+      "khrP4eeC": {
+        "_id": "khrP4eeC",
+        "formula": "-2",
+        "target": "allChecks",
+        "type": "untyped"
+      },
+      "lKkQoMBG": {
+        "_id": "lKkQoMBG",
+        "formula": "-2",
+        "target": "cmb",
+        "type": "untyped"
+      }
+    },
+    "tag": "gambitsRakeBuff",
+    "description": {
+      "value": "<p>-2 penalty on all d20 rolls for one round.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

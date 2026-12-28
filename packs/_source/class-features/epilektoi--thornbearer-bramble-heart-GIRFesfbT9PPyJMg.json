@@ -1,0 +1,33 @@
+{
+  "_id": "GIRFesfbT9PPyJMg",
+  "_key": "!items!GIRFesfbT9PPyJMg",
+  "name": "Bramble Heart",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "YHVG86DhTGpDvHGe",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "tag": "brambleHeart",
+    "description": {
+      "value": "<p>At 9th level, whenever the thornbearer uses their battle prayer, they may choose to overgrow their aura of thorns. While overgrown, every attack that is made against an ally with the aura triggers the thorns damage.</p><p><em>This ability replaces aligned defense.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

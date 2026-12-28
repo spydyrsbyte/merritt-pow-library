@@ -1,0 +1,47 @@
+{
+  "_id": "5rWaK7nbcdyahAG4",
+  "_key": "!items!5rWaK7nbcdyahAG4",
+  "name": "Defensive Aura",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 5210000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "tag": "defensiveAura",
+    "description": {
+      "value": "<p>Starting at 2nd level, an aurora soul's animus creates a shimmering shield around her body, warding off blows and pulsing with scintillating colors. Whenever the aurora soul has at least one point of animus in her animus pool, she adds her aurora soul initiation modifier to her AC. This bonus to AC applies even against touch attacks or when the aurora soul is flat-footed. Note that the aurora soul's defensive aura comes into being at the start of her first turn in a combat (at the same time as her animus pool); she does not gain this against attacks made before she acts. The defensive aura dissipates after combat, at the same time the aurora soul's animus pool does.</p><p><em>This ability replaces mystic artifice.</em></p>"
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "26",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "disabled": true,
+    "changes": {
+      "MEA7MbUX": {
+        "_id": "MEA7MbUX",
+        "formula": "lte(@armor.type, 1) * eq(@shield.type, 0) * eq(@attributes.encumbrance.level, 0) * max(0, @abilities.wis.mod)",
+        "target": "ac",
+        "type": "untyped"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 1
+    }
+  }
+}

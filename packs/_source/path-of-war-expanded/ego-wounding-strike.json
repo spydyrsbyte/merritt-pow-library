@@ -1,0 +1,118 @@
+{
+  "_id": "Ax2kBUAEwjIdI0V2",
+  "_key": "!items!Ax2kBUAEwjIdI0V2",
+  "name": "Ego-Wounding Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "tJX3JozhJy3RlEeE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "sleeping-goddess",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [
+      "Mind-affecting"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sleeping Goddess (Strike) [Mind-affecting]</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee or ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>You wrap your blade in psionic energy, telepathically amplifying the pain of the blow. Make an attack. If it hits, it deals weapon damage as normal, and the target must succeed at a Will save (DC 11 + your initiation modifier) or take become overwhelmed with agonizing pain, taking a –2 penalty on attack rolls, ability checks, and skill checks for one round. Each time one of your allies successfully hits that creature while it is under the effect of this strike, the duration increases by one round, up to a maximum number of rounds equal to your initiator level.</p>\n<p><strong>Augment:</strong> You can augment this maneuver in one or more of the following ways:</p>\n<ul><li>For every 2 power points you spend, the penalty inflicted by this strike increases by –1.</li><li>If you expend your psionic focus while initiating this strike, your target does not get a saving throw against it.</li></ul>",
+      "summary": "Your attack may inflict a –2 penalty on attack rolls, skill checks, and ability checks."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "155",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "negates"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "WwCtTlTJ": {
+        "name": "Agonizing pain",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Agonizing pain",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "changes": {
+              "EjwXEHAy": {
+                "_id": "EjwXEHAy",
+                "formula": "-2",
+                "target": "attack",
+                "type": "untyped"
+              },
+              "efU533XS": {
+                "_id": "efU533XS",
+                "formula": "-2",
+                "target": "skills",
+                "type": "untyped"
+              },
+              "GwqMFt5j": {
+                "_id": "GwqMFt5j",
+                "formula": "-2",
+                "target": "allChecks",
+                "type": "untyped"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "ebs0NSlB": {
+        "text": "Power points: penalty -1 per 2 spent.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Ego-Wounding_Strike"
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "_id": "SbCyfHccDK68M1OG",
+  "_key": "!items!SbCyfHccDK68M1OG",
+  "name": "Discipline of the Pride",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "1EVrH0JljGO6tpWJ",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "golden-lion",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Golden Lion (Boost)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> 2 Golden Lion maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> 30-ft.</p>\n<p><strong>Target</strong> Any ally within range</p>\n<p><strong>Duration</strong> Three rounds</p>\n<hr>\n<p>Through training with his allies, the disciple has taught them the basics of his military skill that they may call upon in times of duress. As a swift action, the initiator may grant one of his combat feats to any of his allies within 30-ft. for 3 rounds. No initiator can benefit from this ability more than once at a time.</p>",
+      "summary": "Grant all allies within 30 ft. one feat that you possess for three rounds."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "66",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "rBFpvhV1zqY7VLzE": {
+        "_id": "rBFpvhV1zqY7VLzE",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "Any ally within range"
+        },
+        "duration": {
+          "value": "3",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Discipline_of_the_Pride"
+    }
+  }
+}

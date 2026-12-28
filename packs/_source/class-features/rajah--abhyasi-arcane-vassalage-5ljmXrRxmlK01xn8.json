@@ -1,0 +1,59 @@
+{
+  "_id": "5ljmXrRxmlK01xn8",
+  "_key": "!items!5ljmXrRxmlK01xn8",
+  "name": "Arcane Vassalage",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "wdDSsSQFB9vEaCYz",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "zQHs7THGZlC5j4uV": {
+        "_id": "zQHs7THGZlC5j4uV",
+        "name": "Arcane Vassalage",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "touch"
+        },
+        "target": {
+          "value": "ally"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "actionType": "msak",
+        "touch": true,
+        "ability": {
+          "attack": "str",
+          "critMult": 2
+        }
+      }
+    },
+    "tag": "arcaneVassalage",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The abhyasi can cast spells gained through this archetype through any ally that they have shaped a veil with the Title descriptor onto. The abhyasi uses special rules, listed below, when casting spells through this class feature. The abhyasi may only use these abilities on entitled allies within Close range.</p><p>When casting a spell gained through this archetype, the abhyasi may use that ally's space as if it were their own, determining range, line of sight, and line of effect from that ally's space. The abhyasi must still be able to perceive their target from their own space, unless the spell only targets the entitled ally or is centered on the entitled ally.</p><p>For spells that require the abhyasi to touch a creature or make a touch attack, the abhyasi uses their own attributes. If they cast a touch spell that grants multiple charges, such as chill touch, on following rounds they can spend a standard action to make a touch attack using one of those charges through their entitled ally.</p><p>If the abhyasi casts a spell gained through this archetype that has a range of personal, they can choose whether to have the spell affect themselves or one of their entitled allies.</p><p><em>This modifies the rajah's vassalage class feature.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

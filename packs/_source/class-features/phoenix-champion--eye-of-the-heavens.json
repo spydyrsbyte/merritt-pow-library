@@ -1,0 +1,70 @@
+{
+  "_id": "O5prvi7mkKY77ecI",
+  "_key": "!items!O5prvi7mkKY77ecI",
+  "name": "Eye of the Heavens",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Ymv08isuZBR2bZpU",
+  "sort": 203000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>Phoenix champions lead the light into the darkest places of the world, and their vision can pierce even the most opaque shadows. At 2nd level, a phoenix champion gains darkvision with a range of 60 feet. If he already has darkvision, the range of his darkvision instead increases by 30 feet. At 5th level, the phoenix champion gains blindsense with a range of 30 feet, and at 8th level, he gains the effects of the <em>true seeing</em> spell out to a distance of 60 feet at all times.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Phoenix Champion"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "69-71",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "5cA9q9DN": {
+        "_id": "5cA9q9DN",
+        "formula": "max(60, @traits.senses.dv.total)",
+        "target": "sensedv",
+        "type": "untyped",
+        "operator": "set",
+        "priority": -1
+      },
+      "kzZN4Kcv": {
+        "_id": "kzZN4Kcv",
+        "formula": "max(30 * gte(@class.unlevel, 5), @traits.senses.bse.total)",
+        "target": "sensebse",
+        "type": "untyped",
+        "operator": "set",
+        "priority": -1
+      },
+      "xHFWzR5P": {
+        "_id": "xHFWzR5P",
+        "formula": "max(60 * gte(@class.unlevel, 8), @traits.senses.tr.total)",
+        "target": "sensetr",
+        "type": "untyped",
+        "operator": "set",
+        "priority": -1
+      }
+    },
+    "contextNotes": {
+      "9hH7AxCo48xuIHAA": {
+        "target": "skill.perception",
+        "text": "Darkvision from another source grows by 30 feet instead."
+      }
+    },
+    "tag": "eyeOfTheHeavens"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Phoenix_Champion"
+    }
+  }
+}

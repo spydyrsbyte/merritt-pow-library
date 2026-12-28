@@ -1,0 +1,91 @@
+{
+  "_id": "U1bfOFB2KYLZAcYY",
+  "_key": "!items!U1bfOFB2KYLZAcYY",
+  "name": "Rallying Presence",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "ax7Ma54NgrmGBYzf",
+  "sort": 6044000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "tUr48mLEIfGmKeNV": {
+        "_id": "tUr48mLEIfGmKeNV",
+        "name": "Adopt (move action, free from 7th level)",
+        "sort": 0,
+        "activation": {
+          "type": "move"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "lRvbuC2i": {
+        "_id": "lRvbuC2i",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The sight of a warlord on the battlefield is enough to strengthen the hearts and wills of those who fight beside him in battle. At 5th level, the warlord may add his initiation modifier as a morale bonus to Will saves versus fear, death effect, or compulsion effects to all allies within 30-ft. of his position. If the warlord maintaining this presence becomes cowed, frightened, panicked or falls prey to a hostile mind-affecting ability (such as one that would stun or daze him), compulsion or death effect, this presence immediately ends.</p>"
+    },
+    "tag": "rallyingPresence",
+    "tags": [
+      "Tactical Presence"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "tUr48mLEIfGmKeNV": {
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.cgg9ToALeWQaojpF",
+              "level": "max(0, @initiation)"
+            }
+          ],
+          "group": {
+            "name": "tacticalPresence",
+            "max": "1 + gte(@classLevel, 11) + gte(@classLevel, 15)"
+          }
+        }
+      }
+    }
+  }
+}

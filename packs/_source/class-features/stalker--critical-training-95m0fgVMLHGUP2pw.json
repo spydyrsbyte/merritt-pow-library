@@ -1,0 +1,42 @@
+{
+  "_id": "95m0fgVMLHGUP2pw",
+  "_key": "!items!95m0fgVMLHGUP2pw",
+  "name": "Critical Training",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "F74dANMyfMAOHfjW",
+  "sort": 6015000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "criticalTraining",
+    "abilityType": "ex",
+    "flags": {
+      "dictionary": {
+        "dice": 1
+      }
+    },
+    "description": {
+      "value": "<p>The stalker's deadly strike damage increases by an additional damage die, and he may treat his class level as his base attack bonus for the purposes of qualify for critical feats. If the stalker possesses fighter levels, he may add his stalker level to his fighter level to qualify for critical feats.</p>"
+    },
+    "tags": [
+      "Stalker Art"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

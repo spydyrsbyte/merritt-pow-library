@@ -1,0 +1,39 @@
+{
+  "_id": "yhodn05Ad5iaTLMN",
+  "_key": "!items!yhodn05Ad5iaTLMN",
+  "name": "Mourning Glory",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FZGr2gWUuIXg6C8s",
+  "sort": 6007000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "mourningGlory",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 10th level, enemies within 5-foot of a blossom are automatically sickened for as long as they remain in range of it.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

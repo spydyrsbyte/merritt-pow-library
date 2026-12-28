@@ -1,0 +1,96 @@
+{
+  "_id": "2rVFg1AoDgKJxOe5",
+  "_key": "!items!2rVFg1AoDgKJxOe5",
+  "name": "Brace for Impact",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "JAiZLBB2NhQyIKqf",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "piercing-thunder",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Piercing Thunder (Counter)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>In the chaos of battle, you know you can truly only trust the weapon in your hand. You can initiate this counter when an opponent makes a charge attack against you. Make an Acrobatics check, using your opponent's attack roll as the DC. If you succeed, the attack is negated and that opponent takes damage equal to your initiator level. If you are wielding a weapon with the brace property, this damage is doubled. If you are not wielding a discipline weapon or a piercing weapon, this counter does no damage to your opponent but can still negate the attack.</p>",
+      "summary": "Make an Acrobatics check to negate an incoming charge attack. If wielding a discipline weapon, you deal damage back."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "136",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "NF8948VYCdESvoPf": {
+        "_id": "NF8948VYCdESvoPf",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "acrobatics",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "5MCJ3tyn": {
+        "text": "Success: @Damage[@initiator.level]{damage} to the opponent, doubled with a brace weapon.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Brace_for_Impact"
+    }
+  }
+}

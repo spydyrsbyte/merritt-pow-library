@@ -1,0 +1,122 @@
+{
+  "_id": "gHORXSZhGbViEtEa",
+  "_key": "!items!gHORXSZhGbViEtEa",
+  "name": "Vaporform Crash",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "w71DiFEp1K9dDXI5",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "veiled-moon",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [
+      "Force"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Veiled Moon (Strike) [Force]</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Veiled Moon maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> 1d4 rounds</p>\n<hr>\n<p>The Veiled Moon teaches that its disciples must know how to balance the scales between both worlds, so to make a foe real in the Material world, then the disciple must briefly sojourn to the other side. The disciple makes a melee attack against an incorporeal target, and if successful the target loses their incorporeal subtype for 1d4 rounds and takes 12d6 points of force damage (incorporeal foes lose their Charisma bonus to AC and have a Strength score equal to their Charisma score -4; all incorporeal equipment temporarily becomes corporeal with the target). The disciple gains the incorporeal subtype for a like number of rounds (losing his Strength score and gaining a +4 bonus to Charisma and he may apply his Charisma bonus to his AC as a deflection bonus; all of his equipment becomes temporarily incorporeal with him as well). This is an Ethereal plane using maneuver.</p>",
+      "summary": "Make a melee attack against an incorporeal target, if successful the disciple becomes incorporeal and the target suffers 12d6 points of force damage and becomes corporeal; the switch in body state lasts for 1d4 rounds."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "121",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "12d6",
+      "damageTypes": [
+        "force"
+      ],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "nBeO1M4z": {
+        "name": "Incorporeal, 1d4 rounds",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Incorporeal (Vaporform Crash)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1d4",
+              "end": "initiative"
+            },
+            "conditions": [
+              "incorporeal"
+            ]
+          },
+          "flags": {}
+        }
+      },
+      "ADAkQQTv": {
+        "name": "Corporeal",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Corporeal",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1d4",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Loses the incorporeal subtype.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Vaporform_Crash"
+    }
+  }
+}

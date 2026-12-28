@@ -1,0 +1,91 @@
+{
+  "_id": "qmrh2RFQZiG4J3mQ",
+  "_key": "!items!qmrh2RFQZiG4J3mQ",
+  "name": "Gladiator's Presence",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "ax7Ma54NgrmGBYzf",
+  "sort": 6056000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "fxRYxrhHJmbW205C": {
+        "_id": "fxRYxrhHJmbW205C",
+        "name": "Adopt (move action, free from 7th level)",
+        "sort": 0,
+        "activation": {
+          "type": "move"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "cIfXK3qG": {
+        "_id": "cIfXK3qG",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The warlord has seen some scraps in his day, and he knows how to inspire his allies through some tough moments too. Allies within 30 feet of the warlord gain a morale bonus on combat maneuver checks and to their CMD equal to the warlord's initiation modifier. In addition, those allies do not provoke attacks of opportunity when making combat maneuver attempts. A warlord must be at least 9th level to select this presence.</p>"
+    },
+    "tag": "gladiatorsPresence",
+    "tags": [
+      "Tactical Presence"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "fxRYxrhHJmbW205C": {
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.AqtUSeV9V6ZXAqq5",
+              "level": "max(0, @initiation)"
+            }
+          ],
+          "group": {
+            "name": "tacticalPresence",
+            "max": "1 + gte(@classLevel, 11) + gte(@classLevel, 15)"
+          }
+        }
+      }
+    }
+  }
+}

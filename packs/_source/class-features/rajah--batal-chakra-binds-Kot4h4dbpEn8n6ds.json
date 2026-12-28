@@ -1,0 +1,34 @@
+{
+  "_id": "Kot4h4dbpEn8n6ds",
+  "_key": "!items!Kot4h4dbpEn8n6ds",
+  "name": "Chakra Binds",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "IRXHamNRxa3bfOGG",
+  "sort": 6008000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "chakraBinds",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 4th level, a batal's mastery over akasha enables her to bind her veils for greater effects. She may bind veils to the Belt, Body, Chest, Feet, Hands, Head, Headband, Neck, Shoulders, and Wrists slots, but may only bind veils native to her list. She many not bind veils gained through feats, items, other classes or any alternative means with this class feature -- She must find a different way to bind these veils. Similarly to the rajah, she is limited to the number of veils she may bind, as noted by Table 1-1: Rajah.</p><p><em>This ability replaces Empowered Titles.</em></p><table><tr><th>Every table is different when it comes to rules. Known as ‘House rules', these changes from the core system range from small (using the maximum hit dice amount when determining hit points) to large (playing two classes at once). This sidebar is for clarification for tables that use more esoteric rules.</th></tr></table>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

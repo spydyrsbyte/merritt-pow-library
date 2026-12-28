@@ -1,0 +1,34 @@
+{
+  "_id": "DnLn2vlk3yPZcGyN",
+  "_key": "!items!DnLn2vlk3yPZcGyN",
+  "name": "Shepherd the Flock (sacred)",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "RoWyA6lRaJ8NpQKR",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "minute",
+      "value": "1",
+      "end": "initiative"
+    },
+    "changes": {
+      "JCFu0fs0": {
+        "_id": "JCFu0fs0",
+        "formula": "4",
+        "target": "ac",
+        "type": "sacred"
+      }
+    },
+    "tag": "shepherdTheFlockSacredBuff",
+    "description": {
+      "value": "<p>Bonus to AC from a battle templar's spell.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

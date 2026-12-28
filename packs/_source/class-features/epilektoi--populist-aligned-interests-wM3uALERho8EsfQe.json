@@ -1,0 +1,33 @@
+{
+  "_id": "wM3uALERho8EsfQe",
+  "_key": "!items!wM3uALERho8EsfQe",
+  "name": "Aligned Interests",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "fMg2I5jnlya7ViFW",
+  "sort": 6007000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "tag": "alignedInterests",
+    "description": {
+      "value": "<p>At 3rd level, the populist's blood bond grows in strength. Any creatures in the blood bond may enter a 1st level stance known by the populist. The ally must leave any stance they are currently in in order to enter a new stance, as normal.</p><p>At 7th level, allies may enter any stance known by the populist that is at least one level lower than the highest level stance they know.</p><p>Additionally, when the populist readies their maneuvers, they may grant blood bonded allies access to one of their Teamwork feats. At 6th level and every 6 levels, they may grant their allies an additional Teamwork feat.</p><p><em>This ability replaces aligned disciplines and the 6th, 12th, and 18th level implacabilities.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

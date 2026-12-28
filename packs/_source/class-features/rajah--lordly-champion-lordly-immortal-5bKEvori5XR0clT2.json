@@ -1,0 +1,53 @@
+{
+  "_id": "5bKEvori5XR0clT2",
+  "_key": "!items!5bKEvori5XR0clT2",
+  "name": "Lordly Immortal",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "b74cIioRg7BnXSrY",
+  "sort": 6009000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "VEpCSXoG2ik3xnDG": {
+        "_id": "VEpCSXoG2ik3xnDG",
+        "name": "Lordly Immortal",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "tag": "lordlyImmortal",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 20th level, the lordly champion's reign becomes immortalized. This functions as the rajah's earthbound immortal class feature, save that they do not treat their veils and class features as if they were invested with additional essence.</p><p>Instead, the lordly champion may have twice the number of active vassals at any time, and may make one of their allies a vassal at any range as long as that vassal is on the same plane as the lordly champion, and the lordly champion has met that creature once before.</p><p>Additionally, any creature who was once one of the lordly champion's vassals but currently isn't can request the lordly champion's aid as a free action, even if it isn't their turn. This alerts the lordly champion to that specific creature's request for aid but provides no additional information, allowing the lordly champion to choose whether they wish to make that creature a vassal. If the lordly champion is sleeping they can choose to wake upon receiving this alert if they wish.</p><p><em>This modifies the rajah's earthbound immortal class feature.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

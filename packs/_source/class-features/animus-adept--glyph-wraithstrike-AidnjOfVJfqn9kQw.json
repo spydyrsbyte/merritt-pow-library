@@ -1,0 +1,56 @@
+{
+  "_id": "AidnjOfVJfqn9kQw",
+  "_key": "!items!AidnjOfVJfqn9kQw",
+  "name": "Glyph: Wraithstrike",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "7DcpxXI1BsH1NCwk",
+  "sort": 6033000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "combat"
+    },
+    "changes": {
+      "Kc8X9Ocb": {
+        "_id": "Kc8X9Ocb",
+        "formula": "-@item.dFlags.levels",
+        "target": "attack",
+        "type": "untyped"
+      },
+      "QeVSnMmb": {
+        "_id": "QeVSnMmb",
+        "formula": "-@item.dFlags.levels",
+        "target": "allSavingThrows",
+        "type": "untyped"
+      },
+      "uaidHu0E": {
+        "_id": "uaidHu0E",
+        "formula": "-@item.dFlags.levels",
+        "target": "skills",
+        "type": "untyped"
+      },
+      "X6oPq4vQ": {
+        "_id": "X6oPq4vQ",
+        "formula": "-@item.dFlags.levels",
+        "target": "cmd",
+        "type": "untyped"
+      },
+      "hLuqNjzA": {
+        "_id": "hLuqNjzA",
+        "formula": "-5 * @item.dFlags.levels",
+        "target": "mhp",
+        "type": "untyped"
+      }
+    },
+    "tag": "glyphWraithstrike",
+    "description": {
+      "value": "<p>Temporary negative levels until the end of the encounter.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

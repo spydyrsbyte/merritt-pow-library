@@ -1,0 +1,62 @@
+{
+  "_id": "mXAP36u3dFle4I1U",
+  "_key": "!items!mXAP36u3dFle4I1U",
+  "name": "Tempered Body",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "z4eLKBTafVyh2Pyd",
+  "sort": 6017000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "yyUJefCCSO9HowcC": {
+        "target": "ac",
+        "text": "25% chance to negate a critical hit or sneak attack; adds up when taken again."
+      }
+    },
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The zealot's incredible dedication allows him to weather serious and even fatal attacks. When a critical hit or sneak attack is scored on the zealot, there is a 25% chance that the critical hit or sneak attack is negated and damage is instead rolled normally. This does not stack with similar abilities that negate critical hits or sneak attacks (such as the fortification armor special ability). The zealot can take this conviction up to three times; its effects stack, increasing the chance of negation by 25% each time he takes it.</p>"
+    },
+    "tag": "temperedBody",
+    "tags": [
+      "Conviction"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": [
+          1,
+          1,
+          1
+        ],
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

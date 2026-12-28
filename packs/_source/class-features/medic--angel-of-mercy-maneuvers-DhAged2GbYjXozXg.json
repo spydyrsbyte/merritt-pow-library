@@ -1,0 +1,33 @@
+{
+  "_id": "DhAged2GbYjXozXg",
+  "_key": "!items!DhAged2GbYjXozXg",
+  "name": "Maneuvers (Angel of Mercy)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "dy2UN6kbfHSrgUqK",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ],
+    "tag": "maneuvers",
+    "description": {
+      "value": "<p>An angel of mercy loses access to the Broken Blade discipline and adds Silver Crane to her list of available disciplines. She otherwise learns, readies, and initiates maneuvers as a standard medic.</p><p><em>This ability alters maneuvers.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

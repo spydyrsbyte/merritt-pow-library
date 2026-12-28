@@ -1,0 +1,94 @@
+{
+  "_id": "rio5osPoiDjTMPDR",
+  "_key": "!items!rio5osPoiDjTMPDR",
+  "name": "Fist of Emperor Sun",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "IM0bC0f0wr19RIwJ",
+  "sort": 6007000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "pBlkN71YIWPQ692W": {
+        "_id": "pBlkN71YIWPQ692W",
+        "name": "Fist of Emperor Sun",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "creatures in the area"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "1",
+            "per": "round"
+          }
+        },
+        "actionType": "save",
+        "save": {
+          "type": "ref",
+          "dc": "10 + floor(@class.unlevel / 2) + @abilities.wis.mod",
+          "description": "negates"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(ceil(@class.unlevel / 2))d6 + ceil(@class.unlevel / 2)",
+              "types": [
+                "bludgeoning"
+              ]
+            }
+          ]
+        },
+        "areaTemplate": {
+          "type": "line",
+          "size": "30"
+        }
+      }
+    },
+    "tag": "fistOfEmperorSun",
+    "description": {
+      "value": "<p>Once per round, when the Shi Fu hits a creature with an attack or succeeds on a combat maneuver using their pupillage ability, they can create a 30-foot line or 15-foot cone of energy through the target. Opponents within the affected area must succeed at a Reflex save or take 1d6+1 points of damage per odd-numbered class level. The DC of this save is equal to 10 + 1/2 the Shi Fu's class level + their Wisdom modifier. This damage is bludgeoning damage, or any other type of damage used in the attack (slashing when using Tiger Style, fire when using Efreet Style etc.). The target of the initial attack or combat maneuver does not take this damage, even if they are within the affected area. At 8th level and again at 15th level, the area of this line and cone increases by 10 and 5 feet respectively.</p>"
+    },
+    "tags": [
+      "Shi Fu Crossroads"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

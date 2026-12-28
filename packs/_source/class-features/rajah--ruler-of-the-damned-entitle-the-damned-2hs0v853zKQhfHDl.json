@@ -1,0 +1,57 @@
+{
+  "_id": "2hs0v853zKQhfHDl",
+  "_key": "!items!2hs0v853zKQhfHDl",
+  "name": "Entitle the Damned",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "xiE2Ex8cBN1Ioqab",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "dGQZpSXz3n17XSIz": {
+        "_id": "dGQZpSXz3n17XSIz",
+        "name": "Entitle the Damned",
+        "sort": 0,
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "tag": "entitleTheDamned",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The ruler of the damned cannot entitle creatures normally using a title veil shaped using a rajah veil slot. Instead, they may only entitle corpses or undead creatures created using this class feature. Whenever the ruler of the damned entitles a corpse it is animated as per lesser animate dead with a caster level equal to the ruler of the damned's veilweaving level. The title is placed upon the created undead creature, and the created undead immediately stands up from prone without provoking attacks of opportunity. Undead created in this way count against the ruler of the damned's hit dice cap for animate dead, but do not require any material components to create. Mindless undead created in this way know how to and can be commanded to use the abilities of any veils that are entitled with.</p><p>If the ruler of the damned entitles a corpse during combat the created undead creature does not roll initiative, it instead treats it initiative as the ruler of the damned's current initiative -1 and acts after them in the turn order. If a title veil entitling an undead creature in this way is suppressed or unshaped, or if that title is removed from the entitled undead creature, the entitled undead creature stops being animated by this veil and becomes a corpse once again. If such a creature is entitled with multiple title veils, it only stops being animated if all of those veils are suppressed or removed. If a title is applied to that same corpse once again, it is returned to unlife at the same hit points it had when the effect ended with the same choices made during the original use of this ability (whether it is a zombie or a skeleton, and so on). The same applies if it is animated as an undead through other sources as well. Corpses no longer animated by this ability can still be healed as if they were an undead creature, restoring any lost hit points dealt to them while they were animated.</p><p>If the undead created by entitling it would be destroyed, any veils entitled to it return to the ruler of the damned and can be entitled to a new corpse. As a full-round action you can also remove a title from an undead creature created using this class</p><p>feature.</p><p>At 7th level, this ability instead animates the undead creatures it creates as per animate dead. This otherwise follows the same restrictions and gains the same benefits as per the base effects of this ability.</p><p>When creating variant undead using this ability the ruler of the damned does not need to be able to cast additional spells</p><p>as part of their creation (such as the haste spell for a fast zombie). The ruler of the damned may only create mindless undead using this ability, they cannot create skeletal champions or zombie lords.</p><p><em>This modifies the rajah's veilweaving class feature.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

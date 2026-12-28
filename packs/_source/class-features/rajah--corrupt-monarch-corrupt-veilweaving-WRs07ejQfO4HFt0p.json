@@ -1,0 +1,33 @@
+{
+  "_id": "WRs07ejQfO4HFt0p",
+  "_key": "!items!WRs07ejQfO4HFt0p",
+  "name": "Corrupt Veilweaving",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "o09TajffG7ctHtAx",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "corruptVeilweaving",
+    "description": {
+      "value": "<p>The corrupt monarch adds all veils with the Corrupt descriptor to their veil list. Whenever they shape a Corrupt veil using a rajah veil slot, it gains the Title descriptor. They can remove this descriptor using normal methods they have to remove the Title descriptor from their veils, such as with the Self Empowerment feat.</p><p><em>This modifies the rajah and retold rajah's veilweaving class feature.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

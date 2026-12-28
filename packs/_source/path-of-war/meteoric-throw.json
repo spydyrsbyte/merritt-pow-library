@@ -1,0 +1,106 @@
+{
+  "_id": "B9Rsb2LXxh3HXHr2",
+  "_key": "!items!B9Rsb2LXxh3HXHr2",
+  "name": "Meteoric Throw",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "kWPKj6e88jo0cqTB",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "broken-blade",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Broken Blade (Strike)</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Broken Blade maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack and 25-ft.</p>\n<p><strong>Target</strong> One creature to be thrown at another target\ncreature</p>\n<p><strong>Duration</strong> Instant</p>\n<p><strong>Saving Throw</strong> Reflex (special)</p>\n<hr>\n<p>The Broken Blade master has transcended the simple use of his own body as a weapon, and has deigned to use his opponent's body as a weapon against those who would stand against him. The initiator makes a grapple attempt and if successful, he may hurl his foe up to 25-ft. as a ranged touch attack at either the ground or another target foe. The thrown enemy suffers 12d6 points of damage upon impact, and if thrown at a target creature, that target suffers that damage as well on a failed Reflex saving throw (DC 18 + initiation modifier for half damage). The target of this grapple attempt must be within one size category of the initiator. Large or larger foes being hurled using this method may target the ground beneath multiple targets within the area that creature normally would occupy. (Large creatures, for example, occupy a 10-ft. by 10-ft. space so they would hit all targets within a 10-ft. by 10-ft. area on a failed Reflex save).</p>",
+      "summary": "The character grabs an opponent with a successful grapple check and hurls him into another enemy as a ranged touch attack, inflicting 12d6 points of damage to both targets."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "62",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "Mcyn7nB8D7HXjnxW": {
+        "_id": "Mcyn7nB8D7HXjnxW",
+        "name": "Initiate",
+        "activation": {
+          "type": "standard",
+          "cost": 1,
+          "unchained": {
+            "type": "action",
+            "cost": 2
+          }
+        },
+        "actionType": "mcman",
+        "maneuverType": "grapple",
+        "damage": {
+          "parts": [
+            {
+              "formula": "12d6",
+              "types": [
+                "untyped"
+              ]
+            }
+          ]
+        },
+        "range": {
+          "units": "melee"
+        },
+        "target": {
+          "value": "One creature to be thrown at another target creature"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "save": {
+          "type": "ref",
+          "dc": "@initiator.dc",
+          "description": "half for the creature hit by the thrown foe"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Meteoric_Throw"
+    }
+  }
+}

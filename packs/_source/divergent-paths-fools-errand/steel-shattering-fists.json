@@ -1,0 +1,77 @@
+{
+  "_id": "33fyHyhV3qaQZapd",
+  "_key": "!items!33fyHyhV3qaQZapd",
+  "name": "Steel-Shattering Fists",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "MqX9J6X0ARzAkfTU",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "fools-errand",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Fool's Errand (Strike)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee or ranged attack (see text)</p>\n<p><strong>Target</strong> One creature or object</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>Ceaseless training breaking boards and shattering plates of stone and steel have taught you how best to strike hard surfaces. As part of this strike, make an attack with a weapon you are wielding and an unarmed strike attack, each against the same target. You take a –2 penalty on your attack rolls during this strike. Each attack deals weapon damage as normal, ignores hardness, and automatically overcomes damage reduction.</p>",
+      "summary": "Make a weapon attack and an unarmed strike, each of which ignores hardness and damage reduction."
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Fool's Errand",
+        "pages": "6",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "-2",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "2",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "ipSxrz4a": {
+        "text": "Ignores damage reduction and hardness.",
+        "type": "footer"
+      },
+      "PlS6a1wM": {
+        "text": "One attack with the weapon and one unarmed strike.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Steel-Shattering_Fists"
+    }
+  }
+}

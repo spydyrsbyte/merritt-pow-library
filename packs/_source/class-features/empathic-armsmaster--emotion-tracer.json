@@ -1,0 +1,83 @@
+{
+  "_id": "UVAhK17u7gBOyj22",
+  "_key": "!items!UVAhK17u7gBOyj22",
+  "name": "Emotion Tracer",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "oyU2WgfDQXl2ACED",
+  "sort": 610000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 6th level, the empathic armsmaster's ability to gauge emotions becomes more sophisticated and long-lasting. Whenever the empathic armsmaster reads a creature's emotional aura, he continues to gain the benefit of his empathic intuition and emotion sight abilities against that creature for one hour rather than for 1 minute. In addition, he always knows the location of a creature whose aura he has read if they are within 1 mile per empathic armsman level, may target the creature with a psychic spell within that distance, and can read the creature's aura during that time as a free action.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Empathic Armsmaster"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Adepts of the Inward Eye",
+        "pages": "5-8",
+        "publisher": "Total Party Kill Games"
+      }
+    ],
+    "contextNotes": {
+      "LXVDFkcq8Dyg2QI0": {
+        "target": "effect",
+        "text": "You know where creatures you have read are within [[@class.unlevel]] mile(s)."
+      }
+    },
+    "actions": {
+      "rBooilDkxn5qB4bf": {
+        "_id": "rBooilDkxn5qB4bf",
+        "name": "Read Again",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "unlimited"
+        },
+        "target": {
+          "value": "creature you have read"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "4R2wGaMb": {
+        "_id": "4R2wGaMb",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "emotionTracer"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Empathic_Armsmaster",
+      "use": {
+        "rBooilDkxn5qB4bf": {
+          "to": "target",
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.GzYOCmyjOHAqjk1I",
+              "duration": "ifelse(gte(@classLevel, 6), 60, 1)",
+              "unique": true
+            }
+          ]
+        }
+      }
+    }
+  }
+}

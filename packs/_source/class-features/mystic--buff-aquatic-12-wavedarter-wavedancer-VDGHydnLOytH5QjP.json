@@ -1,0 +1,88 @@
+{
+  "_id": "VDGHydnLOytH5QjP",
+  "_key": "!items!VDGHydnLOytH5QjP",
+  "name": "Wavedancer",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5048000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p>The effects of <em>haste</em> and 5 feet more reach while underwater.</p>"
+    },
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "MkLyGfMv": {
+        "_id": "MkLyGfMv",
+        "formula": "1",
+        "target": "attack",
+        "type": "haste"
+      },
+      "xN7jXyWK": {
+        "_id": "xN7jXyWK",
+        "formula": "1",
+        "target": "ac",
+        "type": "haste"
+      },
+      "wtqPNssF": {
+        "_id": "wtqPNssF",
+        "formula": "1",
+        "target": "ref",
+        "type": "dodge"
+      },
+      "PplB2cuC": {
+        "_id": "PplB2cuC",
+        "formula": "min(@movement.land.base, 30)",
+        "target": "landSpeed",
+        "type": "enh"
+      },
+      "NouZInLC": {
+        "_id": "NouZInLC",
+        "formula": "min(@movement.climb.base, 30)",
+        "target": "climbSpeed",
+        "type": "enh"
+      },
+      "QGiZPBkx": {
+        "_id": "QGiZPBkx",
+        "formula": "min(@movement.swim.base, 30)",
+        "target": "swimSpeed",
+        "type": "enh"
+      },
+      "FNTEVd2E": {
+        "_id": "FNTEVd2E",
+        "formula": "min(@movement.burrow.base, 30)",
+        "target": "burrowSpeed",
+        "type": "enh"
+      },
+      "8XEcY1jT": {
+        "_id": "8XEcY1jT",
+        "formula": "min(@movement.fly.base, 30)",
+        "target": "flySpeed",
+        "type": "enh"
+      },
+      "EmNRPuT7": {
+        "_id": "EmNRPuT7",
+        "formula": "5",
+        "target": "reach",
+        "type": "untyped"
+      }
+    },
+    "contextNotes": {
+      "KLNxBsDpfd4jzt8o": {
+        "target": "attack",
+        "text": "One extra attack at the highest base attack bonus on a full attack."
+      }
+    },
+    "changeFlags": [
+      "haste"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,90 @@
+{
+  "_id": "SQsKnSF3Ip4rJqkt",
+  "_key": "!items!SQsKnSF3Ip4rJqkt",
+  "name": "Memory Feed",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "X96OD09ELoWLiaVp",
+  "sort": 6055000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "actions": {
+      "PpYywTeSi4XGBXk5": {
+        "_id": "PpYywTeSi4XGBXk5",
+        "name": "Memory Feed",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "unlimited"
+        },
+        "target": {
+          "value": "siphoned creature"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "actionType": "save",
+        "save": {
+          "type": "will",
+          "dc": "10 + floor(@class.unlevel / 2) + @abilities.cha.mod",
+          "description": "Will negates"
+        }
+      }
+    },
+    "scriptCalls": {
+      "2EE2VMD8": {
+        "_id": "2EE2VMD8",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>When the parasite uses siphon on a creature, they may spend 3 points of animus to affect the creature as per the Mind Probe power (DC 10 + 1/2 the parasite's class level + the parasite's Charisma modifier) for the duration of the siphon effect. The parasite must be at least 10th level to select this mutation.</p>"
+    },
+    "tag": "memoryFeed",
+    "tags": [
+      "Mutation"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "PpYywTeSi4XGBXk5": {
+          "animus": 3
+        }
+      }
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 10,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

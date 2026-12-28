@@ -1,0 +1,52 @@
+{
+  "_id": "qdn6uh4gMD8kGGyI",
+  "_key": "!items!qdn6uh4gMD8kGGyI",
+  "name": "Immunity, Greater",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "StYFnC7d359oHJjh",
+  "sort": 3010000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "class": "epilektoi",
+    "tags": [
+      "Implacability"
+    ],
+    "description": {
+      "value": "<p><strong>Prerequisites:</strong> Immunity, epilektoi level 10th</p>\n<p><strong>Benefit:</strong> The epilektoi becomes immune to all diseases and curses. If an effect would cause them to lose their immunity to poison, disease, or curses, they add their epilektoi level as a bonus to their saving throws against such effects.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "4-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "ci": [
+      "disease",
+      "curse"
+    ],
+    "contextNotes": {
+      "0uBEDMLYyA6hgBb7": {
+        "target": "allSavingThrows",
+        "text": "+[[@class.unlevel]] against poison, disease and curses if the immunity to them is lost."
+      }
+    },
+    "tag": "immunityGreater"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Epilektoi_Implacability"
+    }
+  }
+}

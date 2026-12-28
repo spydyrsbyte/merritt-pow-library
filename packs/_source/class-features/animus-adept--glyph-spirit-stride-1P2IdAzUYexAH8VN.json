@@ -1,0 +1,53 @@
+{
+  "_id": "1P2IdAzUYexAH8VN",
+  "_key": "!items!1P2IdAzUYexAH8VN",
+  "name": "Glyph: Spirit Stride",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "7DcpxXI1BsH1NCwk",
+  "sort": 6026000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "actions": {
+      "5PCywEFROdac3uqD": {
+        "_id": "5PCywEFROdac3uqD",
+        "name": "Teleport",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "5 * floor(@item.level / 2)"
+        },
+        "target": {
+          "value": ""
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "P7D2F4BJ": {
+        "_id": "P7D2F4BJ",
+        "name": "End the glyph",
+        "value": "if (!shared.reject) await item.delete();",
+        "category": "use"
+      }
+    },
+    "tag": "glyphSpiritStride",
+    "description": {
+      "value": "<p>Once, as a free action, teleport to an unoccupied space in sight. The glyph ends then.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

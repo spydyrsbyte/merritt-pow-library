@@ -1,0 +1,103 @@
+{
+  "_id": "bhnwx5LHFlbLUOv5",
+  "_key": "!items!bhnwx5LHFlbLUOv5",
+  "name": "Phalanx Lancer",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "JAiZLBB2NhQyIKqf",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "piercing-thunder",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Piercing Thunder (Stance)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>Through heavy conditioning and strength training, you have become adept at using a shield in tandem with a polearm to great effect. While maintain this stance, you can wield a normally two-handed discipline weapon as a one-handed weapon (or a normally one-handed discipline weapon as a light weapon) when using a shield in your off hand. When fighting in this manner, your attacks with discipline weapons and shield bashes deal an additional 1d6 points of damage (+1d6 per ten initiator levels).</p>\n<p>In addition, adjacent allies (up to a maximum number equal to your initiation modifier) wearing shields may interlock their shields with yours as a free action on their turn. Each shield-bearing character improves their shield bonus to AC by +1 for each ally in this position (up to a maximum of +5). Allies linking shields with you in this manner do not need to be in this stance unless they wish to increase the number of allies within the phalanx as well.</p>\n<p><strong>Special Note:</strong> If you possess the armament shield class feature (see Zweihander Sentinel warder archetype in Path of War), its benefits are suspended while you maintain this stance. You must be wielding an actual shield to interlock it with the shields of allies.</p>",
+      "summary": "Use heavy weapons one handed with a shield and deal +1d6 damage those weapons. You can lock your shields with those of allies to gain a bonus to AC."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "136",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "0Q8WZqa126XqzCQU": {
+        "_id": "0Q8WZqa126XqzCQU",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Phalanx_Lancer",
+      "attackOptions": {
+        "EoHTm08N": {
+          "label": "Discipline weapon with a shield, or shield bash",
+          "dice": {
+            "count": "(1+floor(@initiator/10))",
+            "size": "6"
+          },
+          "types": [
+            "mwak"
+          ],
+          "checked": true
+        }
+      }
+    }
+  }
+}

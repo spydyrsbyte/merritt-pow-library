@@ -1,0 +1,66 @@
+{
+  "_id": "R3VXYQA1C4y1GZMb",
+  "_key": "!items!R3VXYQA1C4y1GZMb",
+  "name": "Bred for Battle",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "y5dCm2juA2ykXQgG",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "tag": "bredForBattle",
+    "description": {
+      "value": "<p>At 2nd level, the shonen hero gains two of the following choices: energy resistance mutation, enhanced biology mutation, hardened body mutation, heightened awareness mutation, redundant physiology mutation, or the Catch These Hands feat.</p><p><em>This replaces the mutation gained at 2nd level.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "picks": [
+        {
+          "id": "hfvvZAFU56Gdnzda",
+          "level": 2,
+          "name": "Mutation",
+          "filters": {
+            "tag": [
+              "Mutation"
+            ],
+            "class": [
+              "Parasite"
+            ],
+            "pack": []
+          }
+        },
+        {
+          "id": "Pg4IPxeQ0z6sOUdw",
+          "level": 2,
+          "name": "Mutation",
+          "filters": {
+            "tag": [
+              "Mutation"
+            ],
+            "class": [
+              "Parasite"
+            ],
+            "pack": []
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "_id": "pSRORkSMq7UG1HJG",
+  "_key": "!items!pSRORkSMq7UG1HJG",
+  "name": "Temporal Burn",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "uhzMCCIjgOj0H18D",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "riven-hourglass",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Riven Hourglass (Strike)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee or ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>By surrounding your weapon with a bubble of vastly accelerated time, you are able to strike at a foe and burn away at their personal quintessence. Make an attack. If it hits, it deals weapon damage as normal plus an additional 2d6 points of damage, automatically overcomes damage reduction, and ignores hardness.</p>",
+      "summary": "Your attack deals +2d6 damage, overcomes damage reduction, and ignores hardness."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "144",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "2d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "KeA90w7d": {
+        "text": "Ignores damage reduction and hardness.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Temporal_Burn"
+    }
+  }
+}

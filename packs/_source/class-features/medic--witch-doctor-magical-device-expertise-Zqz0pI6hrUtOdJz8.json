@@ -1,0 +1,34 @@
+{
+  "_id": "Zqz0pI6hrUtOdJz8",
+  "_key": "!items!Zqz0pI6hrUtOdJz8",
+  "name": "Magical Device Expertise",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "NgtNwHM8FWlJdcfQ",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ],
+    "tag": "magicalDeviceExpertise",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>Starting at 6th level, whenever the witch doctor casts a spell from her list of Thaumaturgic Medicine spells through a wand, scroll or other spell completion item, she treats the caster level of the spell as being equal to her initiator level, regardless of the spell's actual caster level. In addition, spells she casts through such items that heal hit point damage gain the benefits of the Empower Spell metamagic feat, if they are not already empowered. This does not increase the level of the spell.</p><p><em>This ability replaces the medic's expertise gained at 6th level.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

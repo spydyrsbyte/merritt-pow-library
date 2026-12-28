@@ -1,0 +1,55 @@
+{
+  "_id": "74bBYBo8CezjYEvA",
+  "_key": "!items!74bBYBo8CezjYEvA",
+  "name": "Bonus Feat (Vanguard Commander)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "yNA5YwgTOH906MQo",
+  "sort": 104000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>At 1st level and at 6th level, and then every four levels after, the warlord gains a bonus combat feat or teamwork feat of his choosing. The warlord must qualify for the feat before selecting it.</p><p><strong>Vanguard Commander:</strong> not gained at level 1.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "wmW4qcW9": {
+        "_id": "wmW4qcW9",
+        "formula": "max(0, 1 + max(0, floor((@class.unlevel - 2) / 4)) - gte(@class.unlevel, 1))",
+        "target": "bonusFeats",
+        "type": "untyped"
+      }
+    },
+    "tag": "bonusFeat"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Warlord"
+    }
+  }
+}

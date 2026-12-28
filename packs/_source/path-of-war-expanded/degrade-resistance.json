@@ -1,0 +1,142 @@
+{
+  "_id": "2WodCJsq557msUfR",
+  "_key": "!items!2WodCJsq557msUfR",
+  "name": "Degrade Resistance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "LQ3e0BGYAyYJO70w",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "elemental-flux",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Elemental Flux (Boost)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> 1 round</p>\n<hr>\n<p>As a disciple of the Elemental Flux, you understand how to use elements to assault those normally resistant to them. When you initiate this boost, your attacks ignore the first 10 points of energy resistance to your active element for one round.</p>\n<p><strong>Animus augmentation:</strong> You may spend one point of animus to cause your first attack during the duration of this boost to deal an additional 1d6 points of damage of your active element's associated energy type.</p>",
+      "summary": "Your attacks for one round ignore 10 points of energy resistance of your active element’s associated energy type."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "116",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "eyBecxPm7tFIYGGN": {
+        "_id": "eyBecxPm7tFIYGGN",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "g54FMsF5": {
+        "name": "Degrade Resistance, 1 round",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Degrade Resistance",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Attacks ignore 10 points of energy resistance to the active element.</p>"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "e5ZVUFtY": {
+                  "weaponOnly": true,
+                  "always": true,
+                  "quiet": true,
+                  "note": "ignores 10 points of resistance to the active element",
+                  "label": "Degrade Resistance"
+                },
+                "0tuzP4AB": {
+                  "weaponOnly": true,
+                  "label": "One animus: first attack",
+                  "dice": {
+                    "count": "1",
+                    "size": "6"
+                  },
+                  "damageTypes": [
+                    "activeElement"
+                  ],
+                  "first": true,
+                  "animus": 1
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Degrade_Resistance"
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "_id": "r2UNCflZkAxzV0bj",
+  "_key": "!items!r2UNCflZkAxzV0bj",
+  "name": "Redirect Energy",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "hkqz3Yhqfmk1d5cT",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "mangled-gear",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Mangled Gear (Counter)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Mangled Gear Maneuvers</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> close (25 feet + 5 feet/2 levels)</p>\n<p><strong>Target</strong> see text</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<p><strong>Saving Throw</strong> Reflex Negates</p>\n<hr>\n<p>Sensing an oncoming attack, you steer it towards another target. When a creature casts a spell or makes an attack roll, you may force the target to make a reflex save. If they fail, you may choose to have the effect target any target or location within its eligible range. Although this ability does not automatically identify the effect you are altering, it does give you a sense of its range and what targets it is capable of affecting.</p>",
+      "summary": "change target of spell/item."
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "79",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "BNR0hPevbFuuHMxt": {
+        "_id": "BNR0hPevbFuuHMxt",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "save",
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "see text"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "save": {
+          "type": "ref",
+          "dc": "@initiator.dc",
+          "description": "negates"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Redirect_Energy"
+    }
+  }
+}

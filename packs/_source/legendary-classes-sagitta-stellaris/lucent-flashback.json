@@ -1,0 +1,161 @@
+{
+  "_id": "Ppdu3CsMbCpLe1Wh",
+  "_key": "!items!Ppdu3CsMbCpLe1Wh",
+  "name": "Lucent Flashback",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "YDJlZSE7HncZnmpV",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "sagitta-stellaris",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sagitta Stellaris (Boost)</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> One Sagitta Stellaris maneuver</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Medium (100 ft. + 10 ft./level)</p>\n<p><strong>Area</strong> 10-ft.-radius burst</p>\n<p><strong>Duration</strong> 1 round</p>\n<hr>\n<p>You gather a mote of volatile star-energy in your hand and fling it into the fray where it bursts in a concentrated wave of light, vibrations and radiation. Each creature in the area becomes flat-footed against the next attack made against them and must make a reflex save (DC 10 + one-half your initiator level + your initiation modifier) or take 2d6 force damage and have their senses overloaded. A creature has a -2 penalty to this saving throw if you have hit them with a ranged attack this turn. When overloaded, a creature cannot make attacks of opportunity, cannot see any of your trails, and all senses except smell, hearing and touch cannot perceive anything more than 15 feet away from them: they are also flat-footed against all attacks from outside this range. A creature can use a move action to refocus and remove all effects of being overloaded from themselves, but otherwise all effects end after 1 round. You may move up to 10 feet without provoking attacks of opportunity after using this maneuver.</p>",
+      "summary": "Move and hurl a burst of starlight to lower enemy defenses and vision."
+    },
+    "sources": [
+      {
+        "title": "Legendary Classes: Sagitta Stellaris",
+        "pages": "10",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "X57nydHkqfpALznp": {
+        "_id": "X57nydHkqfpALznp",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "damage": {
+          "parts": [
+            {
+              "formula": "2d6",
+              "types": [
+                "force"
+              ]
+            }
+          ]
+        },
+        "areaTemplate": {
+          "type": "circle",
+          "size": "10"
+        },
+        "range": {
+          "units": "medium"
+        },
+        "target": {
+          "value": "10-ft.-radius burst"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        },
+        "save": {
+          "type": "ref",
+          "dc": "10+floor(@initiator.level/2)+@initiator.mod",
+          "description": "negates (-2 if hit by your ranged attack this turn)"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "HVIJzxAl": {
+        "name": "Overloaded",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Overloaded",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>No attacks of opportunity; perceives nothing beyond 15 ft.</p>"
+            }
+          },
+          "flags": {}
+        }
+      },
+      "yvj6Fzr3": {
+        "name": "Flat-footed, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Flat-footed (Lucent Flashback)",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "flatFooted"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Lucent_Flashback"
+    }
+  }
+}

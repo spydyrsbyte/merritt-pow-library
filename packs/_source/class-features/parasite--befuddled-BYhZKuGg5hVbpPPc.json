@@ -1,0 +1,83 @@
+{
+  "_id": "BYhZKuGg5hVbpPPc",
+  "_key": "!items!BYhZKuGg5hVbpPPc",
+  "name": "Befuddled",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "xeCbARVHxStZLSLX",
+  "sort": 6018000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "actions": {
+      "YFQvKiu5CGQuUQbB": {
+        "_id": "YFQvKiu5CGQuUQbB",
+        "name": "Befuddled",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "unlimited"
+        },
+        "target": {
+          "value": "creature affected by siphon"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "sFLE0OqL": {
+        "_id": "sFLE0OqL",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "cripplingSiphonBefuddled",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The target takes a penalty to all Charisma- and Intelligence-based skill checks</p>"
+    },
+    "tags": [
+      "Crippling Siphon"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "YFQvKiu5CGQuUQbB": {
+          "to": "target",
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.nmuP7bUhzXEBvjza",
+              "level": "1 + floor(@classLevel / 8)",
+              "duration": "max(2, @initiation)",
+              "unique": true
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "_id": "r1J1iwd4jN4XuI2c",
+  "_key": "!items!r1J1iwd4jN4XuI2c",
+  "name": "Gar Rush",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "SaRA8kMa0cUEmcoG",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "brutal-crocodile",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Brutal Crocodile (Strike)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 full round action</p>\n<p><strong>Range</strong> Melee charge</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Initiated grapple</p>\n<hr>\n<p>You rush at your quarry and thrash yourself to them as they struggle to avoid you. Make a charge at the target, initiating a grapple attempt that does not provoke an attack of opportunity rather than making an attack. You receive a +2 bonus on this grapple attempt. On a success, you deal 2d6 points of damage to the target, and 2d6 points of damage every time you maintain a grapple. This damage stacks with that from the constrict special ability.</p>",
+      "summary": "Charge target and initiate grapple, dealing 2d6 damage per round"
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "61",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "full",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "UcuWiblWMr3AgObH": {
+        "_id": "UcuWiblWMr3AgObH",
+        "name": "Initiate",
+        "activation": {
+          "type": "full",
+          "cost": 1,
+          "unchained": {
+            "type": "action",
+            "cost": 3
+          }
+        },
+        "actionType": "mcman",
+        "maneuverType": "grapple",
+        "attackBonus": "4",
+        "damage": {
+          "parts": [
+            {
+              "formula": "2d6",
+              "types": [
+                "untyped"
+              ]
+            }
+          ]
+        },
+        "range": {
+          "units": "melee"
+        },
+        "target": {
+          "value": "One creature"
+        },
+        "duration": {
+          "units": "seeText"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "vbaZBjvR": {
+        "name": "Grappled",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Grappled (Gar Rush)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "conditions": [
+              "grappled"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Gar_Rush"
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "_id": "LOQfDEypBPtrzLHG",
+  "_key": "!items!LOQfDEypBPtrzLHG",
+  "name": "Maneuvers (Medic)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>A medic begins her career with knowledge of five martial maneuvers. The disciplines available to her are Broken Blade, Iron Tortoise, Golden Lion, Steel Serpent, and Tempest Gale.</p>\n<p>Once she knows a maneuver, she must ready it before she can use it (see maneuvers readied, below). A maneuver usable by a medic is considered an extraordinary ability unless otherwise noted in its description. Her maneuvers are not affected by spell resistance, and she do not provoke attacks of opportunity when she initiates one. She learns additional maneuvers at higher levels, as shown on <strong>Table 1-1: Medic</strong>. The medic must meet a maneuver's prerequisite to learn it.</p>\n<p>Upon reaching 4th level, and at every even numbered initiator level thereafter (6th, 8th, 10th, and so on, the medic can choose to learn a new maneuver in place of one she already knows. In effect, she loses the old maneuver in exchange for the new one. She can choose a new maneuver of any level she likes, as long as she observes the restriction on the highest-level maneuvers she knows; the medic need not replace the old maneuver with a maneuver of the same level. She can swap only a single maneuver at any given level. A medic's initiation modifier is Wisdom.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Medic",
+        "pages": "2-7",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "5uknMk9kRid1IwIZ": {
+        "_id": "5uknMk9kRid1IwIZ",
+        "name": "Reassure Allies",
+        "sort": 0,
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "target": {
+          "value": "all allies within 30 ft., including you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "T6wSLN5dhqnkUavM": {
+        "_id": "T6wSLN5dhqnkUavM",
+        "name": "Recover a Maneuver",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "showInCombat": true,
+    "scriptCalls": {
+      "4zA2l1vV": {
+        "_id": "4zA2l1vV",
+        "name": "Recover maneuvers",
+        "value": "const { applyAid, alliesNear } = game.modules.get(\"merritt-pow\").api;\nconst initiator = item.$meta.initiator;\nconst request = item.getFlag(\"merritt-pow\", \"requests\")?.[action.id];\nif (!initiator) {\n  shared.reject = true;\n  return;\n}\nif (!request) {\n  const recovered = await initiator.system.recover(1);\n  if (!recovered.length) shared.reject = true;\n  return;\n}\nif (!token) {\n  ui.notifications.warn(\"MERRITT_POW.Medic.NoToken\", { localize: true });\n  shared.reject = true;\n  return;\n}\nconst { modifier, level } = initiator.system.settings;\nconst expended = initiator.system.maneuvers.expended.some((id) => actor.items.has(id));\nconst recovered = expended ? await initiator.system.recover(Math.max(2, modifier.value)) : [];\nif (expended && !recovered.length) {\n  shared.reject = true;\n  return;\n}\nconst buffs = item.getFlag(\"merritt-pow\", \"buffs\");\nconst amount = 3 * (request.temporaryPer === \"recovered\" ? recovered.length : level);\nconst aid = {\n  temporary: { buff: buffs.temporary, amount, duration: request.rounds },\n  buffs: modifier.value > 0 ? [{ buff: buffs.reassured, level: modifier.value }] : []\n};\nconst allies = new Set(alliesNear(token, 30).map((ally) => ally.actor).filter((ally) => !ally.statuses.has(\"dead\")));\nallies.add(actor);\nfor (const ally of allies) {\n  if (!await applyAid({ source: item, target: ally, aid })) break;\n}\nif (request.restoresTriage) {\n  const triage = actor.items.find((other) => other.type === \"feat\" && other.getFlag(\"merritt-pow\", \"triage\"));\n  if (triage?.charges === 0) await triage.addCharges(1);\n}",
+        "category": "use"
+      }
+    },
+    "tag": "maneuvers"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Medic",
+      "requests": {
+        "5uknMk9kRid1IwIZ": {
+          "temporaryPer": "level",
+          "rounds": 10,
+          "restoresTriage": true
+        }
+      },
+      "buffs": {
+        "temporary": "Compendium.merritt-pow-library.class-features.Item.MAdtbYLlDMmMD07f",
+        "reassured": "Compendium.merritt-pow-library.class-features.Item.YzdBufV8JNwLOZ7s"
+      },
+      "disciplines": {
+        "list": [
+          "broken-blade",
+          "iron-tortoise",
+          "golden-lion",
+          "steel-serpent",
+          "tempest-gale"
+        ]
+      }
+    }
+  }
+}

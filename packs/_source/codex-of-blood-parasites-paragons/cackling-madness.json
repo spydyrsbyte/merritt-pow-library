@@ -1,0 +1,91 @@
+{
+  "_id": "oaMhOw0QWwqpig3Y",
+  "_key": "!items!oaMhOw0QWwqpig3Y",
+  "name": "Cackling Madness",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "flzdq0gmvWrIf8Jl",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "leaden-hyena",
+    "level": 7,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Leaden Hyena (Boost)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Three Leaden Hyena Maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> 40 feet</p>\n<p><strong>Target</strong> All creatures</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>With raving madness that deprives even hardened soldiers of their wits, you turn the oncoming tide of opponents against each other. Make a Bluff check as part of performing this maneuver, opposed by a Sense Motive check or AC of each creature within range, whichever is higher. Any creature whose check you beat must make an attack against a creature of your choice within reach to the best of their ability.</p>",
+      "summary": "Foes within 40 feet must attack an ally within range"
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "72",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "NZoaFK51xDIFIF9J": {
+        "_id": "NZoaFK51xDIFIF9J",
+        "name": "Initiate",
+        "activation": {
+          "type": "standard",
+          "cost": 1,
+          "unchained": {
+            "type": "action",
+            "cost": 2
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "ft",
+          "value": "40"
+        },
+        "target": {
+          "value": "All creatures"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "bluff",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Cackling_Madness"
+    }
+  }
+}

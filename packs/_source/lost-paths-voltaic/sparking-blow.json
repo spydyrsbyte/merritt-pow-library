@@ -1,0 +1,102 @@
+{
+  "_id": "1kJ6sr7glfIAHnPm",
+  "_key": "!items!1kJ6sr7glfIAHnPm",
+  "name": "Sparking Blow",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "wbzsktBCZItAZ9aH",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "spark-of-battle",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [
+      "Electricity"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Spark of Battle (Strike) [Electricity]</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>The initiator’s attack moves so fast the air sparks along his weapon, causing his successful attack to deal an additional 1d4 electricity damage. If the initiator targets a foe who is primarily clad in or made of metal, he gains a +3 circumstance bonus to his attack roll with this maneuver. This is a supernatural maneuver.</p>\n<p><strong>Special: </strong>If the initiator has the Spark of Inspiration feat, they may spend an additional stamina point when activating this maneuver to increase the damage die of the electricity damage dealt by this attack from 1d4 to 1d6, and increase the circumstance bonus on the attack roll from +3 to +5.</p>",
+      "summary": "Your rapid strike creates a shower of electric sparks, dealing minor electrical damage to a foe and increasing your accuracy against armored opponents."
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "17",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Sparking_Blow",
+      "attackOptions": {
+        "L0KirKFf": {
+          "always": true,
+          "any": true,
+          "dice": {
+            "count": "1",
+            "size": "4"
+          },
+          "damageTypes": [
+            "electric"
+          ],
+          "label": "Sparking Blow"
+        },
+        "4BDsfECf": {
+          "any": true,
+          "label": "Target clad in metal",
+          "attack": "3",
+          "type": "circumstance"
+        },
+        "5jM2J5NU": {
+          "any": true,
+          "label": "Stamina",
+          "dice": {
+            "count": "",
+            "size": "",
+            "bonus": "2"
+          },
+          "damageTypes": [
+            "electric"
+          ],
+          "note": "1d6 in place of 1d4 and +5 against metal"
+        }
+      }
+    }
+  }
+}

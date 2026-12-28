@@ -1,0 +1,152 @@
+{
+  "_id": "RllWtCiivaCaIhYh",
+  "_key": "!items!RllWtCiivaCaIhYh",
+  "name": "Warrior of the Court",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Zyiy3QcxumEX7dNr",
+  "sort": 410000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>A rajah is a warrior of both steel and words. At 4th level, the rajah selects two of her class skills, gaining a +2 bonus to these skills. These chosen skills become the rajah's courtly skills.</p>\n<p>At 8th level, twice per day as an immediate action, after seeing the result of a check with one of her courtly skills, she may choose to change the result of that die roll to attack11'.</p>\n<p>At 12th level, the rajah may select another class skill to add to her list of courtly skills, and increase the bonus granted to her courtly skills to +3.</p>\n<p>At 16th level, once per day as an immediate action, after seeing the result of a check with one of her courtly skills, she may choose to change the result of that die roll to attack15'.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "sIxYCtzgVtBnmoJV": {
+        "_id": "sIxYCtzgVtBnmoJV",
+        "name": "Treat the Roll as 11",
+        "sort": 0,
+        "activation": {
+          "type": "immediate"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "2 * gte(@class.unlevel, 8)",
+            "per": "day"
+          }
+        }
+      },
+      "pqJgWor64Seuuayt": {
+        "_id": "pqJgWor64Seuuayt",
+        "name": "Treat the Roll as 15",
+        "sort": 100000,
+        "activation": {
+          "type": "immediate"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "gte(@class.unlevel, 16)",
+            "per": "day"
+          }
+        }
+      }
+    },
+    "scriptCalls": {
+      "Wf3m3YUG": {
+        "_id": "Wf3m3YUG",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "warriorOfTheCourt"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Rajah",
+      "use": {
+        "sIxYCtzgVtBnmoJV": {
+          "level": 8
+        },
+        "pqJgWor64Seuuayt": {
+          "level": 16
+        }
+      }
+    },
+    "merritt-qol": {
+      "picks": [
+        {
+          "id": "n7ADPTzB4wxFsJVn",
+          "level": 4,
+          "name": "Courtly Skill",
+          "filters": {
+            "tag": [
+              "Warrior of the Court"
+            ],
+            "class": [
+              "Rajah"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "MkCxvklFmhMeQ5Xv",
+          "level": 4,
+          "name": "Courtly Skill",
+          "filters": {
+            "tag": [
+              "Warrior of the Court"
+            ],
+            "class": [
+              "Rajah"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "alyN9XLTS2Tn23qb",
+          "level": 12,
+          "name": "Courtly Skill",
+          "filters": {
+            "tag": [
+              "Warrior of the Court"
+            ],
+            "class": [
+              "Rajah"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

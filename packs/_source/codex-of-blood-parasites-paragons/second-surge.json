@@ -1,0 +1,90 @@
+{
+  "_id": "awB4w5ERUiHjYayi",
+  "_key": "!items!awB4w5ERUiHjYayi",
+  "name": "Second Surge",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "hkqz3Yhqfmk1d5cT",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "mangled-gear",
+    "level": 7,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Mangled Gear (Boost)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Three Mangled Gear Maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> close (25 feet + 5 feet/2 levels)</p>\n<p><strong>Target</strong> see text</p>\n<p><strong>Duration</strong> see text</p>\n<hr>\n<p>You cause a burst of power which replicates a recent effect. When you initiate this boost, choose one spell effect, power effect, or item effect which occurred within range. The effect occurs again with the same area or target and the same duration as the original. However, you are considered to be the caster, manifester, or otherwise activator of the effect, and once it has activated may control it as you wish (for example, if you used this boost to replicate a summon monster spell, you may command the summoned monster). You cannot use this boost on any ability which would take longer than a full-round to create in the first place.</p>",
+      "summary": "Spell/Item effect that took effect last turn occurs again."
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "79",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "MtOKlQ84kS9X45n6": {
+        "_id": "MtOKlQ84kS9X45n6",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "see text"
+        },
+        "duration": {
+          "units": "seeText"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Second_Surge"
+    }
+  }
+}

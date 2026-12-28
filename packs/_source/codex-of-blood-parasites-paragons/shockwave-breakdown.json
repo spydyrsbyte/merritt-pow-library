@@ -1,0 +1,73 @@
+{
+  "_id": "jqs8rfGV1BQYbeLr",
+  "_key": "!items!jqs8rfGV1BQYbeLr",
+  "name": "Shockwave Breakdown",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "hkqz3Yhqfmk1d5cT",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "mangled-gear",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Mangled Gear (Strike)</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Mangled Gear Maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> melee or ranged attack</p>\n<p><strong>Target</strong> see text</p>\n<p><strong>Duration</strong> instantaneous</p>\n<hr>\n<p>As you strike an object, you overcharge it with energy so that it explodes an violently disrupts any nearby equipment. Make a sunder attempt against an object that does not provoke an attack of opportunity. If you succeed, the target takes an additional +10d6 damage from the sunder attempt which ignores hardness. If you break the object you are trying to sunder, you may transfer any excess damage to other equipment the target possess or to the target themself as you choose. If you so wish, you may target a creature directly with this strike, in which case the strike still deals +10d6 additional damage while ignoring damage reduction and hardness.</p>",
+      "summary": "Attempt to sunder an object, continually sundering other equipment the target is carrying."
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "80",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "10d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "0YwyOgeS": {
+        "text": "Ignores damage reduction and hardness.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Shockwave_Breakdown"
+    }
+  }
+}

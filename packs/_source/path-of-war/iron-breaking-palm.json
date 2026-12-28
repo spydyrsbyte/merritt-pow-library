@@ -1,0 +1,125 @@
+{
+  "_id": "QvIzBoDqNHRlmBzZ",
+  "_key": "!items!QvIzBoDqNHRlmBzZ",
+  "name": "Iron-Breaking Palm",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "kWPKj6e88jo0cqTB",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "broken-blade",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Broken Blade (Strike)</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> One Broken Blade maneuver</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>By targeting the very iron, wood, and steel he has eschewed for the simple use of his own limbs as weapons, he reduces his foes effectiveness by shattering their illusion of superiority in combat. The initiator makes a sunder attempt against the opponent's weapon or shield and inflicts an additional 3d6 points of damage to the targeted item. If the initiator breaks a target's shield, the target is considered entangled until he spends a standard action to divest himself of the broken shield. This sundering attempt does not provoke an attack of opportunity.</p>",
+      "summary": "Make a sundering strike against a weapon or shield, potentially entangling target and inflicting an additional 3d6 points of damage to the target item."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "59",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "bDchm8JQcOVobem5": {
+        "_id": "bDchm8JQcOVobem5",
+        "name": "Initiate",
+        "activation": {
+          "type": "standard",
+          "cost": 1,
+          "unchained": {
+            "type": "action",
+            "cost": 2
+          }
+        },
+        "actionType": "mcman",
+        "maneuverType": "sunder",
+        "damage": {
+          "parts": [
+            {
+              "formula": "3d6",
+              "types": [
+                "untyped"
+              ]
+            }
+          ]
+        },
+        "range": {
+          "units": "melee"
+        },
+        "target": {
+          "value": "One creature"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "LTJ2leJ0": {
+        "name": "Entangled",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Entangled (Iron-Breaking Palm)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "conditions": [
+              "entangled"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Iron-Breaking_Palm"
+    }
+  }
+}

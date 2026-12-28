@@ -1,0 +1,46 @@
+{
+  "_id": "EduaCbNCFrTbVB9h",
+  "_key": "!items!EduaCbNCFrTbVB9h",
+  "name": "Heightened Awareness",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "X96OD09ELoWLiaVp",
+  "sort": 6095000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The parasite becomes more aware of their surroundings. They gain the uncanny dodge ability as a rogue of their parasite level. This mutation can be selected a second time starting at 8th level, at which point the parasite gains the improved uncanny dodge ability of a monk of their parasite level.</p>"
+    },
+    "tag": "heightenedAwareness",
+    "tags": [
+      "Mutation"
+    ],
+    "links": {
+      "supplements": [
+        {
+          "uuid": "Compendium.pf1.class-abilities.Item.7WaQxnVaaoL4AGr8",
+          "level": 1,
+          "name": "Uncanny Dodge"
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

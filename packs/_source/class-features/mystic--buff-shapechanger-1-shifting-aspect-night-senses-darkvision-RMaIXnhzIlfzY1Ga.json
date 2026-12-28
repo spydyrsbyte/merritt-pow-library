@@ -1,0 +1,31 @@
+{
+  "_id": "RMaIXnhzIlfzY1Ga",
+  "_key": "!items!RMaIXnhzIlfzY1Ga",
+  "name": "Night Senses (Darkvision)",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5191000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p>For a creature that has low-light vision: darkvision 30 feet, or 30 feet further.</p>"
+    },
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "u9EhX5H2": {
+        "_id": "u9EhX5H2",
+        "formula": "30",
+        "target": "sensedv",
+        "type": "untyped"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

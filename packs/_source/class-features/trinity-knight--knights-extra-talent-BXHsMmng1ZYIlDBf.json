@@ -1,0 +1,46 @@
+{
+  "_id": "BXHsMmng1ZYIlDBf",
+  "_key": "!items!BXHsMmng1ZYIlDBf",
+  "name": "Knight's Extra Talent",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "rwmFP9n4Q8vGxGAX",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Trinity Knight"
+      ]
+    },
+    "sources": [
+      {
+        "title": "City of Seven Seraphs",
+        "pages": "228-229",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "description": {
+      "value": "<p>At 1st level and every odd level thereafter, the trinity knight may select one of the following: a Blade Skill, an extra talent for Spheres of Might, or to progress stances and maneuvers known.</p>"
+    },
+    "tag": "knightsExtraTalent",
+    "tags": [
+      "Path of the Knight (each odd level)"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": true,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

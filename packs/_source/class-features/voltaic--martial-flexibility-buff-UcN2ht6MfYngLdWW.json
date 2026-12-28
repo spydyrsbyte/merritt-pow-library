@@ -1,0 +1,26 @@
+{
+  "_id": "UcN2ht6MfYngLdWW",
+  "_key": "!items!UcN2ht6MfYngLdWW",
+  "name": "Martial Flexibility",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "aVhWdL31PvHeZAtR",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "minute",
+      "value": "1",
+      "end": "initiative"
+    },
+    "tag": "flexibilityActive",
+    "description": {
+      "value": "<p>Combat feats gained for a short time. Add the feats while this lasts and remove them when it ends.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

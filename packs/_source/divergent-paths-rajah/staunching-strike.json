@@ -1,0 +1,83 @@
+{
+  "_id": "lH6aHj4nCFNgXkcF",
+  "_key": "!items!lH6aHj4nCFNgXkcF",
+  "name": "Staunching Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "dpmL6rIAEca3V1xs",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "radiant-dawn",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Radiant Dawn (Strike)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee or ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>To help your allies and harm your enemies is the most basic tenet of the Radiant Dawn discipline. Make an attack. If it hits, it deals weapon damage as normal, and you can heal yourself and allies within close range (25 feet + 5 feet per 2 initiator levels) for a total number of hit points equal to your initiation modifier, divided as you choose between you and your allies.</p>\n<p><strong>Essence:</strong> Each point of essence invested into this strike increases the total amount of healing done by 3 hit points. This healing is split up between targets normally.</p>",
+      "summary": "A strike that draws from an enemy’s akasha to heal another."
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "23-24",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "jIaUYLlQ": {
+        "name": "Heal",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "@initiation",
+        "temporary": "",
+        "buff": {}
+      }
+    },
+    "notes": {
+      "m4yHSOJh": {
+        "text": "Essence: +3 healing per point.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Staunching_Strike"
+    }
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "_id": "2oUmDEumXHDqk92x",
+  "_key": "!items!2oUmDEumXHDqk92x",
+  "name": "Eldritch Shield",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "LQ3e0BGYAyYJO70w",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "elemental-flux",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Elemental Flux (Counter)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> One attack or effect</p>\n<hr>\n<p>By drawing upon the elements, you are capable of defending against energy effects. You can initiate this counter when you are affected by an attack, spell, or effect that deals acid, cold, fire, electricity, or sonic damage. You gain energy resistance 10 to each of those energy types against that attack, spell, or effect.</p>\n<p><strong>Animus augmentation:</strong> You may spend one point of animus to increase this energy resistance to 20.</p>",
+      "summary": "You gain energy resistance 10 against a single attack or effect."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "114",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "1",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "kYPzpx6YdVR2YSp9": {
+        "_id": "kYPzpx6YdVR2YSp9",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "seeText"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "R6kndIxu": {
+        "name": "Energy resistance 10",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Energy resistance 10",
+          "img": "icons/skills/melee/shield-block-gray-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "turn",
+              "end": "turnEnd"
+            },
+            "description": {
+              "value": "<p>Energy resistance 10 (20 for one point of animus) to acid, cold, electricity, fire and sonic against the triggering effect.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Eldritch_Shield"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "_id": "inquA1qZZHv8RzQj",
+  "_key": "!items!inquA1qZZHv8RzQj",
+  "name": "Stalwart (Zealot)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "0QoyAFa4DkfkzCm7",
+  "sort": 1316000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>Starting at 13th level, a zealot can use mental and physical resiliency to avoid certain attacks. If he makes a successful Fortitude or Will saving throw against an attack that has a reduced effect on a successful save, he instead avoids the effect entirely. A helpless zealot does not gain the benefit of the stalwart ability.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "mG8n0AAA4pjr0EEN": {
+        "target": "fort",
+        "text": "Stalwart: a successful save against a reduced effect avoids it entirely."
+      },
+      "KMuz5v7rLF5buuun": {
+        "target": "will",
+        "text": "Stalwart: a successful save against a reduced effect avoids it entirely."
+      }
+    },
+    "tag": "stalwart"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Zealot"
+    }
+  }
+}

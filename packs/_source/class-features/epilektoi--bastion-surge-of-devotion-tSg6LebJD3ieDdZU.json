@@ -1,0 +1,34 @@
+{
+  "_id": "tSg6LebJD3ieDdZU",
+  "_key": "!items!tSg6LebJD3ieDdZU",
+  "name": "Surge of Devotion",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "I2ttZGIrZyECDNp7",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "tag": "surgeOfDevotion",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The bastion is capable of unleashing a crashing tide of psionic energy from within their psyche by pouring out their devotion into psychic power, causing it to come rushing through the mind and into their body. Bastions can then channel this energy, often at their own peril (see psychic enervation below), to fuel psionic maneuvers and empower their use.</p><p>A bastion can choose to invoke a surge of devotion whenever they initiate a maneuver in combat. When doing so, they gain one bonus power point to spend on augmenting the maneuver. The additional power point is spent immediately and does not count towards the bastion's normal limit for augmenting maneuvers. For the purpose of effects the bastion's Surge Intensity is equal to the number of power points gained from their surge of devotion as outlined below.</p><p>At 6th level, a bastion gains two power points to spend instead of one. At 11th level, this increases to three; and at 16th level, by four. The bastion always surges for the maximum amount possible, for unleashing emotions in the fashion of a surge of devotion does not lend itself to using finesse. In all cases, the surge of devotion effectively pays the extra power point cost that is normally required to augment the maneuver by this additional amount.</p><p>The bastion can choose to expend their psionic focus as part of making a surge of devotion to push their mind to the limit and possibly beyond. When doing so, the bastion increases their initiator level by an amount equal to their surge intensity for the purpose of level-based effects of the maneuver when determining how many power points can be spent to augment the maneuver and it acts as if all power points to augment the maneuver were paid by this surge of devotion. This results in the maneuver being fully augmented to the maximum power point expenditure as if paid from the bastion's power point pool, and when checking for psychic enervation the chance to be overcome doubles to 30%. A bastion must wait 10 minutes after using a surge of devotion in this fashion before they can do so again. This ability is treated as the wild surge class feature for the purpose of meeting prerequisites.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

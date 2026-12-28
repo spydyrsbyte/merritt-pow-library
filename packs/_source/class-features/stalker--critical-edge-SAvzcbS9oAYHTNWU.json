@@ -1,0 +1,51 @@
+{
+  "_id": "SAvzcbS9oAYHTNWU",
+  "_key": "!items!SAvzcbS9oAYHTNWU",
+  "name": "Critical Edge",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "F74dANMyfMAOHfjW",
+  "sort": 6014000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The stalker's deadly efficiency in combat allows him to increase the critical threat range of any weapon he wields by +1. This bonus is applied after abilities such Improved Critical or the keen weapon property and cannot be doubled.</p>"
+    },
+    "tag": "criticalEdge",
+    "tags": [
+      "Stalker Art"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "attackOptions": {
+        "edge": {
+          "always": true,
+          "quiet": true,
+          "threat": 1,
+          "types": [
+            "mwak",
+            "rwak"
+          ]
+        }
+      }
+    }
+  }
+}

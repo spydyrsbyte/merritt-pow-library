@@ -1,0 +1,113 @@
+{
+  "_id": "87jznHs9dCAO4wgS",
+  "_key": "!items!87jznHs9dCAO4wgS",
+  "name": "Unbreakable Panthera Guard",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "mHv9O2b6nkbBb5Fk",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "primal-fury",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Primal Fury (Counter)</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Primal Fury maneuvers</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>In the flow of battle, a master of the Primal Fury discipline finds nothing more invigorating than a near miss that was avoided through sheer instinct. The initiator makes an opposed Survival check against an opponent's attack roll which if successful the initiator negates the attack and gains a number of temporary hit points equal to twice the disciple's initiator level for one minute.</p>",
+      "summary": "Make an opposed Survival check against a foe's attack roll to negate an attack that inflicts hit point damage and gain temporary hit points equal to twice the disciple's initiator level."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "82",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "5OdlBfU8ggx4Dgxt": {
+        "_id": "5OdlBfU8ggx4Dgxt",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "survival",
+      "bonus": ""
+    },
+    "effects": {
+      "xDeyeu6b": {
+        "name": "Temporary hit points, 1 minute",
+        "to": "self",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "2*@initiator",
+        "buff": {
+          "name": "Unbreakable Panthera Guard",
+          "img": "icons/skills/melee/shield-block-gray-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "minute",
+              "value": "1",
+              "end": "initiative"
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Unbreakable_Panthera_Guard"
+    }
+  }
+}

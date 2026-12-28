@@ -1,0 +1,69 @@
+{
+  "_id": "JVXVS9O8HjlCrFZH",
+  "_key": "!items!JVXVS9O8HjlCrFZH",
+  "name": "Hungry Stillness Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "eVTOhEgrbvD6VYpE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "unquiet-grave",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Unquiet Grave (Strike)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> Creature struck</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>You infuse your weapon with negative energy as you strike your foe. Make a melee attack. If it hits, it deals weapon damage as normal plus an additional 1d8 points of negative energy damage.</p>",
+      "summary": "Make a melee attack and deal an additional 1d8 negative energy damage."
+    },
+    "sources": [
+      {
+        "title": "Lords of the Night",
+        "pages": "41-42",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "1d8",
+      "damageTypes": [
+        "negative"
+      ],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Hungry_Stillness_Strike"
+    }
+  }
+}

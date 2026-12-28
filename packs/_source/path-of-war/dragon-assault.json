@@ -1,0 +1,86 @@
+{
+  "_id": "9NrA8UfuTiOGqJCw",
+  "_key": "!items!9NrA8UfuTiOGqJCw",
+  "name": "Dragon Assault",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "CxgX2S63C5iu5kxU",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "thrashing-dragon",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Thrashing Dragon (Strike)</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> 1 Thrashing Dragon maneuver</p>\n<p><strong>Initiation Action</strong> 1 full round attack action</p>\n<p><strong>Range</strong> One melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>By unleashing his full wrath against his enemies, a Thrashing Dragon disciple is capable of inflicting incredibly powerful blows that get more potent per successive hit. The initiator makes a full round attack against a target(s), the first successful hit inflicting normal damage. Each subsequent successful attack inflicts an additional 1d6 points of damage that carry over to the next attack, the third attack inflicting +2d6 damage, the fourth +3d6 damage and so on to a maximum of +5d6 on all subsequent attacks.</p>",
+      "summary": "Make a full round attack, each successive melee attack inflicts an additional 1d6 points of damage more than the previous one (maximum +5d6 per successful attack)."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "112-113",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "full",
+      "attacks": "",
+      "fullAttack": true,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Dragon_Assault",
+      "attackOptions": {
+        "caZs9KpC": {
+          "any": true,
+          "label": "Earlier hits this turn, for the last attacks",
+          "amount": "5",
+          "damage": "0",
+          "quiet": true
+        },
+        "Qc2XTN9J": {
+          "always": true,
+          "any": true,
+          "dice": {
+            "count": "(min(5,@attackCount))",
+            "size": "6"
+          },
+          "note": "one die less for each earlier miss",
+          "label": "Dragon Assault"
+        }
+      }
+    }
+  }
+}

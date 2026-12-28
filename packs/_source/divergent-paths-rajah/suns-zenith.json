@@ -1,0 +1,90 @@
+{
+  "_id": "DnxCJJubTlUjAzE7",
+  "_key": "!items!DnxCJJubTlUjAzE7",
+  "name": "Sun's Zenith",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "dpmL6rIAEca3V1xs",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "radiant-dawn",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Radiant Dawn (Stance)</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Radiant Dawn maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>You mimic the eternal dance of the sun across the sky with this stance. When you assume this stance, any essence you currently have invested in maneuvers becomes uninvested (reducing their totals to 0). Essence bound into an expended maneuver remains invested until that maneuver is recovered. While you maintain this stance, you cannot invest essence into maneuvers. This does not prevent you from using Sun’s Gleam. Each of your unexpended maneuvers and stances is treated as though it had essence invested in it equal to the number of maneuvers you’ve expended from this stance’s source, to a maximum of ½ your initiator level. Only maneuvers from the class (not feats) that granted this stance are counted towards this.</p>\n<p>Unlike other Radiant Dawn stances, essence may not be invested into this stance.</p>",
+      "summary": "Lose ability to invest essence in maneuvers, but gain scaling essence to maneuvers as you expend maneuvers."
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "30",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "oIszteC3dJRH3fZz": {
+        "_id": "oIszteC3dJRH3fZz",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Sun's_Zenith"
+    }
+  }
+}

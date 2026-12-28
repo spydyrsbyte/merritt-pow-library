@@ -1,0 +1,69 @@
+{
+  "_id": "yAvMvpgZ5fXMnLyT",
+  "_key": "!items!yAvMvpgZ5fXMnLyT",
+  "name": "Greater Unarmed Strike",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 5208000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "feat",
+    "tag": "greaterUnarmedStrike",
+    "tags": [
+      "Combat"
+    ],
+    "description": {
+      "value": "<p><em>Your unarmed attacks show a master's skill.</em></p><p><strong>Prerequisites:</strong> Improved Unarmed Strike, character level 3rd.</p><p><strong>Benefit:</strong> Your unarmed strikes have their base damage increased to 1d8 (for a Medium-size creature). At character level 10th, this increases to 1d10 base damage. If you are a monk, brawler, or other class that gains increased unarmed damage based on level, your effective level for determining unarmed strike damage increases by 4.</p>"
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "22",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "5",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "4aB3577zYiPYDqbr": {
+        "_id": "4aB3577zYiPYDqbr",
+        "sort": 0,
+        "name": "Unarmed Strike",
+        "activation": {
+          "type": "attack"
+        },
+        "actionType": "mwak",
+        "range": {
+          "units": "melee"
+        },
+        "ability": {
+          "attack": "str",
+          "damage": "str",
+          "critRange": 20,
+          "critMult": 2
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, ifelse(gte(@attributes.hd.total, 10), 10, 8), @size)",
+              "types": [
+                "bludgeoning"
+              ]
+            }
+          ]
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

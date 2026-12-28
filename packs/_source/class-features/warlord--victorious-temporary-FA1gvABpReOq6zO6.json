@@ -1,0 +1,24 @@
+{
+  "_id": "FA1gvABpReOq6zO6",
+  "_key": "!items!FA1gvABpReOq6zO6",
+  "name": "Victorious Presence",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U0EWqhojOpVLboqG",
+  "sort": 6046000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "combat"
+    },
+    "tag": "victoriousTemporaryBuff",
+    "description": {
+      "value": "<p>Temporary hit points until the end of the encounter.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

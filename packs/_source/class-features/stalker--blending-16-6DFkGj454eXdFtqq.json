@@ -1,0 +1,40 @@
+{
+  "_id": "6DFkGj454eXdFtqq",
+  "_key": "!items!6DFkGj454eXdFtqq",
+  "name": "Trackless",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U9qxHGiBL6aGnHAq",
+  "sort": 6047000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "vbjfeDiE6oww3BU5": {
+        "target": "skill.survival",
+        "text": "<em>Pass without trace</em>: cannot be tracked."
+      }
+    },
+    "abilityType": "su",
+    "tag": "blending16",
+    "description": {
+      "value": "<p>At 16th level the character is permanently under the effects of a <em>pass without trace</em> spell.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

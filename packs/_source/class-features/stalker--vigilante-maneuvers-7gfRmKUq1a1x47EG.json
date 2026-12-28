@@ -1,0 +1,94 @@
+{
+  "_id": "7gfRmKUq1a1x47EG",
+  "_key": "!items!7gfRmKUq1a1x47EG",
+  "name": "Maneuvers (Vigilante)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HGQOJCpqF0HD8Zgb",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "aEGVz1cz28ersGqU": {
+        "_id": "aEGVz1cz28ersGqU",
+        "name": "Recover a Maneuver",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "p19QI84b8eSyHL4W": {
+        "_id": "p19QI84b8eSyHL4W",
+        "name": "Recover Maneuvers",
+        "sort": 100000,
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "THwkPtdS": {
+        "_id": "THwkPtdS",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "maneuvers",
+    "showInCombat": true,
+    "description": {
+      "value": "<p><strong>Maneuvers</strong></p><p>A vigilante loses access to the Solar Wind and Veiled Moon disciplines and adds Primal Fury, Scarlet Throne, and Tempest Gale to his list of available disciplines. His initiation modifier is Intelligence, and any stalker class features that previously used his Wisdom modifier now use his Intelligence modifier. He otherwise learns, readies, and initiates maneuvers as a standard stalker.</p><p><em>This ability alters maneuvers.</em></p><p><strong>Maneuvers Readied</strong></p><p>Instead of recovering maneuvers like a standard stalker, a vigilante must open his mind to the flow of battle and the inherent patterns therein as a full-round action. When he does so, he recovers a number of expended maneuvers equal to his vigilante initiation modifier (minimum 2), gains a +4 insight bonus to his AC for one round and can move up to to his speed during the action, provoking attacks of opportunity as normal. In addition, the next attack he makes this encounter adds his sneak attack damage if it hits, regardless of whether or not the target his flanked or flat-footed. Alternately, the vigilante can center his awareness and recover a single maneuver as a standard action.</p><p><em>This ability alters maneuvers readied.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "aEGVz1cz28ersGqU": {
+          "recover": 1,
+          "recoverOnly": true
+        },
+        "p19QI84b8eSyHL4W": {
+          "recover": "max(2, @initiation)"
+        }
+      }
+    }
+  }
+}

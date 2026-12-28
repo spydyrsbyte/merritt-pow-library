@@ -1,0 +1,90 @@
+{
+  "_id": "V8MtCX7wF9IWfb6I",
+  "_key": "!items!V8MtCX7wF9IWfb6I",
+  "name": "Lesson V: Expression",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "MqX9J6X0ARzAkfTU",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "fools-errand",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Fool's Errand (Stance)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Fool's Errand maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>The fifth lesson you learned expanded on the precepts and concepts of the earlier teachings. By striking the air itself, you create a cascade of pressure that delivers your blow beyond your reach. While you maintain this stance, you can make unarmed strikes at range. Your unarmed strikes have a range increment of 10 feet and a maximum range of five range increments. Otherwise, they are treated in all ways as melee attacks rather than ranged ones, allowing you to shoot into melee without taking the normal –4 penalty, or to initiate normally melee strikes at range. In addition, each of your unarmed strikes also affects a 15-foot cone through the target (see the Cones sidebar). Use the result of the initial attack roll and compare it to the AC of each creature caught within the area to determine if an affected creature is hit.</p>\n<p>You do not apply the effects of strikes or boosts to the cone's effects, and neither you nor the initial target of your unarmed strike is affected by the cone. If you use this stance with an ability that turns the attack into an area of effect (such as a zealot's destruction augment), each attack makes only one cone, originating from the closest affected creature.</p>",
+      "summary": "Your unarmed strikes can be made at range, and affect a cone-shaped area behind the target."
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Fool's Errand",
+        "pages": "9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "Tk49mAXvmeRR40bF": {
+        "_id": "Tk49mAXvmeRR40bF",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Lesson_V%3A_Expression"
+    }
+  }
+}

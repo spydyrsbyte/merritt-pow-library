@@ -1,0 +1,84 @@
+{
+  "_id": "LXtCcLGDlNTszkhW",
+  "_key": "!items!LXtCcLGDlNTszkhW",
+  "name": "Combat Precognition",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "F74dANMyfMAOHfjW",
+  "sort": 6012000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "G7XLFZ0uDmjBi7am": {
+        "_id": "G7XLFZ0uDmjBi7am",
+        "name": "Combat Precognition",
+        "sort": 0,
+        "activation": {
+          "type": "immediate"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "scriptCalls": {
+      "xX0LlAZ6": {
+        "_id": "xX0LlAZ6",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The stalker designates his combat senses towards his opponents and gains momentary flashes of insight into how to defend himself against them. SpendIng one point of <em>ki</em> as an immediate action forces opponents who attack the stalker to roll their attack rolls twice and take the worse of the two results due to the stalker's precognitive abilities. This art lasts for one round.</p>"
+    },
+    "tag": "combatPrecognition",
+    "tags": [
+      "Stalker Art"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "G7XLFZ0uDmjBi7am": {
+          "spend": {
+            "tag": "kiPool",
+            "cost": 1
+          },
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.U51IcieGFSRGbcfy"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

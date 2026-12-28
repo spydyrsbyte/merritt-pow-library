@@ -1,0 +1,135 @@
+{
+  "_id": "2QCfd2DG81Ij7EZH",
+  "_key": "!items!2QCfd2DG81Ij7EZH",
+  "name": "Decree of Purity",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "dpmL6rIAEca3V1xs",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "radiant-dawn",
+    "level": 5,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Radiant Dawn (Boost)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Close (25 ft. + 5 ft./2 levels)</p>\n<p><strong>Target</strong> One ally</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>A single word and a wave of the hand purifies those who would stand with you. When you initiate this maneuver, you may choose to grant a single ally within close range (25 feet + 5 feet per 2 initiator levels) a saving throw against an ongoing effect on them that offers multiple saving throws over time to negate, or has its duration measured in rounds at the effect’s original DC. They gain a bonus on this saving throw equal to your initiation modifier (minimum 2). If it succeeds, the effect ends. This does not progress poison, diseases, or similar effects on a failed saving throw.</p>\n<p>In addition, you may heal yourself and allies within close range for a total number of hit points equal to five times your initiation modifier, divided as you choose between you and your allies.</p>\n<p><strong>Essence:</strong> Each point of essence invested into this boost increases the total amount of healing done by 7 hit points. This healing is split up between targets normally.</p>",
+      "summary": "Immediately end an effect affecting you or an ally."
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "27",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "WF6SIA1JV3jMHsGJ": {
+        "_id": "WF6SIA1JV3jMHsGJ",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "One ally"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "D9ZQMY0F": {
+        "name": "Heal",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "5*@initiation",
+        "temporary": "",
+        "buff": {}
+      },
+      "YqD5T5f8": {
+        "name": "New save against an ongoing effect",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "New save against an ongoing effect",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "turn",
+              "end": "turnEnd"
+            },
+            "changes": {
+              "JIxjX4Tb": {
+                "_id": "JIxjX4Tb",
+                "formula": "max(2,@initiation)",
+                "target": "allSavingThrows",
+                "type": "untyped"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "hVHge2Xm": {
+        "text": "Essence: +7 healing per point.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Decree_of_Purity"
+    }
+  }
+}

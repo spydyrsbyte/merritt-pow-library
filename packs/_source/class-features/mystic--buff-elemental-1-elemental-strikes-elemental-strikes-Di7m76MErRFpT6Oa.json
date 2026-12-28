@@ -1,0 +1,33 @@
+{
+  "_id": "Di7m76MErRFpT6Oa",
+  "_key": "!items!Di7m76MErRFpT6Oa",
+  "name": "Elemental Strikes",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5105000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p>Melee attacks deal 1d6 more points of damage for 1 round.</p>"
+    },
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "scriptCalls": {
+      "TjrZx8Ru": {
+        "_id": "TjrZx8Ru",
+        "name": "Extra damage",
+        "value": "if (![\"mwak\", \"msak\"].includes(actionUse.action.actionType) || rollData.critCount > 0) return;\nconst energy = fromUuidSync(item.getFlag(\"merritt-pow\", \"placed\")?.by ?? \"\")?.getFlag(\"merritt-pow\", \"energy\");\nif (!energy || item.system.level >= 20) return;\nparts.push({ base: `1d6[${item.name}]`, extra: [], damageType: [energy], type: \"normal\" });",
+        "category": "merritt-qol-damage"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

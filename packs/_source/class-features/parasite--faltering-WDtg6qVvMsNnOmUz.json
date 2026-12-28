@@ -1,0 +1,92 @@
+{
+  "_id": "WDtg6qVvMsNnOmUz",
+  "_key": "!items!WDtg6qVvMsNnOmUz",
+  "name": "Faltering",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "xeCbARVHxStZLSLX",
+  "sort": 6024000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "actions": {
+      "rGRd5dadN4bYrjbb": {
+        "_id": "rGRd5dadN4bYrjbb",
+        "name": "Faltering",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "unlimited"
+        },
+        "target": {
+          "value": "creature affected by siphon"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "MWIOLbw1": {
+        "_id": "MWIOLbw1",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "cripplingSiphonFaltering",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The target takes a penalty to Reflex saving throws</p>"
+    },
+    "tags": [
+      "Crippling Siphon"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "rGRd5dadN4bYrjbb": {
+          "to": "target",
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.TBSsRC9gjBfTwda5",
+              "level": "1 + floor(@classLevel / 8)",
+              "duration": "max(2, @initiation)",
+              "unique": true
+            }
+          ]
+        }
+      }
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 7,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

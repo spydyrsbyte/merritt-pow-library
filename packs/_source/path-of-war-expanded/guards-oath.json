@@ -1,0 +1,95 @@
+{
+  "_id": "j6AuHxCinkcHMuJj",
+  "_key": "!items!j6AuHxCinkcHMuJj",
+  "name": "Guard's Oath",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "TbWeWUeS1PJpvqJe",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "eternal-guardian",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [
+      "Curse"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Eternal Guardian (Strike) [Curse]</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>A central concept of the discipline of the Eternal Guardian is the ability to restrict an opponent's movement—prevent their escape or halting their advance. Your basic but potent strike allows you to harry and disrupt a foe until they lay down their arms. Make a melee attack. If it hits, it deals weapon damage as normal, and the target must succeed at a Will save (DC 11 + your initiation modifier) or become Cursed and unable to move within your threatened area (including with 5-foot steps and using the Withdraw action) without provoking an attack of opportunity from you for 24 hours. If the target drops all weapons it is holding, it can make another saving throw to end this effect. An affected target that is not holding a weapon can draw or pick up a weapon, then drop it to gain a new saving throw, but can never gain more than one save per round against this curse.</p>",
+      "summary": "On a failed save, your foe's movement is cursed, provoking attacks of opportunity against you even if it otherwise would not."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "122",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "negates"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "Nb69og6j": {
+        "name": "Cursed, held in place",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Cursed, held in place",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "hour",
+              "value": "24",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Cursed. Movement within the initiator's threatened area provokes an attack of opportunity.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Guard's_Oath"
+    }
+  }
+}

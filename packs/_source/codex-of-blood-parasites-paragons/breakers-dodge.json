@@ -1,0 +1,91 @@
+{
+  "_id": "uRPZNtcNNe9aujB9",
+  "_key": "!items!uRPZNtcNNe9aujB9",
+  "name": "Breaker's Dodge",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "hkqz3Yhqfmk1d5cT",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "mangled-gear",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Mangled Gear (Counter)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 immediate attack action</p>\n<p><strong>Range</strong> melee or ranged attack</p>\n<p><strong>Target</strong> one object used by a creature to attack you</p>\n<p><strong>Duration</strong> instantaneous</p>\n<hr>\n<p>As a foe raises their weaponry, you intercept their attack by going after their equipment. When a creature makes an attack roll against you, you may make a sunder check against the weapon they are using. If you succeed, the attack misses and the weapon takes sunder damage as normal.</p>",
+      "summary": "Make a sunder attempt against an attacker's weapon, success causes attack to miss."
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "75",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "OSigm8jvBPNtPSbX": {
+        "_id": "OSigm8jvBPNtPSbX",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "mcman",
+        "maneuverType": "sunder",
+        "range": {
+          "units": "melee"
+        },
+        "target": {
+          "value": "one object used by a creature to attack you"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Breaker's_Dodge"
+    }
+  }
+}

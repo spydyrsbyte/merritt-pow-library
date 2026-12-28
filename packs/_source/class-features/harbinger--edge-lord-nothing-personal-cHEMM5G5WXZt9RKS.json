@@ -1,0 +1,45 @@
+{
+  "_id": "cHEMM5G5WXZt9RKS",
+  "_key": "!items!cHEMM5G5WXZt9RKS",
+  "name": "Nothing Personal",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "SKAGDEZxVx53lWIP",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "5IrdlHkEtJh7M1mV": {
+        "target": "fort",
+        "text": "Immune to emotion effects."
+      }
+    },
+    "tag": "nothingPersonal",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>Starting at 5th level, an edge lord’s affected indifference shields them from unwanted feelings. He becomes immune to emotion effects.</p><p><em>This ability replaces elusive shadow.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,180 @@
+{
+  "_id": "ZO0rLzWREKEricEk",
+  "_key": "!items!ZO0rLzWREKEricEk",
+  "name": "Chew Through",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "OZ69GPcKdT6rnoDF",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "roaring-mouse",
+    "level": 5,
+    "prerequisite": 0,
+    "descriptors": [
+      "Trick"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Roaring Mouse (Strike) [Trick]</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> None</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>A snip here, a cut there, and soon your opponent's defenses are in shambles. Make a melee attack. If successful, you deal damage as normal and the target is Tricked for a number of rounds equal to your initiation modifier. Additionally, this strike gains an extra effect of your choice. The target must make a Reflex save (DC 15 + initiation modifier) or:</p>\n<ul><li>Lose their natural armor bonus to AC for 1 round.</li><li>Lose their armor and shield bonus to AC for 1 round.</li></ul>\n<p><em>Exploit:</em> The target gains a -4 on their saving throws for 1 round, including the save against this strike.</p>",
+      "summary": "Trick struck foes, Reflex save to lower their AC."
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "26",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "ref",
+        "dc": "",
+        "description": "negates the lost armor class"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "jvVIvCQ6": {
+        "name": "Tricked",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Tricked",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiation",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Tricked.</p>"
+            }
+          },
+          "flags": {}
+        }
+      },
+      "Uext6dgV": {
+        "name": "Loses natural armor",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Loses natural armor",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "changes": {
+              "XSZZfWHy": {
+                "_id": "XSZZfWHy",
+                "formula": "-@attributes.ac.natural.total",
+                "target": "nac",
+                "type": "untyped"
+              }
+            }
+          },
+          "flags": {}
+        }
+      },
+      "4q71exiT": {
+        "name": "Loses armor and shield",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Loses armor and shield",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Loses the armor and shield bonus to armor class.</p>"
+            }
+          },
+          "flags": {}
+        }
+      },
+      "bIKmPHnk": {
+        "name": "Exploit: -4 on saving throws",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Exploit: -4 on saving throws",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "changes": {
+              "Qfd7gJyL": {
+                "_id": "Qfd7gJyL",
+                "formula": "-4",
+                "target": "allSavingThrows",
+                "type": "untyped"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Chew_Through"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "UwnslXn3GXLZCgRR",
+  "_key": "!items!UwnslXn3GXLZCgRR",
+  "name": "Blended Training",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "b74cIioRg7BnXSrY",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "blendedTraining",
+    "description": {
+      "value": "<p>A lordly champion gains a combat or magic talent every time they gain a level. Lordly champions use their casting ability modifier as their practitioner modifier.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

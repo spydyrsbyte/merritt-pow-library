@@ -1,0 +1,34 @@
+{
+  "_id": "2cFu939VQfdCxNVD",
+  "_key": "!items!2cFu939VQfdCxNVD",
+  "name": "Shepherd the Flock (profane)",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "RoWyA6lRaJ8NpQKR",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "minute",
+      "value": "1",
+      "end": "initiative"
+    },
+    "changes": {
+      "TOZd0Mij": {
+        "_id": "TOZd0Mij",
+        "formula": "4",
+        "target": "ac",
+        "type": "profane"
+      }
+    },
+    "tag": "shepherdTheFlockProfaneBuff",
+    "description": {
+      "value": "<p>Bonus to AC from a battle templar's spell.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

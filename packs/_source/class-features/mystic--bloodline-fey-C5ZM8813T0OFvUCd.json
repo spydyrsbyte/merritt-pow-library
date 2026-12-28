@@ -1,0 +1,50 @@
+{
+  "_id": "C5ZM8813T0OFvUCd",
+  "_key": "!items!C5ZM8813T0OFvUCd",
+  "name": "Fey Bloodline",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5124000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "tag": "bloodstainedBloodline",
+    "description": {
+      "value": "<p><em>One of your ancestors was fey, or the fey realm somehow intermixed with your bloodline. It affects your bloodrage in tricky and surprising ways.</em></p><p>Bonus Feats:</p>\n<ul>\n<li>@UUID[Compendium.pf1.feats.h9nHYLxXvIXBTmup]{Combat Reflexes}</li>\n<li>@UUID[Compendium.pf1.feats.JreaiTHdyWFNj3Tb]{Dodge}</li>\n<li>@UUID[Compendium.pf1.feats.Uuiu3p982omhMEPj]{Improved Initiative}</li>\n<li>@UUID[Compendium.pf1.feats.0bZf3SDkvVOe2ujH]{Lightning Reflexes}</li>\n<li>@UUID[Compendium.pf1.feats.R7L4SlGRlnThqFrP]{Mobility}</li>\n<li>@UUID[Compendium.pf1.feats.Mz8ZG6nqW3NKFZhK]{Step Up}</li>\n<li>@UUID[Compendium.pf1.feats.O0jbkTJcIji9BNiF]{Intimidating Prowess}</li>\n</ul>\n<p>Bonus Spells:</p>\n<ul>\n<li>@UUID[Compendium.pf1.spells.2nn2tshkn4p7k25l]{Entangle} (7th), </li>\n<li>@UUID[Compendium.pf1.spells.5nr9o7o0it6ewf17]{Hideous Laughter} (10th), </li>\n<li>@UUID[Compendium.pf1.spells.s9amdo5398alb5p0]{Haste} (13th)</li>\n<li>@UUID[Compendium.pf1.spells.n0bsyxchnigkkuqo]{Confusion} (16th)</li>\n</ul>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "tags": [
+      "Bloodline (Bloodstained Scion)"
+    ],
+    "links": {
+      "supplements": [
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.99V63NIH4l1NTCLd",
+          "level": 2,
+          "name": "Confusing Critical"
+        },
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.q4JpuP2rZL142pbe",
+          "level": 20,
+          "name": "Fury of the Fey"
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

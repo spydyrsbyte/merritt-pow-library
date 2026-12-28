@@ -1,0 +1,107 @@
+{
+  "_id": "iSICAdH4Gwufyofu",
+  "_key": "!items!iSICAdH4Gwufyofu",
+  "name": "Puppet of the Goddess",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "tJX3JozhJy3RlEeE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "sleeping-goddess",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [
+      "Mind-affecting"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sleeping Goddess (Strike) [Mind-affecting]</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> One Sleeping Goddess maneuver</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee or ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>You take control of your foe's perceptions, shutting them off from reality and substituting a false world of your choosing. Make an attack. If it hits, it deals weapon damage as normal plus an additional 4d6 points of damage, and the target must succeed at a Will save (DC 14 + your initiation modifier) or have one of its senses completely overridden for one round, as if you had manifested the false sensory input power on them. You do not need to concentrate on this ability to maintain it, although you cannot switch the sense you are falsifying with this strike.</p>\n<p><strong>Augment:</strong> You can augment this maneuver in one or more of the following ways:</p>\n<ul><li>For every power point you spend, this strike deals an additional 1d6 points of damage. For every 2d6 you increase the damage by, the save DC of this strike increases by +1.</li><li>For every 3 power points you spend, the effect of this strike lasts an additional round.</li><li>If you expend your psionic focus while initiating this strike, you ignore any immunity to mind-affecting effects the target possesses. Instead, a normallyimmune target gains a +5 resistance bonus on its saving throw.</li></ul>",
+      "summary": "Your attack deals +4d6 damage and may override one of the target's senses."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "159",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "4d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "negates"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "HkXlph0Z": {
+        "name": "Sense overridden",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Sense overridden",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>One sense is replaced as with false sensory input.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Puppet_of_the_Goddess",
+      "attackOptions": {
+        "5w96KsVS": {
+          "any": true,
+          "label": "Power points",
+          "amount": "@initiator",
+          "dice": {
+            "count": "(@amount)",
+            "size": "6"
+          },
+          "dc": "floor(@amount/2)"
+        }
+      }
+    }
+  }
+}

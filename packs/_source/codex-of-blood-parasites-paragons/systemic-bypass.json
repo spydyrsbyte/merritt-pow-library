@@ -1,0 +1,125 @@
+{
+  "_id": "UDe18QzZf7K7AT2q",
+  "_key": "!items!UDe18QzZf7K7AT2q",
+  "name": "Systemic Bypass",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "hkqz3Yhqfmk1d5cT",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "mangled-gear",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Mangled Gear (Boost)</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> One Mangled Gear Maneuver</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> personal</p>\n<p><strong>Target</strong> you</p>\n<p><strong>Duration</strong> 1 round</p>\n<hr>\n<p>You create an energy field around yourself which blocks divinatory and protective effects, enabling you to move through them with ease. While this boost is active, you cannot be perceived with any sort of divination effect, clairsentience effect, or any piece of equipment with modifies senses (such as tremor boots, veemods, or even truesight goggles). In addition, any attacks you make or maneuvers you perform resolve as if the target is being affected by <em>Antimagic Field</em>, <em>Antitech Field</em>, and Null Psionics Field. This does not affect the maneuver or other abilities that you are using to affect the target, but nullifies any defensive abilities they may possess.</p>",
+      "summary": "until end of next turn, immune to divinations and bypass magical defenses."
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "77",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "7XFEAv5LyjYp66Ks": {
+        "_id": "7XFEAv5LyjYp66Ks",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "wOwl1yKG": {
+        "name": "Systemic Bypass, 1 round",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Systemic Bypass",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "KmUdZl8K": {
+                  "weaponOnly": true,
+                  "always": true,
+                  "note": "resolves as if the target were in an antimagic, antitech and null psionics field",
+                  "label": "Systemic Bypass"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Systemic_Bypass"
+    }
+  }
+}

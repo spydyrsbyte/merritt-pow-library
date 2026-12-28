@@ -1,0 +1,63 @@
+{
+  "_id": "xgZQKWO75UDc8crr",
+  "_key": "!items!xgZQKWO75UDc8crr",
+  "name": "Grim News (Crimson Countess)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "uxiPmECGmwJQOljC",
+  "sort": 6008000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "ps9ukYUkH2SlJGmy": {
+        "_id": "ps9ukYUkH2SlJGmy",
+        "name": "Grim News",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "1"
+        }
+      }
+    },
+    "uses": {
+      "per": "combat",
+      "value": 3,
+      "maxFormula": "1 + gte(@class.unlevel, 9) + gte(@class.unlevel, 15)"
+    },
+    "tag": "grimNews",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>Starting at 3rd level, a crimson countess can move up to her speed as a swift action once per encounter. She can use this ability twice per encounter at 9th level, and three times per encounter at 15th level.</p><p>At 9th level, a crimson countess gains the ability to transform herself and all of her worn and carried items into a pool of blood with a radius of 5 feet per class level. She can change into her pool form or revert to her natural form as a swift action. When the crimson countess reverts to her natural form, she appear in any space that her pool form occupied (this is not a teleportation effect; she re-forms in the chosen space). While in her pool form, she gains a the following benefits and drawbacks:</p><ul><li>The crimson countess and other creatures can share a space freely. Neither the crimson countess nor these creatures gain any benefit or suffer ill effects from sharing the same space.</li><li>The crimson countess does not threaten spaces and cannot make attacks of opportunity.</li><li>The crimson countess cannot make melee or ranged attacks (and thus cannot initiate maneuvers that require them).</li><li>The crimson countess becomes immune to bludgeoning, piercing, and slashing damage.</li><li>The crimson countess gains a climb speed of 10 feet.</li><li>The crimson countess does not gain Vitae.</li></ul><p>At 15th level, a crimson countess gains the ability to turn into a bloody mist in addition to her pool form. While in mist form, she gains all the benefits and drawbacks of her pool form, except that the mist is a sphere with a radius equal to that of her blood pool form, and she gains a fly speed equal to her land speed with perfect maneuverability. In addition, while transformed, opponents treat spaces occupied by the crimson countess' pool or mist forms as difficult terrain.</p><p><em>This ability alters and replaces grim news.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

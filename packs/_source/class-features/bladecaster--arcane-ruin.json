@@ -1,0 +1,85 @@
+{
+  "_id": "DFhJGCsAgEb3DbVA",
+  "_key": "!items!DFhJGCsAgEb3DbVA",
+  "name": "Arcane Ruin",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FqozexpMaXYlMZUD",
+  "sort": 508000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 5th level, the bladecaster brings ruin to his foes with every stroke of his blade and opens their defenses to the power of his arcane magic. A foe damaged by his martial strikes find that it suffers increased difficulties resisting the bladecaster's magic, suffering a -2 penalty to its Armor Class and saving throws against the bladecaster's arcane spells on subsequent rounds for the remainder of the encounter, or until the bladecaster recovers his maneuvers.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Bladecaster"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "141-144",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "G0FI52IAVhw4x1ow": {
+        "_id": "G0FI52IAVhw4x1ow",
+        "name": "Ruin the Target",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "unlimited"
+        },
+        "target": {
+          "value": "foe damaged by your martial strike"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "lu69AUew": {
+        "_id": "lu69AUew",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "arcaneRuin"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Bladecaster",
+      "use": {
+        "G0FI52IAVhw4x1ow": {
+          "to": "targets",
+          "max": 20,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.8HHEU4yPYdMlo9OB",
+              "unique": true
+            }
+          ]
+        }
+      }
+    }
+  }
+}

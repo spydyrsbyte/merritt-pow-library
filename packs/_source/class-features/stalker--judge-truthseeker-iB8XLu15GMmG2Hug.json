@@ -1,0 +1,57 @@
+{
+  "_id": "iB8XLu15GMmG2Hug",
+  "_key": "!items!iB8XLu15GMmG2Hug",
+  "name": "Truthseeker",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "05R8EDIqOFxgdOdw",
+  "sort": 6015000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "5jm73XRW8mk9lA0y": {
+        "_id": "5jm73XRW8mk9lA0y",
+        "name": "Truthseeker",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "duration": {
+          "value": "max(1, @abilities.wis.mod)",
+          "units": "round"
+        }
+      }
+    },
+    "tag": "truthseeker",
+    "abilityType": "sp",
+    "description": {
+      "value": "<p>The judge must be able to make swift decisions in his line of work, and by using his ki to feel out disturbances caused by lies in a target's soul. By spending a point of ki as a standard action and clearly viewing a subject within close range, the judge gains the effects of a discern lies spell for a number of rounds equal to his Wisdom modifier. This ability works exactly as the spell in all other respects.</p><p><em>This replaces the blending class feature.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

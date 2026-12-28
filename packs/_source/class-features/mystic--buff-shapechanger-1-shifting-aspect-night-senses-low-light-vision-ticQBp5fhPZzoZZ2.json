@@ -1,0 +1,26 @@
+{
+  "_id": "ticQBp5fhPZzoZZ2",
+  "_key": "!items!ticQBp5fhPZzoZZ2",
+  "name": "Night Senses (Low-Light Vision)",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5190000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p>For a creature without low-light vision: low-light vision.</p>"
+    },
+    "duration": {
+      "units": "perm"
+    },
+    "changeFlags": [
+      "lowLightVision"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,90 @@
+{
+  "_id": "Pd4BBB8824T5ySL9",
+  "_key": "!items!Pd4BBB8824T5ySL9",
+  "name": "Lesson I: Balance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "MqX9J6X0ARzAkfTU",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "fools-errand",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Fool's Errand (Stance)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>The first lesson a Fool's Errand trainee is taught is merely to stand. By learning to balance both your body and your mind, you can calmly proceed through your forms and drills, even in the midst of combat. While you maintain this stance, you gain Improved Unarmed Strike as a bonus feat, can make Climb checks in place of Acrobatics checks, and can stand up from the prone position as a free action without provoking attacks of opportunity. If you already possess the Improved Unarmed Strike feat, you also gain Greater Unarmed Strike as a bonus feat, using your initiator level instead of your base attack bonus for the purposes of its effect. If your initiator level is below 3, treat it as 3 for the purposes of the feat.</p>",
+      "summary": "You gain Improved Unarmed Strike, can use Climb in place of Acrobatics, and can easily stand when prone."
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Fool's Errand",
+        "pages": "5",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "ZjvFNJ7UDICKW7fq": {
+        "_id": "ZjvFNJ7UDICKW7fq",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Lesson_I%3A_Balance"
+    }
+  }
+}

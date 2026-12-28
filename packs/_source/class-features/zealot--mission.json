@@ -1,0 +1,103 @@
+{
+  "_id": "dYnDLTpLbynoMzUs",
+  "_key": "!items!dYnDLTpLbynoMzUs",
+  "name": "Mission",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "0QoyAFa4DkfkzCm7",
+  "sort": 413000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The zealot is defined by his cause. Zealots might pray for guidance on what mission to choose, receive orders through dark, mysterious whispers, decide for themselves after careful analysis, or simply pursue the task that fate puts before them. At 4th level, the zealot chooses a mission, granting him a benefit when he is psionically focused and an ability that can be used by expending his psionic focus.</p>\n<p>Starting at 8th level, a zealot's mission grants him the ability to augment his maneuvers by spending power points (see below for a full list of missions and their granted abilities). A zealot can spend a maximum number of power points augmenting a maneuver equal to one plus one additional power point for every four initiator levels he possesses (up to a maximum of 6 at 20th level). If the zealot has the ability to augment his maneuvers in other ways, such as from another class feature or the maneuver itself, this cannot be combined with the augments granted by his mission; he must choose which augmentation type to use when initiating the maneuver.</p>\n<p>Zealot Mission</p>"
+    },
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "eUihwiQRPFDkDmzP": {
+        "_id": "eUihwiQRPFDkDmzP",
+        "name": "Gain Focus",
+        "sort": 0,
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "ToV84yrk": {
+        "_id": "ToV84yrk",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "mission"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Zealot",
+      "use": {
+        "eUihwiQRPFDkDmzP": {
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.AsOUtQCr351DUPvc"
+            }
+          ]
+        }
+      }
+    },
+    "merritt-qol": {
+      "picks": [
+        {
+          "id": "m4FwAauaLt2plvF3",
+          "level": 4,
+          "name": "Mission",
+          "filters": {
+            "tag": [
+              "Mission (Zealot)"
+            ],
+            "class": [
+              "Zealot"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

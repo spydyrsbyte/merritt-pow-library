@@ -1,0 +1,33 @@
+{
+  "_id": "ySpBMvR2EiCxDnDe",
+  "_key": "!items!ySpBMvR2EiCxDnDe",
+  "name": "High Chakra Binding",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "skwjGjte07kPw7SH",
+  "sort": 6013000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ],
+    "tag": "highChakraBinding",
+    "description": {
+      "value": "<p>At 17th level, the dao healer gains access to a high chakra bind. Each day when they shape their veils, they can choose whether they wish to bind veils to the Neck or Belt slot.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

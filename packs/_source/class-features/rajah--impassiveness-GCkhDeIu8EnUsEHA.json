@@ -1,0 +1,43 @@
+{
+  "_id": "GCkhDeIu8EnUsEHA",
+  "_key": "!items!GCkhDeIu8EnUsEHA",
+  "name": "Impassiveness",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FXUBousSM7NHrdJF",
+  "sort": 6018000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "nH1ysX0AyECroVBD": {
+        "target": "ac",
+        "text": "Constant <em>sanctuary</em>, Will DC [[10 + floor(@class.unlevel / 2) + @abilities.cha.mod]]; suppressed for 1 minute when broken."
+      }
+    },
+    "abilityType": "sp",
+    "description": {
+      "value": "<p>You benefit from a constant <em>sanctuary </em>effect. The DC of this effect is equal to 10 + 1/2 your class level + your initiation modifier. If you would break this effect, it is instead suppressed for 1 minute, after which it resumes as if never broken. A creature that saves against this effect is immune to this heraldry for 24 hours.</p>"
+    },
+    "tag": "impassiveness",
+    "tags": [
+      "Heraldry"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,52 @@
+{
+  "_id": "aiRUGl6SEyDalBPo",
+  "_key": "!items!aiRUGl6SEyDalBPo",
+  "name": "Lord's Presence",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "b74cIioRg7BnXSrY",
+  "sort": 6008000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "0WctewcRb6107cI9": {
+        "_id": "0WctewcRb6107cI9",
+        "name": "Lord's Presence",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "tag": "lordsPresence",
+    "description": {
+      "value": "<p>At 10th level, the lordly champion's presence and wisdom can be felt by their vassal's at even greater ranges. Each of the lordly champion's class features that affect their vassals within Close range can now affect vassals within Medium range. At 15th level, this improves to Long range. At 20th level, this range becomes unlimited as long as the lordly champion and their vassal are on the same plane.</p><p>Additionally, whenever the lordly champion uses their lord's vassal ability to use a sphere effect or make an attack through one of their vassals, they can choose to perceive through both their own body and that vassal's space until the beginning of their next turn. Doing so can be quite disorienting however, and imposes a -5 penalty on Perception checks. If you choose to use this effect on multiple vassals in a single turn, this penalty worsens by -5 for each beyond the first.</p><p>As a standard action, they can concentrate on their bond to one of their vassals to instead treat themselves as in their vassal's space for determining their own senses. This creates a projection of the lordly champion alongside their vassal, as normal when interacting with a vassal using their lord's vassal class feature. The lordly champion can speak, hear and see as if they were in that vassal's space for as long as they concentrate. They can always choose to spend 1 spell point as a free action to allow this effect to persist for up to 1 minute per class level without concentration. When using this ability they can choose to retain the ability to see and hear through their own body as well, but doing so imposes a -5 penalty on Perception checks. The lordly champion may only use this ability on one vassal at a time. If they use this ability on a second vassal, or choose to share a different vassals perception as part of using their lord's vassal class feature, this effect immediately ends.</p><p><em>This replaces the rajah's regality class feature.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

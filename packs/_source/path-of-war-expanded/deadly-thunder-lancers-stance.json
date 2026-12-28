@@ -1,0 +1,110 @@
+{
+  "_id": "xKy9doQfz4sBOW9Z",
+  "_key": "!items!xKy9doQfz4sBOW9Z",
+  "name": "Deadly Thunder Lancer's Stance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "JAiZLBB2NhQyIKqf",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "piercing-thunder",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Piercing Thunder (Stance)</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Piercing Thunder maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>Mastery of the spear and its many styles comes to you as you near the pinnacle of the Piercing Thunder discipline. While you maintain this stance, you add your initiation modifier to attack rolls, damage rolls, and Acrobatics checks to jump or tumble. In addition, you gain the benefits of the Spring Attack feat, even if you do not meet its prerequisites. When you use this feat, you can initiate a strike with an initiation action of one standard action or less instead of making a normal attack during your movement. If that strike includes a charge, you gain the normal benefits and penalties of the charge combat maneuver, although your movement is not limited to a straight line, you may move through difficult terrain or other obstacles as if you were not charging, and you do not have to end your movement after initiating your strike.</p>",
+      "summary": "Gain bonuses on attack rolls, damage rolls, and Acrobatics checks to jump and tumble, and you can move before or after maneuvers or attacks."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "141-142",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "EWYGz4F5NjSLGNzz": {
+        "_id": "EWYGz4F5NjSLGNzz",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "contextNotes": {
+      "zPyTb0Hr": {
+        "target": "skill.acrobatics",
+        "text": "+[[@initiator.mod]] to jump or tumble"
+      }
+    },
+    "changes": {
+      "nKyZtPaw": {
+        "_id": "nKyZtPaw",
+        "formula": "@initiator.mod",
+        "target": "attack",
+        "type": "untyped"
+      },
+      "RGdW6mTs": {
+        "_id": "RGdW6mTs",
+        "formula": "@initiator.mod",
+        "target": "damage",
+        "type": "untyped"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Deadly_Thunder_Lancer's_Stance"
+    }
+  }
+}

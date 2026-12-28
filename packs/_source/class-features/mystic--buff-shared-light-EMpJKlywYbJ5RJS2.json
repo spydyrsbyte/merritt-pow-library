@@ -1,0 +1,56 @@
+{
+  "_id": "EMpJKlywYbJ5RJS2",
+  "_key": "!items!EMpJKlywYbJ5RJS2",
+  "name": "Share the Light",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 5233000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "tag": "sharedLight",
+    "description": {
+      "value": "<p>Until the beginning of the knight-chandler's next turn, one boost or counter the knight-chandler has readied and unexpended can be initiated.</p>"
+    },
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "scriptCalls": {
+      "x8rImd11": {
+        "_id": "x8rImd11",
+        "name": "Initiate a shared maneuver",
+        "value": "const { sharedManeuvers, expendSharedManeuver } = game.modules.get(\"merritt-pow\").api;\nconst text = (key, data = {}) => game.i18n.format(`MERRITT_POW.Candle.${key}`, data);\nconst maneuvers = sharedManeuvers(item);\nif (!maneuvers.length) {\n  ui.notifications.warn(text(\"NoShared\"));\n  shared.reject = true;\n  return;\n}\nlet picked = maneuvers[0].id;\nif (maneuvers.length > 1) {\n  const { createFormGroup, createSelectInput } = foundry.applications.fields;\n  const input = createSelectInput({ name: \"maneuver\", options: maneuvers.map(({ id, name }) => ({ value: id, label: name })), value: picked });\n  picked = await foundry.applications.api.DialogV2.prompt({\n    window: { title: item.name },\n    classes: [\"merritt-pow\"],\n    content: createFormGroup({ label: text(\"SharedManeuver\"), input }).outerHTML,\n    ok: { label: text(\"Choose\"), callback: (event, button) => button.form.elements.maneuver.value },\n    rejectClose: false\n  });\n}\nif (!picked || !await expendSharedManeuver(item, picked)) {\n  shared.reject = true;\n  return;\n}\nconst maneuver = maneuvers.find(({ id }) => id === picked);\nconst levels = actor.items.filter((other) => other.type === \"merritt-pow.initiator\").map((other) => other.system.settings.level);\nconst level = Math.max(maneuver.$meta.initiator.system.settings.level, ...levels);\nawait item.setFlag(\"merritt-pow\", \"sharedManeuvers\", []);\n(shared.templateData.footnotes ??= []).push({ text: text(\"SharedInitiated\", { level, link: `@UUID[${maneuver.uuid}]{${maneuver.name}}` }) });",
+        "category": "use"
+      }
+    },
+    "actions": {
+      "ouFimV1DAm4H3I0d": {
+        "_id": "ouFimV1DAm4H3I0d",
+        "sort": 0,
+        "name": "Initiate a Shared Maneuver",
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

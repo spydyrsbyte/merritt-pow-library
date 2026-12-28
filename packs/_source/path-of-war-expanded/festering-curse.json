@@ -1,0 +1,95 @@
+{
+  "_id": "AfkX1qtUk4OroPGw",
+  "_key": "!items!AfkX1qtUk4OroPGw",
+  "name": "Festering Curse",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "d19tJnpWcrM9RzC3",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "cursed-razor",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [
+      "Curse"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Cursed Razor (Strike) [Curse]</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Cursed Razor maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> Creature struck</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>Your vicious strike afflicts your victims with a curse of rot. Make a melee attack. If it hits, it deals weapon damage as normal plus an additional 4d6 points of damage, and the target becomes Cursed. In addition, a struck target must succeed at a Fortitude save (DC 15 + your initiation modifier) at the start of each of its turns for a number of rounds equal to your initiation modifier or take an additional 2d6 points of damage as its body begins to decay and slough off in putrid clumps.</p>",
+      "summary": "Your melee attack deals +4d6 damage and curses the target with a festering rot."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "111",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "4d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "fort",
+        "dc": "",
+        "description": "each round: negates [[2d6]] damage"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "6NCDEGGF": {
+        "name": "Cursed: 2d6 each round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Cursed: 2d6 each round",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiation",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Cursed. Fortitude save at the start of each turn or 2d6 points of damage.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Festering_Curse"
+    }
+  }
+}

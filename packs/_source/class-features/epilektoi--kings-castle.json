@@ -1,0 +1,37 @@
+{
+  "_id": "heHBmaRhy1kGdv7x",
+  "_key": "!items!heHBmaRhy1kGdv7x",
+  "name": "King's Castle",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "StYFnC7d359oHJjh",
+  "sort": 4101000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "feat",
+    "tags": [
+      "Akashic",
+      "Combat",
+      "Teamwork"
+    ],
+    "description": {
+      "value": "<p><em>A perfect castle repels all attacks.</em></p>\n<p><strong>Prerequisites:</strong> Base attack bonus +3.</p>\n<p><strong>Benefit:</strong> When an opponent makes a melee attack against an ally with this feat who is no farther away from you than half your land speed, as an immediate action you can move up to half your speed directly towards the ally. This movement provokes attacks of opportunity. As long as you end this movement adjacent to the targeted ally, you may take the attack in their place. The attack is resolved as though you were the original target of the attack, comparing the attack roll to your defenses and dealing damage as appropriate. You may invest essence into this feat, increasing your land speed by 5 feet per point of essence invested.</p>\n<p>You gain 1 point of essence.</p>"
+    },
+    "sources": [
+      {
+        "title": "Classes of the Lost Spheres: Zodiac",
+        "pages": "28",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "kingsCastle"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/King's_Castle_(feat)"
+    }
+  }
+}

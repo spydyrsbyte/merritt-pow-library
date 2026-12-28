@@ -1,0 +1,39 @@
+{
+  "_id": "RzQHf0pPwiKy1hWL",
+  "_key": "!items!RzQHf0pPwiKy1hWL",
+  "name": "Dark Focus (Ravenlord)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "XMO8dbtnaJHqCbxq",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "darkFocus",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>Both the ravenlord and his dark messenger gain the benefits of the ravenlord's dark focus class feature, with the exception of the bonus feat gained at 6th level. This ability otherwise functions as normal.</p><p><em>This ability alters dark focus.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

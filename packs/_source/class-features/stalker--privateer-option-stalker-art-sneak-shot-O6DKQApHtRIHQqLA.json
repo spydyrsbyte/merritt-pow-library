@@ -1,0 +1,72 @@
+{
+  "_id": "O6DKQApHtRIHQqLA",
+  "_key": "!items!O6DKQApHtRIHQqLA",
+  "name": "Sneak Shot",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "iN560S1AlZZdkRi0",
+  "sort": 6014000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "sZfT1GcvJ47qrH6H": {
+        "_id": "sZfT1GcvJ47qrH6H",
+        "name": "Sneak Shot",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "1",
+            "per": "round"
+          }
+        }
+      }
+    },
+    "tag": "sneakShot",
+    "description": {
+      "value": "<p>Once per round when the privateer makes a full attack using a melee weapon, he can draw and fire a loaded one-handed firearm as a free action. The attack with the firearm must be made against one of the targets of the privateer's full attack, and does not provoke an attack of opportunity.</p>"
+    },
+    "tags": [
+      "Stalker Art"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.archetypes.Item.xPmYqaTFGsxgn6iW"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

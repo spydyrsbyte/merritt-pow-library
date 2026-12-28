@@ -1,0 +1,313 @@
+{
+  "_id": "pietz5J0q7bF5RQ3",
+  "_key": "!items!pietz5J0q7bF5RQ3",
+  "name": "Martial Glyphs",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "7DcpxXI1BsH1NCwk",
+  "sort": 103000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 1st level, an animus adept learns to use primal magic to funnel his uncontrolled arcane energies through elemental concepts. These concepts encapsulate base principles of arcane magic, the building blocks upon which actual spells are formed, and when the animus adept combines these building blocks with his physical abilities, he can channel them into martial glyphs. When he enters this class, an animus adept learns five basic glyphs, and learns three new glyphs at each animus adept level thereafter. Each time the animus adept gains a new level in this class, he can exchange a single known glyph for any other glyph he could learn. At 1st level, he can only learn basic glyphs. At 3rd level, he gains the ability to learn advanced glyphs, and at 5th level, he can learn master glyphs.</p>\n<p>The animus adept can cast a glyph as a free action once per round when he hits with a strike. Alternatively, he can cast a glyph as a swift action. In either case, casting a glyph costs one point of animus and affects a single creature within close range (25 feet + 5 feet per 2 initiator levels). Unless otherwise noted, a glyph lasts for a number of rounds equal to 1 + the animus adept’s highest initiation modifier (minimum 1 round). If a glyph allows a saving throw, its save DC is 10 + 1/2 the animus adept’s initiator level + the animus adept’s highest initiation modifier.</p>\n<p>Repeated applications of the same glyph do not stack with each other or change their duration. Glyphs that deal energy damage or grant energy resistance use the animus adept’s choice of his active energy type (if he is psionic) or his active element’s associated energy type. If the animus adept does not have an active element, he gains one, as if he knew maneuvers from the Elemental Flux discipline. Once a glyph is cast, it maintains the element that it was cast with, if any. A character with the Spellcraft skill can identify glyphs as they are cast, treating the animus adept’s class level as their effective spell level.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Animus Adept"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "64-67",
+        "publisher": "Dreamscarred Press"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Animus_Adept"
+    },
+    "merritt-qol": {
+      "picks": [
+        {
+          "id": "xYhD18C8qObBgjBV",
+          "level": 1,
+          "name": "Martial Glyph",
+          "filters": {
+            "tag": [
+              "Martial Glyph"
+            ],
+            "class": [
+              "Animus Adept"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "HBIECz64RMvz5LaW",
+          "level": 1,
+          "name": "Martial Glyph",
+          "filters": {
+            "tag": [
+              "Martial Glyph"
+            ],
+            "class": [
+              "Animus Adept"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "bx61fNOns9VsBftd",
+          "level": 1,
+          "name": "Martial Glyph",
+          "filters": {
+            "tag": [
+              "Martial Glyph"
+            ],
+            "class": [
+              "Animus Adept"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "dvnUXesbwp0MmAxl",
+          "level": 1,
+          "name": "Martial Glyph",
+          "filters": {
+            "tag": [
+              "Martial Glyph"
+            ],
+            "class": [
+              "Animus Adept"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "lGa0LfaO5UMed6QH",
+          "level": 1,
+          "name": "Martial Glyph",
+          "filters": {
+            "tag": [
+              "Martial Glyph"
+            ],
+            "class": [
+              "Animus Adept"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "MR0ALLIqHanx2a2r",
+          "level": 2,
+          "name": "Martial Glyph",
+          "filters": {
+            "tag": [
+              "Martial Glyph"
+            ],
+            "class": [
+              "Animus Adept"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "iij889cpZFuaf5O8",
+          "level": 2,
+          "name": "Martial Glyph",
+          "filters": {
+            "tag": [
+              "Martial Glyph"
+            ],
+            "class": [
+              "Animus Adept"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "ykoY2kawZEX3vqXi",
+          "level": 2,
+          "name": "Martial Glyph",
+          "filters": {
+            "tag": [
+              "Martial Glyph"
+            ],
+            "class": [
+              "Animus Adept"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "zXIBOsVY6scpwSCD",
+          "level": 3,
+          "name": "Martial Glyph",
+          "filters": {
+            "tag": [
+              "Martial Glyph"
+            ],
+            "class": [
+              "Animus Adept"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "zGLNgRVl8GEVxKk3",
+          "level": 3,
+          "name": "Martial Glyph",
+          "filters": {
+            "tag": [
+              "Martial Glyph"
+            ],
+            "class": [
+              "Animus Adept"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "EJ86Nl2Y31DetJ8I",
+          "level": 3,
+          "name": "Martial Glyph",
+          "filters": {
+            "tag": [
+              "Martial Glyph"
+            ],
+            "class": [
+              "Animus Adept"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "NzeTN4EVTn2oqZ9E",
+          "level": 4,
+          "name": "Martial Glyph",
+          "filters": {
+            "tag": [
+              "Martial Glyph"
+            ],
+            "class": [
+              "Animus Adept"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "X62aLsc9FrA32dfx",
+          "level": 4,
+          "name": "Martial Glyph",
+          "filters": {
+            "tag": [
+              "Martial Glyph"
+            ],
+            "class": [
+              "Animus Adept"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "Tm9G7yGGmVoj15jf",
+          "level": 4,
+          "name": "Martial Glyph",
+          "filters": {
+            "tag": [
+              "Martial Glyph"
+            ],
+            "class": [
+              "Animus Adept"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "t2vCHpmjCYklfn2Q",
+          "level": 5,
+          "name": "Martial Glyph",
+          "filters": {
+            "tag": [
+              "Martial Glyph"
+            ],
+            "class": [
+              "Animus Adept"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "v1y28kTD5MI7kR1z",
+          "level": 5,
+          "name": "Martial Glyph",
+          "filters": {
+            "tag": [
+              "Martial Glyph"
+            ],
+            "class": [
+              "Animus Adept"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "P9ekqEgb7QaEvLUj",
+          "level": 5,
+          "name": "Martial Glyph",
+          "filters": {
+            "tag": [
+              "Martial Glyph"
+            ],
+            "class": [
+              "Animus Adept"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "_id": "c09Ma66JI7BlBGHF",
+  "_key": "!items!c09Ma66JI7BlBGHF",
+  "name": "Essence Eruption",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "YdrctnBAxYx8GL0S",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "essenceEruption",
+    "description": {
+      "value": "<p>Starting at 10th level, whenever the veiled lord or an ally currently benefiting from his veiled legion ability scores a critical hit with a martial maneuver, he gains 3 points of temporary essence. This temporary essence stacks with that granted by his essence gambit ability.</p><p><em>This replaces the bonus feat normally gained at 10th level.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

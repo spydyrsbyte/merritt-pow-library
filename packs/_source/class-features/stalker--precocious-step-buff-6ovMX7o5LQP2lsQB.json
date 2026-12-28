@@ -1,0 +1,32 @@
+{
+  "_id": "6ovMX7o5LQP2lsQB",
+  "_key": "!items!6ovMX7o5LQP2lsQB",
+  "name": "Precocious Step",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U9qxHGiBL6aGnHAq",
+  "sort": 6007000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "contextNotes": {
+      "ir1bAykKiMpNSs5g": {
+        "target": "landSpeed",
+        "text": "Moving does not provoke attacks of opportunity."
+      }
+    },
+    "tag": "precociousStepBuff",
+    "description": {
+      "value": "<p>Movement does not provoke attacks of opportunity.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

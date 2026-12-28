@@ -1,0 +1,57 @@
+{
+  "_id": "sPLfUhgV07SJZ0sE",
+  "_key": "!items!sPLfUhgV07SJZ0sE",
+  "name": "Gambit",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U0EWqhojOpVLboqG",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "turn",
+      "end": "turnEnd"
+    },
+    "changes": {
+      "6XAMah6l": {
+        "_id": "6XAMah6l",
+        "formula": "@item.level",
+        "target": "attack",
+        "type": "luck"
+      },
+      "FUceAMGF": {
+        "_id": "FUceAMGF",
+        "formula": "@item.level",
+        "target": "allSavingThrows",
+        "type": "luck"
+      },
+      "sr3JYdP0": {
+        "_id": "sr3JYdP0",
+        "formula": "@item.level",
+        "target": "skills",
+        "type": "luck"
+      },
+      "UNx8ijcz": {
+        "_id": "UNx8ijcz",
+        "formula": "@item.level",
+        "target": "allChecks",
+        "type": "luck"
+      },
+      "ry5CmS2X": {
+        "_id": "ry5CmS2X",
+        "formula": "@item.level",
+        "target": "cmb",
+        "type": "luck"
+      }
+    },
+    "tag": "gambitRisk",
+    "description": {
+      "value": "<p>Luck bonus of half the initiation modifier on d20 rolls made for the gambit's risk.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

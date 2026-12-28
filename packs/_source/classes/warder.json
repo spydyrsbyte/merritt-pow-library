@@ -1,0 +1,383 @@
+{
+  "_id": "TxBFkq6F2wtdtYH7",
+  "_key": "!items!TxBFkq6F2wtdtYH7",
+  "name": "Warder",
+  "type": "class",
+  "img": "icons/skills/melee/weapons-crossed-swords-black-gray.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "base",
+    "tag": "warder",
+    "hd": 12,
+    "bab": "high",
+    "skillsPerLevel": 4,
+    "savingThrows": {
+      "fort": {
+        "value": "high"
+      },
+      "ref": {
+        "value": "low"
+      },
+      "will": {
+        "value": "high"
+      }
+    },
+    "classSkills": [
+      "acrobatics",
+      "bluff",
+      "climb",
+      "craft",
+      "diplomacy",
+      "handleAnimal",
+      "intimidate",
+      "knowledge.history",
+      "knowledge.nobility",
+      "profession",
+      "ride",
+      "survival",
+      "swim"
+    ],
+    "wealth": "5d6 * 10",
+    "description": {
+      "value": "<p>Protective and disciplined warriors, warders are fighting men and women who use their knowledge of warfare, tactics, and strategy combined with superior combat training to accomplish their goals in defending others. Their intellect guides them through battle, and their skill at arms achieves their success.</p>\n<p><strong>Adventures:</strong> Warders adventure to further their employer's missions, to serve on battlefields as protectors and champions, or to protect those that they care about. Some warders adventure to forge kingdoms of their own, battle tyranny, fight others of their kind for honor, or to live simply and by their own code.</p>\n<p><strong>Characteristics:</strong> Warders are always protective of people they deem in their care, be it a superior, their friends, or fellow soldiers of fortune. Many warders are proud, intelligent individuals who study tactics and maps as well while training daily with their associates to better suit their style towards their defense.</p>\n<p><strong>Alignment:</strong> Any, but most are lawful; the moral portion of their alignment is either up to them or their inclusion in their sect.</p>\n<p><strong>Religion:</strong> Many warders are religious, often following gods of war, chivalry, and sacrifice. Some follow gods of tyranny or justice, and others follow gods that stand for the good of their race.</p>\n<p><strong>Background:</strong> Warders find their place in their society based upon their line of adventuring. Some warders are regarded with great respect as leaders and guardians while others are feared and hated for their tyrannical ways. Many are respected and treated well in the hopes that if trouble comes, the warder will come to help those who showed them kindness.</p>\n<p><strong>Races:</strong> Nearly all humanoid races have warders amongst them. Dwarves, half-orcs, and humans make up the larger majority of warders in more civilized society, but there are a minority of halflings and gnomes that guard their kind from harm. While elves possess the tactical prowess to make great warders, their fragile bodies are often not enough for the physical rigors of the profession. While some warders are restrictive to whom they'll share their secrets, it's largely agreed that the more monstrous races tend to be excluded. Hobgoblins, of the monstrous races, are by far the largest exception to that stereotype.</p>\n<p><strong>Other Classes:</strong> Warders get on well with those of a more orderly and martial bent, naturally befriending paladins, monks, and fighters. Rogues and warders don't exactly see eye to eye, while rangers and sorcerers might find a warder's presence restrictive. Wizards and warders appreciate many of their shared facets in learning, and warders widely recognize the importance of clerics in both martial and spiritual matters.</p>\n<p>Defender. Warders are natural guardians and protectors of the weaker members of the party, and are the ones who can take the most damage on the front line. They also double as being coordinators on the battlefield, helping their teammates and providing support for them both defensively and offensively.</p>\n<p><strong>Abilities:</strong> Strength and Constitution are prime attributes for warders, ruling over the majority of their combat prowess. Intelligence also plays a big role in their day to day life, as it is both their primary initiation attribute and aids in their more mundane skills.</p>\n<p><strong>Starting Wealth</strong>: 5d6 x 10 gp (average 175 gp).</p>\n<p><strong>Starting Age:</strong> Self-Taught</p>\n<p><strong>Hit Die:</strong> d12</p>\n<p><strong>Class Skills:</strong> Acrobatics (Dex), Bluff (Cha), Climb (Str), Craft (Int), Diplomacy (Cha), Handle Animal (Cha), Intimidate (Cha), Knowledge (history) (Int), Knowledge (martial) (Int), Knowledge (nobility) (Int), Knowledge (royalty) (Int), Profession (Wis), Ride (Dex), Survival (Wis), Swim (Str)</p>\n<p><strong>Skill Ranks per Level:</strong> 4 + Int modifier</p>\n<p>All of the following are class features of the warder.</p><h3>Weapon and Armor Proficiency</h3><p>Warders are proficient with all simple and martial melee weapons, with all armor, and with shields (including tower shields).</p>"
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "links": {
+      "supplements": [
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.gtbbavmk0Sgs9k9o"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.rBEyTBn4HsKDS5tv"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.CyLxsbRCZfu2Xqyz"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.4srj9s3HXvidlRAR"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.pMvt0sIkEBinhwVq"
+        },
+        {
+          "level": 2,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.WzfV1xzSP5hLHFYH"
+        },
+        {
+          "level": 3,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.O4idvgoPABkCumLO"
+        },
+        {
+          "level": 4,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.jNSYUOdPs8wMjCvR"
+        },
+        {
+          "level": 5,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.wn5LcruGn1Gsq3Pu"
+        },
+        {
+          "level": 6,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.p3ZQvynjibwMNl0e"
+        },
+        {
+          "level": 7,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.hSDknnMEg6QbOWZf"
+        },
+        {
+          "level": 12,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.LFtxrcRMEhfBkGFA"
+        },
+        {
+          "level": 15,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.cx4uCgXnjDmgS49E"
+        },
+        {
+          "level": 19,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.J6Ot5gsBlKjIgjCL"
+        },
+        {
+          "level": 20,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.FwmJBFS49MgC4Xis"
+        },
+        {
+          "uuid": "Compendium.pf1.feats.Item.h9nHYLxXvIXBTmup",
+          "level": 1
+        },
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.cq1JxCUekYhD3Xji",
+          "level": 9
+        },
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.u1VtlKg4GMcxc2rT",
+          "level": 16
+        }
+      ]
+    },
+    "weaponProf": [
+      "simple",
+      "Ankus",
+      "Armor Spikes",
+      "Bardiche",
+      "Battle Axe",
+      "Bec de Corbin",
+      "Bill",
+      "Blade Boot",
+      "Boarding Axe",
+      "Butterfly Sword",
+      "Cat-o'-Nine-Tails",
+      "Combat Scabbard",
+      "Cutlass",
+      "Dagger",
+      "Dogslicer",
+      "Double Chicken Saber",
+      "Dueling Dagger",
+      "Earth Breaker",
+      "Falchion",
+      "Gandasa",
+      "Gladius",
+      "Glaive",
+      "Glaive-Guisarme",
+      "Greataxe",
+      "Greatclub",
+      "Greatsword",
+      "Guisarme",
+      "Halberd",
+      "Handaxe",
+      "Heavy Flail",
+      "Heavy Pick",
+      "Hooked Lance",
+      "Horsechopper",
+      "Iron Brush",
+      "Jutte",
+      "Kerambit",
+      "Kukri",
+      "Lance",
+      "Light Flail",
+      "Light Hammer",
+      "Light Pick",
+      "Lizard King War Trident",
+      "Longsword",
+      "Lucerne Hammer",
+      "Lungchuan Tamo",
+      "Machete",
+      "Manople",
+      "Mattock",
+      "Monk's Spade",
+      "Naginata",
+      "Nine-Ring Broadsword",
+      "Nodachi",
+      "Ogre Hook",
+      "Pickaxe",
+      "Planson",
+      "Punching Dagger",
+      "Ranseur",
+      "Rapier",
+      "Ratfolk Tailblade",
+      "Rhomphaia",
+      "Sansetsukon",
+      "Sap",
+      "Sarissa",
+      "Scimitar",
+      "Scizore",
+      "Scythe",
+      "Sea-Knife",
+      "Shang Gou",
+      "Sharpened Combat Scabbard",
+      "Shield Spikes (Heavy)",
+      "Shield Spikes (Light)",
+      "Shortsword",
+      "Sibat",
+      "Starknife",
+      "Sword Cane",
+      "Syringe Spear",
+      "Tailblade",
+      "Tepoztopilli",
+      "Terbutje",
+      "Throwing Axe",
+      "Tiger Fork",
+      "Tonfa",
+      "Tri-Point Double-Edged Sword",
+      "Trident",
+      "War Razor",
+      "Warhammer",
+      "Wushu Dart"
+    ],
+    "armorProf": [
+      "lgt",
+      "med",
+      "hvy",
+      "shl",
+      "twr"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Warder",
+      "sourcebook": "merritt-pow.path-of-war",
+      "initiator": {
+        "level": {
+          "delta": {
+            "1": {
+              "maneuvers": {
+                "known": 5,
+                "readied": 3,
+                "stances": 1
+              }
+            },
+            "2": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 1
+              }
+            },
+            "3": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "4": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "5": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 1
+              }
+            },
+            "6": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "7": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "8": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 0
+              }
+            },
+            "9": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 1
+              }
+            },
+            "10": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "11": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 1
+              }
+            },
+            "12": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "13": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "14": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 0
+              }
+            },
+            "15": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 1
+              }
+            },
+            "16": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "17": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 0
+              }
+            },
+            "18": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 1
+              }
+            },
+            "19": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "20": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 0
+              }
+            }
+          }
+        },
+        "modifier": "int",
+        "access": "readied"
+      }
+    }
+  }
+}

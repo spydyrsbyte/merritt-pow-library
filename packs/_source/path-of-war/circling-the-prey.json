@@ -1,0 +1,91 @@
+{
+  "_id": "pcNblY4MhsgIXwD1",
+  "_key": "!items!pcNblY4MhsgIXwD1",
+  "name": "Circling the Prey",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "1EVrH0JljGO6tpWJ",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "golden-lion",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Golden Lion (Boost)</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> 1 Golden Lion maneuver</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> 60-ft.</p>\n<p><strong>Target</strong> Allies</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>With practiced precision and a quick shout, the disciple and his allies move in unison for better strategic advantage. The initiator's shout grants himself and his allies a free 5-ft. step that must be taken when this boost is used.</p>",
+      "summary": "Grant all allies within 60 ft. a free 5 ft. step."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "65",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "iuZKWEffV4z2cgC7": {
+        "_id": "iuZKWEffV4z2cgC7",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "ft",
+          "value": "60"
+        },
+        "target": {
+          "value": "Allies"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Circling_the_Prey"
+    }
+  }
+}

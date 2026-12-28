@@ -1,0 +1,43 @@
+{
+  "_id": "3zsZA6Odx6Mto05l",
+  "_key": "!items!3zsZA6Odx6Mto05l",
+  "name": "Improved Shield Bash",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "yNA5YwgTOH906MQo",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "improvedShieldBash",
+    "description": {
+      "value": "<p>The vanguard commander gains the Improved Shield Bash feat as a bonus feat at 1st level.</p><p><em>This replaces the bonus feat gained at 1st level, and bonus feats resume as normal at 6th level and on.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

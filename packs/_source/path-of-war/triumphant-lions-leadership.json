@@ -1,0 +1,101 @@
+{
+  "_id": "jvGIDmdEj5nGwHUT",
+  "_key": "!items!jvGIDmdEj5nGwHUT",
+  "name": "Triumphant Lion's Leadership",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "1EVrH0JljGO6tpWJ",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "golden-lion",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Golden Lion (Stance)</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> 3 Golden Lion maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>A beacon of victory upon the field of combat, the disciple personifies glory in combat and those in his presence may share in his prowess. The initiator and any allies within 10-ft. of the disciple gains an additional +1d6 points of damage per attack per foe that the initiator has slain (maximum of five slain foes for +5d6 bonus damage) while this stance is in effect.</p>",
+      "summary": "While in this stance, the initiator and allies within 10- ft. of the disciple, gain +1d6 points of damage for every foe that the disciple has defeated during the encounter (max +5d6)."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "69",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "U5CNJjI7pfnsx5Hc": {
+        "_id": "U5CNJjI7pfnsx5Hc",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Triumphant_Lion's_Leadership",
+      "attackOptions": {
+        "Wn5VVECH": {
+          "weaponOnly": true,
+          "label": "Foes slain",
+          "amount": "5",
+          "dice": {
+            "count": "(@amount)",
+            "size": "6"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "_id": "kSsyHF6fdmVgGTAx",
+  "_key": "!items!kSsyHF6fdmVgGTAx",
+  "name": "Water Dweller",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FAwVhvMnE2conGzA",
+  "sort": 4006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The harbinger gains a swim speed equal to her base land speed. In addition, the harbinger no longer needs to breathe and becomes immune to inhaled poisons.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "changes": {
+      "RhKbKDzT": {
+        "_id": "RhKbKDzT",
+        "formula": "@movement.land.base",
+        "target": "swimSpeed",
+        "type": "base"
+      }
+    },
+    "contextNotes": {
+      "7GnDDK3CR0bokUdd": {
+        "target": "fort",
+        "text": "Does not need to breathe; immune to inhaled poisons."
+      }
+    },
+    "tag": "waterDweller",
+    "tags": [
+      "Grim News"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {}
+  }
+}

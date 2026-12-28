@@ -1,0 +1,96 @@
+{
+  "_id": "xFS0ruuFBZrqmMa0",
+  "_key": "!items!xFS0ruuFBZrqmMa0",
+  "name": "Bad Moon Rising",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "YDJlZSE7HncZnmpV",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "sagitta-stellaris",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sagitta Stellaris (Boost)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> Self</p>\n<p><strong>Duration</strong> Instantaneous and up to 1 round</p>\n<hr>\n<p>You rise into prime position, like the appearance of the moon from beneath the horizon. When you initiate this boost, you may immediately move up to 20 feet in a straight line in any direction of your choice, including up, plus an additional 10 ft. for every six initiator levels you possess. This movement ignores difficult terrain, and if you end it in mid-air, you may remain hovering there until the end of your current turn, or the start of your next turn (your choice). If you move no more than half the maximum distance allowed, this movement does not provoke attacks of opportunity. When you stop hovering, you may choose to descend as if affected by the feather fall spell for 1 round.</p>\n<p>This maneuver may not be used again until you have landed on a surface that can support you, unless you can maintain your altitude without this maneuver (such as by having a fly speed, or swimming).</p>",
+      "summary": "You fly in a straight line and can hover there for 1 round."
+    },
+    "sources": [
+      {
+        "title": "Legendary Classes: Sagitta Stellaris",
+        "pages": "7",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "kdu79ATii72s4h4d": {
+        "_id": "kdu79ATii72s4h4d",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "Self"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "VA7tiwCG": {
+        "text": "Move up to [[20+10*floor(@initiator.level/6)]] ft. in a straight line.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Bad_Moon_Rising"
+    }
+  }
+}

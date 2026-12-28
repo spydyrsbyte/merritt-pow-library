@@ -1,0 +1,56 @@
+{
+  "_id": "nABP5kFpmHH9csVT",
+  "_key": "!items!nABP5kFpmHH9csVT",
+  "name": "Unification Chant",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "fMg2I5jnlya7ViFW",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "actions": {
+      "qtowELBgy2cYoKjz": {
+        "_id": "qtowELBgy2cYoKjz",
+        "name": "Unification Chant",
+        "sort": 0,
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "tag": "unificationChant",
+    "description": {
+      "value": "<p>The voice of the populist carries across the battlefield, rallying those who hear it. As a full-round action, the populist may grant themself all of their remaining withheld maneuvers, then immediately expend them in a bolstering shout. As there are no remaining maneuvers to be granted, a new set of maneuvers is granted to the populist at the end of their turn, as normal.</p><p>In addition, until the start of their next turn, each blood bonded ally may initiate one of the populist's 1st level granted strikes, or a granted strike that is one level lower than the highest level maneuver the populist knows. In order to do so, they must pay hit points equal to their Hit Dice plus the level of the strike. If the blood bonded creature can initiate maneuvers, they may expend a readied maneuver of the same or higher level instead of paying hit points.</p><p><em>This ability replaces battle prayer.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

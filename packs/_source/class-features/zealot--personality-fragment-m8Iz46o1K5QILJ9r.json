@@ -1,0 +1,42 @@
+{
+  "_id": "m8Iz46o1K5QILJ9r",
+  "_key": "!items!m8Iz46o1K5QILJ9r",
+  "name": "Personality Fragment",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "z4eLKBTafVyh2Pyd",
+  "sort": 6014000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The zealot gains Psicrystal Affinity as a bonus feat, even if he does not meet the prerequisites. He uses his initiator level in place of his manifester level for the purpose of determining the power of his psicrystal and for qualifying for the Psicrystal Containment feat. The zealot's psicrystal is always a member of his collective, and does not count towards the maximum number of creatures in his collective.</p>"
+    },
+    "tag": "personalityFragment",
+    "tags": [
+      "Conviction"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

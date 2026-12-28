@@ -1,0 +1,125 @@
+{
+  "_id": "atEv8ywyZUuuNds8",
+  "_key": "!items!atEv8ywyZUuuNds8",
+  "name": "Path of the Knight",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "KZKsg0lP0RqpmJCo",
+  "sort": 101000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 1st level, a trinity knight can select one class to count trinity knight levels in for purposes of the following class features: proficiency Spheres of Might, initiator level, or enhanced mindblade. At 1st level and every odd level thereafter, the trinity knight may select one of the following: a Blade Skill, an extra talent for Spheres of Might, or to progress stances and maneuvers known. Alternatively, the trinity knight may progress a Cavalier Order as though trinity knight levels were cavalier levels. Once this  decision is made it may not be changed.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Trinity Knight"
+      ]
+    },
+    "sources": [
+      {
+        "title": "City of Seven Seraphs",
+        "pages": "228-229",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Trinity_Knight"
+    },
+    "merritt-qol": {
+      "picks": [
+        {
+          "id": "OAchUt3U1g0KRgv8",
+          "level": 1,
+          "name": "Path of the Knight",
+          "filters": {
+            "tag": [
+              "Path of the Knight"
+            ],
+            "class": [
+              "Trinity Knight"
+            ],
+            "pack": []
+          }
+        },
+        {
+          "id": "Szvjgas0CA7l8MZ3",
+          "level": 1,
+          "name": "Path Progress",
+          "filters": {
+            "tag": [
+              "Path of the Knight (each odd level)"
+            ],
+            "class": [
+              "Trinity Knight"
+            ],
+            "pack": []
+          }
+        },
+        {
+          "id": "x2WEUNO8Njd4VfEx",
+          "level": 3,
+          "name": "Path Progress",
+          "filters": {
+            "tag": [
+              "Path of the Knight (each odd level)"
+            ],
+            "class": [
+              "Trinity Knight"
+            ],
+            "pack": []
+          }
+        },
+        {
+          "id": "l9ktB2dnUdZ4DUcA",
+          "level": 5,
+          "name": "Path Progress",
+          "filters": {
+            "tag": [
+              "Path of the Knight (each odd level)"
+            ],
+            "class": [
+              "Trinity Knight"
+            ],
+            "pack": []
+          }
+        },
+        {
+          "id": "AWoG1sjwDkGO5KWc",
+          "level": 7,
+          "name": "Path Progress",
+          "filters": {
+            "tag": [
+              "Path of the Knight (each odd level)"
+            ],
+            "class": [
+              "Trinity Knight"
+            ],
+            "pack": []
+          }
+        },
+        {
+          "id": "Kn0SNnoYZTAYuPd4",
+          "level": 9,
+          "name": "Path Progress",
+          "filters": {
+            "tag": [
+              "Path of the Knight (each odd level)"
+            ],
+            "class": [
+              "Trinity Knight"
+            ],
+            "pack": []
+          }
+        }
+      ]
+    }
+  }
+}

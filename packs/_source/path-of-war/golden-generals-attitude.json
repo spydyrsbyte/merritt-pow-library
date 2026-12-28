@@ -1,0 +1,131 @@
+{
+  "_id": "VzZpNlnLmAIPOvSL",
+  "_key": "!items!VzZpNlnLmAIPOvSL",
+  "name": "Golden General's Attitude",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "1EVrH0JljGO6tpWJ",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "golden-lion",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Golden Lion (Stance)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> 2 Golden Lion maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>A true Golden Lion disciple is a beacon of command on the field of battle, inspiring his troops by his mere presence. All allies within 60-ft. of the initiator gain a +1 morale bonus to attack and damage rolls, and to saves vs fear effects per four initiator levels.</p>",
+      "summary": "Grant a morale bonus to attack and damage rolls, and saves against fear effects to all allies within 60 ft. vs fear, +1 for every 4/initiator levels."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "67",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "9FBHs9uPM8SJaUVT": {
+        "_id": "9FBHs9uPM8SJaUVT",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "3DwpHhFw": {
+        "name": "Golden General's Attitude",
+        "to": "allies",
+        "feet": "60",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Golden General's Attitude",
+          "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "changes": {
+              "sbTsjbEO": {
+                "_id": "sbTsjbEO",
+                "formula": "max(1,floor(@initiator/4))",
+                "target": "attack",
+                "type": "morale"
+              },
+              "K2qWgoqq": {
+                "_id": "K2qWgoqq",
+                "formula": "max(1,floor(@initiator/4))",
+                "target": "damage",
+                "type": "morale"
+              }
+            },
+            "contextNotes": {
+              "m5MaG7BA": {
+                "target": "allSavingThrows",
+                "text": "+[[max(1,floor(@initiator/4))]] morale against fear"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Golden_General's_Attitude"
+    }
+  }
+}

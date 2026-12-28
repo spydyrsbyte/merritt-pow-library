@@ -1,0 +1,33 @@
+{
+  "_id": "HglcwrCCighrr4Ew",
+  "_key": "!items!HglcwrCCighrr4Ew",
+  "name": "Bloodmeal",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "YHVG86DhTGpDvHGe",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "tag": "bloodmeal",
+    "description": {
+      "value": "<p>Starting at 5th level, whenever the thornbearer tears off sprouts, they may heal hit point damage equal to half the damage dealt by the sprouts to either themself or an ally in their aura of thorns. This healing cannot bring a creature beyond 50% of their maximum hit points.</p><p><em>This ability replaces patient counterpoint.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

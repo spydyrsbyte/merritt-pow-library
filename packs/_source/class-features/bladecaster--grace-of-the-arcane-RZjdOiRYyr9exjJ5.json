@@ -1,0 +1,40 @@
+{
+  "_id": "RZjdOiRYyr9exjJ5",
+  "_key": "!items!RZjdOiRYyr9exjJ5",
+  "name": "Grace of the Arcane",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FqozexpMaXYlMZUD",
+  "sort": 6010000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "changes": {
+      "h5VwV2Ee": {
+        "_id": "h5VwV2Ee",
+        "formula": "@item.level",
+        "target": "fort",
+        "type": "insight"
+      },
+      "EFJ48Mcd": {
+        "_id": "EFJ48Mcd",
+        "formula": "@item.level",
+        "target": "ref",
+        "type": "insight"
+      }
+    },
+    "tag": "graceOfTheArcaneBuff",
+    "description": {
+      "value": "<p>Insight bonus on Fortitude and Reflex saves equal to the spell's level.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

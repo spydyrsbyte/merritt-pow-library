@@ -1,0 +1,44 @@
+{
+  "_id": "9UyGsqJKNBjFvVQJ",
+  "_key": "!items!9UyGsqJKNBjFvVQJ",
+  "name": "Quick Draw",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "MRJQBBlnn6ZFZpRi",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "quickDraw",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 1st level, a bushi gains Quick Draw as a bonus feat, even if he does not meet the prerequisites. In addition, the bushi may sheathe his weapon without provoking attacks of opportunity.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

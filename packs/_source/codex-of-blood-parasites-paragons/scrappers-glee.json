@@ -1,0 +1,77 @@
+{
+  "_id": "ixOv1inUJu9eJ1Nh",
+  "_key": "!items!ixOv1inUJu9eJ1Nh",
+  "name": "Scrapper's Glee",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "hkqz3Yhqfmk1d5cT",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "mangled-gear",
+    "level": 7,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Mangled Gear (Strike)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Three Mangled Gear Maneuvers</p>\n<p><strong>Initiation Action</strong> 1 full-round action</p>\n<p><strong>Range</strong> melee or ranged attacks</p>\n<p><strong>Target</strong> creatures or objects attacked</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>You let loose with a brutal flurry of attacks with the intent to decimate your opponent's arsenal. Make a full-attack action. While you do so, you ignore any damage reduction or hardness possessed by targets, do not provoke attacks of opportunity for making sunder attempts, and deal double damage to any object you attempt to sunder.</p>",
+      "summary": "Make a full attack in which you do not provoke attacks of opportunity for sundering, ignore DR and hardness and deal double damage to objects."
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "79",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "full",
+      "attacks": "",
+      "fullAttack": true,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "NtUf1ope": {
+        "text": "Ignores damage reduction and hardness.",
+        "type": "footer"
+      },
+      "tYPXRMpR": {
+        "text": "Double damage to objects.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Scrapper's_Glee"
+    }
+  }
+}

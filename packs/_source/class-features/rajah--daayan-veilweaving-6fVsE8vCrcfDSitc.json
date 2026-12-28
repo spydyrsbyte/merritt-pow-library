@@ -1,0 +1,33 @@
+{
+  "_id": "6fVsE8vCrcfDSitc",
+  "_key": "!items!6fVsE8vCrcfDSitc",
+  "name": "Veilweaving",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "P0eHkmSKPiO0qTwE",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "veilweaving",
+    "description": {
+      "value": "<p>A daayan's study of the dark arts stored within the akashic record have granted them the ability to shape the magical power known as akasha into powerful veils, which they draw from the Volur Veil List. They know and can shape any veil from this list. The daayan uses their Charisma as their veilweaving modifier, and has a veilweaving level equal to their class level. The saving throw DCs of the daayan's veils are equal to 10 + the essence invested in the veil + the daayan's veilweaving modifier.</p><p>The daayan can only shape a limited number of veils per day. They can shape 2 veils at 1st level, and gain the ability to shape 1 additional veil each day at 2nd, 6th, 10th, 14th and 19th level.</p><p>Whenever the daayan shapes a veil with the [brand] descriptor using shaped veils granted by this archetype, those veils do not take up one of the daayan's chakra slots, and cannot be bound using their chakras. This ability does not allow the daayan to shape the same brand multiple times, but does allow them to shape multiple brands that would normally be shaped in the same slot, along with any other veils they would normally shape in those slots.</p><p>At 1st level, the daayan gains access to a pool of essence which can be invested into their veils and other essence receptacles to increase their power. The daayan gains 1 point of essence at each class level.</p><p><em>This modifies the rajah's veilweaving class feature.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

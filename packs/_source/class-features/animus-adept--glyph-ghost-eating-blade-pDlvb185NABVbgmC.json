@@ -1,0 +1,32 @@
+{
+  "_id": "pDlvb185NABVbgmC",
+  "_key": "!items!pDlvb185NABVbgmC",
+  "name": "Glyph: Ghost Eating Blade",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "7DcpxXI1BsH1NCwk",
+  "sort": 6016000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "contextNotes": {
+      "gxsr51LX14UfsAMp": {
+        "target": "attack",
+        "text": "Ghost touch."
+      }
+    },
+    "tag": "glyphGhostEatingBlade",
+    "description": {
+      "value": "<p>Weapons count as ghost touch.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

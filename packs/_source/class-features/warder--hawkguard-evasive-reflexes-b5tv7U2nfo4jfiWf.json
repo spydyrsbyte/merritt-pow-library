@@ -1,0 +1,57 @@
+{
+  "_id": "b5tv7U2nfo4jfiWf",
+  "_key": "!items!b5tv7U2nfo4jfiWf",
+  "name": "Evasive Reflexes",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "1IufaR5uXip3ujCr",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "1AqEaHtzZuWn4AjD": {
+        "_id": "1AqEaHtzZuWn4AjD",
+        "name": "Evasive Reflexes",
+        "sort": 0,
+        "activation": {
+          "type": "immediate"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "tag": "evasiveReflexes",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 7th level the hawkguard gains evasion (as the rogue class feature, except it functions in medium and heavy armor in addition to light). As an immediate action, he may lose the benefits of the evasion ability for one round and grant it to an ally for one round.</p><p><em>This replaces the adaptive tactics class feature.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

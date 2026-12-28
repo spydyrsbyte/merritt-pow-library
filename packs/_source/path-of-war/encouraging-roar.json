@@ -1,0 +1,129 @@
+{
+  "_id": "L8SN9Pl7kEMj5MpG",
+  "_key": "!items!L8SN9Pl7kEMj5MpG",
+  "name": "Encouraging Roar",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "1EVrH0JljGO6tpWJ",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "golden-lion",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Golden Lion (Boost)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> 30-ft.</p>\n<p><strong>Target</strong> Allies</p>\n<p><strong>Duration</strong> One round</p>\n<hr>\n<p>The disciple lets out shouts of encouragement to bolster his allies in battle. All allies within 30-ft. of the Golden Lion disciple gain a +2 morale bonus to attack and damage rolls for one round.</p>",
+      "summary": "For one round, all allies gain a +2 morale bonus to all attacks and damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "63",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "Mmb7WJwznWzdn5W0": {
+        "_id": "Mmb7WJwznWzdn5W0",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "Allies"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "yVmTfUDn": {
+        "name": "Encouraging Roar, 1 round",
+        "to": "allies",
+        "feet": "30",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Encouraging Roar",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "changes": {
+              "mFNfT3wE": {
+                "_id": "mFNfT3wE",
+                "formula": "2",
+                "target": "attack",
+                "type": "morale"
+              },
+              "jEI9mfcI": {
+                "_id": "jEI9mfcI",
+                "formula": "2",
+                "target": "damage",
+                "type": "morale"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Encouraging_Roar"
+    }
+  }
+}

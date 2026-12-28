@@ -1,0 +1,228 @@
+{
+  "_id": "lifFWfziVh5WNf9l",
+  "_key": "!items!lifFWfziVh5WNf9l",
+  "name": "Bastion",
+  "type": "merritt-qol.archetype",
+  "img": "icons/sundries/books/book-worn-brown-grey.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": {
+      "value": "<p>Some warriors choose to forge themselves into a steadfast shield against the horrors of the world. These combatants become bastions against not only physical trials, but those of the mind. They hear whispers of a nameless being referred to only as the Sleeping Goddess in their dreams, and seek to live her tenets when awake.</p><p>This is an archetype of the Epilektoi Initiation class. Class abilities modified or replaced by this archetype: Class Skills, Maneuvers, Battle Prayer, Aligned Disciplines, Bonus Feat, Will of the Gods, Patient Counterpoint, Implacability gained at 10th level, Intervention, and Deific Implacability.</p><p>Child of the Goddess: The bastion is a very different type of epilektoi and this is reflected in how they express both devotion to their ideals as well as their martial abilities. The bastion gains Knowledge (psionics) as a class skill in place of Knowledge (Religion), and bastions may use their Wisdom modifier when using Knowledge (psionics) and Spellcraft checks instead of their usual attributes.</p><p>Beginning at 1st level the bastion treats their epilektoi levels as manifester levels and gains the ability to become psionically focused. The bastion gains a pool of power points equal to their class level and bonus power points from having a high Wisdom score.</p><p>This ability alters Class Skills.</p><p>Maneuvers: A bastion begins their career with knowledge of six martial maneuvers. They automatically learn the Sleeping Goddess discipline and get a choice of two disciplines out of the following list based on their alignments:</p><ul><li>Good bastions may learn Radiant Dawn or Silver Crane</li><li>Evil bastions may learn Black Seraph or Cursed Razor</li><li>Neutral bastions may learn Eternal Guardian or Veiled Moon</li><li>Lawful bastions may learn Golden Lion or Scarlet Throne</li><li>Chaotic bastions may learn Fool's Errand or Primal Fury</li></ul><p>Finally, a bastion may choose one additional discipline of their choice. This discipline cannot be from one that is listed in an opposing alignment axis (Good vs Evil, Law vs Chaos) to the bastion's alignment. If any of these disciplines' associated skills is not on their list of class skills, they gain them as class skills.</p><p>For example: a lawful evil bastion could take either Golden Lion or Scarlet Throne for being lawful and either Black Seraph or Cursed Razor for being evil, and then choose Steel Serpent as their final discipline.</p><p>This ability alters Maneuvers.</p><p>Emotional Attunement (Su): A bastion's mind contains the incredible psionic power gifted to them through their devotion and training, surging with energies that require strict control lest they become overwhelmed. A bastion learns to take these turbulent forces and unleash them with precision, directing the flow of power with martial katas. When a bastion readies their maneuvers, they may select one of the following emotions to be their active emotional state: anger, compassion, fear, greed, hatred, hope, joy, or tranquility. These emotional states are paired with an active energy type: Anger or Joy with sonic, Fear or Tranquility with cold, Hatred or Compassion with electricity, and finally Greed or Hope with fire.</p><p>After readying maneuvers, a bastion may change this emotional attunement and the associated active energy type by taking a standard action to contemplate on that emotional state, or as a free action as part of using a surge of devotion (see below).</p><p>If the bastion has access to the Elemental Flux discipline, then their emotional attunement from this class feature need not match their active element for Elemental Flux maneuvers (see above). As they are a psionic character, the bastion can change this active energy type whenever they change their active element, and vice versa.</p><p>Surge of Devotion (Su): The bastion is capable of unleashing a crashing tide of psionic energy from within their psyche by pouring out their devotion into psychic power, causing it to come rushing through the mind and into their body. Bastions can then channel this energy, often at their own peril (see psychic enervation below), to fuel psionic maneuvers and empower their use.</p><p>A bastion can choose to invoke a surge of devotion whenever they initiate a maneuver in combat. When doing so, they gain one bonus power point to spend on augmenting the maneuver. The additional power point is spent immediately and does not count towards the bastion's normal limit for augmenting maneuvers. For the purpose of effects the bastion's Surge Intensity is equal to the number of power points gained from their surge of devotion as outlined below.</p><p>At 6th level, a bastion gains two power points to spend instead of one. At 11th level, this increases to three; and at 16th level, by four. The bastion always surges for the maximum amount possible, for unleashing emotions in the fashion of a surge of devotion does not lend itself to using finesse. In all cases, the surge of devotion effectively pays the extra power point cost that is normally required to augment the maneuver by this additional amount.</p><p>The bastion can choose to expend their psionic focus as part of making a surge of devotion to push their mind to the limit and possibly beyond. When doing so, the bastion increases their initiator level by an amount equal to their surge intensity for the purpose of level-based effects of the maneuver when determining how many power points can be spent to augment the maneuver and it acts as if all power points to augment the maneuver were paid by this surge of devotion. This results in the maneuver being fully augmented to the maximum power point expenditure as if paid from the bastion's power point pool, and when checking for psychic enervation the chance to be overcome doubles to 30%. A bastion must wait 10 minutes after using a surge of devotion in this fashion before they can do so again. This ability is treated as the wild surge class feature for the purpose of meeting prerequisites.</p><p>Psychic Enervation (Ex): Pushing oneself by invoking a surge of devotion is dangerous. Immediately following each surge of devotion, a bastion may be overcome by the strain of his effort. This causes them to be staggered until the end of their next turn, suffer one point of damage per class level that cannot be delayed or mitigated, and lose a power point per three class levels. The chance of suffering psychic enervation is 15%.</p><p>If the bastion suffers psychic enervation and loses more power points than they have available, they instead lose 3 hit points for every power point lost beyond their available amount.</p><p>Whispered Prayer (Su): When a bastion uses a full-round action to grant themself all of their remaining withheld maneuvers and then immediately expends them in order to gain a new set of granted maneuvers, their defenses are bolstered by their faith in the sleeping goddess.</p><p>Until the start of their next turn, the bastion gains DR/- and energy resistance to the element(s) of their emotional attunement equal to twice their surge intensity.</p><p>At 9th level this increases to three times their surge intensity.</p><p>This ability alters Battle Prayer.</p><p>Whispered Truths (Ex): At 3rd level, a bastion discovers a link between the whisperings of the sleeping goddess and one of their other disciplines, combining them into a single flawless style. They may choose one of their available disciplines. From now on, the bastion may treat the chosen discipline and the sleeping goddess discipline as one. Their associated weapon groups are combined, their maneuvers count towards each one's prerequisites for the other, feats which grant a bonus to one grant it to the other, etc. When the bastion makes a skill check with the associated skill of either discipline, they may make the check with the bonus of the other's discipline skill instead.</p><p>The bastion can augment maneuvers from their chosen discipline by spending power points, gaining benefits as follows:</p><ul><li>1pp: Gain a +2 insight bonus to any damage dealt by the maneuver, healing caused by the maneuver, or skill check required by the maneuver for every power point spent. If the damage or healing effect occurs over time, it is only applied once at the beginning of the effect.</li><li>2pp: Increase the DC of any saving throw required by the maneuver by +1 for every 2 power points spent.</li><li>3pp: Increase any bonus or penalty granted by the maneuver by +1 for every 3 power points spent.</li></ul><p>This ability alters Aligned Disciplines.</p><p>Bonus Feat: At 3th level and every 4 levels thereafter the bastion may select psionic feats in addition to combat feats when selecting bonus feats. They must meet the prerequisites for these feats as normal.</p><p>This ability alters the Bonus Feat ability.</p><p>Blessing of Fervor (Su): Starting at 3rd level, when a bastion uses their surge of devotion ability they gain an additional effect based on their emotional attunement for a number of rounds equal to the surge intensity of their surge of devotion. If a bastion is overcome by psychic enervation following this surge of devotion, they do not gain the effects of blessing of fervor. The effects are based on the bastion's emotional attunement as listed below:</p><ul><li>Anger: At 3rd level, the bastion gains a morale bonus equal to their surge intensity on attack rolls, intimidate checks, and Fortitude saving throws.</li><li>At 8th level, whenever the bastion reduces a target to 0 hp, they may make an Intimidate check to demoralize a target within 30 ft. that can see and hear them.</li><li>At 13th level, the bastion gains the skill unlocks for the Intimidate skill, treating their class level as their ranks in that skill.</li><li>At 19th level, the bastion ignores any fear immunity his enemy possesses.</li><li>Compassion: At 3rd level, the bastion gains a morale bonus to CMB checks, CMD, and Will saves equal to their surge intensity.</li><li>At 8th level, the bastion may choose to inflict nonlethal damage with any of their abilities that inflict hit point damage. Once per round when the bastion would benefit from an ability that would recover hit points, they may choose to grant up to twice their surge intensity of that healing to an ally within their reach.</li><li>At 13th level, once per blessing of fervor the bastion may redirect an attack made against an ally within their reach to themselves as an immediate action. They then apply the attack roll and effects as if they were the original target.</li><li>At 19th level, once per round when the bastion would benefit from an ability that would recover their hit points, they may choose to grant up to four times their surge intensity of that healing to any number of allies within 30ft, divided up as they wish.</li><li>Fear: At 3rd level, the bastion gains a bonus to their base movement speed equal to 10ft x their surge intensity, and adds their surge intensity as a dodge bonus to their Armor Class and as a morale bonus to Reflex saves.</li><li>At 8th level, the bastion ignores all difficult terrain when moving and reduces any fall damage by the number of feet added to his base speed from this surge.</li><li>At 13th level, once per blessing of fervor the bastion may move up to the bonus speed granted by this ability as a Swift action.</li><li>At 19th level, the bastion gains a 10% x their surge intensity in miss chance vs attacks made against them that does not stack with any other form of miss chance or concealment.</li><li>Greed: At 3rd level, once per round the bastion may ignore a target's concealment when targeting them with an effect if it is anything less than total concealment.</li><li>At 8th level, once per round when the bastion successfully initiates a martial strike that inflicts damage on a target creature they gain a number of temporary hit points equal to twice the level of the strike used. These temporary hit points last until used or until the blessing of fervor effect ends and do not stack.</li><li>At 13th level, the bastion's greedy emotions radiate around him in a 30-ft. aura; abilities used that cause a target to regain hit points also restores a number of hit points to the bastion equal to ½ the bastion's class level or the amount of hit points restored by the original restoration ability, whichever is lowest.</li><li>At 19th level, the bastion gains immunity to bleed damage and once per blessing of fervor if they are reduced to 0 or fewer hit points, they automatically stabilize at 0 hit points and their hit points cannot be reduced below 0 for the rest of the round. If the blessing of fervor effect ends before they regain enough hit points to put them to 1 hit point or higher, they resume taking damage as normal and may die from hit point loss as normal.</li><li>Hatred: At 3rd level, the bastion may ignore a portion of either their foe's damage reduction (if any) or an object's hardness equal to their surge intensity.</li><li>At 8th level, each round the bastion may make an additional attack on a full attack action at their full base attack bonus by taking an amount of damage equal to twice their surge intensity. This damage cannot be prevented or delayed and ignores any damage reduction. All attacks made by the bastion that round suffer a -2 penalty to hit.</li><li>At 13th level, the bastion may ignore a portion of either their foe's damage reduction (if any) or an object's hardness equal to twice their surge intensity.</li><li>At 19th level, once per blessing of fervor the bastion can initiate a martial strike as an attack of opportunity, treating the strike as a counter. This does not prevent them from initiating a counter as normal using an immediate action. After initiating the strike the bastion takes damage equal to their initiator level + their surge intensity that cannot be prevented or delayed and ignores DR. All attacks made by the bastion that round suffer a -4 penalty to hit.</li><li>Hope: At 3rd level, the bastion gains immunity to fear effects (magical or otherwise).</li><li>At 8th level, the bastion gains immunity to poisons and diseases (magical or otherwise). If the bastion were previously infected by a poison or disease, these effects would continue as normal; this only prevents the bastion from being affected by new poisons or diseases.</li><li>At 13th level, the bastion gains a fly speed equal to 10ft x their surge intensity with good maneuverability, cannot be tripped, and a morale bonus equal to twice their surge intensity on checks and saves against effects that would limit their movement</li><li>At 19th level, the bastion gains immunity to pain effects and a bonus equal to twice their surge intensity on saves vs. mind-affecting spells and abilities.</li><li>Joy: At 3rd level, the bastion's joyful state grants an increase to their natural armor bonus to AC equal to their surge intensity.</li><li>At 8th level, the bastion reduces damage taken from magical, psionic, or supernatural effects by an amount equal to their surge intensity.</li><li>At 13th level, the bastion increases their energy resistance to all energy types by twice their surge intensity.</li><li>At 19th level, the bastion gains spell resistance equal to 5 + their class level against hostile effects.</li><li>Tranquility: At 3rd level, the bastion gains a morale bonus to saving throws and skill checks equal to their surge intensity, and fast healing equal to twice their surge intensity.</li><li>At 8th level, the morale bonuses to saves are doubled against emotion or pain effects.</li><li>At 13th level, once per blessing of fervor the bastion may redirect an attack made against them towards another valid target within their reach (including the attacker themselves) as an immediate action. This attack resolves using the same attack roll result but with any bonuses the bastion could add to their own attacks. The new target takes damage from the effect as normal, plus any additional passive effects or bonuses the bastion might add to their melee attacks.</li><li>At 19th level, the bastion treats the fast healing granted as regeneration that is overcome by energy damage matching their current active energy type.</li></ul><p>This replaces the Will of the Gods class feature.</p><p>Attuned Counterpoint (Ex): At 5th level, a bastion reaches a new level of devotion to their passions, returning a measure of the pain inflicted by their foes that is flavored by their attunement. During their turn, they gain an insight bonus to damage rolls equal to twice their surge intensity whenever their delayed damage pool has points in it. This bonus damage is the same type the bastion is granted energy resistance to by their current emotional attunement.</p><p>Whenever the bastion initiates a maneuver that deals damage, they may expend their psionic focus as part of its initiation action to change half the damage the maneuver deals (rounded down, minimum 1) to their emotional attunement's associated energy type.</p><p>For example, if a bastion whose emotional attunement is currently Anger initiated the Cursed Fate Veiled Moon strike, they could expend their psionic focus to change half the attack's damage (including the strike's bonus damage) from the weapon's normal damage type to sonic damage.</p><p>Starting at 10th level, for every 5 points in their delayed damage pool (5, 10, 15, 20, etc) they gain an additional +1 improvement to this bonus damage. Additionally, they add half of this improvement to damage as a bonus to their attack rolls (rounded down, minimum 0). The maximum attack bonus this ability can provide is equal to the bastion's surge intensity.</p><p>This ability alters Patient Counterpoint.</p><p>Resurgence of Faith (Su): Beginning at 10th level the bastion can choose to give themselves over to the will of the sleeping goddess in order to stave off disaster. Once per combat when they would suffer from psychic enervation the bastion may choose to expend all of their maneuvers and release their raw emotional attunement in a blast of psionic power. This not only prevents the effects psychic enervation, but also grants them a new random emotional attunement (roll 1d8: 1-Anger, 2-Compassion, 3-Fear, 4-Greed, 5-Hatred, 6- Hope, 7-Joy, 8-Tranquility) and a new set of completely random maneuvers (with no chosen maneuvers gained). At 15th level the bastion may use this ability twice per combat.</p><p>This replaces the Implacability normally gained at 10th level.</p><p>Touch of the Goddess (Su): At 13th level the bastion gains the ability to channel more of the power of the sleeping goddess through their mind to further bolster themselves. Whenever they change their emotional attunement the bastion may choose to split their focus to gain a second, lesser emotional attunement. This alters the following abilities based on the chosen emotional attunements:</p><ul><li>Whispered Prayer: The bastion instead gains energy resistance to each active energy type granted by the chosen emotional attunements equal to their surge intensity, if multiple emotions grant the same active energy type then this resistance stacks.</li><li>Surge of Devotion: The risk of psychic enervation when using a surge of devotion increases to 20% (or 40% when expending psionic focus to fully pay for the maneuver using the surge).</li><li>Blessing of Fervor: The bastion gains both the 3rd and 8th level benefits from their primary emotional attunement and the 3rd level benefit from the secondary attunement. At 19th level they also gain the 13th level benefit from the primary attunement and the 8th level ability from the secondary attunement.</li><li>Attuned Counterpoint: The bastion splits the bonus energy damage between the chosen emotional attunements (if they differ) as they choose, and when expending psionic focus may pick which of the granted elements to deal half the damage from the maneuver as.</li><li>Resurgence of Faith: The bastion randomizes each emotional attunement, with any duplicate results rerolled.</li></ul><p>This ability replaces Intervention.</p><p>Long Live the Dreamer: At 20th level, the bastion becomes a true instrument for the sleeping goddess. They immediately learn a normal implacability, but also learn an implacability chosen from the list of deific implacabilities, representing their spark of divinity becoming a roaring flame.</p><p>Additionally, when using their touch of the goddess ability they may choose a third emotional attunement, gaining its 3rd level ability when benefiting from their blessing of fervor.</p><p>This ability alters Deific Implacability.</p><h4>Archetype List</h4>"
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "class": "epilektoi",
+    "classSource": {
+      "uuid": "Compendium.merritt-pow-library.classes.Item.gQACMLmHpeRScuiH",
+      "name": "Epilektoi"
+    },
+    "features": [
+      {
+        "id": "ENlPoglb0STo1o0X",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.S4bF2jXmy13CNMjb",
+          "name": "Child of the Goddess"
+        }
+      },
+      {
+        "id": "nNYOpEXPmdYziZHl",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.v5Md2FT54XQScWHl",
+          "name": "Emotional Attunement"
+        }
+      },
+      {
+        "id": "DfO4tVoinBLJH7Kf",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.tSg6LebJD3ieDdZU",
+          "name": "Surge of Devotion"
+        }
+      },
+      {
+        "id": "4TwcnQCSAjOHf2fD",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.Rca0kWlviZpjPWdX",
+          "name": "Psychic Enervation"
+        }
+      },
+      {
+        "id": "R0ZRqQjaBDEwcl9F",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.8bORpkTdLuiLVmxl",
+          "name": "Whispered Prayer"
+        }
+      },
+      {
+        "id": "ynVUahZGdGSeEjGc",
+        "level": 1,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.y3M3SJHNdl6Y0ION",
+          "name": "Maneuvers (Epilektoi)",
+          "level": 1
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.Z4au2J61A1lEZLgy",
+          "name": "Maneuvers (Bastion)"
+        }
+      },
+      {
+        "id": "aR8kYp46sppUlGIp",
+        "level": 2,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.RM8DRDl8RGVvqGJd",
+          "name": "Implacability",
+          "level": 2
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.5w15ZMMTKFRw64P7",
+          "name": "Implacability (Bastion)"
+        }
+      },
+      {
+        "id": "lML3mIDBHJAirKZH",
+        "level": 3,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.sy0kGEOMcupE7koi",
+          "name": "Whispered Truths"
+        }
+      },
+      {
+        "id": "ECwFZRE9hHYpEE6K",
+        "level": 3,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.9MCOx1tASfYs5uq6",
+          "name": "Bonus Feat"
+        }
+      },
+      {
+        "id": "FhPVWlS1KwOtfHRy",
+        "level": 3,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.uQriakcV2dsf3mvf",
+          "name": "Will of the Gods",
+          "level": 3
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.lOOiybVYOyv3oGeA",
+          "name": "Blessing of Fervor"
+        }
+      },
+      {
+        "id": "6HKP5F3qBoK94Nah",
+        "level": 5,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.M0008iVsqBtD9LQt",
+          "name": "Attuned Counterpoint"
+        }
+      },
+      {
+        "id": "ZCoasXw9eZUnIslM",
+        "level": 10,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.T6opXiYuqN8yPP0Z",
+          "name": "Resurgence of Faith"
+        }
+      },
+      {
+        "id": "7hTVmwRSWTStlTBT",
+        "level": 13,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.VmjA2gdDk14YBe5P",
+          "name": "Intervention",
+          "level": 13
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.8MByas9yy0ZicUCx",
+          "name": "Touch of the Goddess"
+        }
+      },
+      {
+        "id": "ak0HVddUPV2QEfRd",
+        "level": 20,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.qffPALbwteHqpezs",
+          "name": "Long Live the Dreamer"
+        }
+      }
+    ],
+    "statistics": {
+      "removed": {
+        "classSkills": [
+          "knowledge.religion"
+        ],
+        "weaponProf": [],
+        "armorProf": []
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "sourcebook": "merritt-pow.akasha-reshaped-path-of-enlightenment"
+    }
+  }
+}

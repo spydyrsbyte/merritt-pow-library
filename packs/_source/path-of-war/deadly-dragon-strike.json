@@ -1,0 +1,67 @@
+{
+  "_id": "LujhlBgLwHhs4WDa",
+  "_key": "!items!LujhlBgLwHhs4WDa",
+  "name": "Deadly Dragon Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "CxgX2S63C5iu5kxU",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "thrashing-dragon",
+    "level": 9,
+    "prerequisite": 4,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Thrashing Dragon (Strike)</p>\n<p><strong>Level</strong> 9</p>\n<p><strong>Prerequisites</strong> 4 Thrashing Dragon maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee or ranged attack</p>\n<p><strong>Target</strong> One or two creatures</p>\n<p><strong>Duration</strong> Instant</p>\n<p><strong>Saving Throw</strong> Fortitude partial</p>\n<hr>\n<p>Upon reaching mastery of the Thrashing Dragon discipline, the disciple learns the truth of his deadly war dance; at its center is a deadly calm. It is in this calm that he discovers the true nature of his art and that one perfect blow can spell instant death for a foe. The disciple analyzes his foes in the blur of combat and finds his perfect moment and strikes for the heart and pierces it through. The initiator makes an attack roll against one or two foes using his two weapons (both attacks made through this strike are made at full attack bonus) and if these attacks are successful, his weapon perfectly and precisely pierces the foe's heart or other vital zone, killing it instantly on a failed Fortitude save (DC 19 + initiation modifier). Even if the creature successful saves, the strike inflicts his weapon's damage plus an additional 12d6 points of damage from the trauma of the blow. The initiator can use this strike to attack the same target with both attacks, forcing the target to make two Fortitude saves as above. Creatures immune to precision damage are not subject to the death effects of this strike.</p>",
+      "summary": "Make an attack with both main and off hand weapon against one or two targets; attack strikes to the heart of a target may cause instant death or 12d6 points of damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "115",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "12d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "2",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "fort",
+        "dc": "",
+        "description": "or slain"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Deadly_Dragon_Strike"
+    }
+  }
+}

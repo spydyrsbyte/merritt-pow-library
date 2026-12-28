@@ -1,0 +1,182 @@
+{
+  "_id": "CN6Ea27iUdZ1CKsc",
+  "_key": "!items!CN6Ea27iUdZ1CKsc",
+  "name": "The Emperor's New Clothes",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FXUBousSM7NHrdJF",
+  "sort": 6023000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "cIFbbWLLs43kUmRN": {
+        "_id": "cIFbbWLLs43kUmRN",
+        "name": "Mending (servants)",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "Q3CMpGZVjlFa6O0V": {
+        "_id": "Q3CMpGZVjlFa6O0V",
+        "name": "Conjure Clothes (servants)",
+        "sort": 100000,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "Bw3zDLVcQbeUYKqP": {
+        "_id": "Bw3zDLVcQbeUYKqP",
+        "name": "Alter Clothes (servants)",
+        "sort": 200000,
+        "activation": {
+          "type": "minute"
+        },
+        "range": {
+          "units": "touch"
+        },
+        "target": {
+          "value": "the wearer"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "UnoIDScE": {
+        "_id": "UnoIDScE",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "abilityType": "sp",
+    "description": {
+      "value": "<p>Your <em>unseen servants </em>can conjure and alter clothing to suit your needs. Conjuring clothes takes a standard action, and these clothes fit perfectly, and are always clean and mended unless you specifically designates otherwise. If your servants spends at least one minute altering a set of clothes, the wearer gains a +2 circumstance bonus to two of the following skills: Bluff, Disguise, Diplomacy, or Intimidate. Your <em>unseen servants </em>also gain <em>mending </em>useable at will as a spell-like ability. Your <em>unseen servants </em>may not have more sets of clothing conjured or altered than your initiation modifier, and you may dismiss clothing conjured as a free action. As the clothing is obviously spell-like under close inspection, neither the clothing nor the materials it is made of are worth anything when trying to sell it. Finally, while wearing this clothing, any armor that is worn over it gains the <em>Glamered</em> special armor ability for as long as it is worn over this clothing, and may be commanded to look like the clothing underneath.</p>"
+    },
+    "tag": "theEmperorsNewClothes",
+    "tags": [
+      "Heraldry"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "Bw3zDLVcQbeUYKqP": {
+          "to": "target",
+          "selfToo": true,
+          "limit": "max(1, @initiation)",
+          "choose": [
+            {
+              "name": "Bluff and Disguise",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.QMnjAvvQOj6nwIDV",
+                  "values": {
+                    "blf": 2,
+                    "dis": 2
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Bluff and Diplomacy",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.QMnjAvvQOj6nwIDV",
+                  "values": {
+                    "blf": 2,
+                    "dip": 2
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Bluff and Intimidate",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.QMnjAvvQOj6nwIDV",
+                  "values": {
+                    "blf": 2,
+                    "int": 2
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Disguise and Diplomacy",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.QMnjAvvQOj6nwIDV",
+                  "values": {
+                    "dis": 2,
+                    "dip": 2
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Disguise and Intimidate",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.QMnjAvvQOj6nwIDV",
+                  "values": {
+                    "dis": 2,
+                    "int": 2
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Diplomacy and Intimidate",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.QMnjAvvQOj6nwIDV",
+                  "values": {
+                    "dip": 2,
+                    "int": 2
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

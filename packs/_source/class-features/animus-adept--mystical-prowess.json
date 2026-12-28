@@ -1,0 +1,45 @@
+{
+  "_id": "4gCoEl6okSiiblRB",
+  "_key": "!items!4gCoEl6okSiiblRB",
+  "name": "Mystical Prowess",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "7DcpxXI1BsH1NCwk",
+  "sort": 204000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>Starting at 2nd level, an animus adept adds his class level to Knowledge (martial) and Spellcraft checks to identify martial maneuvers, powers, spells, and glyphs. In addition, if the animus adept possesses the elemental glyphs or candle magic class features, he adds his animus adept level to his mystic level to determine their effectiveness of those abilities.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Animus Adept"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "64-67",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "wtEEfdsJ": {
+        "_id": "wtEEfdsJ",
+        "formula": "@class.unlevel",
+        "target": "skill.spellcraft",
+        "type": "untyped"
+      }
+    },
+    "tag": "mysticalProwess"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Animus_Adept"
+    }
+  }
+}

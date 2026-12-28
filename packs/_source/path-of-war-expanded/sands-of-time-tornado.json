@@ -1,0 +1,99 @@
+{
+  "_id": "TZ7KpiRagJcgIWdf",
+  "_key": "!items!TZ7KpiRagJcgIWdf",
+  "name": "Sands of Time Tornado",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "uhzMCCIjgOj0H18D",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "riven-hourglass",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Riven Hourglass (Strike)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Riven Hourglass maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> Adjacent opponents</p>\n<p><strong>Duration</strong> 1d4 rounds</p>\n<hr>\n<p>You accelerate your personal Hourglass, speeding up your mind and body to the point that you seem to be a blur, surrounded by a phantom aura of glittering smoke. Make a melee attack roll and compare it to the AC of each adjacent opponent. If the attack roll hits a target, it deals weapon damage as normal plus additional points of damage equal to twice your initiation modifier, and the target must succeed at a Fortitude save (DC 15 + your initiation modifier) or become sickened for 1d4 rounds. Use the same damage roll for each target.</p>",
+      "summary": "You attack each adjacent opponent, dealing additional damage equal to twice your initiation modifier and potentially sickening your targets."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "146",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "2*@initiator.mod",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "fort",
+        "dc": "",
+        "description": "negates"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "KLyOcGl9": {
+        "name": "Sickened, 1d4 rounds",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Sickened (Sands of Time Tornado)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1d4",
+              "end": "initiative"
+            },
+            "conditions": [
+              "sickened"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "GjnDh15a": {
+        "text": "Compare the attack roll with the armor class of each adjacent opponent.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Sands_of_Time_Tornado"
+    }
+  }
+}

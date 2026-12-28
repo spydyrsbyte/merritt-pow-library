@@ -1,0 +1,111 @@
+{
+  "_id": "k7wVwVOcE1NPyKSx",
+  "_key": "!items!k7wVwVOcE1NPyKSx",
+  "name": "Crippling Siphon",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "rvhJENF9fQMsvqM9",
+  "sort": 307000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 3rd level, the parasite's siphon ability becomes more tenacious, afflicting the target with an additional negative effect for the duration of the siphon. The parasite chooses one effect at 3rd level and every 4 levels thereafter. Whenever they affect a creature with siphon, they may apply one crippling siphon effect they know to the target as well. Any penalty a crippling siphon inflicts is equal in value to the attack penalty imposed by siphon. These penalties do not stack with themselves, but a target can be affected by any number of crippling siphons. If the crippling siphon was triggered as part of an attack, the effects of the crippling siphon are not applied to any damage or saving throws that are part of the triggering attack.</p>\n<ul><li><em>Agitated</em>: The target takes a penalty to all Dexterity-based skill checks</li><li><em>Befuddled</em>: The target takes a penalty to all Charisma- and Intelligence-based skill checks</li><li><em>Blindsided</em>: The target takes a penalty to Initiative, Perception, and Sense Motive checks</li><li><em>Blunted</em>: The target takes a penalty to damage rolls</li><li><em>Drained</em>: The target loses a number of animus points equal to the value of the siphon penalty</li><li><em>Hampered</em>: The target takes a penalty to movement speed equal to 5 times the value of the siphon penalty</li></ul>\n<p>The parasite can select from the following crippling siphons starting at 7th level</p>\n<ul><li><em>Exposed</em>: The target takes a penalty to fortitude saving throws</li><li><em>Faltering</em>: The target takes a penalty to Reflex saving throws</li><li><em>Open</em>: The target takes a penalty to AC</li><li><em>Uncertain</em>: The target takes a penalty to Will saving throws</li></ul>\n<p>The parasite can select from the following crippling siphons starting at 11th level</p>\n<ul><li><em>Bound</em>: Any siphon penalties the target is currently suffering have their duration extended by 1 round</li><li><em>Disoriented</em>: The target takes a penalty to caster and manifester level checks</li><li><em>Unsteady</em>: The target takes a penalty to CMB and CMD</li><li><em>Vulnerable</em>: The target takes a penalty to any hardness or DR they possess</li></ul>"
+    },
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Parasite"
+    },
+    "merritt-qol": {
+      "picks": [
+        {
+          "id": "Dsvy3Jf9h5plCgey",
+          "level": 3,
+          "name": "Crippling Siphon",
+          "filters": {
+            "tag": [
+              "Crippling Siphon"
+            ],
+            "class": [
+              "Parasite"
+            ],
+            "pack": []
+          }
+        },
+        {
+          "id": "PeJDtToQHKDdzJEH",
+          "level": 7,
+          "name": "Crippling Siphon",
+          "filters": {
+            "tag": [
+              "Crippling Siphon"
+            ],
+            "class": [
+              "Parasite"
+            ],
+            "pack": []
+          }
+        },
+        {
+          "id": "G6tfTwMysXwg8ReP",
+          "level": 11,
+          "name": "Crippling Siphon",
+          "filters": {
+            "tag": [
+              "Crippling Siphon"
+            ],
+            "class": [
+              "Parasite"
+            ],
+            "pack": []
+          }
+        },
+        {
+          "id": "2wmbuXtj4D9p4BFV",
+          "level": 15,
+          "name": "Crippling Siphon",
+          "filters": {
+            "tag": [
+              "Crippling Siphon"
+            ],
+            "class": [
+              "Parasite"
+            ],
+            "pack": []
+          }
+        },
+        {
+          "id": "WyqQiRj05HUsrAVs",
+          "level": 19,
+          "name": "Crippling Siphon",
+          "filters": {
+            "tag": [
+              "Crippling Siphon"
+            ],
+            "class": [
+              "Parasite"
+            ],
+            "pack": []
+          }
+        }
+      ]
+    }
+  }
+}

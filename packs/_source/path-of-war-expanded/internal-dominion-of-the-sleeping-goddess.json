@@ -1,0 +1,90 @@
+{
+  "_id": "FwVLZzDhZyCdf8mg",
+  "_key": "!items!FwVLZzDhZyCdf8mg",
+  "name": "Internal Dominion of the Sleeping Goddess",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "tJX3JozhJy3RlEeE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "sleeping-goddess",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sleeping Goddess (Stance)</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> One Sleeping Goddess maneuver</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>The term “sleeping goddess” refers not to any tangible entity, but a state of being; by focusing your psionic might through the lens of true belief, you become something akin to a minor divine power whose realm lies within your physical form. Through this power, you can outright deny the world when it tries to exert such paltry concepts as “reality” on you. While you maintain this stance, you gain the following abilities:</p>\n<ul><li>You can reroll a failed saving throw, taking the higher of the two rolls.</li><li>You can force an opponent who has just hit you with an attack or succeeded at a combat maneuver check against you to reroll his attack roll or combat maneuver check and take the lower of the two rolls.</li></ul>\n<p>You may only use a single one of these abilities per round, and activating them is a free action that can be taken even if it isn’t your turn.</p>",
+      "summary": "Once per round, you can reroll a failed saving throw or force an opponent to reroll an attack roll."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "158",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "hD3hMGNQSJPb4Mvk": {
+        "_id": "hD3hMGNQSJPb4Mvk",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Internal_Dominion_of_the_Sleeping_Goddess"
+    }
+  }
+}

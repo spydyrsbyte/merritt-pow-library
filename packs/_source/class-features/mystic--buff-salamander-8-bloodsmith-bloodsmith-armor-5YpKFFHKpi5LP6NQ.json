@@ -1,0 +1,31 @@
+{
+  "_id": "5YpKFFHKpi5LP6NQ",
+  "_key": "!items!5YpKFFHKpi5LP6NQ",
+  "name": "Bloodsmith (Armor)",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5175000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><em>Magic vestment</em> on one armor.</p>"
+    },
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "5lMwffEa": {
+        "_id": "5lMwffEa",
+        "formula": "min(5, floor(@item.level / 4))",
+        "target": "aac",
+        "type": "enh"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

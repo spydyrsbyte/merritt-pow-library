@@ -1,0 +1,102 @@
+{
+  "_id": "9PstVdPrc8mPpN20",
+  "_key": "!items!9PstVdPrc8mPpN20",
+  "name": "Rising Phoenix Dance",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Ymv08isuZBR2bZpU",
+  "sort": 706000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 7th level, a phoenix champion learns the signature stance of his society. As a swift action, he can abandon his current stance to assume the rising <em>phoenix dance stance</em>. This ability is considered to be a 6th-level stance of the Silver Crane, Solar Wind, and Tempest Gale disciplines. While the phoenix champion maintains this stance, he gains a fly speed equal to his land speed with good maneuverability and gains a bonus on Fly checks equal to 1/2 his initiator level. In addition, all allies within 30 feet gain the benefits of the <em>protection from evil</em> spell and a +1 bonus on attack and damage rolls against evil creatures for every three phoenix champion levels.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Phoenix Champion"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "69-71",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "3CgWK1AGT9EHBUFx": {
+        "_id": "3CgWK1AGT9EHBUFx",
+        "name": "Enter the Stance",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "KYY9vGbX0VC0PjQB": {
+        "_id": "KYY9vGbX0VC0PjQB",
+        "name": "Leave the Stance",
+        "sort": 100000,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "uL9xYV6w": {
+        "_id": "uL9xYV6w",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "risingPhoenixDance"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Phoenix_Champion",
+      "use": {
+        "3CgWK1AGT9EHBUFx": {
+          "stance": true,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.iHUg6G4kCIm6A4qA",
+              "level": "@classLevel",
+              "values": {
+                "initiation": "@initiation",
+                "initiator": "@initiator"
+              }
+            }
+          ]
+        },
+        "KYY9vGbX0VC0PjQB": {
+          "replaces": [
+            "Compendium.merritt-pow-library.class-features.Item.iHUg6G4kCIm6A4qA"
+          ]
+        }
+      }
+    }
+  }
+}

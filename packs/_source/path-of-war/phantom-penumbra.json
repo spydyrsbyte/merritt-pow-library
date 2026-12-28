@@ -1,0 +1,125 @@
+{
+  "_id": "JPu2m7wVCIzJt1Ez",
+  "_key": "!items!JPu2m7wVCIzJt1Ez",
+  "name": "Phantom Penumbra",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "w71DiFEp1K9dDXI5",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "veiled-moon",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [
+      "Figment",
+      "Teleportation"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Veiled Moon (Counter) [Figment, Teleportation]</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Veiled Moon maneuvers</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal, 20-ft.</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Instant, 4 rounds</p>\n<hr>\n<p>To slip through the worlds is a simple matter for the disciple, and using this to deceive and evade an attacker is effortlessly done. The initiator makes a Stealth check against the attacker's Perception check. If the disciple succeeds he is able to teleport to a position up to 20-ft. away, gain the incorporeal subtype, and leave behind 1d6 major images where his previous position lay. Major images persist until they are slain or until 4 rounds have elapsed and the initiator remains incorporeal until his next turn. This ability may be used to attempt evade spells and effects that directly target the initiator or for those that allow for a Reflex save. This is an Ethereal plane using maneuver.</p>",
+      "summary": "Make a Stealth check opposing the attackers Perception check, if successful, teleport up to 20-ft. away and leave behind 1d6 major images."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "121",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "WgS3OA1HyDqGk0WR": {
+        "_id": "WgS3OA1HyDqGk0WR",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "stealth",
+      "bonus": ""
+    },
+    "effects": {
+      "ydpAkIgu": {
+        "name": "Incorporeal, until the start of your turn",
+        "to": "self",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Incorporeal (Phantom Penumbra)",
+          "img": "icons/skills/melee/shield-block-gray-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "turnStart"
+            },
+            "conditions": [
+              "incorporeal"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "AmaTK0uL": {
+        "text": "[[1d6]] major images for 4 rounds",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Phantom_Penumbra"
+    }
+  }
+}

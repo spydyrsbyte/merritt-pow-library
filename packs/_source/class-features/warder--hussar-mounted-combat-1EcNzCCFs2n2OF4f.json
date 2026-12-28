@@ -1,0 +1,34 @@
+{
+  "_id": "1EcNzCCFs2n2OF4f",
+  "_key": "!items!1EcNzCCFs2n2OF4f",
+  "name": "Mounted Combat",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "rEBRsUg2KNLZcy3A",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "mountedCombat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 1st level, a hussar gains Mounted Combat as a bonus feat, even if he does not meet the prerequisites.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

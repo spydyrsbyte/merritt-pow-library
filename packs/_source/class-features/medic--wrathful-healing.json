@@ -1,0 +1,43 @@
+{
+  "_id": "Z1nD2qGB5LSsCCMP",
+  "_key": "!items!Z1nD2qGB5LSsCCMP",
+  "name": "Wrathful Healing",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 4020000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "tag": "wrathfulHealing",
+    "tags": [
+      "Medic's Expertise"
+    ],
+    "description": {
+      "value": "<p>When the medic uses her triage ability to heal an ally, the medic deals additional damage on the next strike she initiates within one round equal to her medic initiation modifier.</p>\n<p>Medic Expertise followed by (†) may be used as part of Prana Mudra.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Medic",
+        "pages": "5-6",
+        "publisher": "Dreamscarred Press"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "expertise": "wrathfulHealing",
+      "triageOption": {
+        "scope": "use"
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "_id": "l3w3gyg4vgI0uZtC",
+  "_key": "!items!l3w3gyg4vgI0uZtC",
+  "name": "Dual Siphon",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "rvhJENF9fQMsvqM9",
+  "sort": 1109000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 11th level, the parasite's siphon ability grows more potent, afflicting the foe in numerous ways. When the parasite use siphon on a creature, the parasite may apply two crippling siphons on the target rather than 1.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "contextNotes": {
+      "8hsXLfel8GcXHioZ": {
+        "target": "effect",
+        "text": "Two crippling siphons on each siphoned creature."
+      }
+    },
+    "tag": "dualSiphon"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Parasite"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "_id": "gtbbavmk0Sgs9k9o",
+  "_key": "!items!gtbbavmk0Sgs9k9o",
+  "name": "Maneuvers (Warder)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "RxdDO0s67G2kHPu4",
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>A warder begins her career with knowledge of five martial maneuvers. The disciplines available to her are Broken Blade, Golden Lion, Iron Tortoise, Primal Fury, and either Eternal Guardian or Piercing Thunder to her list of available disciplines. If she does not have that discipline's associated skill as a class skill, she gains it as a class skill.</p>\n<p>Once she knows a maneuver, she must ready it before she can use it (see Maneuvers Readied, below). A maneuver usable by warders is considered an extraordinary ability unless otherwise noted in its description. Her maneuvers are not affected by spell resistance, and she does not provoke attacks of opportunity when she initiates one. She learns additional maneuvers at higher levels, as shown on Table: The Warder. The warder must meet a maneuver's prerequisites to learn it. See the Systems and Use chapter.</p>\n<p>Upon reaching initiator level 4th, and at every even numbered initiator level thereafter (6th, 8th, 10th, and so on), the warder can choose to learn a new maneuver in place of one she already knows. In effect, the warder loses the old maneuver in exchange for the new one. The warder need not replace the old maneuver with a maneuver of the same level. She can choose a new maneuver of any level she likes, as long as she observes her restriction on the highest-level maneuvers she knows. The warder can swap only a single maneuver at any given level. A warder's initiation modifier is Intelligence.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "LSYAEPemcA5OizIK": {
+        "_id": "LSYAEPemcA5OizIK",
+        "name": "Choose",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    },
+    "scriptCalls": {
+      "6pn0D3NO": {
+        "_id": "6pn0D3NO",
+        "name": "Choose",
+        "value": "if (action.name !== \"Choose\") return;\nshared.reject = true;\ngame.modules.get(\"merritt-pow\").api.openChoices(item);",
+        "category": "use"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Warder",
+      "disciplines": {
+        "list": [
+          "broken-blade",
+          "golden-lion",
+          "iron-tortoise",
+          "primal-fury"
+        ],
+        "choice": [
+          {
+            "count": 1,
+            "options": [
+              "eternal-guardian",
+              "piercing-thunder"
+            ],
+            "alignment": ""
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "_id": "Am4HwIhIZmf4eq3Q",
+  "_key": "!items!Am4HwIhIZmf4eq3Q",
+  "name": "Prophecy of Destruction",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "YDJlZSE7HncZnmpV",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "sagitta-stellaris",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [
+      "Curse"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sagitta Stellaris (Boost) [Curse]</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Sagitta Stellaris maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Medium (100 ft. + 10 ft./level)</p>\n<p><strong>Area</strong> One 10-ft. cube</p>\n<p><strong>Duration</strong> Until your next turn</p>\n<hr>\n<p>With a word of doom and a gesture, you take aim at a specific point of the battlefield and foretell havoc upon it. Choose a 10 ft. cube in range. While this boost is active, any enemy that enters or begins its turn in the area is Cursed, and all enemies are subject to the effects of a dimensional anchor spell while they remain in the area. When your next turn begins, the cube implodes. Choose one creature that is still in the designated area. Space twists around them, violently launching the creature up to 5 feet per initiator level in any direction of your choice. Until the end of that turn, they remain floating at the end of that movement, you ignore miss chances for all your ranged attacks against them, you treat any d20 roll made as part of your attack rolls against them as a natural 5 if it would be lower, and when you take a full attack action or use a [Rain] strike as a full-round action, you may make two additional ranged attacks at your highest base attack bonus that target only this creature. After they stop floating, they may fall and take falling damage as normal.</p>\n<p>Any creature that is in the designated area when you initiate this boost is aware of the area's dimensions and the imminent dangers of staying within it, but the area is not considered inherently dangerous for other purposes.</p>",
+      "summary": "Designate an area that enemies can’t teleport from, if there is an enemy inside it at the start of your next turn, violently fling them and gain drastic offensive bonuses against them."
+    },
+    "sources": [
+      {
+        "title": "Legendary Classes: Sagitta Stellaris",
+        "pages": "12",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "sXHstkMdhTHf0s4t": {
+        "_id": "sXHstkMdhTHf0s4t",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "medium"
+        },
+        "target": {
+          "value": "One 10-ft. cube"
+        },
+        "duration": {
+          "units": "seeText"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "36ldfGUW": {
+        "name": "Attacks against the floating creature",
+        "to": "self",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Attacks against the floating creature",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "GyObP4Js": {
+                  "label": "Two additional attacks in a full attack",
+                  "attacks": "2",
+                  "types": [
+                    "rwak",
+                    "twak"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "FzXgo1qR": {
+        "name": "Cursed in the area",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Cursed in the area",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "description": {
+              "value": "<p>Cursed and under dimensional anchor while in the area.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Prophecy_of_Destruction"
+    }
+  }
+}

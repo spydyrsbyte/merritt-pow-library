@@ -1,0 +1,56 @@
+{
+  "_id": "nAv2LZW5PXm3hQn0",
+  "_key": "!items!nAv2LZW5PXm3hQn0",
+  "name": "Lord of War (Piercing Thunder)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "F74dANMyfMAOHfjW",
+  "sort": 6031002,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "description": {
+      "value": "<p>Piercing Thunder is on the stalker's list of available disciplines. Acrobatics, its associated skill, is a class skill, and he gains a +2 competence bonus on Acrobatics checks.</p>"
+    },
+    "tag": "lordOfWarPiercingThunder",
+    "tags": [
+      "Lord of War"
+    ],
+    "changes": {
+      "0i1wVV0m": {
+        "_id": "0i1wVV0m",
+        "formula": "2",
+        "target": "skill.acrobatics",
+        "type": "competence"
+      }
+    },
+    "classSkills": [
+      "acrobatics"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "disciplines": {
+        "list": [
+          "piercing-thunder"
+        ]
+      }
+    }
+  }
+}

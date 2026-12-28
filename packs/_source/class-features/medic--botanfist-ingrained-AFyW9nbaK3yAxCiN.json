@@ -1,0 +1,33 @@
+{
+  "_id": "AFyW9nbaK3yAxCiN",
+  "_key": "!items!AFyW9nbaK3yAxCiN",
+  "name": "Ingrained",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "BJXni4pEhwOIY2dq",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ],
+    "tag": "ingrained",
+    "description": {
+      "value": "<p>At 6th level, the botanfist gains Sprouting Palms as a bonus feat. If they already had it, they gain another Combat feat for which they qualify. Allies multiply the amount of healing they receive at the start of their turn from sprout stacks by the number of enemies sprouted and locked by the botanfist.</p><p><em>This ability replaces guardian of life.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

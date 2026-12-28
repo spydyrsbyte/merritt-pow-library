@@ -1,0 +1,34 @@
+{
+  "_id": "hFVPkacDcrMT2RJk",
+  "_key": "!items!hFVPkacDcrMT2RJk",
+  "name": "Flowing Movements",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "2acOrB2cPdbM2b7H",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "tag": "flowingMovements",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>Gunsmoke mystics know that true perfection comes from perfect practice. They train incessantly, mastering their movements to the point that they seemingly draw, fire, and reload their weapons on pure instinct. At 1st level, a gunsmoke mystic gains Rapid Reload as a bonus feat, even if she does not meet the prerequisites, and applies that feat to any firearm she wields. At 5th level, a gunsmoke mystic can reload a two-handed firearm as if it were a one-handed firearm, and a one-handed firearm as if it were a hand or light crossbow. At 9th level, a gunsmoke mystic no longer provokes attacks of opportunity when firing or reloading her firearm.</p><p><em>This ability replaces withstand spell and quell magic.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

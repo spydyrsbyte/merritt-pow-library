@@ -1,0 +1,68 @@
+{
+  "_id": "hEtCr6VVWWraCVpX",
+  "_key": "!items!hEtCr6VVWWraCVpX",
+  "name": "Armor of Chains",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5135000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 8th level, you gain resistance 5 to cold and the chains covering your body provide a +4 armor bonus to AC with no armor check penalty, maximum Dexterity bonus, or additional weight.</p>\n<p>At 16th level, the resistance increases to 10 and the armor bonus increases to +8.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "changes": {
+      "K9LYGLHK": {
+        "_id": "K9LYGLHK",
+        "formula": "ifelse(gte(@class.unlevel, 16), 8, 4)",
+        "target": "aac",
+        "type": "base"
+      }
+    },
+    "eres": [
+      {
+        "formula": "ifelse(gte(@class.unlevel, 16), 10, 5)",
+        "types": [
+          "cold"
+        ]
+      }
+    ],
+    "tags": [
+      "8th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.8B34nWQpFoB3PJzt"
+        ],
+        "not": []
+      }
+    }
+  }
+}

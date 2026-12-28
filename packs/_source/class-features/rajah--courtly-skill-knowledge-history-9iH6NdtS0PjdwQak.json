@@ -1,0 +1,44 @@
+{
+  "_id": "9iH6NdtS0PjdwQak",
+  "_key": "!items!9iH6NdtS0PjdwQak",
+  "name": "Courtly Skill (Knowledge (History))",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "cEoaeS15ykH0fPvp",
+  "sort": 6041000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "ZIdFICBH": {
+        "_id": "ZIdFICBH",
+        "formula": "ifelse(gte(@class.unlevel, 12), 3, 2)",
+        "target": "skill.knowledge.history",
+        "type": "untyped"
+      }
+    },
+    "tag": "courtlySkillKnowledgeHistory",
+    "description": {
+      "value": "<p>Bonus on Knowledge (History) checks from Warrior of the Court.</p>"
+    },
+    "tags": [
+      "Warrior of the Court"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,142 @@
+{
+  "_id": "aRXGNCfKvY4fxRsB",
+  "_key": "!items!aRXGNCfKvY4fxRsB",
+  "name": "Grim Satisfaction",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "TbWeWUeS1PJpvqJe",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "eternal-guardian",
+    "level": 7,
+    "prerequisite": 2,
+    "descriptors": [
+      "Fear"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Eternal Guardian (Boost) [Fear]</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Two Eternal Guardian maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> 1 round</p>\n<hr>\n<p>Seeing the fear and resignation in the eyes of your foes spurs you closer to victory. After initiating this boost, the next creature you hit with an attack for one round must succeed at a Will save (DC 17 + your initiation modifier) or cower in fear for one round, and you heal a number of hit points equal to your initiator level. If the creature that fails its save is Cursed, you heal an additional 10 hit points.</p>",
+      "summary": "Your next attack may cause the target to cower in fear for one round."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "128",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "t3idI4HhFuXq0WWx": {
+        "_id": "t3idI4HhFuXq0WWx",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "save",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        },
+        "save": {
+          "type": "will",
+          "dc": "@initiator.dc",
+          "description": "negates"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "Kz1FpnAK": {
+        "name": "Cowering, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Cowering (Grim Satisfaction)",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "cowering"
+            ]
+          },
+          "flags": {}
+        }
+      },
+      "yCBndF4s": {
+        "name": "Heal",
+        "to": "self",
+        "feet": "",
+        "auto": false,
+        "healing": "@initiator",
+        "temporary": "",
+        "buff": {}
+      },
+      "TsEkVo0q": {
+        "name": "Heal (target Cursed)",
+        "to": "self",
+        "feet": "",
+        "auto": false,
+        "healing": "@initiator+10",
+        "temporary": "",
+        "buff": {}
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Grim_Satisfaction"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "_id": "nhrKZmqKSzahyFGM",
+  "_key": "!items!nhrKZmqKSzahyFGM",
+  "name": "Spark of Wonder",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "VYFwe69zKpA1c0Dh",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Voltaic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "4-6",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "tag": "sparkOfWonder",
+    "description": {
+      "value": "<p>The spheres voltaic gains Basic Magic Training and Sparking Printer as bonus feats. The spheres voltaic also gains the effects of the Card Casting drawback but does not gain additional spell points or other benefits for having the drawback (although they may gain benefits from other drawbacks taken in conjunction with Card Casting such as Cooldown).</p><p><em>This replaces spark of inspiration.</em></p>"
+    },
+    "tags": [
+      "Divergent Spark"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

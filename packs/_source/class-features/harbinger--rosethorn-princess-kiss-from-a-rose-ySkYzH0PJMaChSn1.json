@@ -1,0 +1,79 @@
+{
+  "_id": "ySkYzH0PJMaChSn1",
+  "_key": "!items!ySkYzH0PJMaChSn1",
+  "name": "Kiss from a Rose",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FZGr2gWUuIXg6C8s",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "CjmgiBoeWUXnsNKE": {
+        "_id": "CjmgiBoeWUXnsNKE",
+        "name": "Kiss from a Rose",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "ft",
+          "value": "5"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "1",
+            "per": "round"
+          }
+        },
+        "actionType": "other",
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d4",
+              "types": [
+                "untyped"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute"
+        }
+      }
+    },
+    "tag": "kissFromARose",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>A rosethorn princess imbues her desire for stagnancy into her ammunition as phantasmal seeds, which sprout from the wounds of her enemies into lush flowers and vines. Starting at 3rd level, she gains the ability to inflict a unique condition, bloom, onto her enemies. Bloom is a stacking condition that starts at bloom 1 and gets more severe with repeated applications: for example, a creature suffering from bloom 3 being inflicted with bloom 2 would then have the bloom 5 condition. However, bloom conditions inflicted by multiple rosethorn princesses on the same creature are tracked separately and do not stack with each other: apply only the effects of the highest severity.</p><p>The rosethorn princess can inflict bloom in the following ways:</p><ul><li>Whenever she hits a creature with a ranged weapon attack and deals damage, she inflicts [bloom 1]; if it was the first successful attack from a strike maneuver that turn, she instead inflicts [bloom 2].</li><li>Enemies Claimed by the rosethorn princess are inflicted with [bloom 1] whenever they start their turn.</li><li>If a Claimed creature ends their turn without moving at least 5 feet, they gain [bloom 1].</li></ul><p>Each creature can only gain bloom from a specific rosethorn princess once per round per above method.</p><p><strong>The bloom condition has the following effects:</strong> Bloom's speed reduction does not stack with any other speed reduction. However, if the rosethorn princess would ever reduce a creature's speed with the entangled condition via any of her other abilities (but not with items like tanglefoot bags), she may choose to have that ability inflict [bloom 3] instead of entangled. Bloom is a curse effect: a creature immune to curses is immune to bloom, and the successful use of Break Enchantment, Remove Curse, or similar effects removes the bloom condition from the target in addition to their normal effects. If the rosethorn princess gains the whispers of atrocity feature at 19th level, her bloom also ignores all of a target's immunities. This replaces grim news and elusive shadow. In Memoriam (Su): Once the blooming flowers can fully capture a creature's beauty, the original is no longer needed, and should fade before they sully their legacy. At 4th level, when a creature suffering any bloom from the rosethorn princess dies, or otherwise falls unconscious from hit point loss or nonlethal damage, the cursed plants around them surge and grow into a giant blossom that fills the creature's space, even if the creature did not leave a corpse. If the creature is alive or still has a body, the blossom is linked to them. Creatures with fewer Hit Dice than half the rosethorn princess' character level do not create blossoms. A blossom hovers in position (it does not fall unless the rosethorn princess wants it to), and the linked creature or corpse cannot move or be moved from their space while the blossom exists - if they are teleported, the blossom teleports with them. Blossoms do not impede other creatures' movement or prevent the linked creature from being healed: a blossom fades if the linked creature is able to act again (this includes being recreated as an undead, or similar). Blossoms have one quarter of the rosethorn princess' maximum hit points, an armor class of 10 + her initiation modifier, and share the rosethorn princess' saving throw bonuses when relevant. The rosethorn princess can erase any of her blossoms in range of her Claim ability as a swift action. Otherwise, blossoms last for one minute before crumbling to dust. Once per round when within 5 ft. of a blossom, each ally of the rosethorn princess can use a free action to gain temporary hit points equal to the rosethorn princess' level that last for 1 round. When an enemy is within 5 ft. of a blossom, they are inflicted with [bloom 1], and always considered flanked against melee attacks, no matter where their attacker is. Each enemy can only gain bloom this way once per round. Creatures linked to a blossom can no longer gain additional bloom. This replaces massacre.</p><ul><li>When a creature's bloom is at least 2, thin vines and flower buds wrap their limbs. They move at half speed (rounded up to the nearest 5-foot increment) and are cursed.</li><li>Starting at 5th level, the flowers on a creature with bloom 6 flourish, decorating them with a full bouquet of colors. The creature moves at one quarter speed (rounded up to the nearest 5-foot increment), is entangled, and can no longer take 5-foot steps.</li><li>Starting at 9th level, a creature at bloom 10 is on the verge of being consumed in a cloak of flowers, to the point their face or body can barely be recognized. The creature's speed is reduced to 5 feet, and they are also staggered, with the exception that they can still use a full-round action to tear blooms off themselves as below.</li><li>Starting at 15th level, creatures take a penalty to their highest ability score (before penalties) equal to half the amount of bloom they have. This cannot reduce the ability score to below 1.</li><li>A creature can tear all bloom off themselves or a willing ally within their reach. A standard action halves the total bloom on a creature, and a full-round action removes all bloom. Bloom deals 1d4 untyped damage to a creature for each stack of the condition removed from them in this way.</li><li>Otherwise, all bloom fades harmlessly after the affected creature has been outside of combat for more than one minute, or if the rosethorn princess dies.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

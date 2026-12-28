@@ -1,0 +1,46 @@
+{
+  "_id": "3fha1lD070EgOUFe",
+  "_key": "!items!3fha1lD070EgOUFe",
+  "name": "Maneuvers (Parasite)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "rvhJENF9fQMsvqM9",
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>A parasite begins their career with knowledge of seven martial maneuvers. The disciplines available to them are Elemental Flux, Cursed Razor, Leaden Hyena, Steel Serpent, Shattered Mirror, and Veiled Moon. Undead and other parasites healed by negative energy can exchange one of these disciplines for Unquiet Grave instead.</p>\n<p>Once the parasite knows a maneuver, they must ready it before they can use it (see Maneuvers Readied). A maneuver usable by parasites is considered an extraordinary ability unless otherwise noted in it or its discipline's description. A parasite's maneuvers are not affected by spell resistance, and they do not provoke attacks of opportunity when they initiates one.</p>\n<p>The parasite learns additional maneuvers at higher levels, as indicated on Table: Parasite. A parasite must meet a maneuver's prerequisite to learn it.</p>\n<p>Upon reaching initiator level 4th, and at every even numbered initiator level thereafter (6th, 8th, 10th, and so on), the parasite can choose to learn a new maneuver in place of one they already knows. In effect, they lose the old maneuver in exchange for the new one. They can choose a new maneuver of any level they like, as long as they observe the restriction on the highest-level maneuvers they know; the parasite need not replace the old maneuver with a maneuver of the same level. They can swap only a single maneuver at any given level. A parasite's initiation modifier is Charisma.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Parasite",
+      "disciplines": {
+        "list": [
+          "elemental-flux",
+          "cursed-razor",
+          "leaden-hyena",
+          "steel-serpent",
+          "shattered-mirror",
+          "veiled-moon"
+        ]
+      }
+    }
+  }
+}

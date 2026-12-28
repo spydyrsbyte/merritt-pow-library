@@ -1,0 +1,36 @@
+{
+  "_id": "NmCZrkxRKAxGSEG1",
+  "_key": "!items!NmCZrkxRKAxGSEG1",
+  "name": "Stances Known (Empathic Armsmaster)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "oyU2WgfDQXl2ACED",
+  "sort": 102000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>At 3rd level and again at 8th level, the empathic armsmaster learns a new martial stance from his in-class disciplines. He must meet the stance's prerequisites to learn it.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Empathic Armsmaster"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Adepts of the Inward Eye",
+        "pages": "5-8",
+        "publisher": "Total Party Kill Games"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Empathic_Armsmaster"
+    }
+  }
+}

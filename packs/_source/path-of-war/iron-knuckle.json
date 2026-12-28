@@ -1,0 +1,128 @@
+{
+  "_id": "rsEOK3yDdUjZxoTe",
+  "_key": "!items!rsEOK3yDdUjZxoTe",
+  "name": "Iron Knuckle",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "kWPKj6e88jo0cqTB",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "broken-blade",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Broken Blade (Boost)</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> One Broken Blade maneuver</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> One turn</p>\n<hr>\n<p>By tapping into hidden reserves of martial power locked within his form, the disciple of the Broken Blade makes his attacks strike with the force of a thousand fists. For the duration of the turn this boost is initiated on, unarmed attacks or those made with weapons of the Broken Blade discipline inflict an additional 4d6 points of damage.</p>",
+      "summary": "For the duration of the turn, unarmed and discipline weapon strikes inflict an additional 4d6 points of damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "59",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "vhpEoQTHzVYDhqgI": {
+        "_id": "vhpEoQTHzVYDhqgI",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "value": "1",
+          "units": "turn"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "xtCArJey": {
+        "name": "Iron Knuckle, this turn",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Iron Knuckle",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "turn",
+              "end": "turnEnd"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "cPLWXYCY": {
+                  "weaponOnly": true,
+                  "always": true,
+                  "dice": {
+                    "count": "4",
+                    "size": "6"
+                  },
+                  "disciplineWeapon": "broken-blade",
+                  "label": "Iron Knuckle"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Iron_Knuckle"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "rwUiHnt0f6CSz4NI",
+  "_key": "!items!rwUiHnt0f6CSz4NI",
+  "name": "Veilweaving",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "skwjGjte07kPw7SH",
+  "sort": 6007000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ],
+    "tag": "veilweaving",
+    "description": {
+      "value": "<p>A dao healer gains a limited ability to shape the magical power known as akasha into powerful veils. At third level they choose a number of veils equal to their veilweaving modifier (minimum 2) + 2 from the Guru, Radiant, or Volur veil lists and they treat those selected veils as their veil list. They know and can shape any veil from this list, gaining knowledge of an additional veil from the above lists to add to their known list of veils at 5th level and every odd level thereafter.</p><p>The DC for a saving throw against a veil's abilities is 10 + the number of points of essence invested in the veil + the dao healer's veilweaving modifier. The dao healer can only shape a limited number of veils per day. They can shape one veil at 3rd level, and gain the ability to shape 1 additional veil each day at 7th level and every four levels thereafter (for a maximum of 5 veils shaped at 19th level).</p><p>Veils are constructs of pure magic and are suppressed while in the area of an antimagic field or similar phenomena. A dao healer must have a good night's rest and must meditate for one hour to prepare their veils for the day.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

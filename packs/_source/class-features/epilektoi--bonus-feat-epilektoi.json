@@ -1,0 +1,45 @@
+{
+  "_id": "aVTDmtEwXAqktC4M",
+  "_key": "!items!aVTDmtEwXAqktC4M",
+  "name": "Bonus Feat (Epilektoi)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "StYFnC7d359oHJjh",
+  "sort": 306000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>At 3rd level and every 4 levels thereafter, the epilektoi gains a bonus combat feat. They must meet the prerequisites for these feats as normal.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "changes": {
+      "XiY6lpo0": {
+        "_id": "XiY6lpo0",
+        "formula": "floor((@class.unlevel + 1) / 4)",
+        "target": "bonusFeats",
+        "type": "untyped"
+      }
+    },
+    "tag": "bonusFeat"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Epilektoi"
+    }
+  }
+}

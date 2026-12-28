@@ -1,0 +1,92 @@
+{
+  "_id": "9xIiIlUHMcmCeug9",
+  "_key": "!items!9xIiIlUHMcmCeug9",
+  "name": "Stance of the Ether Gate",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "w71DiFEp1K9dDXI5",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "veiled-moon",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [
+      "Teleportation"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Veiled Moon (Stance) [Teleportation]</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Veiled Moon maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>By shifting his essence partially into the Astral plane, the disciple finds that moving through that plane as just as easy as moving through the Material plane. While the disciple is in this stance, he may teleport up to his movement speed as a move action, or twice his movement speed as a full round action, at will. He must see his destination clearly to be able to teleport to it. The initiator may not take any creatures with him when teleporting; only himself and the gear he is carrying plus up to an additional 20 lbs. This stance meets the qualifications for the Dimensional Agility feats, should the initiator wish to take them.</p>",
+      "summary": "The disciple flows with dimensional power and may as a move action teleport up to his movement speed, or as a full-round action move up to twice his movement speed."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "120",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "9hvAjYzdSZ7DZ5yo": {
+        "_id": "9hvAjYzdSZ7DZ5yo",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Stance_of_the_Ether_Gate"
+    }
+  }
+}

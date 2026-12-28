@@ -1,0 +1,184 @@
+{
+  "_id": "Cm6V5NjwhGYmZmVZ",
+  "_key": "!items!Cm6V5NjwhGYmZmVZ",
+  "name": "Heraldry",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Zyiy3QcxumEX7dNr",
+  "sort": 308000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>Not all wars can be won on the battlefield, a lesson that many rajahs fail to learn. At 3rd level and every two levels thereafter, the rajah gains a heraldry from the following list. Unless otherwise noted, a rajah can only select an individual heraldry once. Heraldries that grant the rajah or her unseen servants spell-like abilities use the rajah's class level as their caster level, and use the rajah's initiation modifier to determine their saving throw DCs and the bonus the rajah and her servants use on concentration checks. Heraldries share their daily uses across all unseen servants, even if they are all dismissed and re-summoned.</p>\n<p>Rajah Heraldry</p>"
+    },
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Rajah"
+    },
+    "merritt-qol": {
+      "picks": [
+        {
+          "id": "HgDIRqHiF5fueZAE",
+          "level": 3,
+          "name": "Heraldry",
+          "filters": {
+            "tag": [
+              "Heraldry"
+            ],
+            "class": [
+              "Rajah"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "7Z82bnUTBat7AscU",
+          "level": 5,
+          "name": "Heraldry",
+          "filters": {
+            "tag": [
+              "Heraldry"
+            ],
+            "class": [
+              "Rajah"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "WSjFFBhoPeSAVItM",
+          "level": 7,
+          "name": "Heraldry",
+          "filters": {
+            "tag": [
+              "Heraldry"
+            ],
+            "class": [
+              "Rajah"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "0ciogoilOOLTojDC",
+          "level": 9,
+          "name": "Heraldry",
+          "filters": {
+            "tag": [
+              "Heraldry"
+            ],
+            "class": [
+              "Rajah"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "flNF9Pvpkqayy9ox",
+          "level": 11,
+          "name": "Heraldry",
+          "filters": {
+            "tag": [
+              "Heraldry"
+            ],
+            "class": [
+              "Rajah"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "AdywyBCXN7asHzZi",
+          "level": 13,
+          "name": "Heraldry",
+          "filters": {
+            "tag": [
+              "Heraldry"
+            ],
+            "class": [
+              "Rajah"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "xfR3lQ4PBhVCEpFm",
+          "level": 15,
+          "name": "Heraldry",
+          "filters": {
+            "tag": [
+              "Heraldry"
+            ],
+            "class": [
+              "Rajah"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "MecGzKU9uHFhVLz0",
+          "level": 17,
+          "name": "Heraldry",
+          "filters": {
+            "tag": [
+              "Heraldry"
+            ],
+            "class": [
+              "Rajah"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "xcPKvJlZVdYzRAIp",
+          "level": 19,
+          "name": "Heraldry",
+          "filters": {
+            "tag": [
+              "Heraldry"
+            ],
+            "class": [
+              "Rajah"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

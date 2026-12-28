@@ -1,0 +1,103 @@
+{
+  "_id": "m576XK3HwSH4HWVH",
+  "_key": "!items!m576XK3HwSH4HWVH",
+  "name": "Compartmentalized Aid",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "0QoyAFa4DkfkzCm7",
+  "sort": 105000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>A zealot can mentally divide a fraction of himself to objectively analyze his actions, allowing him to use the Aid Another action on himself to grant himself a bonus to an attack roll or AC and recover maneuvers (and activating the zealot's zeal class feature). When he does so, the bonus applies to an attack that comes before the end of his next turn. In addition, he can use the Aid Another action with a ranged attack as long as he is within his weapon's first range increment.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "VWmW4m0ANfsjTJgp": {
+        "_id": "VWmW4m0ANfsjTJgp",
+        "name": "Aid Yourself",
+        "sort": 0,
+        "activation": {
+          "type": "move"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "YCE0CBXv": {
+        "_id": "YCE0CBXv",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "compartmentalizedAid"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Zealot",
+      "use": {
+        "VWmW4m0ANfsjTJgp": {
+          "choose": [
+            {
+              "name": "Attack",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.fgiVf27242A01NOG",
+                  "level": "1 + floor(@classLevel / 5)"
+                },
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.XAV3vnPGc87Ux6K0",
+                  "level": "2"
+                }
+              ]
+            },
+            {
+              "name": "Armor Class",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.fgiVf27242A01NOG",
+                  "level": "1 + floor(@classLevel / 5)"
+                },
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.JiPQGGdMWJAJaSFP",
+                  "level": "2 + 1 + floor(@classLevel / 5)"
+                }
+              ]
+            }
+          ],
+          "recover": "max(2, @initiation)"
+        }
+      }
+    }
+  }
+}

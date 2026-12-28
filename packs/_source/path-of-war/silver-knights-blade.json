@@ -1,0 +1,90 @@
+{
+  "_id": "POdcL3hVlPIW7xAp",
+  "_key": "!items!POdcL3hVlPIW7xAp",
+  "name": "Silver Knight's Blade",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "iwE1L75BbfIrvEjm",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "silver-crane",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [
+      "Good"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Silver Crane (Strike) [Good]</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> One Silver Crane Maneuver</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<hr>\n<p>Those graced with the blessings of the Silver Crane are both terrors to their foes and heroes to their fellows. This strike inflicts an additional 4d6 points of sacred damage and heals a like amount of damage to either the initiator or to a single ally within 30-ft of the martial disciple.</p>",
+      "summary": "Attack inflicts an additional 4d6 points of damage, heals that damage to initiator or nearby ally."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "4d6",
+      "damageTypes": [
+        "sacred"
+      ],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "3jAqXyxO": {
+        "name": "Heal yourself",
+        "to": "self",
+        "feet": "",
+        "auto": false,
+        "healing": "4d6",
+        "temporary": "",
+        "buff": {}
+      },
+      "0pwTIkf0": {
+        "name": "Heal an ally",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "4d6",
+        "temporary": "",
+        "buff": {}
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Silver_Knight's_Blade"
+    }
+  }
+}

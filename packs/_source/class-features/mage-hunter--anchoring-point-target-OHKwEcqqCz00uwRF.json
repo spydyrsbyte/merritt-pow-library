@@ -1,0 +1,26 @@
+{
+  "_id": "OHKwEcqqCz00uwRF",
+  "_key": "!items!OHKwEcqqCz00uwRF",
+  "name": "Anchoring Point",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "sIksUoPKsmq6r5br",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "minute",
+      "value": "1",
+      "end": "initiative"
+    },
+    "tag": "anchoringPointTargetBuff",
+    "description": {
+      "value": "<p>Cannot travel between dimensions, as with dimensional anchor.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,90 @@
+{
+  "_id": "4FLKPN8JHSkENRsv",
+  "_key": "!items!4FLKPN8JHSkENRsv",
+  "name": "Unholy Mirror Stance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "5NmXHJgPMtFpEE5C",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "shattered-mirror",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Shattered Mirror (Stance)</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Shattered Mirror maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal (see text)</p>\n<p><strong>Target</strong> You (see text)</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>Woe and discord are multiplied by your reflective power. While you maintain this stance, you can choose to have any power, psi-like ability, spell, and/or spell-like ability that targets an opponent within 30 feet also affect a number of secondary targets equal to your initiation modifier. Each secondary target must be within 30 feet of you, and none can be affected more than once. If the original effect requires an attack roll, use the same roll for each target. If the effect deals damage, secondary targets take half as much damage as the primary target, and if it does not deal damage, its save DC is reduced by 4 instead.</p>",
+      "summary": "Harmful powers and spells used against opponents within 30 feet of you are copied to affect additional targets."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "154",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "7wRQ1oRcvyShDMF0": {
+        "_id": "7wRQ1oRcvyShDMF0",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You (see text)"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Unholy_Mirror_Stance"
+    }
+  }
+}

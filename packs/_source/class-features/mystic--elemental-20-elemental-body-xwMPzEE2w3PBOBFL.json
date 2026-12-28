@@ -1,0 +1,43 @@
+{
+  "_id": "xwMPzEE2w3PBOBFL",
+  "_key": "!items!xwMPzEE2w3PBOBFL",
+  "name": "Elemental Body",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5115000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 20th level, elemental power surges through your body. You gain immunity to sneak attacks, critical hits, and damage from your energy type. You have this benefit constantly, even while not bloodraging.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "contextNotes": {
+      "qygBooHUjiiavAQZ": {
+        "target": "fort",
+        "text": "Immune to %energyName% damage."
+      },
+      "cn5jRItAAN1S9UnU": {
+        "target": "ac",
+        "text": "Immune to critical hits and sneak attacks."
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

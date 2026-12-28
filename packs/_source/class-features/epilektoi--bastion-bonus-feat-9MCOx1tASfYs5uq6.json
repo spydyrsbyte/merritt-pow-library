@@ -1,0 +1,33 @@
+{
+  "_id": "9MCOx1tASfYs5uq6",
+  "_key": "!items!9MCOx1tASfYs5uq6",
+  "name": "Bonus Feat",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "I2ttZGIrZyECDNp7",
+  "sort": 6007000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "tag": "bonusFeat",
+    "description": {
+      "value": "<p>At 3th level and every 4 levels thereafter the bastion may select psionic feats in addition to combat feats when selecting bonus feats. They must meet the prerequisites for these feats as normal.</p><p><em>This ability alters the Bonus Feat ability.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

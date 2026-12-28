@@ -1,0 +1,90 @@
+{
+  "_id": "VLR27D3G4mPVlMeY",
+  "_key": "!items!VLR27D3G4mPVlMeY",
+  "name": "Static Shield",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "aVhWdL31PvHeZAtR",
+  "sort": 1405000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>From 14th level on, the first time each round that a voltaic deals electricity damage to an opponent with their high voltage ability, they add the number rolled on their high voltage die as a deflection bonus to their AC for 1 round. At 18th level, they also add this value as an insight bonus to their saving throws for the same duration. Electricity damage that is reduced to 0, such as by resistance or immunity to electricity damage, does not trigger this effect.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Voltaic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "4-6",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "actions": {
+      "oXoe1ag1pay4oUw4": {
+        "_id": "oXoe1ag1pay4oUw4",
+        "name": "Raise the Shield",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "1",
+            "per": "round"
+          }
+        }
+      }
+    },
+    "scriptCalls": {
+      "mhobKNia": {
+        "_id": "mhobKNia",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "staticShield"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Voltaic",
+      "use": {
+        "oXoe1ag1pay4oUw4": {
+          "amount": {
+            "max": "16",
+            "label": "on the High Voltage die"
+          },
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.GDXSZS5sNZEB8iPH",
+              "level": "@amount",
+              "values": {
+                "saves": "gte(@classLevel, 18)"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

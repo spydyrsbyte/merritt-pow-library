@@ -1,0 +1,37 @@
+{
+  "_id": "ryjBpWK4M5DnA3uJ",
+  "_key": "!items!ryjBpWK4M5DnA3uJ",
+  "name": "Claim Identity",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "X96OD09ELoWLiaVp",
+  "sort": 6049000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "abilityType": "su",
+    "description": {
+      "value": "<p>For the next 24 hours after using siphon on a creature, a parasite may use Face Changer or a similar parasite mutation to take the likeness of the siphoned creature (if the parasite is capable of taking the shape of a creature of that size and type). This allows the parasite to take on the appearance of a specific individual with these abilities.</p>"
+    },
+    "tag": "claimIdentity",
+    "tags": [
+      "Mutation"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

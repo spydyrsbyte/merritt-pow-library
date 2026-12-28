@@ -1,0 +1,80 @@
+{
+  "_id": "xsJn45G8NxDgZ5yU",
+  "_key": "!items!xsJn45G8NxDgZ5yU",
+  "name": "Tidal Blade",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "KWjzt4OBa1xazN1X",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "mithral-current",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Mithral Current (Strike)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> Up to two creatures</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>As a disciple of the Mithral Current discipline, your skill and grace comes from your flowing movements and lightningquick attacks. You make a swift slash, striking through multiple enemies with your swing. Make a melee attack roll and compare it to the AC of two creatures within your reach. If the attack roll hits a target, the attack deals weapon damage as normal. Use the same damage roll for each target. If you drew your weapon as part of this strike, you gain a +2 bonus on your attack roll.</p>",
+      "summary": "Your melee attack targets two creatures within your reach. If you drew your weapon as part of this strike, you gain a +2 bonus on your attack roll."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "130",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "r5E8NFu8": {
+        "text": "Compare the attack roll with two creatures within reach.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Tidal_Blade",
+      "attackOptions": {
+        "S8FLDICl": {
+          "any": true,
+          "label": "Weapon drawn as part of this",
+          "attack": "2"
+        }
+      }
+    }
+  }
+}

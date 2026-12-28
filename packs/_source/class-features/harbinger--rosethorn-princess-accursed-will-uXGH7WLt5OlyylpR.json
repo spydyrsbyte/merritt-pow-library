@@ -1,0 +1,38 @@
+{
+  "_id": "uXGH7WLt5OlyylpR",
+  "_key": "!items!uXGH7WLt5OlyylpR",
+  "name": "Accursed Will (Rosethorn Princess)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FZGr2gWUuIXg6C8s",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "accursedWill",
+    "description": {
+      "value": "<p>Any attack that receives a bonus to damage from the rosethorn princess' accursed will feature cannot add any of her other positive ability score modifiers to its damage rolls. The rosethorn princess can choose to not apply the damage bonus from accursed will to an attack if she wishes.</p><p><em>This modifies accursed will.</em></p><p>In the Eye of the Beholder: At 1st level, the rosethorn princess gains Precise Shot as a bonus feat. She is also considered to have the Point-Blank Shot feat for the purposes of prerequisites but does not gain its benefits unless she actually possesses the feat.</p><p><em>This replaces ill tidings.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

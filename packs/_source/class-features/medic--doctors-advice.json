@@ -1,0 +1,49 @@
+{
+  "_id": "M2aR6087QnwYRoXR",
+  "_key": "!items!M2aR6087QnwYRoXR",
+  "name": "Doctor's Advice",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 4005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "tag": "doctorsAdvice",
+    "tags": [
+      "Medic's Expertise"
+    ],
+    "description": {
+      "value": "<p>Whenever the medic successfully uses the aid another action, she adds +2 to the bonus provided. The medic must be at least 4th level to select this ability.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Medic",
+        "pages": "5-6",
+        "publisher": "Dreamscarred Press"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "expertise": "doctorsAdvice"
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 4,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

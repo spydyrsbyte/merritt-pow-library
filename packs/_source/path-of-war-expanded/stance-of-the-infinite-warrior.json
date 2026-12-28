@@ -1,0 +1,92 @@
+{
+  "_id": "5IhYtlVvtDLWflL9",
+  "_key": "!items!5IhYtlVvtDLWflL9",
+  "name": "Stance of the Infinite Warrior",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "TbWeWUeS1PJpvqJe",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "eternal-guardian",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [
+      "Teleportation"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Eternal Guardian (Stance) [Teleportation]</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Eternal Guardian maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>Your eternal vigilance allows you to leave an echo of your presence behind to guard areas in which you are no longer physically present. While you maintain this stance, any square you threaten during your turn remains threatened by you until the end of your next turn. You can make melee attacks (including attacks of opportunity) against creatures within these squares, regardless of your actual location— a flickering glimpse of how you appeared the moment you threatened that square appears and makes the attack, just as if you were actually in the square. In addition, whenever a creature enters your threatened area, you can teleport to any unoccupied space within 10 feet of that creature as an immediate action.</p>",
+      "summary": "Your threatened squares remain threatened for one round, and you can teleport to an opponent within your threatened area as an immediate action."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "128",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "czYN6VTpNA8CrTY2": {
+        "_id": "czYN6VTpNA8CrTY2",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Stance_of_the_Infinite_Warrior"
+    }
+  }
+}

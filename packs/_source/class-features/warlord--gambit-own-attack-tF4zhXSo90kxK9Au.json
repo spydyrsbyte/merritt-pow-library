@@ -1,0 +1,37 @@
+{
+  "_id": "tF4zhXSo90kxK9Au",
+  "_key": "!items!tF4zhXSo90kxK9Au",
+  "name": "Gambit's Reward (next attack)",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U0EWqhojOpVLboqG",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "combat"
+    },
+    "tag": "gambitOwnAttackBuff",
+    "description": {
+      "value": "<p>Bonus on the next attack roll.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "attackOptions": {
+        "reward": {
+          "label": "Gambit's Reward (next attack)",
+          "always": true,
+          "first": true,
+          "once": true,
+          "type": "untyped",
+          "attack": "@item.level"
+        }
+      }
+    }
+  }
+}

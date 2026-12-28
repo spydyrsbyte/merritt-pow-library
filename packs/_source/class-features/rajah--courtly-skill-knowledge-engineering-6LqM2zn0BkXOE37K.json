@@ -1,0 +1,44 @@
+{
+  "_id": "6LqM2zn0BkXOE37K",
+  "_key": "!items!6LqM2zn0BkXOE37K",
+  "name": "Courtly Skill (Knowledge (Engineering))",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "cEoaeS15ykH0fPvp",
+  "sort": 6039000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "2wnA8Fln": {
+        "_id": "2wnA8Fln",
+        "formula": "ifelse(gte(@class.unlevel, 12), 3, 2)",
+        "target": "skill.knowledge.engineering",
+        "type": "untyped"
+      }
+    },
+    "tag": "courtlySkillKnowledgeEngineering",
+    "description": {
+      "value": "<p>Bonus on Knowledge (Engineering) checks from Warrior of the Court.</p>"
+    },
+    "tags": [
+      "Warrior of the Court"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

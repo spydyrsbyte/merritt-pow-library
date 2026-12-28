@@ -1,0 +1,119 @@
+{
+  "_id": "RFEPwXmOuJrTpKm0",
+  "_key": "!items!RFEPwXmOuJrTpKm0",
+  "name": "Shadow Pin",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "d19tJnpWcrM9RzC3",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "cursed-razor",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [
+      "Curse"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Cursed Razor (Counter) [Curse]</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Cursed Razor maneuvers</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Medium (100 ft. + 10 ft./level)</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> 1 round</p>\n<hr>\n<p>By harming the shadow of your enemy, you can pin them in place. You can initiate this counter in response to a creature within range leaving its space (including via movement such as a being pushed by a <em>gust of wind</em> spell or bull rush combat maneuver, or teleportation effects). The target becomes Cursed for one round and stops its movement, dropping to the ground and taking falling damage as normal if it is flying and cannot hover. In addition, the target cannot move or be moved from its space for one round. You cannot stop a creature's movement if it is within another creature's space.</p>",
+      "summary": "You curse a creature within medium range and interrupt their movement. A flying target falls."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "111",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "5yz687vyuBm1zr5d": {
+        "_id": "5yz687vyuBm1zr5d",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "medium"
+        },
+        "target": {
+          "value": "One creature"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "nLo6e9dS": {
+        "name": "Cursed and pinned in place",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Cursed and pinned in place",
+          "img": "icons/skills/melee/shield-block-gray-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Cursed. Cannot move or be moved.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Shadow_Pin"
+    }
+  }
+}

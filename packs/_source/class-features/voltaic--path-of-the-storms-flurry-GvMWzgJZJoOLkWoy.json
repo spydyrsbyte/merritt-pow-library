@@ -1,0 +1,46 @@
+{
+  "_id": "GvMWzgJZJoOLkWoy",
+  "_key": "!items!GvMWzgJZJoOLkWoy",
+  "name": "Path of the Storm's Flurry",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "gtBx8NAgAD1mKqOY",
+  "sort": 6007000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Voltaic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "4-6",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "description": {
+      "value": "<p>At 4th level whenever the voltaic's martial flexibility feature is active, the voltaic increases the size of their High Voltage by one size. Additionally, when taking a full-attack action with a single weapon, the voltaic may take an additional attack to make a ranged touch attack against an enemy within 30 feet. If successful they deal their High Voltage damage to that target. This ranged touch attack does not provoke attacks of opportunity. Any round they choose to take this storm's flurry attack, all attacks are made at a -2 penalty.</p><p>At 8th level the voltaic's range for the ranged touch attack increases to 60 feet.</p><p>At 12th level and again at 20th the voltaic may make an additional ranged touch attack (with a -5 and -10 penalty respectively) during full-attack actions made with this ability.</p><p>At 16th level, the High Voltage die increases by two sizes during use of the martial flexibility class feature.</p>"
+    },
+    "tag": "pathOfTheStormsFlurry",
+    "tags": [
+      "Path of the Storm",
+      "Path of the Storm (Voltaic)"
+    ],
+    "links": {
+      "supplements": [
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.G38QJRMEgEzDD7q4",
+          "level": 4,
+          "name": "Storm's Flurry"
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

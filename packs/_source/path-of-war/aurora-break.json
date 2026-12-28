@@ -1,0 +1,134 @@
+{
+  "_id": "NnnEEBTRD2AJ7Zjv",
+  "_key": "!items!NnnEEBTRD2AJ7Zjv",
+  "name": "Aurora Break",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "O59Ch05sdgm30CsX",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "solar-wind",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Solar Wind (Boost)</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Solar Wind maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> One round</p>\n<hr>\n<p>The Solar Wind disciple masters the light of the sky and burns with a nimbus of colors from sunset to the far northern lights. All ranged attacks made by the initiator inflict an additional 8d6 points of fire damage for the round. This is a supernatural ability.</p>",
+      "summary": "All ranged attacks gain +8d6 points of fire damage for the round."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "101",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "gbZ5tv7Lnr9LGdK8": {
+        "_id": "gbZ5tv7Lnr9LGdK8",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "1xtlEuxE": {
+        "name": "Aurora Break, 1 round",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Aurora Break",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "Wal9ADdW": {
+                  "always": true,
+                  "dice": {
+                    "count": "8",
+                    "size": "6"
+                  },
+                  "damageTypes": [
+                    "fire"
+                  ],
+                  "types": [
+                    "rwak",
+                    "twak"
+                  ],
+                  "label": "Aurora Break"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Aurora_Break"
+    }
+  }
+}

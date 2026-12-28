@@ -1,0 +1,86 @@
+{
+  "_id": "uWuvZDSjIVr8TK8Y",
+  "_key": "!items!uWuvZDSjIVr8TK8Y",
+  "name": "Tethering Point",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "sIksUoPKsmq6r5br",
+  "sort": 710000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 8th level, the mage hunter’s repertoire in dealing with his chosen prey has expanded to allow him to bind a little piece of his energies to his foe, allowing him to follow it anywhere it goes. As part of a successful martial strike, the mage hunter expends a 1st or higher-level spell slot as a free action and may attempt to target the foe with a magical leash-like effect as a supernatural ability. Tethering point lasts for a number of minutes equal to the level of the expended spell slot. If the target of this ability were to utilize an effect, power, or spell with the (Teleportation) type, the mage hunter may either attempt to make a Will save against the effect (as if he were making a saving throw to resist an effect cast upon him) to cause the target’s attempt to flee to fail, or he may voluntarily go along for the ride and teleport with his quarry to the same location. The mage hunter does not count against any limit the teleportation effect might have, such as number of creatures or total weight teleported.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Mage Hunter"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "146-149",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "dsP2BnuZ7zdvBFVv": {
+        "_id": "dsP2BnuZ7zdvBFVv",
+        "name": "Tether the Foe",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "unlimited"
+        },
+        "target": {
+          "value": "foe hit with a martial strike"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "ssrGhD74": {
+        "_id": "ssrGhD74",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "tetheringPoint"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Mage_Hunter",
+      "use": {
+        "dsP2BnuZ7zdvBFVv": {
+          "to": "target",
+          "slot": {
+            "kinds": [
+              "arcane"
+            ]
+          },
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.sX9NFOYiPG5gOqsZ",
+              "duration": "@slot"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

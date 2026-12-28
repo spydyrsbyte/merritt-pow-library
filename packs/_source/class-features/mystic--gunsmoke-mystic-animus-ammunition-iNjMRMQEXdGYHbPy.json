@@ -1,0 +1,53 @@
+{
+  "_id": "iNjMRMQEXdGYHbPy",
+  "_key": "!items!iNjMRMQEXdGYHbPy",
+  "name": "Animus Ammunition",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "2acOrB2cPdbM2b7H",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "actions": {
+      "h5hrQj8A9iMQo8h5": {
+        "_id": "h5hrQj8A9iMQo8h5",
+        "name": "Animus Ammunition",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "touch"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "tag": "animusAmmunition",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 1st level, a gunsmoke mystic learns how to form her animus into ammunition for a firearm. As a free action that does not provoke attacks of opportunity, the gunsmoke mystic can spend one point of animus per piece of ammunition created to reload an empty firearm on her person, filling the gun with with semi-real bullets or pellets and powder. These bullets or pellets are treated as mundane steel with no special abilities or properties, and after one of these bullets or pellets are used for an attack, it vanishes. However, due to the ephemeral nature of these pieces of ammunition, the gunsmoke mystic reduces the misfire value of the firearm by 1 (to a minimum of 1) while making attacks with her semi-real bullets. Firearms with multiple barrels or chambers (such as with a pepperbox or a revolver) must spend one animus per barrel or chamber being loaded (the gunsmoke mystic does not have to load a firearm to full capacity if she chooses). The gunsmoke mystic does not need to have a free hand to reload her firearms, she only needs to be touching the firearm to do so.</p><p>If the firearm loaded with this ammunition has magical properties, these properties are bestowed upon the ammunition as normal.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

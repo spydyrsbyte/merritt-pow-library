@@ -1,0 +1,101 @@
+{
+  "_id": "uQwHMF2bHxCN6MoV",
+  "_key": "!items!uQwHMF2bHxCN6MoV",
+  "name": "Distraction Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "OZ69GPcKdT6rnoDF",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "roaring-mouse",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [
+      "Trick"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Roaring Mouse (Strike) [Trick]</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Prerequisites</strong> None</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack (see text)</p>\n<p><strong>Target</strong> Creature struck</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>Your antics give your allies a juicy target. Make a melee attack. If successful, you deal an additional 1d6 damage, trick your target for a number of rounds equal to your initiation modifier, and one ally within Close range can make an attack against your target. Your ally must be threatening the target to make a melee attack, otherwise they must make a ranged attack. Ranged attacks made by your ally do not provoke from the target of this strike, but may provoke from other creatures. Your ally may not benefit from this strike more than once per round, regardless of the source.</p>\n<p><em>Exploit:</em> Your ally may perform any standard action in place of making an attack, so long as that standard action targets the target of this strike or includes them in its area of effect. Spells, powers, and spell-like or psi-like abilities used by your ally do not provoke from the target of this strike, but may provoke from other creatures. Your ally is staggered after benefiting from this exploit. Upon using this exploit, the target is immune to this exploit for one round.</p>",
+      "summary": "Deal 1d6 additional damage, trick your foe, allow an ally to attack."
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "24",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "1d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "TpAJshH7": {
+        "name": "Tricked",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Tricked",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiation",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Tricked.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "B65bDa4A": {
+        "text": "One ally within close range can attack the target.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Distraction_Strike"
+    }
+  }
+}

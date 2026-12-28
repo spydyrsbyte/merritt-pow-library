@@ -1,0 +1,40 @@
+{
+  "_id": "nmuP7bUhzXEBvjza",
+  "_key": "!items!nmuP7bUhzXEBvjza",
+  "name": "Siphon: Befuddled",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "rvhJENF9fQMsvqM9",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "changes": {
+      "gBSqznjz": {
+        "_id": "gBSqznjz",
+        "formula": "-@item.level",
+        "target": "chaSkills",
+        "type": "untyped"
+      },
+      "y3gHVq3B": {
+        "_id": "y3gHVq3B",
+        "formula": "-@item.level",
+        "target": "intSkills",
+        "type": "untyped"
+      }
+    },
+    "tag": "siphonBefuddled",
+    "description": {
+      "value": "<p>The target takes a penalty to all Charisma- and Intelligence-based skill checks</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

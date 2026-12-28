@@ -1,0 +1,39 @@
+{
+  "_id": "HoXTafvYAcxei8mg",
+  "_key": "!items!HoXTafvYAcxei8mg",
+  "name": "Preach the Silence",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Ycpy5Uh4mFORBh5V",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "preachTheSilence",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The void prophet knows how to take the hope she leeches from her victims and use it to empower her allies. Whenever a creature fails a saving throw to be added to her collective, the void prophet's allies in the collective gain a +1 morale bonus to attack rolls and saving throws for a number of rounds equal to her initiation modifier, or until the creature leaves her collective, whichever happens first. This bonus increases by +1 at 5th level and again every five void prophet levels thereafter.</p><p><em>This ability replaces zeal.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

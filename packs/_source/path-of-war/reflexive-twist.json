@@ -1,0 +1,90 @@
+{
+  "_id": "tFkTlWT3DE9FCR9G",
+  "_key": "!items!tFkTlWT3DE9FCR9G",
+  "name": "Reflexive Twist",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "CxgX2S63C5iu5kxU",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "thrashing-dragon",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Thrashing Dragon (Counter)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> One melee attack</p>\n<p><strong>Target</strong> Personal</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>With his athletic abilities and reflexes honed to a razor's edge, the Thrashing Dragon disciple may incorporate reflexive evasions into his fighting dance at a moment's notice to defend himself from danger. When making a Reflex save, the initiator may instead make an Acrobatics check in place of his Reflex saving throw bonus to determine his success.</p>",
+      "summary": "Make an Acrobatics check in place of a Reflex save."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "111",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "Wty0GjMpKqlI27I2": {
+        "_id": "Wty0GjMpKqlI27I2",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "melee"
+        },
+        "target": {
+          "value": "Personal"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "acrobatics",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Reflexive_Twist"
+    }
+  }
+}

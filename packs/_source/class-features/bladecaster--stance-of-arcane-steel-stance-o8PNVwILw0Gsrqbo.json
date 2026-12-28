@@ -1,0 +1,28 @@
+{
+  "_id": "o8PNVwILw0Gsrqbo",
+  "_key": "!items!o8PNVwILw0Gsrqbo",
+  "name": "Stance of Arcane Steel",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FqozexpMaXYlMZUD",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "perm"
+    },
+    "tag": "arcaneSteelStance",
+    "description": {
+      "value": "<p>Spells and spell slots can be burned for Arcane Edge, Eldritch Smite, Defensive Field, Grace of the Arcane and Energy Shield.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "signatureStance": true
+    }
+  }
+}

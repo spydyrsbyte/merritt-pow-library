@@ -1,0 +1,141 @@
+{
+  "_id": "cjHGvwtZspSJXwps",
+  "_key": "!items!cjHGvwtZspSJXwps",
+  "name": "Curse of Impending Doom (maneuver)",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "TbWeWUeS1PJpvqJe",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "eternal-guardian",
+    "level": 7,
+    "prerequisite": 2,
+    "descriptors": [
+      "Curse",
+      "Fear"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Eternal Guardian (Strike) [Curse, Fear]</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Two Eternal Guardian maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee or ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>The disciple's curse seeps into the foe's subconscious, forcing it to believe failure is just around the corner. Make an attack. If it hits, it deals weapon damage as normal plus an additional 6d6 points of damage, and the target becomes Cursed for 24 hours. While cursed by this strike, the target suffers a –2 penalty on attack rolls, saving throws, and skill, checks. Whenever an affected target succeeds on an attack roll, saving throw, or skill, check, the penalty imposed by this strike increases by –2. Whenever an affected target fails on such a roll, it must succeed at a Will save (DC 17 + your initiation modifier) or become panicked for one round, and the penalty imposed by this maneuver is reset to –2. A creature under the effect of this strike can choose to intentionally fail on any of these rolls to make another saving throw against this effect. If it does, failure does not cause it to become panicked, nor does it reset the penalty to –2.</p>",
+      "summary": "Your attack deals +6d6 damage, curses the target, and inflicts a growing penalty on attack rolls, saving throws, and skill checks."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "127-128",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "6d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "after a failed roll: negates panicked"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "x4Z09cz3": {
+        "name": "Cursed, -2 on d20 rolls",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Cursed, -2 on d20 rolls",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "hour",
+              "value": "24",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Cursed. The penalty grows by -2 with each success and returns to -2 on a failure.</p>"
+            },
+            "changes": {
+              "P3dik197": {
+                "_id": "P3dik197",
+                "formula": "-2",
+                "target": "attack",
+                "type": "untyped"
+              },
+              "ig6aangC": {
+                "_id": "ig6aangC",
+                "formula": "-2",
+                "target": "allSavingThrows",
+                "type": "untyped"
+              },
+              "4CQCatuy": {
+                "_id": "4CQCatuy",
+                "formula": "-2",
+                "target": "skills",
+                "type": "untyped"
+              }
+            }
+          },
+          "flags": {}
+        }
+      },
+      "zZDuA7oF": {
+        "name": "Panicked, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Panicked (Curse of Impending Doom (maneuver))",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "panicked"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Curse_of_Impending_Doom_(maneuver)"
+    }
+  }
+}

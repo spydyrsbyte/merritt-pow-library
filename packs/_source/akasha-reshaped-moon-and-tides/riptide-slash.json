@@ -1,0 +1,139 @@
+{
+  "_id": "DfnoWzK4NrJCwfm6",
+  "_key": "!items!DfnoWzK4NrJCwfm6",
+  "name": "Riptide Slash",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "Qu0StDAIZmUkOrPW",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "surging-shark",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Surging Shark (Strike)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Surging Shark maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> 30 feet</p>\n<p><strong>Area</strong> 30 foot line</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>With a single stroke, you create a deadly current that shreds flesh and shears bone. The initiator creates a 30 foot line that deals 6d6 + initiator level (max +20) damage to all foes within the area of effect. Foes within the area may make a Reflex save (DC 15 + initiation modifier) for half damage. Those who fail their save are also knocked off-balance.</p>\n<p><strong>Call of the Deep:</strong> When a creature fails its save against this maneuver, they are also pushed to the end of the line. Each creature that fails takes an additional 1d6 damage for every creature that failed before them (starting at the creature closest to the initiator) as they slam into one another while being pushed back.</p>",
+      "summary": "Create a 30 foot line that deals 6d6+IL damage and knocks foes off-balance."
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Moon and Tides",
+        "pages": "8",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "6lw4EinxItcd2m0o": {
+        "_id": "6lw4EinxItcd2m0o",
+        "name": "Initiate",
+        "activation": {
+          "type": "standard",
+          "cost": 1,
+          "unchained": {
+            "type": "action",
+            "cost": 2
+          }
+        },
+        "actionType": "other",
+        "damage": {
+          "parts": [
+            {
+              "formula": "6d6+min(20,@initiator.level)",
+              "types": [
+                "untyped"
+              ]
+            }
+          ]
+        },
+        "areaTemplate": {
+          "type": "line",
+          "size": "30",
+          "origin": {
+            "self": true
+          }
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "30 foot line"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "save": {
+          "type": "ref",
+          "dc": "@initiator.dc",
+          "description": "half and negates off-balance"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "m89LfY9O": {
+        "name": "Off-balance",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Off-balance",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Off-balance.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Riptide_Slash"
+    }
+  }
+}

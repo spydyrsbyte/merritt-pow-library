@@ -1,0 +1,67 @@
+{
+  "_id": "yMlKBA11yKJwcFi1",
+  "_key": "!items!yMlKBA11yKJwcFi1",
+  "name": "Volt Dance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "wbzsktBCZItAZ9aH",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "spark-of-battle",
+    "level": 3,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Spark of Battle (Counter)</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> See text</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>Ride the lightning. Be the lightning. When the initiator would be dealt electricity damage by a ranged attack, effect, or spell that originated within 60 feet, they may choose to instantaneously travel to the source of the attack. If the originator or source of the attack is within 30 feet of the initiator, the initiator may make a single melee attack against it as part of the is maneuver. This is a supernatural maneuver.</p>\n<p><strong>Special:</strong> If the initiator has the Spark of Inspiration feat, they may spend an additional stamina point when activating this maneuver to react to effects that originated within 120 feet, and make a melee attack against sources within 60 feet.</p>",
+      "summary": "You instantly travel to the source of an electrical attack."
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "19",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Volt_Dance"
+    }
+  }
+}

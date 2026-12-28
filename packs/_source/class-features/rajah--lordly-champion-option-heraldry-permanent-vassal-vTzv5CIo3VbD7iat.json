@@ -1,0 +1,49 @@
+{
+  "_id": "vTzv5CIo3VbD7iat",
+  "_key": "!items!vTzv5CIo3VbD7iat",
+  "name": "Permanent Vassal",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "b74cIioRg7BnXSrY",
+  "sort": 6010000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "permanentVassal",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The lordly champion may dedicate a willing creature as their permanent vassal. That creature is treated as the lordly champion's vassal at all times and does not count against the lordly champion's limits on the number of vassals they can have at any time. If the lordly champion has the divine mandate class feature, their permanent vassal also gains the benefits of that class feature and does not count against the maximum number of creatures that may be affected by it.</p><p>Special: This heraldry can be selected multiple times, allowing an additional permanent vassal for each time it is selected.</p>"
+    },
+    "tags": [
+      "Heraldry"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": true,
+        "requires": [
+          "Compendium.merritt-pow-library.archetypes.Item.jRyANmswpBcSYiUa"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

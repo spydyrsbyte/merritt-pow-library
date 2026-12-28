@@ -1,0 +1,56 @@
+{
+  "_id": "p5J0wKoiPANaIQBP",
+  "_key": "!items!p5J0wKoiPANaIQBP",
+  "name": "Corruption Mission",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "nstySrj5J6Qd9QHH",
+  "sort": 6033000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "corruptionMission",
+    "description": {
+      "value": "<p>The zealot's mission. It gives Twisted Horde at 4th level and Warping Majesty at 8th level.</p>"
+    },
+    "tags": [
+      "Mission",
+      "Mission (Zealot)"
+    ],
+    "links": {
+      "supplements": [
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.Ivj7xiqaMlEx6Blf",
+          "level": 4,
+          "name": "Twisted Horde"
+        },
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.yshjgPd2dxXbLyDZ",
+          "level": 8,
+          "name": "Warping Majesty"
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

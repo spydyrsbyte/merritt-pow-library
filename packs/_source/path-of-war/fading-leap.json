@@ -1,0 +1,92 @@
+{
+  "_id": "MoBCsy5gr8iK1H59",
+  "_key": "!items!MoBCsy5gr8iK1H59",
+  "name": "Fading Leap",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "w71DiFEp1K9dDXI5",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "veiled-moon",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [
+      "Teleportation"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Veiled Moon (Strike) [Teleportation]</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> One Veiled Moon maneuver</p>\n<p><strong>Initiation Action</strong> 1 move action</p>\n<p><strong>Range</strong> Up to twice movement speed</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>With nary a thought and a gesture the Veiled Moon disciple may flow like moonlight from one location to another through the Astral plane, moving faster than his earthly body would allow. As a move action, the initiator may teleport to a location in range of twice the disciple's base movement speed away.</p>",
+      "summary": "As a move action, the disciple may teleport to a spot up to twice his movement speed away."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "119",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "move",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "nCbujWnUsAOOKwLP": {
+        "_id": "nCbujWnUsAOOKwLP",
+        "name": "Initiate",
+        "activation": {
+          "type": "move",
+          "cost": 1,
+          "unchained": {
+            "type": "action",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "spec"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Fading_Leap"
+    }
+  }
+}

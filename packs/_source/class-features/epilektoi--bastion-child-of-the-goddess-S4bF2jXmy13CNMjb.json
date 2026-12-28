@@ -1,0 +1,33 @@
+{
+  "_id": "S4bF2jXmy13CNMjb",
+  "_key": "!items!S4bF2jXmy13CNMjb",
+  "name": "Child of the Goddess",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "I2ttZGIrZyECDNp7",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "tag": "childOfTheGoddess",
+    "description": {
+      "value": "<p>The bastion is a very different type of epilektoi and this is reflected in how they express both devotion to their ideals as well as their martial abilities. The bastion gains Knowledge (psionics) as a class skill in place of Knowledge (Religion), and bastions may use their Wisdom modifier when using Knowledge (psionics) and Spellcraft checks instead of their usual attributes.</p><p>Beginning at 1st level the bastion treats their epilektoi levels as manifester levels and gains the ability to become psionically focused. The bastion gains a pool of power points equal to their class level and bonus power points from having a high Wisdom score.</p><p><em>This ability alters Class Skills.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

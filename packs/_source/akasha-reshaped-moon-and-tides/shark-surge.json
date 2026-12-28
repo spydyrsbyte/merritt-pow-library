@@ -1,0 +1,134 @@
+{
+  "_id": "5jcfkib3CthxyJzo",
+  "_key": "!items!5jcfkib3CthxyJzo",
+  "name": "Shark Surge",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "Qu0StDAIZmUkOrPW",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "surging-shark",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Surging Shark (Boost)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>Your speed is your defense. After initiating this boost, your next charge attack (including maneuvers which allow a charge) made this round does not inflict the normal -2 penalty to your AC.</p>\n<p><strong>Call of the Deep:</strong> You gain an additional +2 bonus to your attack roll when charging.</p>",
+      "summary": "Your next charge attack does not apply a -2 penalty to AC."
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Moon and Tides",
+        "pages": "6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "zqm9xlM1K5FFpPhR": {
+        "_id": "zqm9xlM1K5FFpPhR",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "W1yqLZk1": {
+        "name": "Shark Surge, 1 round",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Shark Surge",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Cancels the armor class penalty of the next charge.</p>"
+            },
+            "changes": {
+              "vDaoMfID": {
+                "_id": "vDaoMfID",
+                "formula": "2",
+                "target": "ac",
+                "type": "untyped"
+              }
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "LRRVUqNT": {
+                  "weaponOnly": true,
+                  "label": "Charge in the deep",
+                  "attack": "2"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Shark_Surge"
+    }
+  }
+}

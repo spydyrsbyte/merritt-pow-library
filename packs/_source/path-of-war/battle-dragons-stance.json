@@ -1,0 +1,113 @@
+{
+  "_id": "aIW8L6HOVhDt1Cv9",
+  "_key": "!items!aIW8L6HOVhDt1Cv9",
+  "name": "Battle Dragon's Stance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "CxgX2S63C5iu5kxU",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "thrashing-dragon",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Thrashing Dragon (Stance)</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> 1 Thrashing Dragon maneuver</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>The Battle Dragon's Stance shows the disciple how to balance his fighting style and through this centering of being, he may find speed, finesse, and power. While in the Battle Dragon's Stance, the disciple reduces his two-weapon fighting penalties by 2, and gains a +4 bonus to Initiative checks and adds 1d6 + initiation modifier to melee damage while fighting with two weapons.</p>",
+      "summary": "Reduce penalties of two-weapon fighting by 2, +4 to Initiative checks and adds 1d6 + initiation modifier to damage while two-weapon fighting."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "112",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "HrRaWDwbVGkrVGMJ": {
+        "_id": "HrRaWDwbVGkrVGMJ",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "changes": {
+      "ugsScNtA": {
+        "_id": "ugsScNtA",
+        "formula": "4",
+        "target": "init",
+        "type": "untyped"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Battle_Dragon's_Stance",
+      "attackOptions": {
+        "oL8MMWPs": {
+          "label": "Two-weapon fighting",
+          "attack": "2",
+          "dice": {
+            "count": "1",
+            "size": "6",
+            "bonus": "@initiation"
+          },
+          "types": [
+            "mwak"
+          ],
+          "checked": true
+        }
+      }
+    }
+  }
+}

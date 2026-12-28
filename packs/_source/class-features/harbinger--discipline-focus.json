@@ -1,0 +1,91 @@
+{
+  "_id": "S7n7p0ApUbIoAEcn",
+  "_key": "!items!S7n7p0ApUbIoAEcn",
+  "name": "Discipline Focus",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FAwVhvMnE2conGzA",
+  "sort": 4101000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "feat",
+    "description": {
+      "value": "<p><em>You've trained extensively in the arts of a single martial discipline.</em></p>\n<p><strong>Prerequisites:</strong> Ability to initiate three maneuvers of a single discipline.</p>\n<p><strong>Benefit:</strong> You gain a +2 bonus to saving throw DCs when using maneuvers of the selected discipline. You also inflict an additional +2 points of damage when wielding associated weapons of the chosen discipline.</p>\n<p><strong>Special:</strong> If the character ever has fewer than three maneuvers known from the specialized discipline, then he loses the benefits of this feat until such a time that he does. This feat may be selected multiple times, each time selecting a new discipline to receive the benefits of this feat.</p>"
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "20",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "HbJtOM7Q3dK5OiMA": {
+        "_id": "HbJtOM7Q3dK5OiMA",
+        "name": "Choose",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    },
+    "scriptCalls": {
+      "8Fj3sRCI": {
+        "_id": "8Fj3sRCI",
+        "name": "Choose",
+        "value": "if (action.name !== \"Choose\") return;\nshared.reject = true;\ngame.modules.get(\"merritt-pow\").api.openChoices(item);",
+        "category": "use"
+      },
+      "RVLgvQxp": {
+        "_id": "RVLgvQxp",
+        "name": "Save DC bonus",
+        "value": "const [, maneuver, bonuses] = args;\nconst discipline = item.$meta.choices.discipline;\nif (discipline && maneuver.system.discipline === discipline) bonuses.push(2);",
+        "category": "merritt-qol-custom"
+      },
+      "hfRDfFvU": {
+        "_id": "hfRDfFvU",
+        "name": "Damage bonus",
+        "value": "const chosen = item.$meta.choices.discipline;\nconst groups = game.settings.get(\"merritt-pow\", \"disciplines\").find((discipline) => discipline.id === chosen)?.weaponGroups ?? [];\nif (![...(usedItem?.system.weaponGroups?.base ?? [])].some((group) => groups.includes(group))) return;\nchanges.push(new pf1.models.components.MetaChange({\n  formula: \"2\",\n  operator: \"add\",\n  target: \"damage\",\n  type: \"untyped\",\n  value: 2,\n  flavor: item.name\n}));",
+        "category": "merritt-qol-damage"
+      }
+    },
+    "tag": "disciplineFocus",
+    "tags": [
+      "Dark Focus Bonus Feat"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Discipline_Focus",
+      "classChoices": {
+        "fields": [
+          {
+            "key": "discipline",
+            "kind": "discipline",
+            "label": "Discipline"
+          }
+        ]
+      }
+    },
+    "merritt-qol": {
+      "scriptHooks": {
+        "RVLgvQxp": {
+          "hook": "merritt-pow.maneuverDC",
+          "runOn": "user"
+        }
+      }
+    }
+  }
+}

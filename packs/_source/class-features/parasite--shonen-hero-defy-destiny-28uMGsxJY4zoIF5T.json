@@ -1,0 +1,33 @@
+{
+  "_id": "28uMGsxJY4zoIF5T",
+  "_key": "!items!28uMGsxJY4zoIF5T",
+  "name": "Defy Destiny",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "y5dCm2juA2ykXQgG",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "tag": "defyDestiny",
+    "description": {
+      "value": "<p>At 20th level, the shonen hero is not restored to life after being slain. Instead, they gain the samurai's last stand class feature. However, there are no restrictions on weaponry for this ability. The shonen hero can only be killed by the target of their challenge regardless of the method they use, and no other sources of damage can harm them while they are below zero hit points.</p><p><em>This ability alters ascendant abomination.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

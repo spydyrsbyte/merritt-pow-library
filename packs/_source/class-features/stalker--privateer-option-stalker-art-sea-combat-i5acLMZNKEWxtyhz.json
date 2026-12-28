@@ -1,0 +1,54 @@
+{
+  "_id": "i5acLMZNKEWxtyhz",
+  "_key": "!items!i5acLMZNKEWxtyhz",
+  "name": "Sea Combat",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "iN560S1AlZZdkRi0",
+  "sort": 6013000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "seaCombat",
+    "description": {
+      "value": "<p>The privateer can treat ranged attacks with firearms against adjacent opponents as melee attacks in every way. He may initiate strikes and use feats and abilities that normally only apply to melee attacks (such as Power Attack) with such attacks, and uses his Strength modifier to determine his attack bonus instead of his Dexterity modifier. He adds his Strength modifier to damage rolls as normal for a melee weapon of the firearm's handedness. The privateer may treat one-handed firearms as light weapons for the purpose of the Weapon Finesse feat, the penalties for fighting with two weapons, and similar effects. He does not provoke attacks of opportunity when making attacks in this manner, and may not use feats that normally only apply to ranged weapons while treating a firearm as a melee weapon. In addition, the privateer can reload a one-handed firearm while wielding another weapon in his other hand, and does not provoke attacks of opportunity while doing so.</p>"
+    },
+    "tags": [
+      "Stalker Art"
+    ],
+    "contextNotes": {
+      "af37a053c3ebfa78": {
+        "target": "damage",
+        "text": "[[@abilities.str.mod]] on ranged firearm or crossbow attacks against adjacent opponents"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.archetypes.Item.xPmYqaTFGsxgn6iW"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

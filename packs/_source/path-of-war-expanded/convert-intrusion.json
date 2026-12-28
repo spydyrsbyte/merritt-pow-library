@@ -1,0 +1,122 @@
+{
+  "_id": "G7uQFSgJYDl9lka9",
+  "_key": "!items!G7uQFSgJYDl9lka9",
+  "name": "Convert Intrusion",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "tJX3JozhJy3RlEeE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "sleeping-goddess",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sleeping Goddess (Counter)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Sleeping Goddess maneuvers</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal and 30 ft. (see text)</p>\n<p><strong>Target</strong> You (see text)</p>\n<p><strong>Duration</strong> 1 round (see text)</p>\n<hr>\n<p>With a practiced flourish of your weapon and a surge of spiritual might, you tear magic asunder and redirect its power to assist your allies. You can initiate this counter when in response to being targeted by or within the area of a power, psi-like ability, spell, or spell-like ability. Make an Autohypnosis check with a DC of 11 + the effect's caster or manifester level. If you succeed, the effect is negated, and all allies within 30 feet of you gain a competence bonus on saving throws equal to 1/2 your initiation modifier for one round.</p>\n<p><strong>Augment:</strong> You can augment this maneuver in one or more of the following ways:</p>\n<ul><li>For every 2 power points you spend, the bonuses granted by this counter last an additional round.</li><li>If you expend your psionic focus while initiating this counter, you can use it in response to an ally within 60 feet being targeted by or within the area of a power, psi-like ability, spell, or spell-like ability. If you do, make an Autohypnosis check as normal, then apply the effects of this counter to that ally rather than yourself. Your allies within 30 feet of that ally gain the bonus on saving throws from this counter.</li></ul>",
+      "summary": "Make an Autohypnosis check to transform an opponent's spell into a bonus on saving throws for your allies."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "161",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "ua9UsHc2adbHuLGF": {
+        "_id": "ua9UsHc2adbHuLGF",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You (see text)"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "autohypnosis",
+      "bonus": ""
+    },
+    "effects": {
+      "JBAkXQZd": {
+        "name": "Convert Intrusion, 1 round",
+        "to": "allies",
+        "feet": "30",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Convert Intrusion",
+          "img": "icons/skills/melee/shield-block-gray-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "changes": {
+              "82Quf1EH": {
+                "_id": "82Quf1EH",
+                "formula": "floor(@initiation/2)",
+                "target": "allSavingThrows",
+                "type": "competence"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Convert_Intrusion"
+    }
+  }
+}

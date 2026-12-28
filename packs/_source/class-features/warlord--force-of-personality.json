@@ -1,0 +1,56 @@
+{
+  "_id": "yt0RHzscyNy0zKZR",
+  "_key": "!items!yt0RHzscyNy0zKZR",
+  "name": "Force of Personality",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U0EWqhojOpVLboqG",
+  "sort": 307000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 3rd level, the warlord's forceful personality and bold, headstrong nature assist him in resisting the influence of others. Where others use personal serenity, awareness of the world around them, or plain old sensibility, the warlord gets by with endless nerve. The warlord may add his initiation modifier in addition to his Wisdom modifier to determine his Will save bonus. If the character is ever able to add his warlord initiation modifier to his Will save through use of another ability (for example. the paladin's divine grace) he may only add his warlord initiation modifier once to his Will save.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "fkbUlByG": {
+        "_id": "fkbUlByG",
+        "formula": "max(0, @abilities.cha.mod)",
+        "target": "will",
+        "type": "untyped"
+      }
+    },
+    "tag": "forceOfPersonality"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Warlord"
+    }
+  }
+}

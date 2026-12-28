@@ -1,0 +1,58 @@
+{
+  "_id": "6khTfCr68BwiUTCy",
+  "_key": "!items!6khTfCr68BwiUTCy",
+  "name": "Judgment",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "05R8EDIqOFxgdOdw",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "fLkZU7LFJXLMFkoA": {
+        "_id": "fLkZU7LFJXLMFkoA",
+        "name": "Judgment",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "1"
+        }
+      }
+    },
+    "uses": {
+      "per": "day",
+      "value": 3,
+      "maxFormula": "1 + floor((@class.unlevel - 1) / 4)"
+    },
+    "tag": "judgment",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>Starting at 1st level, a judge can pronounce judgment upon his foes as a swift action. Starting when the judgment is made, the judge receives a bonus or special ability based on the type of judgment made.</p><p>At 1st level, a judge can use this ability once per day. At 5th level and every four levels thereafter, the judge can use this ability one additional time per day. Once activated, this ability lasts until the combat ends, at which point all of the bonuses immediately end. The judge must participate in the combat to gain these bonuses. If he is frightened, panicked, paralyzed, stunned, unconscious, or otherwise prevented from participating in the combat, the ability does not end, but the bonuses do not resume until he can participate in the combat again.</p><p>When the judge uses this ability, he must select one type of judgment to make. As a swift action, he can change this judgment to another type.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

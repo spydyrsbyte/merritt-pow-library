@@ -1,0 +1,136 @@
+{
+  "_id": "WumfDjt1xbJa9Xe3",
+  "_key": "!items!WumfDjt1xbJa9Xe3",
+  "name": "Black Seraph's Wrath",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "QG3cbad7TCgy4C7Q",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "black-seraph",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [
+      "Evil"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Black Seraph (Boost) [Evil]</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Black Seraph maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> One round</p>\n<hr>\n<p>The disciple of the Black Seraph's anger and wrath are his strongest weapons, and in concentrating this hatred into his attacks, he may cause a horrible black power to invade the wounds of his foes to cause even more injury. The initiator makes an Intimidate check and the result of this check is added to his damage roll as profane damage on his next successful attack.</p>",
+      "summary": "Make an Intimidate check, add the result as profane damage to next successful attack."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "53-54",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "eGpEStpYXOswi8vf": {
+        "_id": "eGpEStpYXOswi8vf",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "intimidate",
+      "bonus": ""
+    },
+    "effects": {
+      "Ej9GgkWC": {
+        "name": "Black Seraph's Wrath, 1 round",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Black Seraph's Wrath",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "6ikd5X8P": {
+                  "weaponOnly": true,
+                  "label": "Intimidate result as profane damage",
+                  "amount": "60",
+                  "dice": {
+                    "count": "",
+                    "size": "",
+                    "bonus": "@amount"
+                  },
+                  "damageTypes": [
+                    "profane"
+                  ],
+                  "first": true,
+                  "once": true
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Black_Seraph's_Wrath"
+    }
+  }
+}

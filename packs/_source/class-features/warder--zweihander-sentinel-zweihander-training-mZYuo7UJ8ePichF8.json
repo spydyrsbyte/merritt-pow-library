@@ -1,0 +1,39 @@
+{
+  "_id": "mZYuo7UJ8ePichF8",
+  "_key": "!items!mZYuo7UJ8ePichF8",
+  "name": "Zweihander Training",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "0JnwnTnOeNCcQssA",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "A8ex2nMWHQu3Fz5K": {
+        "target": "ac",
+        "text": "Zweihander Training: when wielding a two-handed weapon or a one-handed weapon in both hands, the warder gains a shield bonus to his armor class equal to his aegis class feature bonus."
+      }
+    },
+    "tag": "zweihanderTraining",
+    "description": {
+      "value": "<p>At 1st level, when wielding a two-handed weapon or a one-handed weapon in both hands, the warder gains a shield bonus to his armor class equal to his aegis class feature bonus.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

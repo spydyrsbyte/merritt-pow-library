@@ -1,0 +1,69 @@
+{
+  "_id": "LHE8zWEdX0XkPTXT",
+  "_key": "!items!LHE8zWEdX0XkPTXT",
+  "name": "Staggering Strike",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5030000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 1st level, when you confirm a critical hit the target must succeed at a Fortitude saving throw or be staggered for 1 round. The DC of this save is equal to 10 + 1/2 your bloodrager level + your Constitution modifier.</p>\n<p>These effects stack with the @UUID[Compendium.pf1.feats.nVNkWyzh4EVyxouV]{Staggering Critical} feat; the target must save against each effect individually.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "actions": {
+      "B9xvdVsi3XTPtYGd": {
+        "_id": "B9xvdVsi3XTPtYGd",
+        "sort": 0,
+        "name": "Staggering Strike",
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "spec"
+        },
+        "target": {
+          "value": "creature critically hit"
+        },
+        "actionType": "save",
+        "save": {
+          "type": "fort",
+          "dc": "10 + floor(@class.unlevel / 2) + @abilities.con.mod",
+          "description": "negates; staggered for 1 round"
+        }
+      }
+    },
+    "contextNotes": {
+      "VROJClh9hP7fuxko": {
+        "target": "critical",
+        "text": "The target makes the save of Staggering Strike or is staggered for 1 round."
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "_id": "5OJMkqnrhdRrPrTP",
+  "_key": "!items!5OJMkqnrhdRrPrTP",
+  "name": "Aligned with Prediction",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "YDJlZSE7HncZnmpV",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "sagitta-stellaris",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sagitta Stellaris (Counter)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> Self</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>You have pondered keenly on the movements of the stars, and the metaphors they hold for the myriad futures: there is little that you haven't anticipated. You may activate this counter when initiative is rolled, after the results are revealed, even if you are flat-footed. You roll your initiative again and may then choose to take the new result. If you do not choose to take the new result, instead of expending this maneuver you may immediately replace it on your list of readied maneuvers with another maneuver you know but have not readied, which can be expended and recovered for the rest of the encounter as normal. This replacement maneuver is readied when you gain it (and granted, if you use granted maneuver recovery).</p>\n<p>The replacement maneuver's level cannot exceed half your highest maneuver level known. At the end of the encounter, you replace the chosen maneuver with aligned with prediction again on your readied maneuvers list.</p>\n<p>Alternately, you may activate this counter immediately before the start of one of your turns. This allows you to replace it with another maneuver known as above, but gives no bonuses to your initiative.</p>",
+      "summary": "Reroll an initiative check or replace this maneuver with another unreadied one."
+    },
+    "sources": [
+      {
+        "title": "Legendary Classes: Sagitta Stellaris",
+        "pages": "6",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "CXLfNmiexihbKmvj": {
+        "_id": "CXLfNmiexihbKmvj",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "Self"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Aligned_with_Prediction"
+    }
+  }
+}

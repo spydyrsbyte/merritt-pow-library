@@ -1,0 +1,102 @@
+{
+  "_id": "zbKrHz13S3HjO533",
+  "_key": "!items!zbKrHz13S3HjO533",
+  "name": "Sapphire Displacement Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "iwE1L75BbfIrvEjm",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "silver-crane",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [
+      "Good"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Silver Crane (Strike) [Good]</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> One Silver Crane maneuver</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee or ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Saving Throw</strong> Fortitude negates</p>\n<hr>\n<p>The agents of the celestial realms guide your blade and hinder the senses of your foes. Make a successful attack and the target must make a Fortitude save (DC 14 + initiation modifier) or fail on all Perception checks and suffers a 50% miss chance on attack rolls for the disciple's initiation modifier in rounds (minimum of one round).</p>",
+      "summary": "Make a successful melee attack, target suffers 50% miss chance."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "92",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "fort",
+        "dc": "",
+        "description": "negates"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "qjTDsDDd": {
+        "name": "Displaced senses",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Displaced senses",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "max(1,@initiation)",
+              "end": "initiative"
+            },
+            "contextNotes": {
+              "h0b2Lxm7": {
+                "target": "skill.perception",
+                "text": "Fails all Perception checks"
+              },
+              "HBYiRjFl": {
+                "target": "attack",
+                "text": "50% miss chance"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Sapphire_Displacement_Strike"
+    }
+  }
+}

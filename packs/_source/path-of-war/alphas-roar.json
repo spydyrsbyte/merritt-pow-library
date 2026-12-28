@@ -1,0 +1,126 @@
+{
+  "_id": "0HkeqTgcFRL2ggAa",
+  "_key": "!items!0HkeqTgcFRL2ggAa",
+  "name": "Alpha's Roar",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "1EVrH0JljGO6tpWJ",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "golden-lion",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Golden Lion (Boost)</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> 3 Golden Lion maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> 30-ft.</p>\n<p><strong>Target</strong> Allies</p>\n<p><strong>Duration</strong> One round</p>\n<hr>\n<p>With an awesome cry for victory and bravery from his allies, the Golden Lion disciple bolsters allies' defenses and attacks for a moment as his allies cannot help themselves but to win. Allies within 30-ft. of the disciple gain a +4 morale bonus to their saving throws and increase to the DC's of their abilities (maneuvers, spells, powers, etc) for one round.</p>",
+      "summary": "The disciple releases an awesome call and grants a +4 morale bonus to all allies' saving throws for the round and increases the DC's of allies abilities by 4."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "68",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "b3xqPhTrfkPvwopA": {
+        "_id": "b3xqPhTrfkPvwopA",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "Allies"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "VsGGXPfl": {
+        "name": "Alpha's Roar, 1 round",
+        "to": "allies",
+        "feet": "30",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Alpha's Roar",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>The DCs of abilities increase by 4.</p>"
+            },
+            "changes": {
+              "skoSCFh9": {
+                "_id": "skoSCFh9",
+                "formula": "4",
+                "target": "allSavingThrows",
+                "type": "morale"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Alpha's_Roar"
+    }
+  }
+}

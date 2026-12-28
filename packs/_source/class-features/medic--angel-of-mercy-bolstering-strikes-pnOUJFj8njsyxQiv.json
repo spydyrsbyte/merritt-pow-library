@@ -1,0 +1,34 @@
+{
+  "_id": "pnOUJFj8njsyxQiv",
+  "_key": "!items!pnOUJFj8njsyxQiv",
+  "name": "Bolstering Strikes",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "dy2UN6kbfHSrgUqK",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ],
+    "tag": "bolsteringStrikes",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 10th level, whenever the angel of mercy initiates a strike that heals damage, all allies within 30 feet gain temporary hit points equal to the medic's initiator level. These temporary hit points do not stack and last for 1 minute or until lost.</p><p><em>This ability replaces the improved triage gained at 10th level.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

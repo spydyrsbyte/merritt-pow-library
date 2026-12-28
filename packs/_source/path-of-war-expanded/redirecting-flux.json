@@ -1,0 +1,90 @@
+{
+  "_id": "msEH82QYL9iWjzHE",
+  "_key": "!items!msEH82QYL9iWjzHE",
+  "name": "Redirecting Flux",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "LQ3e0BGYAyYJO70w",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "elemental-flux",
+    "level": 7,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Elemental Flux (Counter)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Three Elemental Flux maneuvers</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>Your mastery of the Elemental Flux discipline knows how to read and alter the flow of magical energy. You can initiate this counter when you are targeted by a spell, power, spelllike ability, or psi-like ability. Make a Spellcraft check (DC 15 + the effect's caster or manifester level). If you succeed, you can redirect that effect to another target of your choice within the spell's range. If the effect has multiple targets, you can choose to change all of its targets to other valid targets within range.</p>\n<p><strong>Animus augmentation:</strong> You may spend points of animus up (up to your maximum for augmenting Elemental Flux maneuvers) to gain a +2 bonus on your Spellcraft check per point spent.</p>",
+      "summary": "Make a Spellcraft check to redirect a magical effect to a new target."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "121",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "@animusCap",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "and7L0RBEdKZjuUq": {
+        "_id": "and7L0RBEdKZjuUq",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "spellcraft",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Redirecting_Flux"
+    }
+  }
+}

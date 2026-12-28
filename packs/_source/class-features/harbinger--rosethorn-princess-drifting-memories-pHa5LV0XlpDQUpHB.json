@@ -1,0 +1,58 @@
+{
+  "_id": "pHa5LV0XlpDQUpHB",
+  "_key": "!items!pHa5LV0XlpDQUpHB",
+  "name": "Drifting Memories",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FZGr2gWUuIXg6C8s",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "Oo0aqcVmUs0N2oAH": {
+        "_id": "Oo0aqcVmUs0N2oAH",
+        "name": "Drifting Memories",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "tag": "driftingMemories",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>Treasured recollections often shift over time, no longer reflecting what once was. At 8th level, once on each of her turns as a free action, the rosethorn princess can make one of her blossoms in range of her Claim ability move up to 15 feet. If the blossom is linked to a creature or corpse, the creature or corpse moves with it. No movement from this ability provokes attacks of opportunity. A blossom does not inflict bloom on adjacent enemies while moving, but it applies bloom as normal to adjacent enemies after it stops.</p><p><em>This replaces ill intentions.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,93 @@
+{
+  "_id": "DOFGP6x4ngTYz3p2",
+  "_key": "!items!DOFGP6x4ngTYz3p2",
+  "name": "Dreaming Nomad Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "tJX3JozhJy3RlEeE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "sleeping-goddess",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [
+      "Teleportation"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sleeping Goddess (Strike) [Teleportation]</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Sleeping Goddess maneuvers</p>\n<p><strong>Initiation Action</strong> 1 full-round action</p>\n<p><strong>Range</strong> Melee attack and 50 ft. (see text)</p>\n<p><strong>Target</strong> One or more creatures (see text)</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>You force reality around you to become dreamlike, eschewing the restrictions of distance and becoming a whirlwind of strikes flowing across the battlefield without needing to take a single step. When you initiate this strike, you may teleport to any space within 50 feet from which you could make a melee attack against an opponent. After you teleport, make a melee attack against that opponent. If it hits, it deals weapon damage as normal, and you can repeat this process, teleporting to a space within 50 feet of your new location. The maximum number of attacks you can make in this way is equal to one plus an additional attack for every four initiator levels you possess, and each attack is made at your highest attack bonus. You cannot attack an individual creature more than once during this strike.</p>\n<p><strong>Augment:</strong> You can augment this maneuver in one or more of the following ways:</p>\n<ul><li>For every power point you spend, this strike deals an additional 1d6 points of damage. For every 2d6 you increase the damage by, the distance you can teleport before each attack increases by 10 feet.</li><li>For every 2 power points you spend, the maximum number of attacks you can make with this strike is increased by one.</li><li>If you expend your psionic focus while initiating this strike, you may teleport to any open space within 50 feet at the conclusion of this strike, whether or not the strike ended because you missed an attack or because you made all possible attacks.</li></ul>",
+      "summary": "You teleport across the battlefield, striking multiple enemies."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "161",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "full",
+      "attacks": "1+floor(@initiator.level/4)",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "1EUO2yNh": {
+        "text": "One attack per creature; stops at the first miss.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Dreaming_Nomad_Strike",
+      "attackOptions": {
+        "zAiLEOcc": {
+          "any": true,
+          "label": "Power points",
+          "amount": "@initiator",
+          "dice": {
+            "count": "(@amount)",
+            "size": "6"
+          },
+          "dc": "floor(@amount/2)"
+        },
+        "JyDlnqYe": {
+          "any": true,
+          "label": "Power points: attacks (one per 2 points)",
+          "amount": "floor(@initiator/2)",
+          "attacks": "@amount"
+        }
+      }
+    }
+  }
+}

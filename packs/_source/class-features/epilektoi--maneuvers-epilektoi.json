@@ -1,0 +1,128 @@
+{
+  "_id": "y3M3SJHNdl6Y0ION",
+  "_key": "!items!y3M3SJHNdl6Y0ION",
+  "name": "Maneuvers (Epilektoi)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "StYFnC7d359oHJjh",
+  "sort": 101000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>An epilektoi begins their career with knowledge of six martial maneuvers. The disciplines available to them are determined by their deity's alignment. Each aspect of their deity's alignment grants them a choice of two disciplines out of the following list:</p>\n<ul><li>Good deities grant Iron Tortoise, Silver Crane, and Sleeping Goddess</li><li>Evil deities grant Black Seraph, Cursed Razor, and Veiled Moon</li><li>Deities who are neutral on the good/evil axis grant Eternal Guardian, Piercing Thunder, and Unquiet Grave</li><li>Lawful deities grant Golden Lion, Scarlet Throne, and Solar Wind</li><li>Chaotic deities grant Elemental Flux, Primal Fury, and Shattered Mirror</li><li>Deities who are neutral on the law/chaos axis grant Fool's Errand, Mithral Current, and Tempest Gale</li></ul>\n<p>Finally, an epilektoi may choose one additional discipline of their choice. This discipline cannot be from one that is listed in an opposing alignment axis (Good vs Evil, Law vs Chaos) to the epilektoi's deity. If their deity is neutral on an axis, they cannot select disciplines from any non-neutral lists on that axis. If any of these discipline's associated skills is not on their list of class skills, they gain them as class skills.</p>\n<p>For example, an epilektoi who follows a lawful evil deity could take Golden Lion and Solar Wind from their law aspect, Cursed Razor and Veiled Moon from their evil aspect, and then choose Steel Serpent as their final discipline, gaining Stealth as a class skill because of Veiled Moon.</p>\n<p>Once they know a maneuver, they must ready it before they can use it (see Maneuvers Readied, below). A maneuver usable by epilektoi is considered an extraordinary ability unless otherwise noted in its description. Their maneuvers are not affected by spell resistance, and they do not provoke attacks of opportunity when they initiate one. They learn additional maneuvers at higher levels, as shown on <strong>Table: The Epilektoi</strong>. The epilektoi must meet a maneuver's prerequisite to learn it. See Systems and Use for more information.</p>\n<p>Upon reaching initiator level 4th, and at every even numbered initiator level thereafter (6th, 8th, 10th, and so on), the epilektoi can choose to learn a new maneuver in place of one they already know. In effect, the epilektoi loses the old maneuver in exchange for the new one. They can choose a new maneuver of any level they like, as long as they observe their restriction on the highest-level maneuvers they know. The epilektoi need not replace the old maneuver with a maneuver of the same level. The epilektoi can swap only a single maneuver at any given level. An epilektoi's initiation modifier is Wisdom.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "tag": "maneuvers",
+    "actions": {
+      "qZR2bwTFn0dftdkc": {
+        "_id": "qZR2bwTFn0dftdkc",
+        "name": "Choose",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    },
+    "scriptCalls": {
+      "38qLZCmC": {
+        "_id": "38qLZCmC",
+        "name": "Choose",
+        "value": "if (action.name !== \"Choose\") return;\nshared.reject = true;\ngame.modules.get(\"merritt-pow\").api.openChoices(item);",
+        "category": "use"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Epilektoi",
+      "disciplines": {
+        "list": [],
+        "choice": [
+          {
+            "count": 2,
+            "options": [
+              "iron-tortoise",
+              "silver-crane",
+              "sleeping-goddess"
+            ],
+            "alignment": "good"
+          },
+          {
+            "count": 2,
+            "options": [
+              "black-seraph",
+              "cursed-razor",
+              "veiled-moon"
+            ],
+            "alignment": "evil"
+          },
+          {
+            "count": 2,
+            "options": [
+              "eternal-guardian",
+              "piercing-thunder",
+              "unquiet-grave"
+            ],
+            "alignment": "neutralGoodEvil"
+          },
+          {
+            "count": 2,
+            "options": [
+              "golden-lion",
+              "scarlet-throne",
+              "solar-wind"
+            ],
+            "alignment": "lawful"
+          },
+          {
+            "count": 2,
+            "options": [
+              "elemental-flux",
+              "primal-fury",
+              "shattered-mirror"
+            ],
+            "alignment": "chaotic"
+          },
+          {
+            "count": 2,
+            "options": [
+              "fools-errand",
+              "mithral-current",
+              "tempest-gale"
+            ],
+            "alignment": "neutralLawChaos"
+          },
+          {
+            "count": 1,
+            "options": [],
+            "alignment": ""
+          }
+        ]
+      }
+    }
+  }
+}

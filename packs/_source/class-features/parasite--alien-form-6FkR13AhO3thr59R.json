@@ -1,0 +1,64 @@
+{
+  "_id": "6FkR13AhO3thr59R",
+  "_key": "!items!6FkR13AhO3thr59R",
+  "name": "Alien Form",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "X96OD09ELoWLiaVp",
+  "sort": 6046000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>Choose a creature type other than your own. A parasite with this mutation is treated as this type rather than their original type whenever it would be beneficial (for example, harmful spells which target only humanoids such as Charm Person or Hold Person will automatically fail on a humanoid parasite who selected aberration with this ability unless they specifically chooses otherwise). A parasite can select this mutation any number of times, each time selecting a new type to be treated as.</p>"
+    },
+    "tag": "alienForm",
+    "tags": [
+      "Mutation"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {},
+    "merritt-qol": {
+      "picks": [
+        {
+          "id": "paKRE0PHgY0OHrRb",
+          "level": null,
+          "name": "Creature Type",
+          "filters": {
+            "tag": [
+              "Alien Form"
+            ],
+            "class": [
+              "Parasite"
+            ],
+            "pack": []
+          }
+        }
+      ],
+      "needs": {
+        "level": 0,
+        "repeat": true,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

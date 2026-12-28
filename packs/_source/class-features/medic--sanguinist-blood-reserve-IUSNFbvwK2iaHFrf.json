@@ -1,0 +1,34 @@
+{
+  "_id": "IUSNFbvwK2iaHFrf",
+  "_key": "!items!IUSNFbvwK2iaHFrf",
+  "name": "Blood Reserve",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "VyVzkJmLbC61gBcX",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ],
+    "tag": "bloodReserve",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 1st level, the sanguinist gains the ability to store the vitality of others within her body. Whenever the sanguinist uses her blood transfusion ability to deal additional damage, that extra damage is stored as hit points in her blood reserve. Whenever the sanguinist uses triage to heal an ally, the sanguinist draws those hit points from her blood reserve instead of providing the normal amount of healing from triage. When using triage, the sanguinist can heal a number of hit points up to the total amount currently in her blood reserve, however she may determine the exact amount healed at the time she uses her triage. These hit points are then deducted from the total amount of hit points in the blood reserve.</p><p>For example, if a 1st level sanguinist has 20 hit points in her blood reserve, when she uses triage on an ally, and she heals that ally for 20 hit points, she would reduce her blood reserve to 0. She may instead choose to heal the ally for a lesser amount, such as 10 hit points, leaving the remaining amount in her blood reserve for later use. The blood reserve can only store hit points for up to 24 hours, but it does not have a maximum number of hit points it can store.</p><p><em>This alters the medic's triage ability.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

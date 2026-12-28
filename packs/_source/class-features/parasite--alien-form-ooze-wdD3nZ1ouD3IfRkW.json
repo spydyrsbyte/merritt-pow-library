@@ -1,0 +1,43 @@
+{
+  "_id": "wdD3nZ1ouD3IfRkW",
+  "_key": "!items!wdD3nZ1ouD3IfRkW",
+  "name": "Alien Form (Ooze)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "X96OD09ELoWLiaVp",
+  "sort": 6046009,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "description": {
+      "value": "<p>The parasite is treated as the ooze type instead of its original type whenever that would be beneficial.</p>"
+    },
+    "tag": "alienFormOoze",
+    "tags": [
+      "Alien Form"
+    ],
+    "contextNotes": {
+      "kgD4V5kqKqdEH09F": {
+        "target": "effect",
+        "text": "Treated as the ooze type whenever beneficial (Alien Form)."
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

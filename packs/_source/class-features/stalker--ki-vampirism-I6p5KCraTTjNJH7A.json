@@ -1,0 +1,89 @@
+{
+  "_id": "I6p5KCraTTjNJH7A",
+  "_key": "!items!I6p5KCraTTjNJH7A",
+  "name": "Ki Vampirism",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "F74dANMyfMAOHfjW",
+  "sort": 6020000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "RiHOHeG74R81w0M0": {
+        "_id": "RiHOHeG74R81w0M0",
+        "name": "Regain Ki",
+        "sort": 0,
+        "activation": {
+          "type": "immediate"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "1"
+        }
+      }
+    },
+    "scriptCalls": {
+      "rvDaAIU3": {
+        "_id": "rvDaAIU3",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "uses": {
+      "per": "day",
+      "value": 3,
+      "maxFormula": "max(1, 3 + @abilities.wis.mod)"
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The stalker's <em>ki</em> gains a hungry quality that expresses itself through the martial prowess of a disciple of the Path of War. If the stalker reduces a living foe to 0 or less hit points with a martial strike or scores a successful critical hit, then he may regain 1 point of <em>ki</em>as an immediate action. He may not use his <em>ki</em> vampirism more times per day than 3 + his stalker initiation modifier. This ability does not function against constructs, undead, or creatures with under 1/2 HD. Minimum stalker level 11th.</p>"
+    },
+    "tag": "kiVampirism",
+    "tags": [
+      "Stalker Art"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "RiHOHeG74R81w0M0": {
+          "refill": {
+            "tag": "kiPool",
+            "amount": 1
+          }
+        }
+      }
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 11,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

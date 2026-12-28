@@ -1,0 +1,97 @@
+{
+  "_id": "8H0b7up7KgdJuZyx",
+  "_key": "!items!8H0b7up7KgdJuZyx",
+  "name": "Atrophic Brutalization",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "SaRA8kMa0cUEmcoG",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "brutal-crocodile",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Brutal Crocodile (Strike)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Brutal Crocodile Maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee</p>\n<p><strong>Target</strong> One Creature</p>\n<p><strong>Duration</strong> Initiated grapple</p>\n<hr>\n<p>Crippling your foe's muscles, you seize hold of your opponent and begin to compact them within your coils. Make an attack against a creature using a discipline weapon. On a successful hit, you initiate a grapple with the target while dealing 1d4 points of strength damage and 8d6 points of damage. You deal 8d6 points of damage each round that you successfully maintain the grapple (this stacks with any damage you may deal with constrict).</p>",
+      "summary": "Grapples foe, deals 8d6 plus 1d4 strength damage each round maintained."
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "64",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "8d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "7gnuswrK": {
+        "name": "Grappled",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Grappled (Atrophic Brutalization)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "conditions": [
+              "grappled"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "b14U6H5Z": {
+        "text": "[[1d4]] Strength damage; @Damage[8d6]{8d6 damage} each round the grapple is maintained",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Atrophic_Brutalization"
+    }
+  }
+}

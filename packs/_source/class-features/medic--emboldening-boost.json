@@ -1,0 +1,59 @@
+{
+  "_id": "dkt2jFViUFBPvas8",
+  "_key": "!items!dkt2jFViUFBPvas8",
+  "name": "Emboldening Boost",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 4006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "tag": "emboldeningBoost",
+    "tags": [
+      "Medic's Expertise"
+    ],
+    "description": {
+      "value": "<p>When the medic initiates a boost, one ally she can see within 30 feet gains temporary hit points equal to her medic initiator level for one round.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Medic",
+        "pages": "5-6",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "scriptCalls": {
+      "UEnRRXI5": {
+        "_id": "UEnRRXI5",
+        "name": "Give temporary hit points",
+        "value": "const [maneuver] = args;\nif (maneuver.system.subType !== \"boost\" || !token) return;\nconst { applyAid, alliesNear } = game.modules.get(\"merritt-pow\").api;\nconst allies = alliesNear(token, 30).filter((ally) => ally.actor !== actor && !ally.actor.statuses.has(\"dead\"));\nif (!allies.length) return;\nconst targeted = allies.filter((ally) => game.user.targets.has(ally));\nlet ally = targeted.length === 1 ? targeted[0] : allies.length === 1 ? allies[0] : null;\nif (!ally) {\n  const { createFormGroup, createSelectInput } = foundry.applications.fields;\n  const input = createSelectInput({ name: \"ally\", options: allies.map((other) => ({ value: other.id, label: other.name })) });\n  const id = await foundry.applications.api.DialogV2.prompt({\n    window: { title: item.name },\n    classes: [\"merritt-pow\", \"medic-dialog\"],\n    content: createFormGroup({ label: \"MERRITT_POW.Medic.Ally\", input, localize: true }).outerHTML,\n    ok: { label: \"MERRITT_POW.Medic.Apply\", callback: (event, button) => button.form.elements.ally.value },\n    rejectClose: false\n  });\n  ally = allies.find((other) => other.id === id);\n}\nif (!ally) return;\nconst amount = item.$meta.initiator?.system.settings.level ?? 0;\nawait applyAid({ source: item, target: ally.actor, aid: { temporary: { buff: item.getFlag(\"merritt-pow\", \"buffs\").temporary, amount, duration: 1 } } });",
+        "category": "merritt-qol-custom"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "expertise": "emboldeningBoost",
+      "buffs": {
+        "temporary": "Compendium.merritt-pow-library.class-features.Item.MAdtbYLlDMmMD07f"
+      }
+    },
+    "merritt-qol": {
+      "scriptHooks": {
+        "UEnRRXI5": {
+          "hook": "merritt-pow.maneuverInitiated",
+          "runOn": "user"
+        }
+      }
+    }
+  }
+}

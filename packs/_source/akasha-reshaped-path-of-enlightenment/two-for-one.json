@@ -1,0 +1,74 @@
+{
+  "_id": "SKRhUcidyr1oXm88",
+  "_key": "!items!SKRhUcidyr1oXm88",
+  "name": "Two for One",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "OZ69GPcKdT6rnoDF",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "roaring-mouse",
+    "level": 3,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Roaring Mouse (Strike)</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> None</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One or two creatures</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>You're so generous, you give you foes plenty of atiention. When you initiate this strike, you may make two attacks. You may make both against one creature or one each against two creatures.</p>\n<p><em>Exploit:</em> You may make two attacks each against two creatures. Both creatures you target must have the Tricked condition in order to use this exploit against them.</p>",
+      "summary": "Make two attacks."
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "25",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "2",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Two_for_One",
+      "attackOptions": {
+        "ixqaiAfQ": {
+          "any": true,
+          "label": "Exploit: two attacks each against two Tricked creatures",
+          "attacks": "2"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "_id": "LErmlpl9ztYh088z",
+  "_key": "!items!LErmlpl9ztYh088z",
+  "name": "Juggernaut",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "StYFnC7d359oHJjh",
+  "sort": 3007000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "class": "epilektoi",
+    "tags": [
+      "Implacability"
+    ],
+    "description": {
+      "value": "<p><strong>Prerequisites:</strong> Resilient form, epilektoi level 10th</p>\n<p><strong>Benefit:</strong> The epilektoi gains the benefits of a constant <em>freedom of movement</em> effect.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "4-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "contextNotes": {
+      "I3156M9VP9Fpqfs4": {
+        "target": "cmd",
+        "text": "Constant <em>freedom of movement</em>."
+      },
+      "bhCV4hFt8qpfZiHX": {
+        "target": "cmb",
+        "text": "Constant <em>freedom of movement</em>."
+      }
+    },
+    "tag": "juggernaut"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Epilektoi_Implacability"
+    }
+  }
+}

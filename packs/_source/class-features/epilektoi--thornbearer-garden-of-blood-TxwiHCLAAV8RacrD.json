@@ -1,0 +1,33 @@
+{
+  "_id": "TxwiHCLAAV8RacrD",
+  "_key": "!items!TxwiHCLAAV8RacrD",
+  "name": "Garden of Blood",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "YHVG86DhTGpDvHGe",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "tag": "gardenOfBlood",
+    "description": {
+      "value": "<p>At 3rd level, the thornbearer gains Discipline Focus (Intoxicating Petal) as a bonus feat. If they already had it, they gain another Combat feat for which they meet the prerequisites.</p><p>In addition, whenever an enemy takes damage from their aura of thorns, the thornbearer may tear any number of sprouts from them, up to a maximum equal to the highest level Intoxicating Petal maneuver they know.</p><p><em>This ability replaces aligned disciplines.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

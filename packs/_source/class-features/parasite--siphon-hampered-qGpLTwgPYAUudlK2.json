@@ -1,0 +1,34 @@
+{
+  "_id": "qGpLTwgPYAUudlK2",
+  "_key": "!items!qGpLTwgPYAUudlK2",
+  "name": "Siphon: Hampered",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "rvhJENF9fQMsvqM9",
+  "sort": 6009000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "changes": {
+      "wy7SXWFy": {
+        "_id": "wy7SXWFy",
+        "formula": "-5 * @item.level",
+        "target": "allSpeeds",
+        "type": "untyped"
+      }
+    },
+    "tag": "siphonHampered",
+    "description": {
+      "value": "<p>The target takes a penalty to movement speed equal to 5 times the value of the siphon penalty</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

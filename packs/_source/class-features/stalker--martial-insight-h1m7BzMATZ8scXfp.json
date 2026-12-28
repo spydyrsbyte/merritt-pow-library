@@ -1,0 +1,82 @@
+{
+  "_id": "h1m7BzMATZ8scXfp",
+  "_key": "!items!h1m7BzMATZ8scXfp",
+  "name": "Martial Insight",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U9qxHGiBL6aGnHAq",
+  "sort": 6043000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "aJjqFYbiRcAp5ebi": {
+        "_id": "aJjqFYbiRcAp5ebi",
+        "name": "Martial Insight",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "1"
+        }
+      }
+    },
+    "scriptCalls": {
+      "SsBEEaZX": {
+        "_id": "SsBEEaZX",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "uses": {
+      "per": "day",
+      "value": 3,
+      "maxFormula": "max(1, @abilities.wis.mod)"
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 9th level, the stalker can delve into his subconscious in battle and remember key lessons from his training. The stalker envisions potential scenarios where martial abilities he has not readied come into play and gains a momentary burst of martial insight. A number of times per day equal to his stalker initiation modifier, the stalker can spend one ki point as a swift action and trade one readied maneuver for another maneuver known of the same level or lower. The new maneuver is immediately readied and accessible for use. The character may initiate this maneuver and recover it as if he had prepared at the beginning of the day (or when ever the stalker readied his maneuvers last) until the end of the combat encounter.</p>"
+    },
+    "tag": "martialInsight"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "aJjqFYbiRcAp5ebi": {
+          "spend": {
+            "tag": "kiPool",
+            "cost": 1
+          },
+          "swap": {
+            "max": 1,
+            "sameLevel": true
+          },
+          "note": "The maneuver stays readied until the end of the encounter."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "_id": "JJKSFNYBD9XG60i1",
+  "_key": "!items!JJKSFNYBD9XG60i1",
+  "name": "Neutralize Poison",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 4012000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "tag": "neutralizePoison",
+    "tags": [
+      "Medic's Expertise"
+    ],
+    "description": {
+      "value": "<p>The medic may neutralize one poison affecting the target of her triage ability, as the spell <em>neutralize poison</em>. The medic uses her initiator level in place of the caster level for this effect. The medic must be at least 8th level and possess the poison knowledge expertise to select this ability.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Medic",
+        "pages": "5-6",
+        "publisher": "Dreamscarred Press"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "expertise": "neutralizePoison",
+      "triageOption": {
+        "scope": "target",
+        "check": true,
+        "note": "@UUID[Compendium.pf1.spells.Item.6l904edkt8jv9jor]{Neutralize Poison}"
+      }
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 8,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.class-features.Item.Vos7FCbwkTABEsGB"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

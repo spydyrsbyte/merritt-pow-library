@@ -1,0 +1,38 @@
+{
+  "_id": "wSQCvGYrm5awMLq0",
+  "_key": "!items!wSQCvGYrm5awMLq0",
+  "name": "Maneuvers (Discordant Crusader)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Iv376XFHaOAaF8yQ",
+  "sort": 6007000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "maneuvers",
+    "description": {
+      "value": "<p>The dueling focus within the discordant crusader allows for a split focus of his talents as well as his ambiguously moral state. By embracing the tools and techniques of both good and evil, he may fulfil his mission without regard to conventional morality. A discordant crusader loses access to the Piercing Thunder discipline and adds Black Seraph and Silver Crane to his list of available disciplines. He otherwise learns, readies, and initiates maneuvers as a standard zealot.</p><p><em>This ability alters maneuvers.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

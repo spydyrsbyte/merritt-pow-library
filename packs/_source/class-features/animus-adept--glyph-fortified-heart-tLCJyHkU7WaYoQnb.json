@@ -1,0 +1,32 @@
+{
+  "_id": "tLCJyHkU7WaYoQnb",
+  "_key": "!items!tLCJyHkU7WaYoQnb",
+  "name": "Glyph: Fortified Heart",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "7DcpxXI1BsH1NCwk",
+  "sort": 6030000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "contextNotes": {
+      "NIF0L84XM2bwd9ZG": {
+        "target": "ac",
+        "text": "Immune to critical hits and sneak attacks."
+      }
+    },
+    "tag": "glyphFortifiedHeart",
+    "description": {
+      "value": "<p>Immune to critical hits and sneak attacks.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

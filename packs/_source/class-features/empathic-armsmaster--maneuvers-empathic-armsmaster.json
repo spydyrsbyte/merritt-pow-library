@@ -1,0 +1,42 @@
+{
+  "_id": "9GrHjUjVJAW6qBJJ",
+  "_key": "!items!9GrHjUjVJAW6qBJJ",
+  "name": "Maneuvers (Empathic Armsmaster)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "oyU2WgfDQXl2ACED",
+  "sort": 101000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>At 2nd level and every two levels thereafter, an empathic armsmaster gains new maneuvers known from the Shattered Mirror and Veiled Moon disciplines, as well as any discipline he previously had access to (either from a martial disciple class or from the Martial Training feat). He must meet a maneuver's prerequisites to learn it. The character adds his full empathic armsmaster levels to his initiator level to determine his total initiator level and his highest-level maneuvers known.</p>\n<p>At 3rd, 6th, and 9th levels, he gains additional maneuvers readied per day, and 2nd, 5th, and 8th levels he may exchange a known maneuver for a different maneuver that he qualifies for.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Empathic Armsmaster"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Adepts of the Inward Eye",
+        "pages": "5-8",
+        "publisher": "Total Party Kill Games"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Empathic_Armsmaster",
+      "disciplines": {
+        "list": [
+          "shattered-mirror",
+          "veiled-moon"
+        ]
+      }
+    }
+  }
+}

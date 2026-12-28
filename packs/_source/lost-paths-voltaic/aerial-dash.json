@@ -1,0 +1,122 @@
+{
+  "_id": "2H4E4MU95VMgpnN8",
+  "_key": "!items!2H4E4MU95VMgpnN8",
+  "name": "Aerial Dash",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "wbzsktBCZItAZ9aH",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "spark-of-battle",
+    "level": 6,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Spark of Battle (Boost)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> 3 rounds</p>\n<hr>\n<p>The initiator’s steps are made with such force that they can propel themselves through the air. The initiator gains a +30-foot enhancement bonus to their base speed and can tread on air as if walking on solid ground. Moving upward is similar to walking up a hill. The maximum upward or downward angle possible is 45 degrees, at a rate equal to half the initiator’s modified speed. If their movement ends without reaching solid ground, they immediately fall.</p>\n<p><strong>Special: </strong>If the initiator has the Spark of Inspiration feat, they may spend a point of stamina as an immediate action whenever this boost would expire to reset its duration as though the initiator had just activated it. As long as they have points remaining in their pool, they may continue to spend a stamina point at the start of each turn when this effect would expire to maintain its effects for an additional 3 rounds.</p>",
+      "summary": "You launch yourself through the air at unprecedented speed, unfettered by earthly bonds."
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "13",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "Bu3D3aaWioCs3cx4": {
+        "_id": "Bu3D3aaWioCs3cx4",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "value": "3",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "mF86nKhN": {
+        "name": "Aerial Dash, 3 rounds",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Aerial Dash",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "3",
+              "end": "initiative"
+            },
+            "changes": {
+              "oRJdH31U": {
+                "_id": "oRJdH31U",
+                "formula": "30",
+                "target": "landSpeed",
+                "type": "enh"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Aerial_Dash"
+    }
+  }
+}

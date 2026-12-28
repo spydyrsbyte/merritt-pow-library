@@ -1,0 +1,93 @@
+{
+  "_id": "UNaZjw3eBFhJ5aXB",
+  "_key": "!items!UNaZjw3eBFhJ5aXB",
+  "name": "Retributive Spray",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5078000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 12th level, whenever you’re hit by an attack or spell that deals slashing or piercing damage, your black blood sprays up to 10 feet toward the opponent who attacked you, striking the first creature along its path. That creature takes 1d8 points of cold damage + 1 point of cold damage for every 2 bloodrager levels you possess. A successful Reflex save (DC = 10 + 1/2 your bloodrager level + your Constitution modifier) halves the damage.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "actions": {
+      "lihuI9ljydhzkacE": {
+        "_id": "lihuI9ljydhzkacE",
+        "sort": 0,
+        "name": "Retributive Spray",
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "spec"
+        },
+        "target": {
+          "value": "first creature within 10 feet toward the attacker"
+        },
+        "actionType": "save",
+        "save": {
+          "type": "ref",
+          "dc": "10 + floor(@class.unlevel / 2) + @abilities.con.mod",
+          "description": "half"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d8 + floor(@class.unlevel / 2)",
+              "types": [
+                "cold"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "contextNotes": {
+      "ZT7zPRldY7B76L3r": {
+        "target": "ac",
+        "text": "Slashing or piercing damage triggers Retributive Spray."
+      }
+    },
+    "tags": [
+      "12th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.hsLz8hUVbdN4sLiX"
+        ],
+        "not": []
+      }
+    }
+  }
+}

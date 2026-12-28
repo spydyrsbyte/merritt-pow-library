@@ -1,0 +1,113 @@
+{
+  "_id": "cT7Iw6sz2unIKzJB",
+  "_key": "!items!cT7Iw6sz2unIKzJB",
+  "name": "Temporal Fury",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "uhzMCCIjgOj0H18D",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "riven-hourglass",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Riven Hourglass (Strike)</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> One Riven Hourglass maneuver</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee or ranged attack</p>\n<p><strong>Target</strong> One living creature</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>You surround your weapon with quintessence, the essence of time that withers all things, and strike at your foe with its burning temporal energies. Make an attack. If it hits, it deals weapon damage as normal plus an additional 2d6 points of damage, and the target must succeed at a Fortitude save (DC 13 + your initiation modifier) or be affected as if by a <em>slow</em> spell for two rounds.</p>",
+      "summary": "Your attack deals +2d6 damage and the target must make a Fortitude save or become slowed."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "144",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "2d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "fort",
+        "dc": "",
+        "description": "negates"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "xIAbU8AK": {
+        "name": "Slowed",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Slowed",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "2",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>As the slow spell.</p>"
+            },
+            "changes": {
+              "CR8Vw0t2": {
+                "_id": "CR8Vw0t2",
+                "formula": "-1",
+                "target": "attack",
+                "type": "untyped"
+              },
+              "Oq0JTIQ5": {
+                "_id": "Oq0JTIQ5",
+                "formula": "-1",
+                "target": "ac",
+                "type": "dodge"
+              },
+              "UA48dAY9": {
+                "_id": "UA48dAY9",
+                "formula": "-1",
+                "target": "ref",
+                "type": "untyped"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Temporal_Fury"
+    }
+  }
+}

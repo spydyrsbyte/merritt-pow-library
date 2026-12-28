@@ -1,0 +1,147 @@
+{
+  "_id": "dPtWs8mCXQ7F9uaL",
+  "_key": "!items!dPtWs8mCXQ7F9uaL",
+  "name": "Uncertain Omen",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "YDJlZSE7HncZnmpV",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "sagitta-stellaris",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sagitta Stellaris (Boost)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> Self</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>A near miss from your arrow fills enemies with esoteric, jumbled visions of the future that steer them off course. After you initiate this boost, the first time the path of your next ranged attack passes within 5 feet of an enemy creature that isn't its main target, they are pushed up to 10 feet in a direction of your choice (except up) and suffer a 30% miss chance on their attacks until the end of their next turn.</p>\n<p>If there are no applicable enemies, the main target of your attack instead is pushed up to 5 feet in a direction of your choice and suffers a 15% miss chance on their attacks until the end of their next turn.</p>",
+      "summary": "Target or one enemy adjacent to the attack’s path is pushed and suffers miss chances."
+    },
+    "sources": [
+      {
+        "title": "Legendary Classes: Sagitta Stellaris",
+        "pages": "6",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "kmLaoc1j0pVJsaJl": {
+        "_id": "kmLaoc1j0pVJsaJl",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "Self"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "3EmBfNpr": {
+        "name": "30% miss chance",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "30% miss chance",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "turnEnd"
+            },
+            "contextNotes": {
+              "oo1Mfwd9": {
+                "target": "attack",
+                "text": "30% miss chance"
+              }
+            }
+          },
+          "flags": {}
+        }
+      },
+      "4yuHlngf": {
+        "name": "15% miss chance",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "15% miss chance",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "turnEnd"
+            },
+            "contextNotes": {
+              "oo1Mfwd9": {
+                "target": "attack",
+                "text": "15% miss chance"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Uncertain_Omen"
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "_id": "JmVqAMELZ2PCwDrv",
+  "_key": "!items!JmVqAMELZ2PCwDrv",
+  "name": "Tearing Fang",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "k5IZFUDCtGhbNcQK",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "steel-serpent",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Steel Serpent (Boost)</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> One Steel Serpent Maneuver</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant, 1d4 rounds</p>\n<hr>\n<p>Weakening a foe with repeated nips and bleeding wounds will cripple them, so the Steel Serpent mantra goes, and then you may proceed with the kill. Each successful attack the disciple makes this turn against the target creature deals an additional 2d6 points of damage and causes the target to take an additional 2 points of bleed damage for 1d4 rounds following the attack. Additional applications of this maneuver stack for additional bleed damage, and further applications increase the duration by an additional 1d4 rounds for the total bleed damage. A successful Heal check (DC 15) or any magical effect that cures hit point damage will stop the bleeding.</p>",
+      "summary": "Attacks add +2d6 damage and causes 2 points of bleed damage for 1d4 rounds."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "105-106",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "zCXSk7YQvoZMHGAJ": {
+        "_id": "zCXSk7YQvoZMHGAJ",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "One creature"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "YYkwh9ij": {
+        "name": "Tearing Fang, this turn",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Tearing Fang",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "turn",
+              "end": "turnEnd"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "rammIEp4": {
+                  "weaponOnly": true,
+                  "always": true,
+                  "dice": {
+                    "count": "2",
+                    "size": "6"
+                  },
+                  "label": "Tearing Fang"
+                }
+              }
+            }
+          }
+        }
+      },
+      "aTk8stAz": {
+        "name": "Bleed 2",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Bleed 2",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1d4",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Bleeds 2 points of damage each round for each hit. DC 15 Heal ends it.</p>"
+            },
+            "conditions": [
+              "bleed"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Tearing_Fang"
+    }
+  }
+}

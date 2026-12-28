@@ -1,0 +1,49 @@
+{
+  "_id": "esVkemIKdAuvPo7t",
+  "_key": "!items!esVkemIKdAuvPo7t",
+  "name": "Power of Wyrms",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5103000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 20th level, you gain immunity to paralysis, sleep, and damage from your energy type. You also gain blindsense with a range of 60 feet. You have these benefits constantly, even while not bloodraging.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "changes": {
+      "PO3ZAxXF": {
+        "_id": "PO3ZAxXF",
+        "formula": "max(60, @traits.senses.bse.total)",
+        "target": "sensebse",
+        "type": "untyped",
+        "operator": "set",
+        "priority": -1
+      }
+    },
+    "contextNotes": {
+      "b6mPaq4TpaJMqR6m": {
+        "target": "fort",
+        "text": "Immune to paralysis, sleep and %energyName% damage."
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

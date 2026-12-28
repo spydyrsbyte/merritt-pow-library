@@ -1,0 +1,31 @@
+{
+  "_id": "cwxnRHl4MblfNDlE",
+  "_key": "!items!cwxnRHl4MblfNDlE",
+  "name": "Bloodsmith (Shield)",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5176000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><em>Magic vestment</em> on one shield.</p>"
+    },
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "nsgNMUlZ": {
+        "_id": "nsgNMUlZ",
+        "formula": "min(5, floor(@item.level / 4))",
+        "target": "sac",
+        "type": "enh"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

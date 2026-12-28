@@ -1,0 +1,76 @@
+{
+  "_id": "JUHPuUELXzp18y0j",
+  "_key": "!items!JUHPuUELXzp18y0j",
+  "name": "Plague Vector",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "X96OD09ELoWLiaVp",
+  "sort": 6059000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "actions": {
+      "IMx6OqqraOe1mRfL": {
+        "_id": "IMx6OqqraOe1mRfL",
+        "name": "Transfer Disease",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "touch"
+        },
+        "target": {
+          "value": "creature touched or hit with a strike"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "m1ZoA94V": {
+        "_id": "m1ZoA94V",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>Even through the parasite is immune to the effects of diseases, they can still contract diseases and spread them to others, but they are otherwise immune to their effects. By spending a point of animus, the parasite may afflict a creature they touch or hit with a strike with one disease they have (the target is allowed a saving throw as normal against the disease).</p>"
+    },
+    "tag": "plagueVector",
+    "tags": [
+      "Mutation"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "IMx6OqqraOe1mRfL": {
+          "animus": 1,
+          "note": "The target saves against the disease as normal."
+        }
+      }
+    }
+  }
+}

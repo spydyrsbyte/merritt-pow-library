@@ -1,0 +1,49 @@
+{
+  "_id": "3KYWLDaI7OeSMa8R",
+  "_key": "!items!3KYWLDaI7OeSMa8R",
+  "name": "Arcane Tenacity",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "sIksUoPKsmq6r5br",
+  "sort": 103000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>A mage hunter’s spells are particularly difficult to dispel; add 6 to the DC required to dispel the character’s mage hunter spells.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Mage Hunter"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "146-149",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "wNAX5ULtpg8ZbNPf": {
+        "target": "cl",
+        "text": "DC +6 to dispel your mage hunter spells."
+      }
+    },
+    "tag": "arcaneTenacity"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Mage_Hunter"
+    }
+  }
+}

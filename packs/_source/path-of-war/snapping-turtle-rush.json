@@ -1,0 +1,99 @@
+{
+  "_id": "boLOKpxLHV8zvsto",
+  "_key": "!items!boLOKpxLHV8zvsto",
+  "name": "Snapping Turtle Rush",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "NYv2Jy0frkHmyirj",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "iron-tortoise",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Iron Tortoise (Strike)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> 2 Iron Tortoise Maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> One melee charge attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Saving Throw</strong> Reflex partial</p>\n<hr>\n<p>By charging forward to gain momentum, the martial disciple may make a powerful shield bash that may knock his foes to the ground, crippled with injuries. The martial disciple must make a charge attack using his shield which if successful inflicts an additional 8d6 points of damage and knocks his foe prone on a failed Reflex save (DC 16 + initiation modifier).</p>",
+      "summary": "Make a charge attack with your shield, strike inflicts an additional 8d6 points of damage and may knock opponent prone."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "74",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "8d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "ref",
+        "dc": "",
+        "description": "negates prone"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "mkY1W8zw": {
+        "name": "Prone",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Prone (Snapping Turtle Rush)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "conditions": [
+              "prone"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Snapping_Turtle_Rush",
+      "attackOptions": {
+        "mRzFwMGj": {
+          "any": true,
+          "label": "Charge",
+          "attack": "2",
+          "checked": true
+        }
+      }
+    }
+  }
+}

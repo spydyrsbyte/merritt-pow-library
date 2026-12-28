@@ -1,0 +1,90 @@
+{
+  "_id": "5C4evzx9xjvOKQ7b",
+  "_key": "!items!5C4evzx9xjvOKQ7b",
+  "name": "Warlock's Mirror",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "d19tJnpWcrM9RzC3",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "cursed-razor",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Cursed Razor (Counter)</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Cursed Razor maneuvers</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Medium (100 ft. + 10 ft./level)</p>\n<p><strong>Target</strong> One cursed creature (see text)</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>Those under your influence find their own powers betraying them. You can initiate this counter in response to any Cursed creature making an attack, initiating a maneuver, or using a power, psi-like ability, spell, or spell-like ability targeting you (it may also have other targets, as long as you are one of them). Make a Spellcraft check (DC = 10 + 1/2 the cursed creature's Hit Dice + the cursed creature's Charisma modifier). If you succeed, the attack, maneuver, power, psi-like ability, spell, or spell-like ability does not affect its intended target(s) and instead affects up to three targets of your choice within range, even if it normally affects only one creature.</p>",
+      "summary": "Make a Spellcraft check to redirect a attack or effect from a cursed opponent to up to three creatures of your choice within medium range."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "113-114",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "yp8phpkrLm5uJhq8": {
+        "_id": "yp8phpkrLm5uJhq8",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "medium"
+        },
+        "target": {
+          "value": "One cursed creature (see text)"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "spellcraft",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Warlock's_Mirror"
+    }
+  }
+}

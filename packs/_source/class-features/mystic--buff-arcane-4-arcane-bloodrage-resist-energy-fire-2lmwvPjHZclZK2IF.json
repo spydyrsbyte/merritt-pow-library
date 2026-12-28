@@ -1,0 +1,31 @@
+{
+  "_id": "2lmwvPjHZclZK2IF",
+  "_key": "!items!2lmwvPjHZclZK2IF",
+  "name": "Resist Energy (Fire)",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5059000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p>Resistance to fire damage.</p>"
+    },
+    "duration": {
+      "units": "perm"
+    },
+    "eres": [
+      {
+        "formula": "10 * (1 + gte(@item.level, 7) + gte(@item.level, 11))",
+        "types": [
+          "fire"
+        ]
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

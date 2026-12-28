@@ -1,0 +1,44 @@
+{
+  "_id": "YhtjeeBIlNdATx2v",
+  "_key": "!items!YhtjeeBIlNdATx2v",
+  "name": "Daring Grit",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "gKEo8unJt6ltNzCr",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "daringGrit",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>Through determination, verve, or otherwise dumb luck, a desperado is capable of forcing incredible feats of daring and skill through their own tenacity. In game terms, grit is a fluctuating measure of a desperado's ability to perform incredible actions in combat. Starting at 5th level, at the start of each day, a desperado gains a number of grit points equal to his desperado initiation modifier (minimum 1). His grit goes up or down throughout the day, but usually cannot go higher than his desperado initiation modifier (minimum 1), though some feats and magic items may affect this maximum. A desperado spends grit to accomplish deeds (see below), and regains grit in the following ways:</p><p><strong>Critical Hit with a Firearm:</strong> Each time the desperado confirms a critical hit with a firearm attack while in the heat of combat, he regains 1 grit point. Confirming a critical hit on a helpless or unaware creature or on a creature that has fewer Hit Dice than half the desperado's character level does not restore grit.</p><p><strong>Killing Blow with a Firearm:</strong> When the desperado reduces a creature to 0 or fewer hit points with a firearm attack while in the heat of combat, he regains 1 grit point. Destroying an unattended object, reducing a helpless or unaware creature to 0 or fewer hit points, or reducing a creature that has fewer Hit Dice than half the desperado's character level to 0 or fewer hit points does not restore any grit. When the desperado gains this ability, his Amateur Gunslinger feat is immediately traded for the Extra Grit feat, as normal. If the desperado already has gunslinger levels, he gains a bonus to the maximum amount of grit he can have each day equal to his desperado initiation modifier, but gains no extra grit at the start of each day. This ability replaces the remaining tactical presences gained at 5th and 9th levels. </p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

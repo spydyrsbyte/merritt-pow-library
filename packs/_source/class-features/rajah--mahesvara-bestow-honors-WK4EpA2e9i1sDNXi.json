@@ -1,0 +1,33 @@
+{
+  "_id": "WK4EpA2e9i1sDNXi",
+  "_key": "!items!WK4EpA2e9i1sDNXi",
+  "name": "Bestow Honors",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "KD1zXhaRzf4BGSqX",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "bestowHonors",
+    "description": {
+      "value": "<p>At 2nd level the mahesvara gains the ability to manifest majestic treasures upon their allies to both reward them for their service and grant them further power. Select a number of Akashic Treasures equal to 1 + your charisma modifier (minimum 3). When the mahesvara shapes a title veil onto an ally they may bestow a single treasure upon that ally's title. They may only have a single treasure bestowed at a time.</p><p>The mahesvara may treat any summoned equipment from their constellations as veils for the purpose of adorning treasures, treating them as if they were invested with essence equal to 1/2 the burn cost for summoning the equipment plus the essence invested in it.</p><p>At 5th level and every 3 levels thereafter the mahesvara may bestow an additional akashic treasure on another ally bearing a title, but they may still only adorn a single treasure per shaped veil.</p><p><em>This ability replaces House of Servants.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

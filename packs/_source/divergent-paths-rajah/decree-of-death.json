@@ -1,0 +1,109 @@
+{
+  "_id": "TQzcfXFOuFY3G2Al",
+  "_key": "!items!TQzcfXFOuFY3G2Al",
+  "name": "Decree of Death",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "dpmL6rIAEca3V1xs",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "radiant-dawn",
+    "level": 3,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Radiant Dawn (Boost)</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Melee or ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> 1 round</p>\n<hr>\n<p>You single out a single target for execution. Make an attack. If it hits, the attack deals no damage. The next damaging attack made against the target by the initiator or her allies within 1 round deals 50% additional damage, applied after all other eﬀects (such as damage reduction and energy resistance).</p>\n<p><strong>Essence:</strong> The first attack made against the target within 1 round deals an additional 2 points of damage for each point of essence invested into this boost. This damage is eligible to be increased by the eﬀect of the boost.</p>",
+      "summary": "An opponent becomes vulnerable to one attack."
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "25",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "yapOihAE": {
+        "name": "Next attack against the target: +50% damage",
+        "to": "allies",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Next attack against the target: +50% damage",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "CGqF2BvU": {
+                  "weaponOnly": true,
+                  "label": "Target of Decree of Death",
+                  "damage": "0",
+                  "first": true,
+                  "once": true,
+                  "note": "+50% damage"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "notes": {
+      "H3XeHOzU": {
+        "text": "The attack deals no damage.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Decree_of_Death"
+    }
+  }
+}

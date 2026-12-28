@@ -1,0 +1,91 @@
+{
+  "_id": "TcAG8WNZ830QEbRq",
+  "_key": "!items!TcAG8WNZ830QEbRq",
+  "name": "Bloodstained Scion",
+  "type": "merritt-qol.archetype",
+  "img": "icons/sundries/books/book-worn-brown-grey.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": {
+      "value": "<p><em>There exist many inheritors of ancient magic who employ their bloodlines for martial rather than magical pursuits, drawing upon the strange powers in their blood to perform physical acts of incredible power.</em></p><p><strong>Potent Blood:</strong> Rather than wisdom, a bloodstained scion uses Charisma as her initiation modifier and for determining the effects of her class abilities.</p><p><strong>Bloodline:</strong> At 2nd level, a bloodstained scion selects a single Bloodrager Bloodline, gaining the 1st-level ability of that bloodline. She may select the 4th-level ability of the bloodline in place of a feat or bonus feat starting at 5th level, and may do the same with the 8th-level ability starting at 9th level, the 12th-level ability starting at 13th level, and the 16th-level ability starting at 17th level. At 20th level, the bloodstained scion gains the bloodline's 20th-level ability. The bloodstained scion uses her mystic level as her bloodrager level for the purpose of determining the effects of these abilities, and any levels of bloodrager stack with levels of mystic for the purpose of determining what bloodline abilities she can select in place of feats. For the purpose of bloodline abilities, a bloodstained scion is considered to be bloodraging whenever she has at least three points of animus, with this effective bloodrage ending whenever her pool goes below 3 and reactivating when it becomes at least 3 again.</p><p><em>This ability replaces glyph mastery and the bonus feat gained at 2nd level.</em></p><p><strong>Bonus Feats:</strong> A bloodstained scion cannot select Item Creation feats as bonus feats but may select any of her bloodline feats as bonus feats.</p><p><em>This alters bonus feats but does not make this archetype incompatible with others which alters bonus feats.</em></p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "class": "mystic",
+    "classSource": {
+      "uuid": "Compendium.merritt-pow-library.classes.Item.fkuBShpcHbpcGJhr",
+      "name": "Mystic"
+    },
+    "features": [
+      {
+        "id": "YYt2o4aw8plqDyD6",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.tfYpdxhD1itPANrF",
+          "name": "Potent Blood"
+        }
+      },
+      {
+        "id": "Q2pbIWR4Vpuktuyu",
+        "level": 7,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.mixxNeoqFiH5kDaJ",
+          "name": "Bonus Feat (Mystic)",
+          "level": 2
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.E97hfA2yDnXtsvtP",
+          "name": "Bonus Feats (Bloodstained Scion)"
+        }
+      },
+      {
+        "id": "0s5e0CVbWfI6l02p",
+        "level": 15,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.5vqORyIS35tJGHrE",
+          "name": "Font of Animus",
+          "level": 15
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.V0i5LcLi3tu2dMDi",
+          "name": "Font of Animus (Bloodstained Scion)"
+        }
+      },
+      {
+        "id": "61KUEcvG3QCTVNMm",
+        "level": 20,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.Op9ZI1B2dT8e1yfB",
+          "name": "Glyph Mastery",
+          "level": 20
+        },
+        "gained": {
+          "uuid": "",
+          "name": ""
+        }
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "initiator": {
+        "modifier": "cha"
+      }
+    }
+  }
+}

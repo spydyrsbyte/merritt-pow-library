@@ -1,0 +1,100 @@
+{
+  "_id": "vQl7EtnXkZQhGMD6",
+  "_key": "!items!vQl7EtnXkZQhGMD6",
+  "name": "Double Team",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "5NmXHJgPMtFpEE5C",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "shattered-mirror",
+    "level": 7,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Shattered Mirror (Strike)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Three Shattered Mirror maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>You create a semi-real copy of yourself to attack an opponent, striking them high and low. When you initiate this maneuver, make a melee attack and a Craft check. If the attack hits, it deals normal weapon damage plus additional damage equal to twice the result of the Craft check, and the target is knocked prone.</p>",
+      "summary": "Your melee attack knocks the target prone and deals additional damage equal to twice the result of a Craft check."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "153",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "craft",
+      "bonus": ""
+    },
+    "effects": {
+      "1PDTkKmt": {
+        "name": "Prone",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Prone (Double Team)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "conditions": [
+              "prone"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Double_Team",
+      "attackOptions": {
+        "FpqVpKrV": {
+          "any": true,
+          "label": "Craft check result",
+          "amount": "80",
+          "damage": "2*@amount",
+          "checked": true
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "_id": "tyU8BR4JHtbNFmiI",
+  "_key": "!items!tyU8BR4JHtbNFmiI",
+  "name": "Guardian of the Faith: Profane",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "RoWyA6lRaJ8NpQKR",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "perm"
+    },
+    "dr": [
+      {
+        "formula": "10",
+        "types": [
+          "adamantine"
+        ]
+      }
+    ],
+    "tag": "guardianOfTheFaith",
+    "description": {
+      "value": "<p>Damage reduction 10/adamantine; allies within 20 feet gain a +4 profane bonus to AC, CMD and saving throws.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "signatureStance": true,
+      "aura": {
+        "uuid": "Compendium.merritt-pow-library.class-features.Item.n6Fc57EKLMUlMXyY",
+        "level": 1,
+        "feet": 20
+      }
+    }
+  }
+}

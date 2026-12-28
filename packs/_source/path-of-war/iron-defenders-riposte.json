@@ -1,0 +1,99 @@
+{
+  "_id": "LP0C3cFq7EQ2Fozb",
+  "_key": "!items!LP0C3cFq7EQ2Fozb",
+  "name": "Iron Defender's Riposte",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "NYv2Jy0frkHmyirj",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "iron-tortoise",
+    "level": 7,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Iron Tortoise (Counter)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> 2 Iron Tortoise Maneuvers</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> One ally within 20-ft</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Saving Throw</strong> Fortitude partial</p>\n<hr>\n<p>The Iron Tortoise master is wary of the danger to his charges that his enemies represent, and he is ready to spring into motion to defend them. By using this maneuver when an ally within 20-ft is attacked, the martial disciple may rush up 20 ft. to become adjacent his ally. Once there, he may make an opposed attack roll using his base attack bonus plus his shield bonus to AC to negate the attack to his ally. If successful, the attack is negated and he may make an immediate counter attack against that foe which inflicts an additional +4d6 points of damage and dazes them if the target fails a Fortitude save (DC 17 + initiation modifier).</p>",
+      "summary": "Make an opposed attack roll plus shield bonus against a foe's attack against an ally; if successful then the attack is negated and you make a counter attack with shield at +4d6 points of damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "75",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "4d6",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "fort",
+        "dc": "",
+        "description": "negates dazed"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "jla24bQk": {
+        "name": "Dazed, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Dazed (Iron Defender's Riposte)",
+          "img": "icons/skills/melee/shield-block-gray-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "dazed"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "BGXzO8dr": {
+        "text": "First win an opposed roll: [[1d20+@attributes.bab.total+@ac.shield.total]]",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Iron_Defender's_Riposte"
+    }
+  }
+}

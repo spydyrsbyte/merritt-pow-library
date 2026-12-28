@@ -1,0 +1,100 @@
+{
+  "_id": "fYDqODDCjsB4QSee",
+  "_key": "!items!fYDqODDCjsB4QSee",
+  "name": "Iron Wave",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "KWjzt4OBa1xazN1X",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "mithral-current",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Mithral Current (Strike)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee or close (25 ft. + 5 ft./2 levels)</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>By imitating the motions of ocean waves, you extend the reach of your blade beyond its edge. Make a melee attack. If it hits, it deals weapon damage as normal plus an additional 2d6 points of damage. If you drew your weapon as part of this strike, you can make your attack against any creature within close range (25 feet + 5 feet per 2 initiator levels), even if that creature isn't within your reach. The attack is still treated as a melee attack, and a creature struck must succeed at a Will save (DC 12 + your initiation modifier) or become vulnerable to silver until the end of your next turn. Creatures with vulnerability to silver take 50% more damage from silver weapons. This maneuver is a supernatural ability.</p>",
+      "summary": "Your melee attack deals +2d6 damage. If you drew your weapon as part of this strike, you can make this attack against a creature within close range, and your target must make a Will save or become vulnerable to silver."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "130",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "2d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "weapon drawn: negates"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "Xxw8wxzq": {
+        "name": "Vulnerable to silver",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Vulnerable to silver",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "turnEnd"
+            },
+            "description": {
+              "value": "<p>Takes 50% more damage from silver weapons.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Iron_Wave",
+      "attackOptions": {
+        "THeGwyC1": {
+          "any": true,
+          "label": "Weapon drawn as part of this",
+          "note": "reaches close range"
+        }
+      }
+    }
+  }
+}

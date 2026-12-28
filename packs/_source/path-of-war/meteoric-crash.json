@@ -1,0 +1,131 @@
+{
+  "_id": "3C1rwJ5dPgR0VgS7",
+  "_key": "!items!3C1rwJ5dPgR0VgS7",
+  "name": "Meteoric Crash",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "mHv9O2b6nkbBb5Fk",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "primal-fury",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Primal Fury (Strike)</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Primal Fury maneuvers</p>\n<p><strong>Initiation Action</strong> 1 full round action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<p><strong>Saving Throw</strong> Reflex partial</p>\n<hr>\n<p>By rushing at a foe like a blazing comet through the sky, the Primal Fury disciple crashes through an opponent to sculpt the battlefield into a field of carnage. The initiator makes a bull rush attempt as part of a charge with a +4 bonus (this bonus stacks with the +2 bonus from making a charge) if successful, the initiator inflicts 10d6 points of damage to the target as part of the bull rush and if the target is pushed back more than 10-ft., they are knocked prone on a failed Reflex save (DC 18 + initiation modifier) and he may make an immediate attack of opportunity against his prone foe. In initiator must be able to follow or reach the target to make this attack of opportunity.</p>",
+      "summary": "While performing a bull rush as part of a charge with a +4 bonus, inflicting an additional 10d6 points of damage in addition to the bull rush attempt; if the foe is bull rushed more than 10-ft. then he may be knocked prone, and he may make attack of opportunity against his prone foe."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "82",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "full",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "Ynar8HDoRVBFYAHf": {
+        "_id": "Ynar8HDoRVBFYAHf",
+        "name": "Initiate",
+        "activation": {
+          "type": "full",
+          "cost": 1,
+          "unchained": {
+            "type": "action",
+            "cost": 3
+          }
+        },
+        "actionType": "mcman",
+        "maneuverType": "bullRush",
+        "attackBonus": "6",
+        "damage": {
+          "parts": [
+            {
+              "formula": "10d6",
+              "types": [
+                "untyped"
+              ]
+            }
+          ]
+        },
+        "range": {
+          "units": "melee"
+        },
+        "target": {
+          "value": "One creature"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "save": {
+          "type": "ref",
+          "dc": "@initiator.dc",
+          "description": "pushed more than 10 ft.: negates prone"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "ZlKCbUmR": {
+        "name": "Prone",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Prone (Meteoric Crash)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "conditions": [
+              "prone"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Meteoric_Crash"
+    }
+  }
+}

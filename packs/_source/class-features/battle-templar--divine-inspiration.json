@@ -1,0 +1,87 @@
+{
+  "_id": "M3vEHQwXlguUThsp",
+  "_key": "!items!M3vEHQwXlguUThsp",
+  "name": "Divine Inspiration",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "RoWyA6lRaJ8NpQKR",
+  "sort": 810000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 8th level, the battle templar is capable of utilizing the guidance of his divine magic to enlighten others and restore their martial talents should they be depleted. As an immediate action, the battle templar selects an ally within close range (25 ft. plus an additional 5 ft. per two initiator levels) and expends his divine spell energy to allow the ally to recover a maneuver as if the ally had used the battle templar's divine recovery class feature.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Battle Templar"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "139-141",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "uBvPMzHEPzro24R1": {
+        "_id": "uBvPMzHEPzro24R1",
+        "name": "Divine Inspiration",
+        "sort": 0,
+        "activation": {
+          "type": "immediate"
+        },
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "one ally"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "9ZL7kFAu": {
+        "_id": "9ZL7kFAu",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "divineInspiration"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Battle_Templar",
+      "use": {
+        "uBvPMzHEPzro24R1": {
+          "to": "target",
+          "feet": "25 + 5 * floor(@initiator / 2)",
+          "slot": {
+            "kinds": [
+              "divine"
+            ]
+          },
+          "note": "The ally recovers one expended maneuver of level @slot or lower, and is healed 1d8 for each level of difference."
+        }
+      }
+    }
+  }
+}

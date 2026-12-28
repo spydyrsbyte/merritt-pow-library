@@ -1,0 +1,104 @@
+{
+  "_id": "fr018HReunLBKiFf",
+  "_key": "!items!fr018HReunLBKiFf",
+  "name": "Spitting Cobra Stance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "k5IZFUDCtGhbNcQK",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "steel-serpent",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Steel Serpent (Stance)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Steel Serpent Maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>Some serpents spit their venom, and as they are deadly at a distance so does the disciple learn to be deadlier at range with his attacks. When at range, thrown weapons inflict an additional 2d6 points of damage and throwing them does not provoke attacks of opportunity. Use of poison (mundane or magical poisons such as stings or prana maneuvers) are more vicious as well, adding +1 to each damage die or ability damage die rolled for its effect (effects with a flat number of damage increase this by +1).</p>",
+      "summary": "Increases damage done by thrown weapons and poison duration."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "107",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "Nl5iYt2JYW7K4hyv": {
+        "_id": "Nl5iYt2JYW7K4hyv",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Spitting_Cobra_Stance",
+      "attackOptions": {
+        "ZWdzElz5": {
+          "label": "Thrown weapon",
+          "dice": {
+            "count": "2",
+            "size": "6"
+          },
+          "types": [
+            "rwak",
+            "twak"
+          ],
+          "checked": true
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "_id": "QuVQuCxZuEXRTwGp",
+  "_key": "!items!QuVQuCxZuEXRTwGp",
+  "name": "Exceptional Empath",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "oyU2WgfDQXl2ACED",
+  "sort": 103000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>Starting at 1st level, the empathic armsmaster becomes proficient in studying emotion auras in the heat of combat. When he uses his Empath feat to study a creature's emotion aura as a full-round action, he does not take a penalty to saving throws. In addition, whenever using the empath feat he may regain a maneuver known.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Empathic Armsmaster"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Adepts of the Inward Eye",
+        "pages": "5-8",
+        "publisher": "Total Party Kill Games"
+      }
+    ],
+    "actions": {
+      "klo0Jx7CkIN01pSU": {
+        "_id": "klo0Jx7CkIN01pSU",
+        "name": "Read an Aura",
+        "sort": 0,
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "range": {
+          "units": "unlimited"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "W9x89Heg": {
+        "_id": "W9x89Heg",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "showInCombat": true,
+    "tag": "exceptionalEmpath"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Empathic_Armsmaster",
+      "use": {
+        "klo0Jx7CkIN01pSU": {
+          "to": "target",
+          "recover": 1,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.GzYOCmyjOHAqjk1I",
+              "duration": "ifelse(gte(@classLevel, 6), 60, 1)",
+              "unique": true
+            }
+          ]
+        }
+      }
+    }
+  }
+}

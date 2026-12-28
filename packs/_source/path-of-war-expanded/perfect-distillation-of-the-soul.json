@@ -1,0 +1,90 @@
+{
+  "_id": "bkUUWgi7h96FtDiB",
+  "_key": "!items!bkUUWgi7h96FtDiB",
+  "name": "Perfect Distillation of the Soul",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "tJX3JozhJy3RlEeE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "sleeping-goddess",
+    "level": 7,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sleeping Goddess (Boost)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Two Sleeping Goddess maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> 1 round/level (see text)</p>\n<hr>\n<p>Your <em>soul's blade</em> is unparalleled in form, shining as a beacon of your will and ideals, and carving through your foes as well as even the most powerful magic weapons. When you initiate this boost, a <em>soul's blade</em> appears in your hands, taking the form of a +5 melee weapon you are proficient with. Alternatively, you may create two <em>soul's blade</em>s, each taking the form of an identical +4 melee weapons you are proficient with. A <em>soul's blade</em> created with this boost has hardness 20 and 50 hit points. The blade lasts a number of rounds equal to your initiator level before vanishing. If you throw your <em>soul's blade</em> or otherwise relinquish your grip on it (such as by being disarmed), it dissipates after one round dissipates after one round unless you reclaim it. You can have multiple <em>soul's blade</em>s created at once if you initiate this boost or other boosts that create a <em>soul's blade</em> multiple times, although only as many as you can wield.</p>\n<p>If you are currently wielding a mind blade or equivalent weapon (such as a deadly fist's empowered strikes, a psychic armory's panoply of blades, or a soulbolt's mind bolt), you can choose to amplify it instead of this boost's normal effects. Until the start of your next turn, all such weapons you wield (including those created after initiating this boost) gain the benefit of a single weapon special ability equivalent to up to +3 enhancement bonus. This ability must be chosen from the list of weapon special abilities you can normally place on your mind blade (see the enhanced mind blade class feature in Chapter 3 of Ultimate Psionics).</p>",
+      "summary": "You create a powerful weapon of ideals or empower your mind blade."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "162",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "mR8K0FP2WqM2q4nT": {
+        "_id": "mR8K0FP2WqM2q4nT",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "seeText"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Perfect_Distillation_of_the_Soul"
+    }
+  }
+}

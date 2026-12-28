@@ -1,0 +1,90 @@
+{
+  "_id": "4dH88xBhgFUinITv",
+  "_key": "!items!4dH88xBhgFUinITv",
+  "name": "Aligned Defense",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "StYFnC7d359oHJjh",
+  "sort": 911000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 9th level, whenever they ready their maneuvers, the epilektoi may choose one counter from each of their aligned disciplines. The epilektoi may expend any granted maneuver of equal or higher level to initiate these counters, even if they are not readied or granted.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "tag": "alignedDefense",
+    "scriptCalls": {
+      "HCnwWnLe": {
+        "_id": "HCnwWnLe",
+        "name": "Pay for aligned counters",
+        "value": "const [initiator, maneuver, payments] = args;\nif (initiator !== item.$meta.initiator) return;\nconst { aligned = {}, counters = {} } = item.$meta.choices;\nif (!Object.entries(counters).some(([slot, id]) => id === maneuver.id && aligned[slot] === maneuver.system.discipline)) return;\npayments.push(...initiator.system.usableManeuvers.filter((other) => other.id !== maneuver.id && other.system.level >= maneuver.system.level));",
+        "category": "merritt-qol-custom"
+      },
+      "KCXWMaXZ": {
+        "_id": "KCXWMaXZ",
+        "name": "Choose",
+        "value": "if (action.name !== \"Choose\") return;\nshared.reject = true;\ngame.modules.get(\"merritt-pow\").api.openChoices(item);",
+        "category": "use"
+      }
+    },
+    "actions": {
+      "mmUt60RuGPagStBf": {
+        "_id": "mmUt60RuGPagStBf",
+        "name": "Choose",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Epilektoi",
+      "classChoices": {
+        "fields": [
+          {
+            "key": "counters",
+            "kind": "knownManeuvers",
+            "label": "Aligned Defense counters",
+            "maneuver": "counter",
+            "disciplines": "aligned"
+          }
+        ]
+      }
+    },
+    "merritt-qol": {
+      "scriptHooks": {
+        "HCnwWnLe": {
+          "hook": "merritt-pow.payManeuver",
+          "runOn": "user"
+        }
+      }
+    }
+  }
+}

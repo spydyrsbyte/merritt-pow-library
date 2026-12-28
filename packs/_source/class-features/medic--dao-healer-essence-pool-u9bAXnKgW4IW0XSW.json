@@ -1,0 +1,52 @@
+{
+  "_id": "u9bAXnKgW4IW0XSW",
+  "_key": "!items!u9bAXnKgW4IW0XSW",
+  "name": "Essence Pool",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "skwjGjte07kPw7SH",
+  "sort": 6008000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ],
+    "actions": {
+      "c1DN3ThVfa43kHx7": {
+        "_id": "c1DN3ThVfa43kHx7",
+        "name": "Essence Pool",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "tag": "essencePool",
+    "description": {
+      "value": "<p>At 3rd level the dao healer also gains access to their own personal pool of essence, which can be invested into veils and other receptacles to increase their power. They gain 2 points of essence at third level, increasing by an additional point at every odd level thereafter with a bonus point of essence at 4th level, and every 4 levels after that (for a maximum of 15 essence at level 20); the dao healer's character level, as noted in the Akasha and Magic Interactions section, determines the maximum quantity of essence they can invest in any single veil. As a swift action, they can reallocate their essence investments into their veils and receptacles every round.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

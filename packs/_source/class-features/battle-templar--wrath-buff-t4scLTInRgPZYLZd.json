@@ -1,0 +1,39 @@
+{
+  "_id": "t4scLTInRgPZYLZd",
+  "_key": "!items!t4scLTInRgPZYLZd",
+  "name": "Wrath of the Faithful",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "RoWyA6lRaJ8NpQKR",
+  "sort": 6007000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "minute",
+      "value": "1",
+      "end": "initiative"
+    },
+    "tag": "wrathBuff",
+    "description": {
+      "value": "<p>Morale bonus on the damage of the next martial strike.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "attackOptions": {
+        "wrath": {
+          "label": "Wrath of the Faithful",
+          "always": true,
+          "once": true,
+          "maneuver": "strike",
+          "damage": "@item.level",
+          "type": "morale"
+        }
+      }
+    }
+  }
+}

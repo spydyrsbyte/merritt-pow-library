@@ -1,0 +1,58 @@
+{
+  "_id": "LjdKZWkHyOuCOpZr",
+  "_key": "!items!LjdKZWkHyOuCOpZr",
+  "name": "Rattled",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U0EWqhojOpVLboqG",
+  "sort": 6008000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "changes": {
+      "b4nVByKu": {
+        "_id": "b4nVByKu",
+        "formula": "-@item.level",
+        "target": "attack",
+        "type": "untyped"
+      },
+      "TcKe6czS": {
+        "_id": "TcKe6czS",
+        "formula": "-@item.level",
+        "target": "allSavingThrows",
+        "type": "untyped"
+      },
+      "M5OeoSGg": {
+        "_id": "M5OeoSGg",
+        "formula": "-@item.level",
+        "target": "skills",
+        "type": "untyped"
+      },
+      "VpZtru8E": {
+        "_id": "VpZtru8E",
+        "formula": "-@item.level",
+        "target": "allChecks",
+        "type": "untyped"
+      },
+      "8PQwzMXT": {
+        "_id": "8PQwzMXT",
+        "formula": "-@item.level",
+        "target": "cmb",
+        "type": "untyped"
+      }
+    },
+    "tag": "gatecrasherRewardBuff",
+    "description": {
+      "value": "<p>Penalty on all d20 rolls.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

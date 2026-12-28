@@ -1,0 +1,93 @@
+{
+  "_id": "e1QWSB7dEi9lfTaO",
+  "_key": "!items!e1QWSB7dEi9lfTaO",
+  "name": "Distracting Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "1EVrH0JljGO6tpWJ",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "golden-lion",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Golden Lion (Strike)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Any attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Until target's next turn</p>\n<hr>\n<p>By attracting the attentions of a foe with a wellplaced and vicious blow, the disciple of the Golden Lion may distract and weaken his foe to the predations of his allies. Upon a successful attack when using this strike, the initiator inflicts an additional 2d6 points of damage and the target creature is left flat-footed until its next turn. Creatures immune to critical hits are not left flat-footed.</p>",
+      "summary": "Make attack against a target, inflicting an additional 2d6 points of damage and leave the foe flat-footed until his next turn."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "64",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "2d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "o8m4EJaJ": {
+        "name": "Flat-footed, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Flat-footed (Distracting Strike)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "flatFooted"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Distracting_Strike"
+    }
+  }
+}

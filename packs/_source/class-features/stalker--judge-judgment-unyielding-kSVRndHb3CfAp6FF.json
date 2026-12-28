@@ -1,0 +1,39 @@
+{
+  "_id": "kSVRndHb3CfAp6FF",
+  "_key": "!items!kSVRndHb3CfAp6FF",
+  "name": "Unyielding",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "05R8EDIqOFxgdOdw",
+  "sort": 6010000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "unyielding",
+    "description": {
+      "value": "<p>The judge is provided flashes of divine protective knowledge, granting a +1 insight bonus to Armor Class. This bonus increases by +1 for every five judge levels he possesses. At 10th level, this bonus is doubled against attack rolls made to confirm critical hits against the judge.</p>"
+    },
+    "contextNotes": {
+      "3c00eee82451f278": {
+        "target": "ac",
+        "text": "Unyielding: +[[1 + floor(@class.unlevel / 5)]] insight, doubled against critical confirmation from 10th level"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

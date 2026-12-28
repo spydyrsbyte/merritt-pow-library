@@ -1,0 +1,33 @@
+{
+  "_id": "KMMhshGrg9aWXbuN",
+  "_key": "!items!KMMhshGrg9aWXbuN",
+  "name": "Talented Statesman",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FojrbiF0WBFOuJ3o",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "talentedStatesman",
+    "description": {
+      "value": "<p>Due to years of hard won experience or a natural knack for the hidden elements of politics, the senator possesses a number of tricks for getting the better of those that stand in the way of their ambitions and strategies. Starting at 5th level any time the senator would gain a heraldry they can instead gain a feat from the following list:</p><p>Blustering Bluff, Brilliant Planner, Confabulist, Cutting Humiliation, Deceitful, Misdirection Tactics, Nerve-Racking Negotiator, Persuasive, Persuasive Bribery, Sense Assumptions, Sense Relationships, Willing Accomplice</p><p>A senator need not have any of the prerequisites normally required for these feats to select them.</p><p><em>This ability alters heraldries.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

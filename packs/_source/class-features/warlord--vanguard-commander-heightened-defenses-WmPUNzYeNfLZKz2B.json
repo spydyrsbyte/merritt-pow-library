@@ -1,0 +1,68 @@
+{
+  "_id": "WmPUNzYeNfLZKz2B",
+  "_key": "!items!WmPUNzYeNfLZKz2B",
+  "name": "Heightened Defenses",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "yNA5YwgTOH906MQo",
+  "sort": 6008000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "BKBCIP7BIA8xYHE5": {
+        "_id": "BKBCIP7BIA8xYHE5",
+        "name": "Heightened Defenses",
+        "sort": 0,
+        "activation": {
+          "type": "immediate"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "1"
+        }
+      }
+    },
+    "uses": {
+      "per": "day",
+      "value": 3,
+      "maxFormula": "max(1, 1 + @abilities.cha.mod)"
+    },
+    "tag": "heightenedDefenses",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The vanguard commander is a capable warrior who can blend both defense and offense together with precision. The character gains an additional immediate action to be used for the purposes of initiating a counter on a round that he initiates a boost. He can use this additional immediate action a number of times per day equal to 1 + his Charisma modifier (minimum of 1).</p><p><em>This replaces the dual boost class feature.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

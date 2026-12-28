@@ -1,0 +1,85 @@
+{
+  "_id": "I8pehpUgL8Tlvl52",
+  "_key": "!items!I8pehpUgL8Tlvl52",
+  "name": "Surge",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "BmkGRdHSPeavY5Uh",
+  "sort": 6008000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "XvjUTfakQHiivyOP": {
+        "target": "attack",
+        "text": "Allies in the Surge formation gain a +2 bonus on attack and damage rolls while charging."
+      },
+      "gYnMktb3XFVMFnSJ": {
+        "target": "damage",
+        "text": "Allies in the Surge formation gain a +2 bonus on attack and damage rolls while charging."
+      }
+    },
+    "actions": {
+      "lwOfKbZVnkHN0TXa": {
+        "_id": "lwOfKbZVnkHN0TXa",
+        "name": "Surge",
+        "sort": 0,
+        "activation": {
+          "type": "immediate"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "tag": "surge",
+    "description": {
+      "value": "<p>Allies in the Surge formation gain a +2 bonus on attack and damage rolls while charging. At 10th level, whenever an ally in the formation charges a creature, they may make one turn of up to 90 degrees when charging. At 15th level, whenever an ally in the formation makes a charge attack, one other ally in the formation can make a charge attack against the same target as an immediate action. The ally making this charge attack must be able to charge the target in order to activate this ability, and cannot make a charge on their following turn afterwards. Only one ally in the formation can use this ability per round, regardless of how many allies are in the formation.</p><p>Range: 10 feet.</p>"
+    },
+    "tags": [
+      "Formation"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 5,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "_id": "3bClukUBjMRdA7Ju",
+  "_key": "!items!3bClukUBjMRdA7Ju",
+  "name": "Crown of the Sky Sovereign",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "WhH3Din9HxiA8Tf9",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>When making an attack with her vassalage class feature, the rajah can use her initiation modifier instead of her Strength or Dexterity modifiers on her attack and damage rolls. In addition, when making non-vassalage weapon attacks, she can use her initiation modifier instead of her Strength or Dexterity modifier for the attack roll. If she does so, she does not add her Strength modifier (or any ability score substituted for it) to the damage roll, though other abilities that add damage above and beyond the normal modifiers still function normally.</p>"
+    },
+    "tag": "crownOfTheSkySovereign",
+    "tags": [
+      "The Crossroads"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "attackOptions": {
+        "vm": {
+          "label": "Sky Sovereign: Charisma through a vassal",
+          "types": [
+            "mwak"
+          ],
+          "attack": "max(0, @abilities.cha.mod - @abilities.str.mod)",
+          "damage": "max(0, @abilities.cha.mod - @abilities.str.mod)"
+        },
+        "vr": {
+          "label": "Sky Sovereign: Charisma through a vassal",
+          "types": [
+            "rwak"
+          ],
+          "attack": "max(0, @abilities.cha.mod - @abilities.dex.mod)"
+        },
+        "m": {
+          "label": "Sky Sovereign: Charisma on the attack",
+          "types": [
+            "mwak"
+          ],
+          "attack": "max(0, @abilities.cha.mod - @abilities.str.mod)",
+          "damage": "-max(0, @abilities.str.mod)"
+        },
+        "r": {
+          "label": "Sky Sovereign: Charisma on the attack",
+          "types": [
+            "rwak"
+          ],
+          "attack": "max(0, @abilities.cha.mod - @abilities.dex.mod)"
+        }
+      }
+    }
+  }
+}

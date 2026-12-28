@@ -1,0 +1,145 @@
+{
+  "_id": "DJYDbO8qWgVHJugB",
+  "_key": "!items!DJYDbO8qWgVHJugB",
+  "name": "Divine Mandate",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Zyiy3QcxumEX7dNr",
+  "sort": 1213000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 12th level, a rajah can invoke the latent akasha in other beings, bolstering their natural abilities. By spending one hour blessing an ally other than herself, she can grant them a +2 inherent bonus to one of their ability scores. Unlike other inherent bonuses, this stacks with any other inherent bonus they may already have, up to a maximum bonus of +5. She may have a maximum number of allies blessed in this way equal to her rajah initiation modifier, and may rescind her blessing as a free action, regardless of the distance separating her and the blessed ally. She treats any creature she has blessed as if she had cast the <em>status </em>spell on them. At 18th level, the bonus granted by this ability increases to +4, though it may still only stack with other inherent bonuses up to a maximum of +5. A creature can only benefit from a single divine mandate at any one time; a rajah cannot place a blessing onto an ally who already is benefiting from a divine mandate.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "VdJWypB2QRfiaDPD": {
+        "_id": "VdJWypB2QRfiaDPD",
+        "name": "Bless an Ally",
+        "sort": 0,
+        "activation": {
+          "type": "hour"
+        },
+        "range": {
+          "units": "touch"
+        },
+        "target": {
+          "value": "one ally"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "tVVwSnpo": {
+        "_id": "tVVwSnpo",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "divineMandate"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Rajah",
+      "use": {
+        "VdJWypB2QRfiaDPD": {
+          "to": "target",
+          "limit": "max(1, @initiation)",
+          "choose": [
+            {
+              "name": "Strength",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.UQed0rlLfGkUHXdw",
+                  "unique": true,
+                  "values": {
+                    "str": "2 + 2 * gte(@classLevel, 18)"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Dexterity",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.UQed0rlLfGkUHXdw",
+                  "unique": true,
+                  "values": {
+                    "dex": "2 + 2 * gte(@classLevel, 18)"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Constitution",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.UQed0rlLfGkUHXdw",
+                  "unique": true,
+                  "values": {
+                    "con": "2 + 2 * gte(@classLevel, 18)"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Intelligence",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.UQed0rlLfGkUHXdw",
+                  "unique": true,
+                  "values": {
+                    "int": "2 + 2 * gte(@classLevel, 18)"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Wisdom",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.UQed0rlLfGkUHXdw",
+                  "unique": true,
+                  "values": {
+                    "wis": "2 + 2 * gte(@classLevel, 18)"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Charisma",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.UQed0rlLfGkUHXdw",
+                  "unique": true,
+                  "values": {
+                    "cha": "2 + 2 * gte(@classLevel, 18)"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

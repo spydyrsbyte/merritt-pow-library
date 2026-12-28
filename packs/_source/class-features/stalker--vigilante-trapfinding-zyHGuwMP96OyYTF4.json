@@ -1,0 +1,48 @@
+{
+  "_id": "zyHGuwMP96OyYTF4",
+  "_key": "!items!zyHGuwMP96OyYTF4",
+  "name": "Trapfinding",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HGQOJCpqF0HD8Zgb",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "wS3TIOMX": {
+        "_id": "wS3TIOMX",
+        "formula": "max(1, floor(@class.unlevel / 2))",
+        "target": "skill.disableDevice",
+        "type": "untyped"
+      }
+    },
+    "contextNotes": {
+      "LIjLxhevPpSD5a9u": {
+        "target": "skill.perception",
+        "text": "+[[max(1, floor(@class.unlevel / 2))]] to locate traps"
+      }
+    },
+    "tag": "trapfinding",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>A vigilante adds 1/2 his level as a bonus on Perception checks to locate traps and to Disable Device checks (minimum 1). A vigilante can use Disable Device to disarm magical traps.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

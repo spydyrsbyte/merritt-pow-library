@@ -1,0 +1,160 @@
+{
+  "_id": "R6b1IdZctAvJT5aU",
+  "_key": "!items!R6b1IdZctAvJT5aU",
+  "name": "Empathic Affliction",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "oyU2WgfDQXl2ACED",
+  "sort": 711000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 7th level, an empathic armsmaster gains the ability to attune his attacks to best cripple the emotions of his target. Whenever the empathic armsmaster strikes a creature whose emotions he knows with a martial strike, the creature suffers one additional effect based upon what emotion is most prominent in its emotional aura unless it succeeds in a saving throw equal to 10 plus the maneuver's level and empathic armsmaster's initiating modifier.</p>\n<p>Anger The creature becomes flat-footed until the end of the empathetic armsmaster's next turn.</p>\n<p>Deceit The creature's movement speed is reduced by 10 feet (minimum 0) for 1 minute.</p>\n<p>Faith The creature's spell failure chance increases by 25% for one minute.</p>\n<p>Fear The creature is shaken for 1 minute.</p>\n<p>Flexibility The creature takes a -6 penalty on its next saving throw, which may be part of the maneuver the empathetic armsmaster hits it with.</p>\n<p>Greed The creature takes a -4 penalty on all damage rolls for 1 minute.</p>\n<p>Hatred The creature takes a -4 penalty on all attack rolls for 1 minute.</p>\n<p>Intellect The creature takes 1d4 points of Intelligence damage.</p>\n<p>Love The creature takes 1d4 points of Wisdom damage.</p>\n<p>Melancholy The creature is nauseated for 1 round.</p>\n<p>Passion The creature is staggered for 1 round</p>\n<p>Pride The creature takes 1d4 points of Charisma damage.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Empathic Armsmaster"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Adepts of the Inward Eye",
+        "pages": "5-8",
+        "publisher": "Total Party Kill Games"
+      }
+    ],
+    "actions": {
+      "IE5z3RqTIgr7Mzgi": {
+        "_id": "IE5z3RqTIgr7Mzgi",
+        "name": "Afflict the Target",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "unlimited"
+        },
+        "target": {
+          "value": "creature hit with a martial strike"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "CwFoNHyM": {
+        "_id": "CwFoNHyM",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "empathicAffliction"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Empathic_Armsmaster",
+      "use": {
+        "IE5z3RqTIgr7Mzgi": {
+          "to": "target",
+          "note": "Saving throw DC 10 + the maneuver's level + @initiation",
+          "choose": [
+            {
+              "name": "Anger",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.YtIXun9KxLNsTfwB"
+                }
+              ]
+            },
+            {
+              "name": "Deceit",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.H96pxj2DeUu5NAPw"
+                }
+              ]
+            },
+            {
+              "name": "Faith",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.ZnpKQ8kVg5RIjIki"
+                }
+              ]
+            },
+            {
+              "name": "Fear",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.AIzOoKZDVocNAV69"
+                }
+              ]
+            },
+            {
+              "name": "Flexibility",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.OTegowEixc2OaQg4"
+                }
+              ]
+            },
+            {
+              "name": "Greed",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.MKLYA9qn2XY3Cz8q"
+                }
+              ]
+            },
+            {
+              "name": "Hatred",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.uT6HNul4QryGn3fn"
+                }
+              ]
+            },
+            {
+              "name": "Intellect",
+              "note": "[[1d4]] points of Intelligence damage"
+            },
+            {
+              "name": "Love",
+              "note": "[[1d4]] points of Wisdom damage"
+            },
+            {
+              "name": "Melancholy",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.W8t8ZCoPbVnupJDY"
+                }
+              ]
+            },
+            {
+              "name": "Passion",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.imyRTpf4S14nTXXL"
+                }
+              ]
+            },
+            {
+              "name": "Pride",
+              "note": "[[1d4]] points of Charisma damage"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

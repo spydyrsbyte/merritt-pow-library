@@ -1,0 +1,59 @@
+{
+  "_id": "9GDXZi4Apv8ybw1L",
+  "_key": "!items!9GDXZi4Apv8ybw1L",
+  "name": "Whispers of Atrocity",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FAwVhvMnE2conGzA",
+  "sort": 1917000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>There is no resisting the harbinger's malice. Starting at 19th level, maneuvers initiated by a harbinger ignore all immunities possessed by their targets.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "scriptCalls": {
+      "GWszPmRU": {
+        "_id": "GWszPmRU",
+        "name": "Note on maneuvers",
+        "value": "const [actionUse] = args;\nconst maneuver = game.modules.get(\"merritt-pow\").api.usedManeuver(actionUse.shared);\nif (!maneuver || maneuver.$meta.initiator !== item.$meta.initiator) return;\nactionUse.shared.templateData.footnotes ??= [];\nactionUse.shared.templateData.footnotes.push({ text: `${item.name}: ignores all immunities of its targets.` });",
+        "category": "merritt-qol-custom"
+      }
+    },
+    "tag": "whispersOfAtrocity"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Harbinger"
+    },
+    "merritt-qol": {
+      "scriptHooks": {
+        "GWszPmRU": {
+          "hook": "pf1.action.prepared",
+          "runOn": "user"
+        }
+      }
+    }
+  }
+}

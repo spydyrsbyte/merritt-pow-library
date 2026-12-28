@@ -1,0 +1,29 @@
+{
+  "_id": "jsRGgTKBKrcAWOZo",
+  "_key": "!items!jsRGgTKBKrcAWOZo",
+  "name": "Blinded by the Phoenix",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Ymv08isuZBR2bZpU",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "conditions": [
+      "blind"
+    ],
+    "tag": "blindedByThePhoenixBuff",
+    "description": {
+      "value": "<p>Blinded for one round.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

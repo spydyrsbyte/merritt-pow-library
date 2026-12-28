@@ -1,0 +1,51 @@
+{
+  "_id": "6F8mCLFESEPs4dfr",
+  "_key": "!items!6F8mCLFESEPs4dfr",
+  "name": "Immunity",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "StYFnC7d359oHJjh",
+  "sort": 3009000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "class": "epilektoi",
+    "tags": [
+      "Implacability"
+    ],
+    "description": {
+      "value": "<p><strong>Benefit:</strong> The epilektoi becomes immune to poison and mundane diseases (though not magical diseases such as lycanthropy or mummy rot).</p>"
+    },
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "4-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "ci": [
+      "poison"
+    ],
+    "contextNotes": {
+      "4C9haMFTBiKlWl15": {
+        "target": "fort",
+        "text": "Immune to mundane diseases."
+      }
+    },
+    "tag": "immunity"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Epilektoi_Implacability"
+    }
+  }
+}

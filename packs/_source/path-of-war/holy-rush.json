@@ -1,0 +1,94 @@
+{
+  "_id": "DWEoC4cRCvZ4zXF0",
+  "_key": "!items!DWEoC4cRCvZ4zXF0",
+  "name": "Holy Rush",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "iwE1L75BbfIrvEjm",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "silver-crane",
+    "level": 7,
+    "prerequisite": 2,
+    "descriptors": [
+      "Good",
+      "Teleportation"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Silver Crane (Boost) [Good, Teleportation]</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Two Silver Crane maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> 50-ft</p>\n<p><strong>Target</strong> You</p>\n<hr>\n<p>With a rush of speed and flare of arching wings of light, the martial disciple speeds towards an ally within the blink of an eye. When initiating this boost, you teleport to an square within 50 ft. and adjacent to an ally. If there is no ally within this range, this maneuver cannot be used. The disciple may teleporthimself, his gear and equipment, and up to 25 pounds of carried objects.</p>",
+      "summary": "Teleport yourself to a nearby ally’s adjacent square within 50-ft."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "94-95",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "jT7WyB1bjtPxkWSG": {
+        "_id": "jT7WyB1bjtPxkWSG",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "ft",
+          "value": "50"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Holy_Rush"
+    }
+  }
+}

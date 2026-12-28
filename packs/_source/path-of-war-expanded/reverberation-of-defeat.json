@@ -1,0 +1,127 @@
+{
+  "_id": "SQBPeCJ4o3gIn2FJ",
+  "_key": "!items!SQBPeCJ4o3gIn2FJ",
+  "name": "Reverberation of Defeat",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "tJX3JozhJy3RlEeE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "sleeping-goddess",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sleeping Goddess (Boost)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Sleeping Goddess maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> 30 ft.</p>\n<p><strong>Target</strong> One or more creatures (see text)</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>As you destroy one foe, his allies feel the weight of his failure, the pain, fear, and feeling of utter defeat cascading down the ties of friendship or belief. You can activate this boost when you reduce an opponent to 0 or lower hit points. Each of that opponent's allies within 30 feet must succeed at a Will save (DC 15 + your initiation modifier) or become shaken and sickened for a number of rounds equal to your initiation modifier.</p>",
+      "summary": "When you reduce an opponent to 0 or fewer hit points, that target's allies must succeed at a Will save or become shaken and sickened."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "160",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "aXjzri0XTA6fiBQf": {
+        "_id": "aXjzri0XTA6fiBQf",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "save",
+        "areaTemplate": {
+          "type": "circle",
+          "size": "30"
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "One or more creatures (see text)"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "save": {
+          "type": "will",
+          "dc": "@initiator.dc",
+          "description": "negates"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "57U2VkGA": {
+        "name": "Shaken and Sickened, rounds",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Shaken and Sickened (Reverberation of Defeat)",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiation",
+              "end": "initiative"
+            },
+            "conditions": [
+              "shaken",
+              "sickened"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Reverberation_of_Defeat"
+    }
+  }
+}

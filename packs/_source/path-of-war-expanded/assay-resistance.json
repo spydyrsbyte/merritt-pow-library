@@ -1,0 +1,141 @@
+{
+  "_id": "xF7EATRUsOEPn904",
+  "_key": "!items!xF7EATRUsOEPn904",
+  "name": "Assay Resistance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "LQ3e0BGYAyYJO70w",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "elemental-flux",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Elemental Flux (Boost)</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> One Elemental Flux maneuver</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> 1 round</p>\n<hr>\n<p>By directly targeting the elemental essence that suffuses all creatures, you overcome an opponent's defenses with a powerful attack. Your next attack ignores the first 25 points of energy resistance to your active element's associated energy type, automatically overcomes damage reduction, and deals an additional 2d6 points of damage.</p>\n<p><strong>Animus augmentation:</strong> You may spend one point of animus to increase this boost's additional damage to 3d6.</p>",
+      "summary": "Your next attack ignores 25 points of energy resistances, overcomes damage reduction, and deals +2d6 energy damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "118",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "vo8WbUH6GId6yj8E": {
+        "_id": "vo8WbUH6GId6yj8E",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "KkTWUb2L": {
+        "name": "Assay Resistance, 1 round",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Assay Resistance",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "MU1V9sLK": {
+                  "weaponOnly": true,
+                  "always": true,
+                  "dice": {
+                    "count": "2",
+                    "size": "6"
+                  },
+                  "first": true,
+                  "once": true,
+                  "note": "ignores 25 points of resistance to the active element and damage reduction",
+                  "label": "Assay Resistance"
+                },
+                "HxiL8oDX": {
+                  "weaponOnly": true,
+                  "label": "One animus: 1d6 more",
+                  "dice": {
+                    "count": "1",
+                    "size": "6"
+                  },
+                  "first": true,
+                  "animus": 1
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Assay_Resistance"
+    }
+  }
+}

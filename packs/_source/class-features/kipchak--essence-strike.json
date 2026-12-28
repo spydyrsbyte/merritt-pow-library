@@ -1,0 +1,86 @@
+{
+  "_id": "nUFTD0w5jYKCTHRb",
+  "_key": "!items!nUFTD0w5jYKCTHRb",
+  "name": "Essence Strike",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "VQr0PZe01RNKsgvJ",
+  "sort": 506000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 5th level, the kipchak is capable of facing foes on multiple fronts at the same time. They may burn 2 points of essence as a full-round action to initiate two strikes at once. The strikes must have an initiation action of one standard action, and the kipchak must have both strikes readied. Boosts may not be applied to an essence strike due to the need to concentrate on two separate martial movements. When essence strike is used, the action must be declared beforehand when used, both strikes are resolved separately and are expended. The kipchak may use this ability once per encounter. At 10th level, they may use it an additional time per encounter.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Kipchak"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Apocryphal Disciplines — Intoxicating Petal",
+        "pages": "15-17",
+        "publisher": "Studio M—"
+      }
+    ],
+    "actions": {
+      "34NNY6UuseC8QGf7": {
+        "_id": "34NNY6UuseC8QGf7",
+        "name": "Essence Strike",
+        "sort": 0,
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "1"
+        }
+      }
+    },
+    "scriptCalls": {
+      "ZrxHmLI4": {
+        "_id": "ZrxHmLI4",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "uses": {
+      "per": "combat",
+      "value": 1,
+      "maxFormula": "1 + gte(@class.unlevel, 10)"
+    },
+    "tag": "essenceStrike"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Kipchak",
+      "use": {
+        "34NNY6UuseC8QGf7": {
+          "initiate": {
+            "types": [
+              "strike"
+            ],
+            "standard": true,
+            "count": 2
+          },
+          "note": "Burn 2 points of essence. Boosts cannot be used."
+        }
+      }
+    }
+  }
+}

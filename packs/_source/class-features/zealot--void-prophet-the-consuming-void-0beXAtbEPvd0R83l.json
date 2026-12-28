@@ -1,0 +1,58 @@
+{
+  "_id": "0beXAtbEPvd0R83l",
+  "_key": "!items!0beXAtbEPvd0R83l",
+  "name": "The Consuming Void",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Ycpy5Uh4mFORBh5V",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "j0ggPOKOI22EL8Kz": {
+        "_id": "j0ggPOKOI22EL8Kz",
+        "name": "The Consuming Void",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "tag": "theConsumingVoid",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 16th level, the void prophet may expend the soul of an unwilling creature that has died and merged with her collective through her metaphysical transcendence ability as a free action. If she does, that creature dies (and leaves the collective) and the void prophet regains her psionic focus. She may not expend the souls of willing members of her collective.</p><p><em>This ability alters and replaces metaphysical transcendence, but otherwise functions as that ability.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

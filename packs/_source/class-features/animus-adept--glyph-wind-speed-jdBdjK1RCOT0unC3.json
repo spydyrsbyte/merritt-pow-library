@@ -1,0 +1,58 @@
+{
+  "_id": "jdBdjK1RCOT0unC3",
+  "_key": "!items!jdBdjK1RCOT0unC3",
+  "name": "Glyph: Wind Speed",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "7DcpxXI1BsH1NCwk",
+  "sort": 6028000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "changes": {
+      "qQn3yEqc": {
+        "_id": "qQn3yEqc",
+        "formula": "1",
+        "target": "attack",
+        "type": "untyped"
+      },
+      "gvw1rE2a": {
+        "_id": "gvw1rE2a",
+        "formula": "1",
+        "target": "ac",
+        "type": "dodge"
+      },
+      "tagTiKal": {
+        "_id": "tagTiKal",
+        "formula": "1",
+        "target": "ref",
+        "type": "dodge"
+      },
+      "Lc84w4y1": {
+        "_id": "Lc84w4y1",
+        "formula": "30",
+        "target": "allSpeeds",
+        "type": "enh"
+      }
+    },
+    "contextNotes": {
+      "MyIibaHQoSPFojuM": {
+        "target": "attack",
+        "text": "One more attack on a full attack."
+      }
+    },
+    "tag": "glyphWindSpeed",
+    "description": {
+      "value": "<p>The benefits of haste.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

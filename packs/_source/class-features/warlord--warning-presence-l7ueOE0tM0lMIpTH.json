@@ -1,0 +1,91 @@
+{
+  "_id": "l7ueOE0tM0lMIpTH",
+  "_key": "!items!l7ueOE0tM0lMIpTH",
+  "name": "Warning Presence",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "ax7Ma54NgrmGBYzf",
+  "sort": 6050000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "QGJBth8Tz78vrk0r": {
+        "_id": "QGJBth8Tz78vrk0r",
+        "name": "Adopt (move action, free from 7th level)",
+        "sort": 0,
+        "activation": {
+          "type": "move"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "dqI44cmb": {
+        "_id": "dqI44cmb",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The instructions given by the wary warlord help his allies defend themselves against sudden surprises. Allies within 30 feet of the warlord gain a bonus equal to the warlord's initiation modifier on Reflex saves against traps and to their AC during a surprise round. In addition, the warlord can designate one of his allies to act in a surprise round, even if they normally would not be able to. A warlord must be at least 2nd level to select this presence.</p>"
+    },
+    "tag": "warningPresence",
+    "tags": [
+      "Tactical Presence"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "QGJBth8Tz78vrk0r": {
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.nrsmHHAnsr5ioicb",
+              "level": "max(0, @initiation)"
+            }
+          ],
+          "group": {
+            "name": "tacticalPresence",
+            "max": "1 + gte(@classLevel, 11) + gte(@classLevel, 15)"
+          }
+        }
+      }
+    }
+  }
+}

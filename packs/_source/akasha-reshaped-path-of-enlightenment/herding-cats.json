@@ -1,0 +1,145 @@
+{
+  "_id": "hc7addiFJQV21fqH",
+  "_key": "!items!hc7addiFJQV21fqH",
+  "name": "Herding Cats",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "OZ69GPcKdT6rnoDF",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "roaring-mouse",
+    "level": 9,
+    "prerequisite": 4,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Roaring Mouse (Strike)</p>\n<p><strong>Level</strong> 9</p>\n<p><strong>Prerequisites</strong> 4 Roaring Mouse maneuvers</p>\n<p><strong>Initiation Action</strong> 1 full-round action</p>\n<p><strong>Range</strong> Close (25 ft. + 5ft./2 levels)</p>\n<p><strong>Target</strong> Allies within range</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>You have reached the pinnacle of mastery for the Roaring Mouse. Your skill and cunning helps your allies work as though they were of the same mind. Upon initiating this maneuver, each of your allies (not including yourself) within range can take a full round's worth of actions. They cannot use these actions to initiate 9th level maneuvers, cast 9th level spells, manifest 9th level powers, or use similar abilities that work on a 1-9 level scale. A creature cannot benefit from the effects of this maneuver more than once per round, regardless of the source. This maneuver cannot be recovered by any method other than by utilizing your class-specific recovery method (such as a warder's defensive focus, or a mystic recovering because they have no withheld maneuvers), and cannot be recovered during the full round's worth of actions granted by herding cats.</p>\n<p><strong>Special:</strong> As long as you are recovering this maneuver, you may use a special recovery method instead of your normal recovery method, taking a full-round action to recover a number of maneuvers equal to your initiation modifier (minimum 2), healing all allies (including yourself) within range for 50 hit points, and granting and a bonus to AC, attack and damage rolls, saving throws, and skill checks equal to your initiation modifier until the start of your next turn. This is a supernatural maneuver.</p>",
+      "summary": "All allies gain a full round of actions."
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "29-30",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "full",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "nal8YcVi5cPNI7ly": {
+        "_id": "nal8YcVi5cPNI7ly",
+        "name": "Initiate",
+        "activation": {
+          "type": "full",
+          "cost": 1,
+          "unchained": {
+            "type": "action",
+            "cost": 3
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "Allies within range"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "NVOUL8N5": {
+        "name": "Recovery method: heal 50 and bonuses",
+        "to": "allies",
+        "feet": "",
+        "auto": false,
+        "healing": "50",
+        "temporary": "",
+        "buff": {
+          "name": "Recovery method: heal 50 and bonuses",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "turnStart"
+            },
+            "changes": {
+              "98hZNCom": {
+                "_id": "98hZNCom",
+                "formula": "@initiation",
+                "target": "ac",
+                "type": "untyped"
+              },
+              "clG74POg": {
+                "_id": "clG74POg",
+                "formula": "@initiation",
+                "target": "attack",
+                "type": "untyped"
+              },
+              "j5GmldUs": {
+                "_id": "j5GmldUs",
+                "formula": "@initiation",
+                "target": "damage",
+                "type": "untyped"
+              },
+              "S1KSisQG": {
+                "_id": "S1KSisQG",
+                "formula": "@initiation",
+                "target": "allSavingThrows",
+                "type": "untyped"
+              },
+              "IwEJXpsh": {
+                "_id": "IwEJXpsh",
+                "formula": "@initiation",
+                "target": "skills",
+                "type": "untyped"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Herding_Cats"
+    }
+  }
+}

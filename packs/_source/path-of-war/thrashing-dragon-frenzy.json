@@ -1,0 +1,81 @@
+{
+  "_id": "HzAd84kvCrcIwTys",
+  "_key": "!items!HzAd84kvCrcIwTys",
+  "name": "Thrashing Dragon Frenzy",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "CxgX2S63C5iu5kxU",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "thrashing-dragon",
+    "level": 7,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Thrashing Dragon (Strike)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> 2 Thrashing Dragon maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> One melee attack</p>\n<p><strong>Target</strong> Any adjacent target</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>By focusing on the principles of speed and power, the Thrashing Dragon disciple explodes into motion, making a vicious flurry of strikes against all nearby attackers in a deadly dance of death. Make two attacks with two-wielded weapons (making two attack rolls with each weapon, effectively making four attacks) against each adjacent enemy that surrounds the initiator. If the initiator is capable of making an unarmed strike or natural attack (through Improved Unarmed Strike feat or natural weapons) then the initiator may add in two additional attacks per target using his unarmed or natural attack.</p>",
+      "summary": "Make two melee attacks with two wielded weapons (two attacks per weapon) against each adjacent enemy surrounding the initiator."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "115",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "4",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Thrashing_Dragon_Frenzy",
+      "attackOptions": {
+        "v1zgjA6b": {
+          "any": true,
+          "label": "Further targets",
+          "amount": "7",
+          "attacks": "4*@amount"
+        },
+        "BkyGOx7W": {
+          "any": true,
+          "label": "Two unarmed or natural attacks per target",
+          "amount": "8",
+          "attacks": "2*@amount"
+        }
+      }
+    }
+  }
+}

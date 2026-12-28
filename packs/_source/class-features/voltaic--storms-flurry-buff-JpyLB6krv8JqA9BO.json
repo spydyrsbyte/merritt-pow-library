@@ -1,0 +1,26 @@
+{
+  "_id": "JpyLB6krv8JqA9BO",
+  "_key": "!items!JpyLB6krv8JqA9BO",
+  "name": "Storm's Flurry",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "aVhWdL31PvHeZAtR",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "minute",
+      "value": "1",
+      "end": "initiative"
+    },
+    "tag": "stormsFlurryActive",
+    "description": {
+      "value": "<p>High Voltage deals more damage while Martial Flexibility is active.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,40 @@
+{
+  "_id": "6gDWnY1MIgD0L5F6",
+  "_key": "!items!6gDWnY1MIgD0L5F6",
+  "name": "Glyph: Blinding Blade",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "7DcpxXI1BsH1NCwk",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "tag": "glyphBlindingBlade",
+    "description": {
+      "value": "<p>The next hit with a martial strike, critical hit, deadly strike or sneak attack can blind the target for one round.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "attackOptions": {
+        "blind": {
+          "label": "Blinding Blade",
+          "types": [
+            "mwak",
+            "rwak"
+          ],
+          "once": true,
+          "note": "on a hit the target makes a Reflex save against the glyph's DC or is blinded for 1 round"
+        }
+      }
+    }
+  }
+}

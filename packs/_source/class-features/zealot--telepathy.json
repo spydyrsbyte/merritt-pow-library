@@ -1,0 +1,42 @@
+{
+  "_id": "Agrk9dod5GR2wY3p",
+  "_key": "!items!Agrk9dod5GR2wY3p",
+  "name": "Telepathy",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "0QoyAFa4DkfkzCm7",
+  "sort": 311000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>When a zealot reaches 3rd level, all willing members of his collective (including the zealot himself) can communicate with each other telepathically, even if they do not share a common language. Psionic creatures who are willing members in a zealot's collective (including the zealot himself) may manifest unknown powers from powers known by another willing psionic creature in the collective as if they were making physical contact.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Zealot"
+    }
+  }
+}

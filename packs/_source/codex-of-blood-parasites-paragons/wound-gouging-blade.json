@@ -1,0 +1,94 @@
+{
+  "_id": "NvqNtROZdz6SXOML",
+  "_key": "!items!NvqNtROZdz6SXOML",
+  "name": "Wound-Gouging Blade",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "flzdq0gmvWrIf8Jl",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "leaden-hyena",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Leaden Hyena (Strike)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee or Ranged</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> instantaneous, see text</p>\n<hr>\n<p>Your weapon buries itself in the wounds of your foe, amplifying their suffering by several factors. Make an attack roll against a creature. On a successful hit, any bleed damage that the target is taking is increased by 50%, with the save DC being required to stop the bleeding increasing by 5. If the target creature is not already bleeding, it takes 2d4 points of bleed damage (this is not affected by the 50% increase of this maneuver). In addition, any creatures attempting to stop the bleeding using magic must make a caster level check (DC 15 + your initiator level) or else have the spell fail to stop the bleeding.</p>",
+      "summary": "Increases any bleed damage the target has, increases Heal check DC by 5."
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "68-69",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "rRxBFYnG": {
+        "name": "Bleed 2d4",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Bleed 2d4",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "description": {
+              "value": "<p>Bleeds 2d4 points of damage each round if it was not bleeding; otherwise bleed +50% and DC +5.</p>"
+            },
+            "conditions": [
+              "bleed"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Wound-Gouging_Blade"
+    }
+  }
+}

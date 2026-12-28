@@ -1,0 +1,67 @@
+{
+  "_id": "L84UhRrh96JuYXo1",
+  "_key": "!items!L84UhRrh96JuYXo1",
+  "name": "Ruby Zenith Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "Kagt8jFaGOAhhcA4",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "scarlet-throne",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Scarlet Throne (Strike)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Scarlet Throne maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>The focus of battle teaches that in a single hair’s breadth of time, a warrior may strike down a foe in a single blow. The disciple makes a Sense Motive check in place of his normal attack roll (he may add any enhancement bonus from his weapon or feats that apply from the use of his weapon to this Sense Motive check as well), and if this Sense Motive check equals or exceeds the target’s armor class, the attack deals triple damage. If this check does not meet or exceed the target’s armor class, then the attack fails and the disciple misses.</p>",
+      "summary": "Make a Sense Motive check, strike does triple damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "86",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "3",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "senseMotive",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Ruby_Zenith_Strike"
+    }
+  }
+}

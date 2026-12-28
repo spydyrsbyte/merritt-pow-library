@@ -1,0 +1,45 @@
+{
+  "_id": "JP0RBcVrQwRyWAYL",
+  "_key": "!items!JP0RBcVrQwRyWAYL",
+  "name": "Shadow Blade",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "GFGdZ9PZ9rGt7LnH",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "perm"
+    },
+    "tag": "shadowBladeActive",
+    "description": {
+      "value": "<p>The weapon is a blade of shadow: extra cold damage, and the initiation modifier in place of Strength on damage.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "attackOptions": {
+        "shadow": {
+          "label": "Shadow Blade",
+          "checked": true,
+          "types": [
+            "mwak",
+            "rwak"
+          ],
+          "damage": "max(0, @item.dFlags.initiation - @abilities.str.mod)",
+          "dice": {
+            "count": "1",
+            "size": "6"
+          },
+          "damageTypes": [
+            "cold"
+          ]
+        }
+      }
+    }
+  }
+}

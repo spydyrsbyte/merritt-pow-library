@@ -1,0 +1,33 @@
+{
+  "_id": "zH4LNntUErbuV2Zx",
+  "_key": "!items!zH4LNntUErbuV2Zx",
+  "name": "Magical Gunsmith",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "2acOrB2cPdbM2b7H",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "tag": "magicalGunsmith",
+    "description": {
+      "value": "<p>At 1st level, a gunsmoke mystic gains her choice of a musket or a pistol. Her starting weapon is battered, and only she knows how to use it properly. All other creatures treat her gun as if it had the brokencondition. If the weapon already has the broken condition, it does not work at all for anyone else trying to use it. This starting weapon can only be sold for scrap (it's worth 4d10 gp when sold). The gunsmoke mystic also gains Gunsmithing as a bonus feat, and can upgrade this gun to masterwork quality for 300gp and one day of work, as if she were a gunslinger.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,80 @@
+{
+  "_id": "yVKfMvWOgXhg9E9Q",
+  "_key": "!items!yVKfMvWOgXhg9E9Q",
+  "name": "Doublestrike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "wbzsktBCZItAZ9aH",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "spark-of-battle",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Spark of Battle (Strike)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>The initiator’s rapid speed allows him to catch an opponent a second time with the backswing of their weapon. When the initiator successfully strikes an opponent with this maneuver, they may roll the weapon damage dice for the attack a second time and add it to the damage dealt by the attack, treating any roll of 1 on the damage dice as a 2.</p>\n<p><strong>Special: </strong>If the initiator has the Spark of Inspiration feat, they may spend an additional stamina point when activating this maneuver to deal double their Strength bonus on the attack instead of their standard Strength bonus.</p>",
+      "summary": "You follow your successful attack with a damaging backswing."
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "14",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "2YOPj6nA": {
+        "text": "Roll the weapon damage dice a second time and add them.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Doublestrike",
+      "attackOptions": {
+        "FSlQooK9": {
+          "any": true,
+          "label": "Stamina: Strength bonus again",
+          "damage": "@abilities.str.mod"
+        }
+      }
+    }
+  }
+}

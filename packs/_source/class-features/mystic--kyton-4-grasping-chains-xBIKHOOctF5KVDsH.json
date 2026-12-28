@@ -1,0 +1,66 @@
+{
+  "_id": "xBIKHOOctF5KVDsH",
+  "_key": "!items!xBIKHOOctF5KVDsH",
+  "name": "Grasping Chains",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5134000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 4th level, chains cover your body and extend from your arms, grasping at the air around you and granting you a +4 bonus on Climb skill checks.</p>\n<p>At 9th level, this bonus increases to +8 and you gain a Climb speed equal to 1/2 your base speed.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "changes": {
+      "Wn07C1CU": {
+        "_id": "Wn07C1CU",
+        "formula": "ifelse(gte(@class.unlevel, 9), 8, 4)",
+        "target": "skill.climb",
+        "type": "untyped"
+      },
+      "W7PrxAoO": {
+        "_id": "W7PrxAoO",
+        "formula": "ifelse(gte(@class.unlevel, 9), floor(@movement.land.base / 2), 0)",
+        "target": "climbSpeed",
+        "type": "base"
+      }
+    },
+    "tags": [
+      "4th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.8B34nWQpFoB3PJzt"
+        ],
+        "not": []
+      }
+    }
+  }
+}

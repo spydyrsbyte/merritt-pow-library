@@ -1,0 +1,80 @@
+{
+  "_id": "1DSj5OCZNdGzF6pE",
+  "_key": "!items!1DSj5OCZNdGzF6pE",
+  "name": "Symbol of Authority",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Zyiy3QcxumEX7dNr",
+  "sort": 1414000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>With a grand gesture, the rajah extends her indomitable will to her allies. Starting at 14th level, a rajah can grant one of her allies the effect of her indomitable class feature for a single Will save against a mind-affecting effect. She can only do so once per round, and activating this ability is a free action that can be taken even if it isn't her turn.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "ODcL7XjQNxmFRr0h": {
+        "_id": "ODcL7XjQNxmFRr0h",
+        "name": "Symbol of Authority",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "unlimited"
+        },
+        "target": {
+          "value": "one ally"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "1",
+            "per": "round"
+          }
+        }
+      }
+    },
+    "scriptCalls": {
+      "1Gqn3Egr": {
+        "_id": "1Gqn3Egr",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "symbolOfAuthority"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Rajah",
+      "use": {
+        "ODcL7XjQNxmFRr0h": {
+          "to": "target",
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.t7n8EyfsDIgBMofC"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

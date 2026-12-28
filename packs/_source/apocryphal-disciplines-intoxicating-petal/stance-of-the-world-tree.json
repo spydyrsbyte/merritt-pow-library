@@ -1,0 +1,124 @@
+{
+  "_id": "v9Fq23FWPyKFxQaA",
+  "_key": "!items!v9Fq23FWPyKFxQaA",
+  "name": "Stance of the World Tree",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "TYvJAsSnSLiEsJ5K",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "intoxicating-petal",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Intoxicating Petal (Stance)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Intoxicating Petal maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>Like the mighty Yggdrasil, your roots reach deep. You gain a bonus to your CMD and saves to resist being moved (such as by the telekinesis spell) equal to your initiator level.</p>\n<p>As a full round action, you may root yourself to the ground and gain DR/- equal to half your initiator level and fast healing equal to your initiation modifier. Moving, involuntarily or not, more than 5 feet per round ends this effect.</p>",
+      "summary": ""
+    },
+    "sources": [
+      {
+        "title": "Apocryphal Disciplines — Intoxicating Petal",
+        "pages": "6",
+        "publisher": "Studio M—"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "full",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "rj8vBJYt41kRNfJc": {
+        "_id": "rj8vBJYt41kRNfJc",
+        "name": "Take root",
+        "activation": {
+          "type": "full",
+          "cost": 1,
+          "unchained": {
+            "type": "action",
+            "cost": 3
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "D6IrLiMg": {
+        "name": "Rooted",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Rooted",
+          "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "description": {
+              "value": "<p>DR [[floor(@initiator/2)]]/- and fast healing [[@initiation]] until you move more than 5 ft.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    },
+    "contextNotes": {
+      "phRxu4IG": {
+        "target": "cmd",
+        "text": "+[[@initiator.level]] to resist being moved"
+      },
+      "BgxWHJTz": {
+        "target": "allSavingThrows",
+        "text": "+[[@initiator.level]] to resist being moved"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Stance_of_the_World_Tree"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "_id": "SnUpiRof18gvBdPi",
+  "_key": "!items!SnUpiRof18gvBdPi",
+  "name": "Blackpowder Prowess",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "gKEo8unJt6ltNzCr",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "blackpowderProwess",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The desperado is a skilled warrior with his chosen firearms and is capable of using them with incredible proficiency. Starting at 5th level, while the desperado maintains a Tempest Gale or Solar Wind stance, he gains a +1 competence bonus on attack rolls, damage rolls, and combat maneuver checks with using firearms. This bonus increases by +1 at 12th level and again at 19th level.</p><p><em>This ability replaces battle prowess.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

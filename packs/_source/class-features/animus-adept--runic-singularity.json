@@ -1,0 +1,52 @@
+{
+  "_id": "8kKbKt5rO0eNDb7C",
+  "_key": "!items!8kKbKt5rO0eNDb7C",
+  "name": "Runic Singularity",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "7DcpxXI1BsH1NCwk",
+  "sort": 506000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 5th level, the animus adept gains the ability to cast a martial glyph against a target within close range as part of the initiation action of a boost or when he changes his stance. In addition, he adds one additional point of animus to his animus pool at the start of each of his turns in a combat.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Animus Adept"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "64-67",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "ymvZOAbMKJLuHcFi": {
+        "target": "effect",
+        "text": "A glyph can be cast as part of initiating a boost or changing stance."
+      }
+    },
+    "scriptCalls": {
+      "LjTJkYEG": {
+        "_id": "LjTJkYEG",
+        "name": "One more animus each turn",
+        "value": "const { animusPoints, setAnimusPoints } = game.modules.get(\"merritt-pow\").api;\nawait setAnimusPoints(actor, animusPoints(actor) + 1);",
+        "category": "merritt-qol-turn-start"
+      }
+    },
+    "tag": "runicSingularity"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Animus_Adept"
+    }
+  }
+}

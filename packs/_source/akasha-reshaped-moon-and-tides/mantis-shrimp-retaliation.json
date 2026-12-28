@@ -1,0 +1,93 @@
+{
+  "_id": "sOAEMXBBIg8n1HCj",
+  "_key": "!items!sOAEMXBBIg8n1HCj",
+  "name": "Mantis Shrimp Retaliation",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "Qu0StDAIZmUkOrPW",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "surging-shark",
+    "level": 7,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Surging Shark (Counter)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Two Surging Shark maneuvers</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>With a swift strike, you anticipate your foe's attack before they even complete it. You may initiate this counter in response to a melee attack. Make a Swim check against the attack roll. If successful, you may make an attack against them before they go through with their attack. If you hit, you deal an additional 4d6 damage and the enemy loses the attack. This counter can be used even against natural 20s.</p>\n<p><strong>Call of the Deep:</strong> This counter works against ranged attacks and your melee attack can reach the attacker regardless of distance. Additionally, if the counter attack hits the target gains the off-balance condition.</p>",
+      "summary": "Make a Swim check, if successful make an attack that deals 4d6 extra damage and negates attack. Can be used against a natural 20."
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Moon and Tides",
+        "pages": "9-10",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "4d6",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "swim",
+      "bonus": ""
+    },
+    "effects": {
+      "NodFCbcE": {
+        "name": "Off-balance",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Off-balance",
+          "img": "icons/skills/melee/shield-block-gray-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Off-balance.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Mantis_Shrimp_Retaliation"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "_id": "vp8J3NixDUE9DWnn",
+  "_key": "!items!vp8J3NixDUE9DWnn",
+  "name": "Dazzling Gambit",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "iN560S1AlZZdkRi0",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "jt5hpPFxyWzrEqnx": {
+        "_id": "jt5hpPFxyWzrEqnx",
+        "name": "Dazzling Gambit",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "tag": "dazzlingGambit",
+    "description": {
+      "value": "<p>Whenever the privateer succeeds on a gambit, he can make an Intimidate check to demoralize all opponents within 30 feet as a free action, even if it isn't his turn.</p>"
+    },
+    "tags": [
+      "Stalker Art"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.archetypes.Item.xPmYqaTFGsxgn6iW"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

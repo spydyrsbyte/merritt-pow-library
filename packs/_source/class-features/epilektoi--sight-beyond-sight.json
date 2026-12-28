@@ -1,0 +1,48 @@
+{
+  "_id": "0yCuGGdd1xMR5FDj",
+  "_key": "!items!0yCuGGdd1xMR5FDj",
+  "name": "Sight Beyond Sight",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "StYFnC7d359oHJjh",
+  "sort": 3016000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "class": "epilektoi",
+    "tags": [
+      "Implacability"
+    ],
+    "description": {
+      "value": "<p><strong>Prerequisites:</strong> Epilektoi level 10th</p>\n<p><strong>Benefit:</strong> The epilektoi gains the benefits of a constant <em>true seeing</em> effect.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "4-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "contextNotes": {
+      "pbRzlx2gYNfocRHG": {
+        "target": "skill.perception",
+        "text": "Constant <em>true seeing</em>."
+      }
+    },
+    "tag": "sightBeyondSight"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Epilektoi_Implacability"
+    }
+  }
+}

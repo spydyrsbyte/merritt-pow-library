@@ -1,0 +1,44 @@
+{
+  "_id": "Sr2rttAo5m642emq",
+  "_key": "!items!Sr2rttAo5m642emq",
+  "name": "Courtly Skill (Perform)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "cEoaeS15ykH0fPvp",
+  "sort": 6049000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "mWcoA7kM": {
+        "_id": "mWcoA7kM",
+        "formula": "ifelse(gte(@class.unlevel, 12), 3, 2)",
+        "target": "skill.perform",
+        "type": "untyped"
+      }
+    },
+    "tag": "courtlySkillPerform",
+    "description": {
+      "value": "<p>Bonus on Perform checks from Warrior of the Court.</p>"
+    },
+    "tags": [
+      "Warrior of the Court"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

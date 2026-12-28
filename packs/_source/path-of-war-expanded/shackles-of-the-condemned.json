@@ -1,0 +1,98 @@
+{
+  "_id": "FSkATmHZCfpAAnd9",
+  "_key": "!items!FSkATmHZCfpAAnd9",
+  "name": "Shackles of the Condemned",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "TbWeWUeS1PJpvqJe",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "eternal-guardian",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [
+      "Curse"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Eternal Guardian (Strike) [Curse]</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Eternal Guardian maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>Your strike binds your target, summoning cursed manacles that bind both you and your enemy to a single fate. Make a melee attack. If it hits, it deals weapon damage as normal plus an additional 5d6 points of damage, and the target becomes Cursed and entangled for a number of rounds equal to your initiator level. While under the effect of this maneuver, the target cannot move further than 30 feet away from you, even by teleportation effects. You or your target can pull on the chain as a trip or drag attempt as an attack action without provoking attacks of opportunity. You gain a +4 bonus on combat maneuver checks and to your CMD when making these attempts or having them made against you.</p>\n<p>If the target begins and ends its turn adjacent to you, it can make a Will save (DC 15 + your initiation modifier) to end the effects of this strike. If you move further than 30 feet away from the target, the curse is broken and the effects of this strike end. You can end the effects of this strike as a free action, and it ends automatically if you are knocked unconscious or killed.</p>",
+      "summary": "Your attack deals +5d6 damage and you shackle yourself to your target with supernatural chains, entangling them."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "126",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "5d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "adjacent at the start and end of its turn: ends the effect"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "gTkEUIuJ": {
+        "name": "Cursed and entangled",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Cursed and entangled",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiator",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Cursed. Cannot move further than 30 ft. from the initiator.</p>"
+            },
+            "conditions": [
+              "entangled"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Shackles_of_the_Condemned"
+    }
+  }
+}

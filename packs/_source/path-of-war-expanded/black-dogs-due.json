@@ -1,0 +1,101 @@
+{
+  "_id": "F4PD3H7YVvLuA7ck",
+  "_key": "!items!F4PD3H7YVvLuA7ck",
+  "name": "Black Dog's Due",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "d19tJnpWcrM9RzC3",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "cursed-razor",
+    "level": 7,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Cursed Razor (Strike)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Three Cursed Razor maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>You strike a distracted foe, bringing swift death with the edge of your blade. Make a melee attack. If it hits, it deals weapon damage as normal plus an additional 8d6 points of damage, and the target must succeed at a Reflex save (DC 17 + your initiation modifier) or be knocked prone. If the target is flanked (either by you or by other creatures), this strike's additional damage increases to 12d6.</p>",
+      "summary": "Your melee attack deals +8d6 damage and may knock the target prone. This strike deals an additional +4d6 damage against flanked creatures."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "112-113",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "8d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "ref",
+        "dc": "",
+        "description": "negates prone"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "EOenGsTH": {
+        "name": "Prone",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Prone (Black Dog's Due)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "conditions": [
+              "prone"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Black_Dog's_Due",
+      "attackOptions": {
+        "WDsR1G1N": {
+          "any": true,
+          "label": "Target flanked",
+          "dice": {
+            "count": "4",
+            "size": "6"
+          }
+        }
+      }
+    }
+  }
+}

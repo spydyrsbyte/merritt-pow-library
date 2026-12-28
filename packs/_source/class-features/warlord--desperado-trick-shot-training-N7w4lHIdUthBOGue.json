@@ -1,0 +1,44 @@
+{
+  "_id": "N7w4lHIdUthBOGue",
+  "_key": "!items!N7w4lHIdUthBOGue",
+  "name": "Trick Shot Training",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "gKEo8unJt6ltNzCr",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "trickShotTraining",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>A desperado adds Tempest Gale to his list of available disciplines and gains Sleight of Hand as a class skill.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

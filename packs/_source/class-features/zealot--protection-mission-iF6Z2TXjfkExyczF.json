@@ -1,0 +1,56 @@
+{
+  "_id": "iF6Z2TXjfkExyczF",
+  "_key": "!items!iF6Z2TXjfkExyczF",
+  "name": "Protection Mission",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "nstySrj5J6Qd9QHH",
+  "sort": 6042000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "protectionMission",
+    "description": {
+      "value": "<p>The zealot's mission. It gives Living Bastion at 4th level and Unbreakable Fortress at 8th level.</p>"
+    },
+    "tags": [
+      "Mission",
+      "Mission (Zealot)"
+    ],
+    "links": {
+      "supplements": [
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.HOO8j3GVUDunBO9b",
+          "level": 4,
+          "name": "Living Bastion"
+        },
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.HzxuGCEaQ10pNPLx",
+          "level": 8,
+          "name": "Unbreakable Fortress"
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

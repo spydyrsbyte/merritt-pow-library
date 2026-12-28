@@ -1,0 +1,39 @@
+{
+  "_id": "gfeZGeNb5hKUXgxa",
+  "_key": "!items!gfeZGeNb5hKUXgxa",
+  "name": "Mantle of Pain",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "q9AtKwTZqtuFDF9j",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "mantleOfPain",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 11th level, the excruciator learns to share the fruits of their suffering with those around them. Any creatures within the excruciator's collective or affected by their aegis share the benefits of any essence invested in the Cosmic Agony class feature.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,147 @@
+{
+  "_id": "nC9Uh0zZVkYz6EEG",
+  "_key": "!items!nC9Uh0zZVkYz6EEG",
+  "name": "Trapping Jaws",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "SaRA8kMa0cUEmcoG",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "brutal-crocodile",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Brutal Crocodile (Counter)</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> One Brutal Crocodile Maneuver</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Melee</p>\n<p><strong>Target</strong> Attacking Creature</p>\n<p><strong>Duration</strong> Initiated grapple</p>\n<hr>\n<p>You snag your opponent in the midst of their attack, refusing to let go. When a creature makes a melee attack roll against you, you may initiate this counter to make a grapple check against the target. On a success, the creature's attack is negated, and you begin grappling the target. While grappling the creature, you deal 2d6 points of damage each round that you maintain the grapple (this stacks with any damage you may deal with constrict).</p>",
+      "summary": "Interrupt melee attack and initiate grapple with target, deal 2d6 damage every time you maintain a grapple against them"
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "62",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "Zf1Dz0AATPAQv2WC": {
+        "_id": "Zf1Dz0AATPAQv2WC",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "mcman",
+        "maneuverType": "grapple",
+        "range": {
+          "units": "melee"
+        },
+        "target": {
+          "value": "Attacking Creature"
+        },
+        "duration": {
+          "units": "seeText"
+        }
+      },
+      "F8TFmzrd9iMBYf0H": {
+        "_id": "F8TFmzrd9iMBYf0H",
+        "name": "Maintain grapple",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "damage": {
+          "parts": [
+            {
+              "formula": "2d6",
+              "types": [
+                "untyped"
+              ]
+            }
+          ]
+        },
+        "range": {
+          "units": "melee"
+        },
+        "target": {
+          "value": "Attacking Creature"
+        },
+        "duration": {
+          "units": "seeText"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "6JvbkQNY": {
+        "name": "Grappled",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Grappled (Trapping Jaws)",
+          "img": "icons/skills/melee/shield-block-gray-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "conditions": [
+              "grappled"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Trapping_Jaws"
+    }
+  }
+}

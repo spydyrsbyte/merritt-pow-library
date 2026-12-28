@@ -1,0 +1,157 @@
+{
+  "_id": "7Dsu4CCnf7wfZOp1",
+  "_key": "!items!7Dsu4CCnf7wfZOp1",
+  "name": "Adamant Will",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "tJX3JozhJy3RlEeE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "sleeping-goddess",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sleeping Goddess (Counter)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal and 60 ft. (see text)</p>\n<p><strong>Target</strong> You and one ally (see text)</p>\n<p><strong>Duration</strong> 1 round (see text)</p>\n<hr>\n<p>Though armor can be pierced and shields can be broken, your will remains a final bastion, and those who witness this resolution of mind can be inspired to cultivate it within themselves. You can initiate this counter in response to a melee or ranged attack being made against you. You gain a +4 insight bonus to your AC against that attack, potentially causing it to miss. In addition, one of your allies within 60 feet gains a +4 insight bonus to their AC against the next attack made against them for one round.</p>\n<p><strong>Augment:</strong> You can augment this maneuver in one or more of the following ways:</p>\n<ul><li>For every power point you spend, the insight bonus to you and your ally's AC increases by +1.</li><li>For every 3 power points you spend, this counter lasts an additional round. If you augment this counter in this way, the bonus to your ally's AC applies against every attack made against that ally during the duration, rather than only the next attack.</li></ul>",
+      "summary": "You and one ally gain a +4 insight bonus to your ACs."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "156",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "tdyhoTQx44kRgTHH": {
+        "_id": "tdyhoTQx44kRgTHH",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You and one ally (see text)"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "7AjJmeAz": {
+        "name": "Adamant Will, this turn",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Adamant Will",
+          "img": "icons/skills/melee/shield-block-gray-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "turn",
+              "end": "turnEnd"
+            },
+            "changes": {
+              "nsI7QAyz": {
+                "_id": "nsI7QAyz",
+                "formula": "4",
+                "target": "ac",
+                "type": "insight"
+              }
+            }
+          },
+          "flags": {}
+        }
+      },
+      "zB8ig4hr": {
+        "name": "Ally: +4 armor class",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Ally: +4 armor class",
+          "img": "icons/skills/melee/shield-block-gray-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "changes": {
+              "oxYt0vzi": {
+                "_id": "oxYt0vzi",
+                "formula": "4",
+                "target": "ac",
+                "type": "insight"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "6gzHOPXj": {
+        "text": "Power points: +1 per point.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Adamant_Will"
+    }
+  }
+}

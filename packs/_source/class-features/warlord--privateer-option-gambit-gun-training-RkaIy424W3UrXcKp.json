@@ -1,0 +1,68 @@
+{
+  "_id": "RkaIy424W3UrXcKp",
+  "_key": "!items!RkaIy424W3UrXcKp",
+  "name": "Gun Training",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "vHWKBSjla4qeG7Jq",
+  "sort": 6008000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "gunTraining",
+    "description": {
+      "value": "<p>The privateer gains Amateur Gunslinger as a bonus feat, even if he does not meet the prerequisites. He uses his privateer initiation modifier instead of his Wisdom modifier to determine the maximum amount of grit points he can have. In addition, the privateer gains a grit feat of his choice as a bonus feat. He must meet the prerequisites for this feat as normal. If the privateer already has grit from another ability, he gains Extra Grit as a bonus feat instead of Amateur Gunslinger, as normal (he can use his privateer initiation modifier instead of his Wisdom modifier if he so wishes).</p>"
+    },
+    "tags": [
+      "Gambit"
+    ],
+    "links": {
+      "supplements": [
+        {
+          "uuid": "Compendium.pf1.feats.Item.nxfb1Cxl628nYR3L"
+        },
+        {
+          "uuid": "Compendium.pf1.feats.Item.dahncmkl8bFmFlmi"
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.archetypes.Item.bOaJCSQlQ3eSc3fj"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

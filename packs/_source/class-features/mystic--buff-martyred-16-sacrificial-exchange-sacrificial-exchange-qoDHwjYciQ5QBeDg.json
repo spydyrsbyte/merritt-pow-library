@@ -1,0 +1,31 @@
+{
+  "_id": "qoDHwjYciQ5QBeDg",
+  "_key": "!items!qoDHwjYciQ5QBeDg",
+  "name": "Sacrificial Exchange",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5152000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p>Penalty to Armor Class.</p>"
+    },
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "6IGaouWu": {
+        "_id": "6IGaouWu",
+        "formula": "-2 - 2 * gte(@item.level, 20)",
+        "target": "ac",
+        "type": "untyped"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

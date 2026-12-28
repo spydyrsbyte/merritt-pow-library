@@ -1,0 +1,30 @@
+{
+  "_id": "iTzYEMDbLqE1FKIf",
+  "_key": "!items!iTzYEMDbLqE1FKIf",
+  "name": "Rallying Presence",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U0EWqhojOpVLboqG",
+  "sort": 6042000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "perm"
+    },
+    "contextNotes": {
+      "QDIjhr2zG0tbtwh4": {
+        "target": "will",
+        "text": "+[[@item.level]] morale bonus against fear, death and compulsion effects."
+      }
+    },
+    "tag": "rallyingPresenceAllyBuff",
+    "description": {
+      "value": "<p>Given by a warlord within 30 feet.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,39 @@
+{
+  "_id": "DAODnhyaKxrvKzhY",
+  "_key": "!items!DAODnhyaKxrvKzhY",
+  "name": "Avenging",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "05R8EDIqOFxgdOdw",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "Upm3Blqz4m6ldS13": {
+        "target": "attack",
+        "text": "Avenging: +[[1 + floor(@class.unlevel / 5)]] insight, doubled when confirming critical hits from 10th level"
+      }
+    },
+    "tag": "avenging",
+    "description": {
+      "value": "<p>This judgment spurs the judge to seek justice, granting a +1 insight bonus on all attack rolls. This bonus increases by +1 for every five judge levels he possesses. At 10th level, this bonus is doubled on all attack rolls made to confirm critical hits.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,51 @@
+{
+  "_id": "dvxb97lH8bWrsctv",
+  "_key": "!items!dvxb97lH8bWrsctv",
+  "name": "Maneuvers (Mystic)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>A mystic begins her career with knowledge of seven martial maneuvers. The disciplines available to her are Elemental Flux, Mithral Current, Riven Hourglass, Shattered Mirror, Solar Wind, and Veiled Moon.</p>\n<p>Once the mystic knows a maneuver, she must ready it before she can use it (see Maneuvers Readied). A maneuver usable by mystics is considered an extraordinary ability unless otherwise noted in it or its discipline's description. A mystic's maneuvers are not affected by spell resistance, and she does not provoke attacks of opportunity when she initiates one.</p>\n<p>The mystic learns additional maneuvers at higher levels, as indicated on Table: Mystic. A mystic must meet a maneuver's prerequisite to learn it. See Systems and Use for more details on how maneuvers are used.</p>\n<p>Upon reaching initiator level 4th, and at every even numbered initiator level thereafter (6th, 8th, 10th, and so on), the mystic can choose to learn a new maneuver in place of one she already knows. In effect, she loses the old maneuver in exchange for the new one. She can choose a new maneuver of any level she likes, as long as she observes the restriction on the highest-level maneuvers she knows; the mystic need not replace the old maneuver with a maneuver of the same level. She can swap only a single maneuver at any given level. A mystic's initiation modifier is Wisdom.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "9-15",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Mystic",
+      "disciplines": {
+        "list": [
+          "elemental-flux",
+          "mithral-current",
+          "riven-hourglass",
+          "shattered-mirror",
+          "solar-wind",
+          "veiled-moon"
+        ]
+      }
+    }
+  }
+}

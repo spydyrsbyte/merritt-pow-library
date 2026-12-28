@@ -1,0 +1,95 @@
+{
+  "_id": "XHn1ytVOSdVFVhJ9",
+  "_key": "!items!XHn1ytVOSdVFVhJ9",
+  "name": "Healer's Bane",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "dpmL6rIAEca3V1xs",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "radiant-dawn",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Radiant Dawn (Counter)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Close (25 ft. + 5 ft./2 levels)</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>Made to combat other practitioners of the Radiant Dawn discipline, this maneuver hijacks healing for one’s own purpose. You may initiate this counter in response to a target within range healing hit point damage. The target must make a will save (DC 12 + initiation modifier) or have their healing stolen. Instead of the target (and any other creatures aﬀected by that instance of the eﬀect) being healed, you draw the total amount of healing done into a pool, and may redistribute this pool of healing to allies within close range (25 feet + 5 feet per 2 initiator levels), divided as you choose between you and your allies. Targets that would have been healed by the healing then take damage equal to half of the healing stolen.</p>\n<p><strong>Essence:</strong> Each point of essence invested into this counter increases the DC by 2, and the healing and damage done by your initiation modifier.</p>",
+      "summary": "Steal healing from others, dealing damage in the process."
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "24",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "S977fNYUchi9pE7E": {
+        "_id": "S977fNYUchi9pE7E",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "save",
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "One creature"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "save": {
+          "type": "will",
+          "dc": "@initiator.dc",
+          "description": "negates"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Healer's_Bane"
+    }
+  }
+}

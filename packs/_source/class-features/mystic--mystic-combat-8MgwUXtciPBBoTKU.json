@@ -1,0 +1,110 @@
+{
+  "_id": "8MgwUXtciPBBoTKU",
+  "_key": "!items!8MgwUXtciPBBoTKU",
+  "name": "Mystic Combat",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 5209000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "tag": "mysticCombat",
+    "description": {
+      "value": "<p>An aurora soul learns how to passively channel animus through her body, increasing the strength of her bare-handed blows. An aurora soul's unarmed strike is treated as both a manufactured weapon and a natural weapon for the purpose of spells and effects that enhance or improve either manufactured weapons or natural weapons. In addition, she gains the following benefits:</p><ul><li>At 1st level, an aurora soul gains Improved Unarmed Strike as a bonus feat.</li><li>At 3rd level, an aurora soul gains Greater Unarmed Strike as a bonus feat, even if she does not meet the prerequisites.</li><li>Starting at 7th level, an aurora soul adds her aurora soul initiation modifier as a bonus on damage rolls with unarmed strikes, and her unarmed strikes are treated as magic weapons for the purpose of overcoming damage reduction.</li><li>Starting at 12th level, an aurora soul adds her aurora soul initiation modifier as an insight bonus to combat maneuver checks and to her combat maneuver defense when fighting unarmed.</li><li>Starting at 17th level, an aurora soul adds her aurora soul initiation modifier as an insight bonus on critical confirmation rolls made with unarmed strikes.</li></ul><p>This ability replaces bonus feats.</p>"
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "26",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "CXrgDzYhLIaWTCjo": {
+        "_id": "CXrgDzYhLIaWTCjo",
+        "sort": 0,
+        "name": "Unarmed Strike",
+        "activation": {
+          "type": "attack"
+        },
+        "actionType": "mwak",
+        "range": {
+          "units": "melee"
+        },
+        "ability": {
+          "attack": "str",
+          "damage": "str",
+          "critRange": 20,
+          "critMult": 2
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, ifelse(gte(@class.unlevel, 3), ifelse(gte(@attributes.hd.total, 10), 10, 8), 3), @size)",
+              "types": [
+                "bludgeoning"
+              ]
+            }
+          ]
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "changes": {
+      "mzwNwNGD": {
+        "_id": "mzwNwNGD",
+        "formula": "gte(@class.unlevel, 12) * lte(@armor.type, 1) * eq(@shield.type, 0) * eq(@attributes.encumbrance.level, 0) * max(0, @abilities.wis.mod)",
+        "target": "cmb",
+        "type": "insight"
+      },
+      "GlEs3I6J": {
+        "_id": "GlEs3I6J",
+        "formula": "gte(@class.unlevel, 12) * lte(@armor.type, 1) * eq(@shield.type, 0) * eq(@attributes.encumbrance.level, 0) * max(0, @abilities.wis.mod)",
+        "target": "cmd",
+        "type": "insight"
+      },
+      "fATYD3Jc": {
+        "_id": "fATYD3Jc",
+        "formula": "gte(@class.unlevel, 17) * lte(@armor.type, 1) * eq(@shield.type, 0) * eq(@attributes.encumbrance.level, 0) * max(0, @abilities.wis.mod)",
+        "target": "critConfirm",
+        "type": "insight"
+      }
+    },
+    "scriptCalls": {
+      "xA6LYFf5": {
+        "_id": "xA6LYFf5",
+        "name": "Unarmed damage",
+        "value": "const { system } = usedItem;\nconst unarmed = usedItem === item || [...(system.baseTypes ?? [])].includes(\"Unarmed Strike\") || /unarmed/i.test(usedItem.name);\nconst { armor, shield, attributes } = rollData;\nconst bonus = actor.system.abilities.wis.mod;\nif (!unarmed || armor.type > 1 || shield.type > 0 || attributes.encumbrance.level > 0 || (item.$meta.class?.system.level ?? 0) < 7 || bonus < 1) return;\nchanges.push(new pf1.models.components.MetaChange({ formula: String(bonus), operator: \"add\", target: \"damage\", type: \"untyped\", value: bonus, flavor: item.name }));",
+        "category": "merritt-qol-damage"
+      },
+      "lqCqwyDD": {
+        "_id": "lqCqwyDD",
+        "name": "Confirmation with unarmed strikes",
+        "value": "const [used, , , { changes }] = args;\nconst { system, name } = used.item;\nif (used.item === item || [...(system.baseTypes ?? [])].includes(\"Unarmed Strike\") || /unarmed/i.test(name)) return;\nconst own = changes.findIndex((change) => change.target === \"critConfirm\" && change.parent === item);\nif (own >= 0) changes.splice(own, 1);",
+        "category": "merritt-qol-custom"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "scriptHooks": {
+        "lqCqwyDD": {
+          "hook": "pf1.action.attack.configure",
+          "runOn": "user"
+        }
+      }
+    }
+  }
+}

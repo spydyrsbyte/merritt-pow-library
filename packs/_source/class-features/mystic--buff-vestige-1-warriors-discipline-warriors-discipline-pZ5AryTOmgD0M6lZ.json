@@ -1,0 +1,25 @@
+{
+  "_id": "pZ5AryTOmgD0M6lZ",
+  "_key": "!items!pZ5AryTOmgD0M6lZ",
+  "name": "Warrior's Discipline",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5014000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p>Morale bonuses from the bloodrage are halved, and Intelligence and Charisma-based skills and patience or concentration are possible.</p>"
+    },
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

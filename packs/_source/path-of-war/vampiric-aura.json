@@ -1,0 +1,116 @@
+{
+  "_id": "maL0OTdOnXoCNQdr",
+  "_key": "!items!maL0OTdOnXoCNQdr",
+  "name": "Vampiric Aura",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "QG3cbad7TCgy4C7Q",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "black-seraph",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [
+      "Evil"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Black Seraph (Stance) [Evil]</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Black Seraph maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> 20-ft radius centered on the initiator</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>By opening one's self to the eternal hunger of the darkness that resides with the disciple, he may use himself as a filter for the life energies that feed this dark urge. At the end of the disciple's turn, he inflicts 2d6 points of profane damage on all living creatures within his 20-ft aura, gaining a like amount of temporary hit points. These temporary hit points persist until the end of the encounter, the initiator leaves this stance, or until they are lost. If an initiator already has a pool of temporary hit points from this stance, when it subsequently grants him new temporary hit points he either replaces his current pool with the new number or retains his current pool, whichever is greater. The initiator may exclude a number of allies from this damage equal to initiation modifier.</p>",
+      "summary": "20 ft radius aura which deals 2d6 profane damage to all within it and heals a like amount to the initiator."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "56",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "a7M8lJ8p3nVeUuDF": {
+        "_id": "a7M8lJ8p3nVeUuDF",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "damage": {
+          "parts": [
+            {
+              "formula": "2d6",
+              "types": [
+                "profane"
+              ]
+            }
+          ]
+        },
+        "areaTemplate": {
+          "type": "circle",
+          "size": "20",
+          "origin": {
+            "self": true
+          }
+        },
+        "range": {
+          "units": "ft",
+          "value": "20"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "5eDTNJ7w": {
+        "text": "You gain temporary hit points equal to the damage dealt",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Vampiric_Aura"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "_id": "UqCoD0H48VptWEVJ",
+  "_key": "!items!UqCoD0H48VptWEVJ",
+  "name": "Sorcerous Deception",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FAwVhvMnE2conGzA",
+  "sort": 710000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "sp",
+    "description": {
+      "value": "<p>Having become adept at concealing the malice within, the harbinger develops the ability to allay the suspicions of those who investigate her with magic. At 7th level, a harbinger can use <em>magic aura </em>as a spell-like ability at will, with a caster level equal to her harbinger level. She may only target items and objects she is attending, carrying, wearing, or wielding.</p>\n<p>@UUID[Compendium.pf1.spells.Item.l01ajd0m4xgwq3fd]{Magic Aura}</p>"
+    },
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "FvM8FITZNSOB67Hf": {
+        "_id": "FvM8FITZNSOB67Hf",
+        "name": "Magic Aura",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "value": "@class.unlevel",
+          "units": "day"
+        },
+        "range": {
+          "units": "touch"
+        },
+        "target": {
+          "value": "one object attended, carried, worn or wielded, weighing up to 5 lbs./level"
+        },
+        "notes": {
+          "effect": [
+            "Caster level [[@class.unlevel]]"
+          ]
+        }
+      }
+    },
+    "tag": "sorcerousDeception"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Harbinger"
+    }
+  }
+}

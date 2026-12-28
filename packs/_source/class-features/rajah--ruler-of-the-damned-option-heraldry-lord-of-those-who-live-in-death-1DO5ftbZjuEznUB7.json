@@ -1,0 +1,79 @@
+{
+  "_id": "1DO5ftbZjuEznUB7",
+  "_key": "!items!1DO5ftbZjuEznUB7",
+  "name": "Lord of Those Who Live in Death",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "xiE2Ex8cBN1Ioqab",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "99I1vZu5zJuWooUY": {
+        "_id": "99I1vZu5zJuWooUY",
+        "name": "Lord of Those Who Live in Death",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "actionType": "save",
+        "save": {
+          "type": "will",
+          "dc": "10 + floor(@class.unlevel / 2) + @initiation",
+          "description": "negates"
+        },
+        "duration": {
+          "value": "24",
+          "units": "hour"
+        }
+      }
+    },
+    "tag": "lordOfThoseWhoLiveInDeath",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>Benefit: As a standard action you can attempt to bend undead creatures within 30 feet of you to your will. Each undead creature within 30 feet must make a Will saving throw (DC 10 + 1/2 your rajah level + your initiation modifier). Undead creatures that fail this saving throw fall under your control, obeying your command to the best of your ability as if under the effects of control undead. Intelligent undead who succeed on this saving throw are immune to further attempts to control them by you for 24 hours, and intelligent undead who fail their saving throws against this ability may make a new saving throw every 24 hours, ending the effect and gaining immunity to further attempts by you for 24 hours on a successful save. You can control any number of undead using this ability, so long as their total Hit Dice do not exceed your rajah level. If an undead creature is under the control of another creature, you must make an opposed Charisma check whenever your orders conflict.</p><p>Special: If you have the Walk Freely Among The Dead heraldry, using this ability against a mindless undead creature does not count as threatening them and will not cause them to attack you.</p>"
+    },
+    "tags": [
+      "Heraldry"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.archetypes.Item.xIJI82m6aT83T6qr"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

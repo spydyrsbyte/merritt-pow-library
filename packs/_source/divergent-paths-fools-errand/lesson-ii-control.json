@@ -1,0 +1,144 @@
+{
+  "_id": "GxKXxLCGkJHNdIpd",
+  "_key": "!items!GxKXxLCGkJHNdIpd",
+  "name": "Lesson II: Control",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "MqX9J6X0ARzAkfTU",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "fools-errand",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [
+      "Lock"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Fool's Errand (Stance) [Lock]</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>The second important lesson you learned was to understand and tightly grasp the flow of combat to negate the movements of your enemies. When you damage an adjacent creature with an unarmed strike while maintaining this stance, you may make a lock attempt against that creature. In addition, creatures you have locked take a –2 penalty on attack rolls against creatures other than you. This penalty increases by –1 for every four initiator levels you possess.</p>",
+      "summary": "Your unarmed strikes lock the target, and locked creatures take a scaling penalty on attack rolls against creatures other than you."
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Fool's Errand",
+        "pages": "5",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "3fl41U0BM2WoQVZc": {
+        "_id": "3fl41U0BM2WoQVZc",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "wARwiPZD": {
+        "name": "Locked",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Locked",
+          "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "description": {
+              "value": "<p>Locked.</p>"
+            }
+          },
+          "flags": {}
+        }
+      },
+      "Hk4KEi3i": {
+        "name": "Locked: penalty against others",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Locked: penalty against others",
+          "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "changes": {
+              "uZDdYMfb": {
+                "_id": "uZDdYMfb",
+                "formula": "-(2+floor(@initiator/4))",
+                "target": "attack",
+                "type": "untyped"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Lesson_II%3A_Control"
+    }
+  }
+}

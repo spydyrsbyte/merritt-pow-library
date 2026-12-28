@@ -1,0 +1,66 @@
+{
+  "_id": "iHFx9MoVtrc1HlMj",
+  "_key": "!items!iHFx9MoVtrc1HlMj",
+  "name": "Gift of the Ancients",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 4th level, you gain a +2 resistance bonus on saving throws against gaze attacks and to resist poison. You also gain a +2 competence bonus on Perception checks.</p>\n<p>At 8th level, these bonuses increase by 2.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "changes": {
+      "n8bLaqdZ": {
+        "_id": "n8bLaqdZ",
+        "formula": "ifelse(gte(@class.unlevel, 8), 4, 2)",
+        "target": "skill.perception",
+        "type": "competence"
+      }
+    },
+    "contextNotes": {
+      "OA6JlZaF781pHnZB": {
+        "target": "allSavingThrows",
+        "text": "+[[ifelse(gte(@class.unlevel, 8), 4, 2)]] resistance bonus against gaze attacks and poison."
+      }
+    },
+    "tags": [
+      "4th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.q5psc0WaQb9uSrat"
+        ],
+        "not": []
+      }
+    }
+  }
+}

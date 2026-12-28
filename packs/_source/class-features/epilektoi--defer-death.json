@@ -1,0 +1,74 @@
+{
+  "_id": "PUBSG7xFvGbjrjk3",
+  "_key": "!items!PUBSG7xFvGbjrjk3",
+  "name": "Defer Death",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "StYFnC7d359oHJjh",
+  "sort": 3005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "class": "epilektoi",
+    "tags": [
+      "Implacability"
+    ],
+    "description": {
+      "value": "<p><strong>Prerequisites:</strong> Epilektoi level 6th</p>\n<p><strong>Benefit:</strong> Once per day, the epilektoi may defer their own death. If they would be killed by hit point damage, they may continue acting as though not dead for a number of rounds equal to their initiation modifier (minimum 1). Continue tracking damage taken and healed. If, at the end of this ability, the epilektoi's negative hit points are low enough that they would die, they die.</p>\n<p><strong>Special:</strong> This implacability may be taken more than once. Each time, the epilektoi gains another daily use of this ability.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "4-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "flags": {
+      "dictionary": {
+        "times": 1
+      }
+    },
+    "uses": {
+      "per": "day",
+      "value": 1,
+      "maxFormula": "@item.dFlags.times"
+    },
+    "actions": {
+      "zvGwgg648TakHJgk": {
+        "_id": "zvGwgg648TakHJgk",
+        "name": "Defer Death",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "duration": {
+          "value": "max(1, @abilities.wis.mod)",
+          "units": "round"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    },
+    "tag": "deferDeath"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Epilektoi_Implacability"
+    }
+  }
+}

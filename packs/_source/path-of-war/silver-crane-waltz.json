@@ -1,0 +1,112 @@
+{
+  "_id": "WeLIM1s5zKflfWXs",
+  "_key": "!items!WeLIM1s5zKflfWXs",
+  "name": "Silver Crane Waltz",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "iwE1L75BbfIrvEjm",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "silver-crane",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [
+      "Good"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Silver Crane (Stance) [Good]</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>The divine vantage point of the celestial realms infuses the mind of the disciple, granting him momentary flickers of foresight. A faint, ghostly image of wings is visible around the disciple but vanishes when he is looked upon directly. The initiator gains a +4 insight bonus to initiative checks if he is in this stance before combat begins, and a +2 insight bonus to Reflex saves and to AC. These bonuses increase by an additional +1 every eight levels after 1st level.</p>",
+      "summary": "Gain a +4 bonus to initiative checks and +2 to Reflex saves and to AC, increasing every eight levels."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "90",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "rKGQ4QFi7ZvYcM3S": {
+        "_id": "rKGQ4QFi7ZvYcM3S",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "changes": {
+      "rNXHs0RE": {
+        "_id": "rNXHs0RE",
+        "formula": "4+floor((@initiator.level-1)/8)",
+        "target": "init",
+        "type": "insight"
+      },
+      "Oiw45dkK": {
+        "_id": "Oiw45dkK",
+        "formula": "2+floor((@initiator.level-1)/8)",
+        "target": "ref",
+        "type": "insight"
+      },
+      "xxahWE28": {
+        "_id": "xxahWE28",
+        "formula": "2+floor((@initiator.level-1)/8)",
+        "target": "ac",
+        "type": "insight"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Silver_Crane_Waltz"
+    }
+  }
+}

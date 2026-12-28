@@ -1,0 +1,56 @@
+{
+  "_id": "fD6dgmea4mVDFwjZ",
+  "_key": "!items!fD6dgmea4mVDFwjZ",
+  "name": "Face Changer",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "X96OD09ELoWLiaVp",
+  "sort": 6054000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "actions": {
+      "GlsozKASWhFJHwLv": {
+        "_id": "GlsozKASWhFJHwLv",
+        "name": "Change Appearance",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The parasite gains the ability to change their appearance at will as per alter self, save that the parasite does not gain any new abilities or changes to ability scores.</p>"
+    },
+    "tag": "faceChanger",
+    "tags": [
+      "Mutation"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

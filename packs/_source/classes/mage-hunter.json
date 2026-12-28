@@ -1,0 +1,206 @@
+{
+  "_id": "3WJh1DyhzaP03iyo",
+  "_key": "!items!3WJh1DyhzaP03iyo",
+  "name": "Mage Hunter",
+  "type": "class",
+  "img": "icons/skills/melee/weapons-crossed-swords-black-gray.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "prestige",
+    "tag": "mageHunter",
+    "hd": 8,
+    "bab": "med",
+    "skillsPerLevel": 4,
+    "savingThrows": {
+      "fort": {
+        "value": "low"
+      },
+      "ref": {
+        "value": "high"
+      },
+      "will": {
+        "value": "low"
+      }
+    },
+    "classSkills": [
+      "acrobatics",
+      "bluff",
+      "climb",
+      "craft",
+      "disguise",
+      "escapeArtist",
+      "heal",
+      "knowledge.arcana",
+      "perception",
+      "spellcraft",
+      "stealth",
+      "useMagicDevice"
+    ],
+    "description": {
+      "value": "<p>The path of the mage hunter is a dangerous one, combining skill at arms and stealth with a brand of sorcery that serves a singular purpose: slaying mages. Mage hunters come from a long history of those who both protect and slay wizards, serving as assassins, bodyguards, and champions in many events of ancient wizard kingdoms in days gone by. In current times, it is a rare practice that is both dangerous and in high demand by those in the know, with the deadly mage hunter selling his skills for the wealthiest purse. Some are not without honor, but if one thing unites all present day mage hunters it is their devotion to their profession and the power and respect it affords them.</p>\n<p>Mage hunters hail from a number of different classes, but all share the ability to initiate martial maneuvers and they must have base knowledge in both combat and in stealth skills. Lastly, all mage hunters must learn from either a mentor or an ancient grimoire known as the <em>Grimoire Serpentis Ferra</em> to learn their highly prized skills. All mage hunters learn sorcerous arts that aid them in their missions through ancient meditative practices, martial tradition, and mystical trials passed down by masters to students or from copies of the <em>Grimoire Serpentis Ferra</em> itself.</p>\n<p><strong>Hit Die: </strong>d8</p>\n<p><strong>Requirements:</strong></p>\n<ul><li><strong>Base Attack Bonus: </strong>+3</li><li><strong>Skills: </strong>Acrobatics 2 ranks, Heal 2 ranks, Spellcraft 5 ranks, Stealth 2 ranks</li><li><strong>Feats: </strong> Improved Initiative, Step Up</li><li><strong>Languages: </strong>Draconic</li><li><strong>Maneuvers: </strong>Ability to use 2nd level maneuvers, including at least one strike and one stance.</li><li><strong>Special: </strong>Must read the <em>Grimoire Serpentis Ferra</em>, or study with a willing instructor who has done so. Reading the <em>Grimoire</em> requires one full week of uninterrupted study, and the ability to read Draconic. Learning from a willing instructor requires four weeks of training.</li></ul>\n<p><strong>Class Skills: </strong>The mage hunter’s class skills (and the key ability for each skill) are Acrobatics (Dex), Bluff (Cha), Climb (Str), Craft (Int), Disguise (Cha), Escape Artist (Dex), Heal (Wis), Knowledge (arcana) (Int), Knowledge (martial) (Int), Perception (Wis), Spellcraft (Int), Stealth (Dex), and Use Magic Device (Cha).</p>\n<p><strong>Skill Points per level: </strong>4 + Int modifier</p>\n<p>All of the following are class features of the mage hunter.</p><h3>Weapon and Armor Proficiency</h3><p>Mage hunters gain no additional weapon or armor proficiencies.</p>"
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "146-149",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "links": {
+      "supplements": [
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.5Mprj0ucjbyqJKal"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.GcMwRCCEwWehh0oI"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.M1BsUOppm4HFWxCb"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.3KYWLDaI7OeSMa8R"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.c1TlHfAUuICSkZJ8"
+        },
+        {
+          "level": 2,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.77Oswwajltrmvt4w"
+        },
+        {
+          "level": 3,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.yRjUAoMyudQAB3Hx"
+        },
+        {
+          "level": 4,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.4pszfv4HHPNG0RKI"
+        },
+        {
+          "level": 5,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.HjjB6qTJ81HfJ45T"
+        },
+        {
+          "level": 6,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.bQmYgWMien8RjKNL"
+        },
+        {
+          "level": 7,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.uWuvZDSjIVr8TK8Y"
+        },
+        {
+          "level": 9,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.5kCJuwFWEPUohe12"
+        },
+        {
+          "level": 10,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.rwI6YpFHQjdSHM6o"
+        },
+        {
+          "uuid": "Compendium.pf1.feats.Item.QaMwiDFQdDwycTUO",
+          "level": 1
+        },
+        {
+          "uuid": "Compendium.pf1.feats.Item.yE3hVOvBq9rx6TAw",
+          "level": 8
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Mage_Hunter",
+      "sourcebook": "merritt-pow.path-of-war",
+      "initiator": {
+        "level": {
+          "delta": {
+            "1": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "2": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "3": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 0
+              }
+            },
+            "4": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 1
+              }
+            },
+            "5": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "6": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 1
+              }
+            },
+            "7": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "8": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "9": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 0
+              }
+            },
+            "10": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

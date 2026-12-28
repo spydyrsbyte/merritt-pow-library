@@ -1,0 +1,106 @@
+{
+  "_id": "IBgvyJWwzrTwdiXW",
+  "_key": "!items!IBgvyJWwzrTwdiXW",
+  "name": "Primal Frenzy",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "mHv9O2b6nkbBb5Fk",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "primal-fury",
+    "level": 7,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Primal Fury (Strike)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Two Primal Fury maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>The disciple becomes a whirling dervish of hellish weapon blows as he descends into a blood-drenched frenzy of strikes against his surrounding foes, relying on his killer instincts to see him through the fight. As a full attack action, the initiator makes an attack roll at full base attack bonus against each target within his reach with each weapon he is currently wielding (including natural attacks and armor or shield spikes), and each successful attack inflicts an additional 6d6 points of damage. After initiating this maneuver, the initiator's focus on offense causes his AC to suffer a -2 penalty until his next turn.</p>",
+      "summary": "Make a melee attack with all wielded weapons against all threatened foes and inflicts an additional 6d6 damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "81-82",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "6d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "pyvvEUSX": {
+        "name": "Primal Frenzy, until the start of your turn",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Primal Frenzy",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "turnStart"
+            },
+            "changes": {
+              "NqTyS6Xk": {
+                "_id": "NqTyS6Xk",
+                "formula": "-2",
+                "target": "ac",
+                "type": "untyped"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Primal_Frenzy",
+      "attackOptions": {
+        "PE67PzQ3": {
+          "any": true,
+          "label": "Further attacks (one per target and weapon)",
+          "amount": "12",
+          "attacks": "@amount"
+        }
+      }
+    }
+  }
+}

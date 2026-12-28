@@ -1,0 +1,45 @@
+{
+  "_id": "y9Iq4PcA5Uuw14kY",
+  "_key": "!items!y9Iq4PcA5Uuw14kY",
+  "name": "Maneuvers (Dao Healer)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "skwjGjte07kPw7SH",
+  "sort": 6014000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ],
+    "tag": "maneuvers",
+    "description": {
+      "value": "<p><strong>Maneuvers</strong></p><p>The dao healer's martial path is stunted by their focus on manipulating internal energies, but they gain the ability to use these ever shifting energies to augment what martial prowess they do possess in exchange.</p><p>A dao healer begins their path with knowledge of five martial maneuvers. The disciplines available to them are Broken Blade, Elemental Flux, Golden Lion, Radiant Dawn and Steel Serpent.</p><p>The dao healer learns additional maneuvers at higher levels, as indicated on Table: Animus Archetype Maneuver Progression. The maximum level of maneuvers gained through dao healer levels is limited by those listed in that table as well, although this restriction does not apply to maneuvers added to their maneuvers known through other methods, such as prestige classes or the Advanced Study feat. They must meet a maneuver's prerequisite to learn it.</p><p>Upon reaching 4th level, and at every even numbered initiator level thereafter (6th, 8th, 10th, and so on), the dao healer can choose to learn a new maneuver in place of one they already know. In effect, they lose the old maneuver in exchange for the new one. They can choose a new maneuver of any level they like, as long as they observe the restriction on the highest-level maneuvers they know; the dao healer need not replace the old maneuver with a maneuver of the same level. They can swap only a single maneuver at any given level.</p><p><strong>Maneuvers Readied</strong></p><p>A dao healer can ready three of his five maneuvers known at 1st level, and as he advances in level and learns more maneuvers, he is able to ready more, but must still choose which maneuvers to ready. A dao healer must always ready his maximum number of maneuvers readied. He readies his maneuvers by meditating for ten minutes. The maneuvers he chooses remain readied until he decides to meditate again and change them. The dao healer does not need to sleep or rest for any long period of time in order to ready his maneuvers; any time he spends ten minutes in meditation, he can change his readied maneuvers.</p><p>A dao healer begins an encounter with all his readied maneuvers unexpended, regardless of how many times he might have already used them since she chose them. When he initiates a maneuver, he expends it for the current encounter, so each of his readied maneuvers can be used once per encounter (unless he recovers them, as described below).</p><p>Dao healers rely on surging, unstable conversion of forces to fuel their martial maneuvers. Because of this, they do not have full control over their readied maneuvers; when a dao healer readies their maneuvers, they select one of their readied maneuvers to be immediately granted to them for use at any time (when this maneuver is used outside of combat, they recover on their own in the following round), with the rest of their initially randomized maneuvers waiting to be granted in combat. The remainder of their readied maneuvers are withheld and currently inaccessible until combat begins. If they are able to act in a surprise round when combat begins, they are granted their maneuvers then as normal, but if caught unaware, they must wait until their initiative before these maneuvers are granted (beyond the initial one). At the end of each of their turns in combat, one previously withheld maneuver (randomly determined) is granted to them, and thus becomes accessible for their next turn and subsequent turns. They can freely choose to initiate any maneuver that is currently granted when their turn begins, but cannot initiate a withheld maneuver. If the dao healer chooses not to employ a maneuver in a given round, their currently granted maneuvers remain available, and a previously withheld maneuver is granted, as described above. In other words, it doesn't matter if they use their maneuvers or not—at the end of each of their turns, one withheld maneuver from their selection of readied maneuvers is granted. Over the course of a few rounds, all the dao healer's maneuvers will eventually be granted.</p><p>A dao healer can change the readied maneuver they have chosen to be immediately granted for use at any time by spending one minute in meditation.</p><p>If, at the end of the dao healer's turn, they cannot be granted a maneuver because there are no withheld maneuvers remaining, they recover all expended maneuvers, and a new group of readied maneuvers is granted, replacing the previously granted maneuvers if any remain unspent. They select one maneuver of their choice (and gain the remainder of their granted maneuvers as randomized selections, see below). At the end of their next turn, a withheld maneuver is granted to the dao healer, and the process of surging power begins again.</p><p>At 4th level and again at 8th, 12th, 16th, and 20th levels, the number of maneuvers granted to the dao healer at the beginning of an encounter and when he recovers his maneuvers increases by one.</p><p>Unlike the dao healer's initial granted maneuver, these additional maneuvers are randomly determined (for example, at the beginning of an encounter, an 8th level dao healer would choose one maneuver to have access to, then randomly be granted two more).</p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "disciplines": {
+        "list": [
+          "broken-blade",
+          "elemental-flux",
+          "golden-lion",
+          "radiant-dawn",
+          "steel-serpent"
+        ]
+      }
+    }
+  }
+}

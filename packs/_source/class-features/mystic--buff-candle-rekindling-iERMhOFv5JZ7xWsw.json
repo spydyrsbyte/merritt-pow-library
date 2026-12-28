@@ -1,0 +1,51 @@
+{
+  "_id": "iERMhOFv5JZ7xWsw",
+  "_key": "!items!iERMhOFv5JZ7xWsw",
+  "name": "Bonfire Rekindling",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 5231000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "tag": "candleRekindling",
+    "description": {
+      "value": "<p>When reduced to 0 or fewer hit points: as an immediate action, restored to half the maximum hit points, and ability damage and many adverse conditions end. The knight-chandler's illumination drops to 1, and no bonfire effect can be projected for the rest of the encounter.</p>"
+    },
+    "duration": {
+      "units": "perm"
+    },
+    "scriptCalls": {
+      "nBwJ7ECd": {
+        "_id": "nBwJ7ECd",
+        "name": "Restore",
+        "value": "const { applyAid, triggerBonfire } = game.modules.get(\"merritt-pow\").api;\nconst text = (key, data = {}) => game.i18n.format(`MERRITT_POW.Candle.${key}`, data);\nconst { value, max } = actor.system.attributes.hp;\nif (value > 0) {\n  ui.notifications.warn(text(\"NotDropped\"));\n  shared.reject = true;\n  return;\n}\nconst points = Math.floor(max / 2);\nif (!await triggerBonfire(item)) {\n  shared.reject = true;\n  return;\n}\nconst abilityDamage = Object.fromEntries(Object.entries(actor.system.abilities).filter(([, { damage }]) => damage > 0).map(([ability, { damage }]) => [ability, damage]));\nconst removeConditions = [\"blind\", \"confused\", \"dazed\", \"dazzled\", \"deaf\", \"exhausted\", \"fatigued\", \"nauseated\", \"sickened\", \"stunned\", \"dying\", \"unconscious\"];\nawait applyAid({ source: actor, target: actor, aid: { abilityDamage, healing: points - value, revive: true, removeConditions } });\n(shared.templateData.footnotes ??= []).push({ text: text(\"Restored\", { points }) });",
+        "category": "use"
+      }
+    },
+    "actions": {
+      "LXA9mECdAmswqSM4": {
+        "_id": "LXA9mECdAmswqSM4",
+        "sort": 0,
+        "name": "Trigger the Candle",
+        "activation": {
+          "type": "immediate"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

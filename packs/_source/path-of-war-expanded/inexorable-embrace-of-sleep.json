@@ -1,0 +1,107 @@
+{
+  "_id": "xPRCkpJgvRVSrk5z",
+  "_key": "!items!xPRCkpJgvRVSrk5z",
+  "name": "Inexorable Embrace of Sleep",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "tJX3JozhJy3RlEeE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "sleeping-goddess",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [
+      "Mind-affecting"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sleeping Goddess (Strike) [Mind-affecting]</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> One Sleeping Goddess maneuver</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee or ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>With a devastating psychic strike, you can render a foe's higher mind catatonic, reducing him to the state of a sleepwalker. Make an attack. If it hits, it deals weapon damage as normal plus an additional 2d6 points of damage, and the target must succeed at a Will save (DC 13 + your initiation modifier) or be forced into a dreamlike trance for three rounds. While in this trance, the target cannot activate spell-like or supernatural abilities, cast spells, manifest powers, use psi-like abilities, or initiate maneuvers. Supernatural abilities that do not require an action or require only a free action to activate are unaffected, and spells and powers that the target is already concentrating on can be concentrated on as normal. The target may otherwise act normally, moving attacking, and performing other actions as it sees fit.</p>\n<p><strong>Augment:</strong> You can augment this maneuver in one or more of the following ways:</p>\n<ul><li>For every power point you spend, this strike deals an additional 1d6 points of damage. For every 2d6 you increase the damage by, the save DC of this strike increases by +1.</li><li>If you expend your psionic focus while initiating this strike, your target does not get a saving throw against it. However, the duration of the trance is reduced to one round rather than three.</li></ul>",
+      "summary": "Your attack deals +2d6 damage and puts victim into a trance."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "158",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "2d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "negates"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "tTJwrXVg": {
+        "name": "Dreamlike trance",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Dreamlike trance",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "3",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>No spells, powers, maneuvers, spell-like or supernatural abilities that take an action.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Inexorable_Embrace_of_Sleep",
+      "attackOptions": {
+        "p21xEXXP": {
+          "any": true,
+          "label": "Power points",
+          "amount": "@initiator",
+          "dice": {
+            "count": "(@amount)",
+            "size": "6"
+          },
+          "dc": "floor(@amount/2)"
+        }
+      }
+    }
+  }
+}

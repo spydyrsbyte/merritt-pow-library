@@ -1,0 +1,58 @@
+{
+  "_id": "sVcrb31D9jxJmdCI",
+  "_key": "!items!sVcrb31D9jxJmdCI",
+  "name": "Master Bloodsmith",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5179000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 16th level, you can affect up to two items simultaneously with your bloodsmith bloodline power.</p>\n<p>At 20th level, you can affect up to three items.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "contextNotes": {
+      "DewgRBxB4wPjkIdx": {
+        "target": "effect",
+        "text": "Bloodsmith can affect [[ifelse(gte(@class.unlevel, 20), 3, 2)]] items."
+      }
+    },
+    "tags": [
+      "16th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.pJodRwZXRlBMNRAM"
+        ],
+        "not": []
+      }
+    }
+  }
+}

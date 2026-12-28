@@ -1,0 +1,93 @@
+{
+  "_id": "uTWNv7c2SAYpu1CP",
+  "_key": "!items!uTWNv7c2SAYpu1CP",
+  "name": "Jam the Gears",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "hkqz3Yhqfmk1d5cT",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "mangled-gear",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Mangled Gear (Strike)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> melee or ranged attack</p>\n<p><strong>Target</strong> one creature or object</p>\n<p><strong>Duration</strong> see text</p>\n<p><strong>Saving Throw</strong> Fortitude Partial (affects objects)</p>\n<hr>\n<p>Your attack inhibits the movement of some crucial component in a machine, arcane pattern, or even a creature's body. Make an attack against the target. On a hit, the attack deals 2d6 additional points of damage. If the target is a creature, it must succeed on a fortitude save or be staggered for 1 round. If the target is an object, it must make a fortitude save or be locked in its current position for 1 round/level. Locked vehicles cannot move, while locked ranged weapons cannot be fired and locked weapons which expend charges act as if they were powered off. Other pieces of equipment may also be affected in various ways at GM's discretion.</p>",
+      "summary": "Creatures hit with the attack take 2d6 extra damage and are staggered, can be used to hold a mechanism in position."
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "76",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "2d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "fort",
+        "dc": "",
+        "description": "negates staggered; an object is locked in position"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "7DUjKZWy": {
+        "name": "Staggered, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Staggered (Jam the Gears)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "staggered"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Jam_the_Gears"
+    }
+  }
+}

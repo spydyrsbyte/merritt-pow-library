@@ -1,0 +1,32 @@
+{
+  "_id": "QdcezblHtbjdAxmC",
+  "_key": "!items!QdcezblHtbjdAxmC",
+  "name": "Lantern Shield",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 5227000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "tag": "candleShield",
+    "description": {
+      "value": "<p>A deflection bonus to Armor Class.</p>"
+    },
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "NiD6WHBV": {
+        "_id": "NiD6WHBV",
+        "formula": "@dFlags.candleShield.modifier",
+        "target": "ac",
+        "type": "deflection"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

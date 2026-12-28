@@ -1,0 +1,33 @@
+{
+  "_id": "s3BrsevTVtz3rrVK",
+  "_key": "!items!s3BrsevTVtz3rrVK",
+  "name": "Servants of Undeath",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "xiE2Ex8cBN1Ioqab",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "servantsOfUndeath",
+    "description": {
+      "value": "<p>Whenever the ruler of the damned selects a heraldry that would grant an ability to their unseen servants, it instead grants those abilities to undead creatures they create using their entitle the damned class feature. Daily uses of these abilities are shared between all undead created by that feature.</p><p><em>This replaces the rajah's house of servants class feature.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

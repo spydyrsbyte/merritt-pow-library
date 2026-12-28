@@ -1,0 +1,40 @@
+{
+  "_id": "BBjY0HrSC1P48kq1",
+  "_key": "!items!BBjY0HrSC1P48kq1",
+  "name": "Treasures of the Dao",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 4029000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "tag": "treasuresOfTheDao",
+    "tags": [
+      "Medic's Expertise"
+    ],
+    "description": {
+      "value": "<p>You gain the Adorn Akashic Treasure feat as a bonus feat. You must possess the ability to shape at least 1 veil to learn this medic expertise.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "expertise": "treasuresOfTheDao"
+    }
+  }
+}

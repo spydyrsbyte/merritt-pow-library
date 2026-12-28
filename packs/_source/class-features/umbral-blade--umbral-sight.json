@@ -1,0 +1,64 @@
+{
+  "_id": "y1e52wgZOVDF7pOS",
+  "_key": "!items!y1e52wgZOVDF7pOS",
+  "name": "Umbral Sight",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "GFGdZ9PZ9rGt7LnH",
+  "sort": 103000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The umbral blade gains the ability to see in darkness as a true creature of the night. He gains darkvision out to 60 ft. If the character already possesses darkvision, its range increases by 30 ft.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Umbral Blade"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "149-151",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "UarmDtHz": {
+        "_id": "UarmDtHz",
+        "formula": "max(60, @traits.senses.dv.total)",
+        "target": "sensedv",
+        "type": "untyped",
+        "operator": "set",
+        "priority": -1
+      }
+    },
+    "contextNotes": {
+      "vGHlxaThHavzskjG": {
+        "target": "skill.perception",
+        "text": "Darkvision from another source grows by 30 feet instead."
+      }
+    },
+    "tag": "umbralSight"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Umbral_Blade"
+    }
+  }
+}

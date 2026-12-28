@@ -1,0 +1,98 @@
+{
+  "_id": "p1huGrcQUvjjMdTf",
+  "_key": "!items!p1huGrcQUvjjMdTf",
+  "name": "The Old Switcheroo",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "OZ69GPcKdT6rnoDF",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "roaring-mouse",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [
+      "Teleportation"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Roaring Mouse (Counter) [Teleportation]</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> 3 Roaring Mouse maneuvers</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> 60 feet</p>\n<p><strong>Target</strong> 1 creature</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>The oldest trick in the book, and they fell for it. You may initiate this counter upon you or an ally within range being targeted by an attack or being subjected to an effect which requires a saving throw from a Tricked creature. You or the ally may swap places with a willing creature or tricked foe within range, causing them to become the new target of the attack or effect. This may even cause the tricked foe to attack themself. A tricked foe receives a Will save (DC 18 + initiation modifier) to resist the swap. This is a supernatural maneuver.</p>\n<p><em>Exploit:</em> A tricked foe being swapped in does not receive a Will save. Alternatively, a creature making a full attack must complete its action against the new target. Upon using this exploit, the foe is immune to this exploit for seven rounds.</p>",
+      "summary": "Tricked foe must save or swap places with an ally, taking an attack for them."
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "29",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "JdQOtm2ZUQk5YMvx": {
+        "_id": "JdQOtm2ZUQk5YMvx",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "save",
+        "range": {
+          "units": "ft",
+          "value": "60"
+        },
+        "target": {
+          "value": "1 creature"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "save": {
+          "type": "will",
+          "dc": "@initiator.dc",
+          "description": "negates the swap"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/The_Old_Switcheroo"
+    }
+  }
+}

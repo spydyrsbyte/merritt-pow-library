@@ -1,0 +1,41 @@
+{
+  "_id": "mixxNeoqFiH5kDaJ",
+  "_key": "!items!mixxNeoqFiH5kDaJ",
+  "name": "Bonus Feat (Mystic)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 206000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>At 2nd level and every five levels thereafter, a mystic gain a bonus combat or Item Creation feat. She must meet the prerequisites for these feats as normal.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "9-15",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Mystic"
+    }
+  }
+}

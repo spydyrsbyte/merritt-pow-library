@@ -1,0 +1,44 @@
+{
+  "_id": "RN7DVZyDaR0wwWWE",
+  "_key": "!items!RN7DVZyDaR0wwWWE",
+  "name": "Guardian of the Faith (sacred)",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "RoWyA6lRaJ8NpQKR",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "2EuSTsps": {
+        "_id": "2EuSTsps",
+        "formula": "4",
+        "target": "ac",
+        "type": "sacred"
+      },
+      "8yICUQ8s": {
+        "_id": "8yICUQ8s",
+        "formula": "4",
+        "target": "cmd",
+        "type": "sacred"
+      },
+      "kdfDkfxO": {
+        "_id": "kdfDkfxO",
+        "formula": "4",
+        "target": "allSavingThrows",
+        "type": "sacred"
+      }
+    },
+    "tag": "guardianOfTheFaithSacredBuff",
+    "description": {
+      "value": "<p>Protected by a battle templar.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

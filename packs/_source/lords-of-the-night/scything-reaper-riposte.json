@@ -1,0 +1,119 @@
+{
+  "_id": "Doef1r2Y5l99rNBE",
+  "_key": "!items!Doef1r2Y5l99rNBE",
+  "name": "Scything Reaper Riposte",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "eVTOhEgrbvD6VYpE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "unquiet-grave",
+    "level": 7,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Unquiet Grave (Counter)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> 3 Unquiet Grave maneuvers</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Close (25 ft. plus 5 ft. per 2 levels)</p>\n<p><strong>Target</strong> 1 creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>You form a scythe of crackling negative energy and sweep it through your attacker, draining their vital essence. You may initiate this counter in response to a melee or ranged attack being made against you. The creature attacking you gains 2d4 negative levels (Will save half) that last until the end of the encounter.</p>",
+      "summary": "Opponent attacking you must succeed at a saving throw or gain 2d4 negative levels."
+    },
+    "sources": [
+      {
+        "title": "Lords of the Night",
+        "pages": "46",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "MXTau2mhfsDcTsmR": {
+        "_id": "MXTau2mhfsDcTsmR",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "save",
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "1 creature"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "save": {
+          "type": "will",
+          "dc": "@initiator.dc",
+          "description": "half"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "EBt3QLYy": {
+        "name": "[2d4] negative levels",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "[2d4] negative levels",
+          "img": "icons/skills/melee/shield-block-gray-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "combat"
+            },
+            "description": {
+              "value": "<p>2d4 negative levels (save: half).</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Scything_Reaper_Riposte"
+    }
+  }
+}

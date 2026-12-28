@@ -1,0 +1,39 @@
+{
+  "_id": "B2KJwIhC1KLxkJMo",
+  "_key": "!items!B2KJwIhC1KLxkJMo",
+  "name": "Paired Weapons",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Iv376XFHaOAaF8yQ",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "pairedWeapons",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>Starting at 5th level, a discordant crusader treats all Black Seraph discipline weapons as Silver Crane discipline weapons, and vice versa.</p><p><em>This ability replaces defiance.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

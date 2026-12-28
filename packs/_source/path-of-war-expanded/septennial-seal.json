@@ -1,0 +1,77 @@
+{
+  "_id": "0RPJz9XEMbuzlHX9",
+  "_key": "!items!0RPJz9XEMbuzlHX9",
+  "name": "Septennial Seal",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "5NmXHJgPMtFpEE5C",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "shattered-mirror",
+    "level": 9,
+    "prerequisite": 4,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Shattered Mirror (Strike)</p>\n<p><strong>Level</strong> 9</p>\n<p><strong>Prerequisites</strong> Four Shattered Mirror maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>The ultimate expression of your reflective power creates a mirror behind your victim just before you strike them with your magic-laced blade, blowing their soul out of their body and into your trap. Make a melee attack. If it hits, it deals weapon damage as normal, and the target must succeed at a Will save (DC 19 + your initiation modifier) or die instantly, their soul becoming trapped for seven years in a small steel mirror that appears somewhere on your person. If they succeed at their save, your attack instead deals 13d6 additional damage. Destroying the mirror created by this strike frees your victim's soul, allowing it to be returned to life as normal.</p>",
+      "summary": "Your melee attack traps the target’s soul within a mirror for seven years."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "154",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "or dies"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Septennial_Seal",
+      "attackOptions": {
+        "tcLBCUVs": {
+          "any": true,
+          "label": "Successful save",
+          "dice": {
+            "count": "13",
+            "size": "6"
+          }
+        }
+      }
+    }
+  }
+}

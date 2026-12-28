@@ -1,0 +1,90 @@
+{
+  "_id": "gAN43pSDmwxMYGDy",
+  "_key": "!items!gAN43pSDmwxMYGDy",
+  "name": "Word of Retribution",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "d19tJnpWcrM9RzC3",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "cursed-razor",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Cursed Razor (Counter)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> See text</p>\n<p><strong>Target</strong> Creature targeting you</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>With a word, you afflict your enemies with the power of your vengeance. You can initiate this counter whenever a Cursed creature deals damage to you. Make a Spellcraft check (DC 10 + 1/2 that creature's Hit Dice + that creature's Charisma modifier). If you succeed, you deal damage to that creature equal to the damage it did to you. This damage is not subject to damage reduction, immunity, or resistance of any kind.</p>",
+      "summary": "Make a Spellcraft check when damaged by a cursed opponent to deal equal damage to that opponent."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "109-110",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "WHSiH2RVMGNZBIfD": {
+        "_id": "WHSiH2RVMGNZBIfD",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "spec"
+        },
+        "target": {
+          "value": "Creature targeting you"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "spellcraft",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Word_of_Retribution"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "_id": "ztyfuAZgcpiwE7EC",
+  "_key": "!items!ztyfuAZgcpiwE7EC",
+  "name": "Minor Veils",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 4026000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "tag": "minorVeils",
+    "tags": [
+      "Medic's Expertise"
+    ],
+    "description": {
+      "value": "<p>Gain Shape Minor Veils as a bonus feat. This expertise may be taken a second time to gain Minor Veil Mastery as a bonus feat. You must meet the prerequisites of these feats to select this expertise.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "expertise": "minorVeils"
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": [
+          1,
+          1
+        ],
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

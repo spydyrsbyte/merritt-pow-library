@@ -1,0 +1,99 @@
+{
+  "_id": "4LzaCjMI5FoITsz1",
+  "_key": "!items!4LzaCjMI5FoITsz1",
+  "name": "Sands of Time Hurricane",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "uhzMCCIjgOj0H18D",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "riven-hourglass",
+    "level": 7,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Riven Hourglass (Strike)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Two Riven Hourglass maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> All opponents within reach</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>By pouring time-accelerating energies through your form, your perception of time grinds to a halt, allowing you to erupt into a whirlwind of perfect strikes and glittering quintessence at supernatural speed. Make two melee attack rolls with a +4 bonus and compare them to the AC of each opponent within your reach. If an attack roll hits a target, it deals weapon damage as normal and the target must succeed at a Fortitude save (DC 17 + your initiation modifier) or become nauseated for one round. Use the same damage rolls for each target.</p>",
+      "summary": "You attack each adjacent opponent twice with a +4 bonus on your attack rolls. A struck target must make a Fortitude save or become nauseated for one round."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "147",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "4",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "2",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "fort",
+        "dc": "",
+        "description": "negates"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "iBXjLM9B": {
+        "name": "Nauseated, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Nauseated (Sands of Time Hurricane)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "nauseated"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "DVCXov8n": {
+        "text": "Compare both attack rolls with each opponent within reach.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Sands_of_Time_Hurricane"
+    }
+  }
+}

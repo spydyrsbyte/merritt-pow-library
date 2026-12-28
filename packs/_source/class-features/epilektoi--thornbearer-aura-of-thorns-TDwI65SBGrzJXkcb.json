@@ -1,0 +1,34 @@
+{
+  "_id": "TDwI65SBGrzJXkcb",
+  "_key": "!items!TDwI65SBGrzJXkcb",
+  "name": "Aura of Thorns",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "YHVG86DhTGpDvHGe",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "tag": "auraOfThorns",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 1st level, the thornbearer gains an aura that protects their allies through divine retribution. This aura extends out to Close range (25 ft + 5 ft/2 thornbearer levels). Allies within the aura are encircled by thorny vines that obviously originate from the thornbearer. Enemies who damage allies within the aura receive a portion of the damage returned to them.</p><p>The first time each round that an enemy damages an ally, that enemy takes force damage equal to the thornbearer's level or their initiation modifier, whichever is higher.</p><p><em>This ability replaces the 2nd level implacability.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

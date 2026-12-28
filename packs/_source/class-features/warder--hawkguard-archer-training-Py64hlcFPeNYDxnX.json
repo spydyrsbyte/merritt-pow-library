@@ -1,0 +1,34 @@
+{
+  "_id": "Py64hlcFPeNYDxnX",
+  "_key": "!items!Py64hlcFPeNYDxnX",
+  "name": "Archer Training",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "1IufaR5uXip3ujCr",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "archerTraining",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>With the exhaustive training that hawkguards undergo, the hawkguard becomes a skilled ranged combatant who specializes in the use of a branch of ranged weaponry. She may select one ranged weapon to be her favored. When wielding this weapon, she does not suffer a penalty to hit for wearing a buckler and retains her shield bonus to AC even when using that arm to attack with her chosen weapon. The hawkguard also gains Point-Blank Shot as a bonus feat.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,80 @@
+{
+  "_id": "wltyOrbzLLEGHIxW",
+  "_key": "!items!wltyOrbzLLEGHIxW",
+  "name": "Dark Claim",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FAwVhvMnE2conGzA",
+  "sort": 103000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>Starting at 1st level, a harbinger gains the ability to reach out with her sorcerous malice, marking foes as her own. As a swift action, the harbinger may Claim an opponent that she can see (including with special senses such as blindsense or tremorsense) within close range (25 feet + 5 feet per 2 harbinger levels) for a number of rounds equal to 1/2 her class level (minimum 1 round). A harbinger can have a maximum number of creatures Claimed equal to her harbinger initiation modifier (minimum 1), and may not Claim a creature she has already Claimed until or unless the Claim expires. Claimed creatures using the Withdraw action to leave a square threatened by the harbinger provoke attacks of opportunity from her.</p>\n<p>In addition, the harbinger automatically knows the position of creatures she has Claimed. Any opponent the harbinger cannot see still has total concealment (50% miss chance) against her, and the harbinger still suffers the normal miss chance when attacking creatures that have concealment. The harbinger is still denied her Dexterity bonus to her AC against attacks from Claimed creatures she cannot see.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "showInCombat": true,
+    "actions": {
+      "qYkDtQLNgRC2DKdT": {
+        "_id": "qYkDtQLNgRC2DKdT",
+        "name": "Claim",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "value": "max(1, floor(@class.unlevel / 2))",
+          "units": "round"
+        },
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "one opponent"
+        }
+      }
+    },
+    "scriptCalls": {
+      "Pp5yw180": {
+        "_id": "Pp5yw180",
+        "name": "Claim the target",
+        "value": "const { placeBuff, placedBuffs, distanceBetween } = game.modules.get(\"merritt-pow\").api;\nconst stop = (reason, data = {}) => {\n  ui.notifications.warn(`MERRITT_POW.Harbinger.${reason}`, { format: data });\n  shared.reject = true;\n};\nconst [target, ...others] = game.user.targets;\nif (!target?.actor || others.length || target.actor === actor) return stop(\"OneTarget\");\nif (!token) return stop(\"NoToken\");\nconst level = item.$meta.class?.system.level ?? 0;\nconst range = pf1.utils.convertDistance(25 + 5 * Math.floor(level / 2))[0];\nif (distanceBetween(token, target) > range) return stop(\"OutOfRange\", { name: target.name, range });\nconst claims = placedBuffs(item).filter((buff) => !buff.actor.statuses.has(\"dead\"));\nif (claims.some((buff) => buff.actor === target.actor)) return stop(\"AlreadyClaimed\", { name: target.name });\nconst max = Math.max(1, item.$meta.initiator?.system.settings.modifier.value ?? actor.system.abilities.int.mod);\nif (claims.length >= max) return stop(\"ClaimsFull\", { max });\nconst bleakProphecy = actor.items.some((other) => other.type === \"feat\" && other.system.tag === \"bleakProphecy\" && other.isActive);\nconst placed = await placeBuff({\n  source: item,\n  target: target.actor,\n  buff: item.getFlag(\"merritt-pow\", \"buff\"),\n  duration: Math.max(1, Math.floor(level / 2)),\n  conditions: bleakProphecy ? [\"shaken\"] : []\n});\nif (!placed) shared.reject = true;",
+        "category": "use",
+        "priority": 10
+      },
+      "I6jpbeG3": {
+        "_id": "I6jpbeG3",
+        "name": "Recover a maneuver",
+        "value": "if (shared.reject) return;\nconst initiator = item.$meta.initiator;\nif (initiator?.system.maneuvers.expended.length) await initiator.system.recover(1);",
+        "category": "use"
+      }
+    },
+    "tag": "darkClaim"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Harbinger",
+      "buff": "Compendium.merritt-pow-library.class-features.Item.bXNICnKUzUheEcOE"
+    }
+  }
+}

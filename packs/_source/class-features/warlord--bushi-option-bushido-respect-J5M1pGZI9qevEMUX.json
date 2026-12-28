@@ -1,0 +1,56 @@
+{
+  "_id": "J5M1pGZI9qevEMUX",
+  "_key": "!items!J5M1pGZI9qevEMUX",
+  "name": "Respect",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "MRJQBBlnn6ZFZpRi",
+  "sort": 6010000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "respect",
+    "description": {
+      "value": "<p>The bushi respects all life, and knows that the strength of his allies support his own strength. Whenever the bushi uses the aid another action, he uses his bushi initiation modifier (minimum +2) instead the normal aid another bonus granted to his allies.</p>"
+    },
+    "tags": [
+      "Bushido"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

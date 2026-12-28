@@ -1,0 +1,32 @@
+{
+  "_id": "XBag5DHJov5lfBtu",
+  "_key": "!items!XBag5DHJov5lfBtu",
+  "name": "Deadly Recovery",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U9qxHGiBL6aGnHAq",
+  "sort": 6008000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "turnStart"
+    },
+    "contextNotes": {
+      "JIACBWmHTaw8CWVE": {
+        "target": "melee",
+        "text": "Attacks of opportunity: [[1 + @item.dFlags.modifier]] each round, and they add deadly strike damage."
+      }
+    },
+    "tag": "deadlyRecovery",
+    "description": {
+      "value": "<p>Combat Reflexes, using the initiation modifier in place of Dexterity. Attacks of opportunity add deadly strike damage.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

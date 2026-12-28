@@ -1,0 +1,95 @@
+{
+  "_id": "8LPOGUA6R2UvipRh",
+  "_key": "!items!8LPOGUA6R2UvipRh",
+  "name": "Advanced Study",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FAwVhvMnE2conGzA",
+  "sort": 4100000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "feat",
+    "tags": [
+      "Combat",
+      "Dark Focus Bonus Feat"
+    ],
+    "description": {
+      "value": "<p><em>You've delved deeper into your martial learning to find new skills.</em></p>\n<p><strong>Prerequisites:</strong> 4th level or higher in a martial disciple class (a class that has the maneuvers readied class feature).</p>\n<p><strong>Benefit:</strong> Choose one Martial Discipline class you have at least 4 levels of. You add two maneuvers or one stance from that class' available disciplines to that class' maneuvers or stances known. Alternatively, you can instead choose a single maneuver or stance to learn from disciplines that are not available to you from that class. You must meet the prerequisites for maneuvers and stances gained with this feat as normal.</p>\n<p><strong>Special:</strong> You can take this feat multiple times. Each time you do, you may choose a different class and different maneuvers. Levels in prestige classes that progress maneuvers stack with your class levels for determining how many levels you have in a martial disciple class.</p>"
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "19-20",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "HbJtOM7Q3dK5OiMA": {
+        "_id": "HbJtOM7Q3dK5OiMA",
+        "name": "Choose",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    },
+    "scriptCalls": {
+      "8Fj3sRCI": {
+        "_id": "8Fj3sRCI",
+        "name": "Choose",
+        "value": "if (action.name !== \"Choose\") return;\nshared.reject = true;\ngame.modules.get(\"merritt-pow\").api.openChoices(item);",
+        "category": "use"
+      },
+      "808Pmyck": {
+        "_id": "808Pmyck",
+        "name": "Raise the known totals",
+        "value": "const [initiator, totals] = args;\nconst { initiator: chosen, gain } = item.$meta.choices;\nif (chosen !== initiator.id) return;\nif (gain === \"maneuvers\") totals.push({ known: 2 });\nif (gain === \"stance\") totals.push({ stances: 1 });",
+        "category": "merritt-qol-custom"
+      }
+    },
+    "tag": "advancedStudy"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Advanced_Study",
+      "classChoices": {
+        "fields": [
+          {
+            "key": "initiator",
+            "kind": "initiator",
+            "label": "Initiator"
+          },
+          {
+            "key": "gain",
+            "kind": "options",
+            "label": "Learn",
+            "options": {
+              "maneuvers": "Two maneuvers",
+              "stance": "One stance"
+            }
+          }
+        ]
+      }
+    },
+    "merritt-qol": {
+      "scriptHooks": {
+        "808Pmyck": {
+          "hook": "merritt-pow.maneuverTotals",
+          "runOn": "user"
+        }
+      }
+    }
+  }
+}

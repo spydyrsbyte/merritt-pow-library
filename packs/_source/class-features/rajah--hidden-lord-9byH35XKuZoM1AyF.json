@@ -1,0 +1,53 @@
+{
+  "_id": "9byH35XKuZoM1AyF",
+  "_key": "!items!9byH35XKuZoM1AyF",
+  "name": "Hidden Lord",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FXUBousSM7NHrdJF",
+  "sort": 6016000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "QuU62MKX4YhNehq4": {
+        "target": "effect",
+        "text": "Constant <em>nondetection</em> and <em>magic aura</em>, DC [[15 + @class.unlevel]]."
+      }
+    },
+    "abilityType": "sp",
+    "description": {
+      "value": "<p>You benefit from a constant <em>nondetection </em>effect. Items you wear or carry benefit from a constant <em>magic aura </em>effect, causing them to appear mundane. The save DC for both of these effects is equal to 15 + your rajah level. You may suppress or resume both of these effects as a free action. The rajah must be at least 5th level to select this heraldry.</p>"
+    },
+    "tag": "hiddenLord",
+    "tags": [
+      "Heraldry"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 5,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

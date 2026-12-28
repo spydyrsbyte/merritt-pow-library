@@ -1,0 +1,90 @@
+{
+  "_id": "sA7pgYAOckMzTBA5",
+  "_key": "!items!sA7pgYAOckMzTBA5",
+  "name": "Delaying Defiance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "hkqz3Yhqfmk1d5cT",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "mangled-gear",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Mangled Gear (Counter)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> close (25 feet + 5 feet/2 levels)</p>\n<p><strong>Target</strong> One effect</p>\n<p><strong>Duration</strong> see text</p>\n<hr>\n<p>As a surge of energy is unleashed, you suppress its effects for a brief duration. You may perform this counter when a spell effect would be created or when a creature uses an item (not a weapon) which would have some sort of magical or other effect. The effect you target is delayed, and activates in 1 rounds rather than immediately. This does not shorten the duration of the effect, just pushes it forwards in time.</p>",
+      "summary": "Delay an ability's effects for one round."
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "75-76",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "2AH5syulNvvjNDGw": {
+        "_id": "2AH5syulNvvjNDGw",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "One effect"
+        },
+        "duration": {
+          "units": "seeText"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Delaying_Defiance"
+    }
+  }
+}

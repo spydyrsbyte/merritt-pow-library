@@ -1,0 +1,73 @@
+{
+  "_id": "xrmCDWBpHBTA7e66",
+  "_key": "!items!xrmCDWBpHBTA7e66",
+  "name": "Honesty",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "exwi5929zyx8dTbg",
+  "sort": 6007000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "5AJXK3yt8YENSx49": {
+        "_id": "5AJXK3yt8YENSx49",
+        "name": "Honesty",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "1"
+        }
+      }
+    },
+    "uses": {
+      "per": "day",
+      "value": 3,
+      "maxFormula": "max(1, @initiation)"
+    },
+    "tag": "honesty",
+    "description": {
+      "value": "<p>The Universal Truth speaks to the bushi, allowing him to detect falsehood wherever it may hide. The bushi can use discern lies as a spell-like ability with a caster level equal to his initiator level. He can use this ability for a number of rounds per day equal to his initiation modifier, although these rounds need not be consecutive.</p>"
+    },
+    "tags": [
+      "Bushido"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "_id": "EHMyYessk3Cvc3tj",
+  "_key": "!items!EHMyYessk3Cvc3tj",
+  "name": "Combat Insight (Soul Hunter)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "zA4pXMDYBxfXtDc0",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "nNmhW1qO": {
+        "_id": "nNmhW1qO",
+        "formula": "max(30, @traits.senses.sc.total)",
+        "target": "sensesc",
+        "type": "untyped",
+        "operator": "set",
+        "priority": -1
+      }
+    },
+    "tag": "combatInsight",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The soul hunter's combat insight differs from a more traditionally trained stalker in the following ways:</p><p>At 2nd level, the soul hunter gains the scent special ability, and gains a +4 insight bonus to track targets that the he has Claimed.</p><p>At 12th level, whenever he reduces a Claimed target to 0 hit points or less, he may recover an expended maneuver.</p><p><em>These replace the abilities gained through combat insight at 2nd and 12th level.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

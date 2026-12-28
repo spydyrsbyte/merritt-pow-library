@@ -1,0 +1,116 @@
+{
+  "_id": "dTfDtaLrn3OMFNxD",
+  "_key": "!items!dTfDtaLrn3OMFNxD",
+  "name": "Stance of the Silver Crane",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "iwE1L75BbfIrvEjm",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "silver-crane",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [
+      "Good"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Silver Crane (Stance) [Good]</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> One Silver Crane Maneuver</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>The martial disciple with knowledge of this stance learns to channel the potency of their celestial patrons to combat evil with great efficiency. In the midst of battle ghostly images of wings or blazing wrathful haloes can often be seen near Silver Crane disciples. While in this stance, any weapon that the martial disciple wields is treated as if it had the holy special weapon property. Additionally, the character is considered under the influence of a protection from evil spell with a caster level equal to his initiator level.</p>",
+      "summary": "Weapons wielded by the initiator gain the holy weapon quality, and the initiator radiates a protection from evil."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "91-92",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "F7EdrJBc6sbsTfh3": {
+        "_id": "F7EdrJBc6sbsTfh3",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "contextNotes": {
+      "byUi9wsQ": {
+        "target": "ac",
+        "text": "+2 deflection against evil creatures"
+      },
+      "8Y48FGgk": {
+        "target": "allSavingThrows",
+        "text": "+2 resistance against evil creatures"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Stance_of_the_Silver_Crane",
+      "attackOptions": {
+        "u1HaQRVI": {
+          "weaponOnly": true,
+          "label": "Evil target",
+          "dice": {
+            "count": "2",
+            "size": "6"
+          },
+          "damageTypes": [
+            "sacred"
+          ],
+          "checked": true
+        }
+      }
+    }
+  }
+}

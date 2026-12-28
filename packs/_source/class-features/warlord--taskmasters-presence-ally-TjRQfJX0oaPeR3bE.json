@@ -1,0 +1,34 @@
+{
+  "_id": "TjRQfJX0oaPeR3bE",
+  "_key": "!items!TjRQfJX0oaPeR3bE",
+  "name": "Taskmaster's Presence",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U0EWqhojOpVLboqG",
+  "sort": 6051000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "perm"
+    },
+    "contextNotes": {
+      "fKGBzQK8Hebh68Bo": {
+        "target": "allSavingThrows",
+        "text": "+[[@item.level]] morale bonus against fatigue, disease, compulsion and sleep effects."
+      },
+      "vP6qjIET1CqhpKUv": {
+        "target": "fort",
+        "text": "Endurance: +4 against its listed hazards."
+      }
+    },
+    "tag": "taskmastersPresenceAllyBuff",
+    "description": {
+      "value": "<p>Given by a warlord within 30 feet.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

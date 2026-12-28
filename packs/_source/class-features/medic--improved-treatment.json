@@ -1,0 +1,60 @@
+{
+  "_id": "U8n2HwKbXYHFwDkx",
+  "_key": "!items!U8n2HwKbXYHFwDkx",
+  "name": "Improved Treatment",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 206000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>Starting at 2nd level, when the medic treats deadly wounds, the creature she treats recovers hit points and ability score damage as if it had rested for a full day and she no longer needs a healer's kit to perform these actions. At 6th level, the medic can treat deadly wounds or provide long term care to a number of creatures equal to her initiation modifier at the same time. In addition, when the medic treats a creature's deadly wounds it recovers hit points as if it had rested for a full day with long term care. At 11th level, when the medic treat deadly wounds, the creature recovers hit point and ability damage as if it had rested for 3 days.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Medic",
+        "pages": "2-7",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "dfLGfmFFaDdFHPEo": {
+        "_id": "dfLGfmFFaDdFHPEo",
+        "name": "Treat Deadly Wounds",
+        "sort": 0,
+        "activation": {
+          "type": "hour",
+          "cost": 1
+        },
+        "target": {
+          "value": "one creature; from 6th level, up to her initiation modifier"
+        }
+      }
+    },
+    "scriptCalls": {
+      "NmevyNbY": {
+        "_id": "NmevyNbY",
+        "name": "Treat deadly wounds",
+        "value": "const { applyAid } = game.modules.get(\"merritt-pow\").api;\nconst text = (key, data = {}) => game.i18n.format(`MERRITT_POW.Medic.${key}`, data);\nconst stop = (key, data) => {\n  ui.notifications.warn(text(key, data));\n  shared.reject = true;\n};\nconst level = item.$meta.class?.system.level ?? 0;\nconst limit = level >= 6 ? Math.max(1, item.$meta.initiator?.system.settings.modifier.value ?? 1) : 1;\nconst targets = [...game.user.targets].filter((target) => target.actor);\nconst patients = targets.length ? targets : [{ actor, name: actor.name }];\nif (patients.length > limit) return stop(\"TooManyPatients\", { count: limit });\nconst check = await actor.rollSkill(\"heal\", { dc: 20 });\nif (!check) {\n  shared.reject = true;\n  return;\n}\nconst notes = [];\nif (check.roll.total < 20) notes.push(text(\"CheckFailed\", { total: check.roll.total, dc: 20 }));\nelse {\n  const perHitDie = level >= 11 ? 12 : level >= 6 ? 4 : 2;\n  const points = level >= 11 ? 6 : 2;\n  const bonus = check.roll.total >= 25 ? Math.max(0, actor.system.abilities.wis.mod) : 0;\n  for (const patient of patients) {\n    const healing = perHitDie * patient.actor.system.attributes.hd.total + bonus;\n    const abilityDamage = Object.fromEntries(Object.keys(patient.actor.system.abilities).map((id) => [id, points]));\n    if (!await applyAid({ source: item, target: patient.actor, aid: { healing, abilityDamage } })) return void (shared.reject = true);\n    notes.push(`${text(\"Healed\", { name: patient.name, amount: healing })}; ${text(\"AbilityDamageHealed\", { amount: points })}`);\n  }\n}\n(shared.templateData.footnotes ??= []).push(...notes.map((note) => ({ text: note })));",
+        "category": "use"
+      }
+    },
+    "tag": "improvedTreatment"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Medic"
+    }
+  }
+}

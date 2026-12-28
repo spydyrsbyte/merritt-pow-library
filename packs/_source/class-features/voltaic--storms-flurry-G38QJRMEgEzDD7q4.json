@@ -1,0 +1,90 @@
+{
+  "_id": "G38QJRMEgEzDD7q4",
+  "_key": "!items!G38QJRMEgEzDD7q4",
+  "name": "Storm's Flurry",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "gtBx8NAgAD1mKqOY",
+  "sort": 6013000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Voltaic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "4-6",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "actions": {
+      "6cbz64wmsHAUkKRE": {
+        "_id": "6cbz64wmsHAUkKRE",
+        "name": "Lightning Touch",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "30 + 30 * gte(@class.unlevel, 8)"
+        },
+        "target": {
+          "value": "one enemy"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "actionType": "rwak",
+        "touch": true,
+        "ability": {
+          "attack": "dex",
+          "critMult": 2
+        },
+        "extraAttacks": {
+          "type": "custom",
+          "manual": [
+            {
+              "formula": "-5",
+              "name": "Second lightning touch (12th level)"
+            },
+            {
+              "formula": "-10",
+              "name": "Third lightning touch (20th level)"
+            }
+          ]
+        }
+      }
+    },
+    "tag": "stormsFlurry",
+    "description": {
+      "value": "<p>At 4th level whenever the voltaic's martial flexibility feature is active, the voltaic increases the size of their High Voltage by one size. Additionally, when taking a full-attack action with a single weapon, the voltaic may take an additional attack to make a ranged touch attack against an enemy within 30 feet. If successful they deal their High Voltage damage to that target. This ranged touch attack does not provoke attacks of opportunity. Any round they choose to take this storm's flurry attack, all attacks are made at a -2 penalty.</p><p>At 8th level the voltaic's range for the ranged touch attack increases to 60 feet.</p><p>At 12th level and again at 20th the voltaic may make an additional ranged touch attack (with a -5 and -10 penalty respectively) during full-attack actions made with this ability.</p><p>At 16th level, the High Voltage die increases by two sizes during use of the martial flexibility class feature.</p>"
+    },
+    "tags": [
+      "Path of the Storm"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "attackOptions": {
+        "penalty": {
+          "label": "Storm's Flurry (-2 on all attacks)",
+          "types": [
+            "mwak",
+            "rwak"
+          ],
+          "attack": "-2"
+        }
+      }
+    }
+  }
+}

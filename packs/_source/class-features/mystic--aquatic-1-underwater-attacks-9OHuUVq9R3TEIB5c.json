@@ -1,0 +1,44 @@
+{
+  "_id": "9OHuUVq9R3TEIB5c",
+  "_key": "!items!9OHuUVq9R3TEIB5c",
+  "name": "Underwater Attacks",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5045000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 1st level, your bludgeoning and slashing melee attacks underwater ignore the usual underwater penalties.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "contextNotes": {
+      "yG7sjliYoQysLat4": {
+        "target": "melee",
+        "text": "Bludgeoning and slashing attacks ignore the usual underwater penalties."
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    }
+  }
+}

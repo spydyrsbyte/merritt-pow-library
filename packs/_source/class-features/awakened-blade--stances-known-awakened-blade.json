@@ -1,0 +1,41 @@
+{
+  "_id": "dkvCEULBf56DYQtE",
+  "_key": "!items!dkvCEULBf56DYQtE",
+  "name": "Stances Known (Awakened Blade)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "uKZ4B2u7gVOYTfUl",
+  "sort": 101000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>At 4th level and again at 6th level and 10th level, an awakened blade learns a new stance from any of the disciplines available to him as an awakened blade.. He must meet the stance's prerequisites to learn it.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Awakened Blade"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "137-139",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Awakened_Blade"
+    }
+  }
+}

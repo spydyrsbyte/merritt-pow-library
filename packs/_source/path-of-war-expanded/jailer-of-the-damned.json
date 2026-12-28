@@ -1,0 +1,96 @@
+{
+  "_id": "H4ulFJ3ZbHMjeLX1",
+  "_key": "!items!H4ulFJ3ZbHMjeLX1",
+  "name": "Jailer of the Damned",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "TbWeWUeS1PJpvqJe",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "eternal-guardian",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Eternal Guardian (Stance)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Eternal Guardian maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>You adopt the stance of the wardens which guard the gates of death. While you maintain this stance, your maneuvers and other abilities treat creatures that are normally immune to mind-affecting effects and fear effects as if they were not immune. Such creatures gain a +5 resistance bonus on saving throws against these effects, rather than ignoring them outright. In addition, while you maintain this stance, you do not provoke attacks of opportunity when attempting a combat maneuver against a creature that is shaken, frightened, or panicked, and you gain a +2 bonus on your combat maneuver checks against such creatures.</p>",
+      "summary": "You ignore immunity to mind-affecting and fear effects, and you gain a +2 bonus on combat maneuver attempts against afraid creatures."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "126",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "0c8HTyhz7FAegLok": {
+        "_id": "0c8HTyhz7FAegLok",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "contextNotes": {
+      "Tgf1iOwd": {
+        "target": "cmb",
+        "text": "+2 against shaken, frightened or panicked creatures"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Jailer_of_the_Damned"
+    }
+  }
+}

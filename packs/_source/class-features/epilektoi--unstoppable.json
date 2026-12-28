@@ -1,0 +1,57 @@
+{
+  "_id": "bcOBKb0PfZxvDZwV",
+  "_key": "!items!bcOBKb0PfZxvDZwV",
+  "name": "Unstoppable",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "StYFnC7d359oHJjh",
+  "sort": 3019000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "class": "epilektoi",
+    "tags": [
+      "Implacability"
+    ],
+    "description": {
+      "value": "<p><strong>Prerequisites:</strong> Resilient form</p>\n<p><strong>Benefit:</strong> The epilektoi is not staggered when below 0 hit points, and taking actions when below 0 hit points does not cause them to lose hit points. Additionally, they never become staggered or fall unconscious due to nonlethal damage.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "4-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "scriptCalls": {
+      "sPFY2cBA": {
+        "_id": "sPFY2cBA",
+        "name": "Block staggered and unconscious",
+        "value": "const [effect] = args;\nconst { value, nonlethal = 0 } = actor.system.attributes.hp;\nconst beaten = nonlethal > 0 && nonlethal >= value;\nif ((value < 0 || beaten) && (effect.statuses.has(\"staggered\") || effect.statuses.has(\"disabled\")) && !effect.statuses.has(\"unconscious\")) return false;\nif (value >= 0 && beaten && effect.statuses.has(\"unconscious\")) return false;",
+        "category": "merritt-qol-custom"
+      }
+    },
+    "tag": "unstoppable"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Epilektoi_Implacability"
+    },
+    "merritt-qol": {
+      "scriptHooks": {
+        "sPFY2cBA": {
+          "hook": "preCreateActiveEffect",
+          "runOn": "user"
+        }
+      }
+    }
+  }
+}

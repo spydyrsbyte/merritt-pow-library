@@ -1,0 +1,75 @@
+{
+  "_id": "VVxQdAF5lhRPoisz",
+  "_key": "!items!VVxQdAF5lhRPoisz",
+  "name": "Heaven's Fury",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "YDJlZSE7HncZnmpV",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "sagitta-stellaris",
+    "level": 7,
+    "prerequisite": 3,
+    "descriptors": [
+      "Trail"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sagitta Stellaris (Strike) [Trail]</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Three Sagitta Stellaris maneuvers</p>\n<p><strong>Initiation Action</strong> 1 full-round action</p>\n<p><strong>Range</strong> Medium (100 ft. + 10 ft./level)</p>\n<p><strong>Target</strong> See text</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>You fire a flurry of ranged attacks into the sky, and they rain down with a vengeance upon the battlefield like meteors. Make a full attack with a ranged weapon. You may use your initiator level in place of your base attack bonus for this full attack. Instead of choosing targets or using the normal rules for drawing trails, you instead create a 15-foot-radius burst at any point within range for each attack you could have made. For each burst, roll the attack once and compare it to the AC of all creatures within the area, dealing the attack's damage normally to each creature hit.</p>\n<p>All spaces included in the areas of your bursts become a trail. When an enemy enters this trail, a flare of energy erupts from it to strike them. They must make a Fortitude save (DC 17 + your initiation modifier, affects objects) or take 10d6 force damage and receive negative levels equal to half their total hit dice, halving the damage and avoiding the negative levels on success. Negative levels received this way last until the end of the creature's next turn, and do not reduce a creature's current or maximum hit points. Negative levels from multiple instances of this maneuver do not stack. All bursts are considered part of the same trail, so as usual each enemy can only be affected once by this extra damage even if they move through multiple burst areas.</p>\n<p>You do not need line of effect to the origin point of each burst, as long as there is any possible winding path of effect to them.</p>",
+      "summary": "Your ranged full attack rains down like meteors on the battlefield."
+    },
+    "sources": [
+      {
+        "title": "Legendary Classes: Sagitta Stellaris",
+        "pages": "15",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "strike": {
+      "weapon": "ranged",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "full",
+      "attacks": "",
+      "fullAttack": true,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "fort",
+        "dc": "",
+        "description": "half and negates negative levels"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "ET4y2rUM": {
+        "text": "Each attack is a 15-ft.-radius burst. Entering the trail: @Damage[10d6;types=force]{10d6 force damage} and negative levels of half the Hit Dice.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Heaven's_Fury"
+    }
+  }
+}

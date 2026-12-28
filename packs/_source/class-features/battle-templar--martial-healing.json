@@ -1,0 +1,87 @@
+{
+  "_id": "VA9CJXx4cDhASsIZ",
+  "_key": "!items!VA9CJXx4cDhASsIZ",
+  "name": "Martial Healing",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "RoWyA6lRaJ8NpQKR",
+  "sort": 305000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The battle templar's divine power is so firmly blended with his martial talents that when he utilizes a martial maneuver, the power of his faith infuses it and aids him and his allies. When the battle templar initiates a martial strike, as a swift action he can heal himself or an ally within close range (25 ft. plus 5 ft. per two initiator levels) for 1d4/maneuver level + the battle templar's class level in hit points.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Battle Templar"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "139-141",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "0jpP6zD59bqMPPEP": {
+        "_id": "0jpP6zD59bqMPPEP",
+        "name": "Martial Healing",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "you or one ally"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "WvGMfxFY": {
+        "_id": "WvGMfxFY",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "martialHealing"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Battle_Templar",
+      "use": {
+        "0jpP6zD59bqMPPEP": {
+          "to": "target",
+          "selfToo": true,
+          "feet": "25 + 5 * floor(@initiator / 2)",
+          "amount": {
+            "max": "9",
+            "label": "(strike level)"
+          },
+          "healing": "(@amount)d4 + @classLevel"
+        }
+      }
+    }
+  }
+}

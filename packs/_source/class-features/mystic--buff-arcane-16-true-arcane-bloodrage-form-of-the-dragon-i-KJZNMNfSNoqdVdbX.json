@@ -1,0 +1,60 @@
+{
+  "_id": "KJZNMNfSNoqdVdbX",
+  "_key": "!items!KJZNMNfSNoqdVdbX",
+  "name": "Form of the Dragon I",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5068000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p>The form of a Medium dragon.</p>"
+    },
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "xqRtbpVf": {
+        "_id": "xqRtbpVf",
+        "formula": "4",
+        "target": "str",
+        "type": "size"
+      },
+      "YIJRf5ad": {
+        "_id": "YIJRf5ad",
+        "formula": "2",
+        "target": "con",
+        "type": "size"
+      },
+      "Rj2L8wBj": {
+        "_id": "Rj2L8wBj",
+        "formula": "4",
+        "target": "nac",
+        "type": "untyped"
+      },
+      "3pacPqnd": {
+        "_id": "3pacPqnd",
+        "formula": "60",
+        "target": "flySpeed",
+        "type": "base"
+      },
+      "bahGUJl4": {
+        "_id": "bahGUJl4",
+        "formula": "max(60, @traits.senses.dv.total)",
+        "target": "sensedv",
+        "type": "untyped",
+        "operator": "set",
+        "priority": -1
+      }
+    },
+    "changeFlags": [
+      "lowLightVision"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,73 @@
+{
+  "_id": "eoGhFWfUjnLXjZvz",
+  "_key": "!items!eoGhFWfUjnLXjZvz",
+  "name": "Withstand Spell",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 510000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>Starting at 5th level, the mystic's natural instincts with magic work to protect her, guiding her reactions against offensive spells cast by her enemies and allowing her to siphon off a small amount of that energy for her own use. If the mystic is targeted by a spell, spell-like ability, psionic power, or psi-like ability that normally would have a lesser effect (such as a partial effect) on a successful Fortitude or Reflex saving throw, she may make a Will saving throw instead of the effect's normal save. If that Will saving throw is successful, she is completely unaffected by the spell or power, taking no damage and suffering no ill effects. If she fails the saving throw, she suffers the effect as normal, and adds one point of animus to her animus pool.</p>\n<p>The mystic must be unencumbered and wearing light or no armor to use this ability. This ability does not protect the mystic from traps, extraordinary or supernatural abilities, or any other effects that require a Fortitude or Reflex save. A helpless mystic does not gain the benefit of withstand spell.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "9-15",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "withstandSpell",
+    "actions": {
+      "aJblYH5PqabEKVH6": {
+        "_id": "aJblYH5PqabEKVH6",
+        "sort": 0,
+        "name": "Withstand Spell",
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "hRw4BCDC": {
+        "_id": "hRw4BCDC",
+        "name": "Will save",
+        "value": "const { animusPoints, setAnimusPoints } = game.modules.get(\"merritt-pow\").api;\nconst text = (key, data = {}) => game.i18n.format(`MERRITT_POW.Mystic.${key}`, data);\nconst rollData = actor.getRollData();\nif (rollData.armor.type > pf1.config.armorTypes.light || rollData.attributes.encumbrance.level > 0 || actor.statuses.has(\"helpless\")) {\n  ui.notifications.warn(text(\"Unprotected\"));\n  shared.reject = true;\n  return;\n}\nconst result = await actor.rollSavingThrow(\"will\", { arcaneDefense: true });\nif (!result?.roll) {\n  shared.reject = true;\n  return;\n}\nconst success = result.roll.isSuccess ?? await foundry.applications.api.DialogV2.confirm({\n  window: { title: item.name },\n  content: `<p>${text(\"SaveUnknown\")}</p>`,\n  rejectClose: false\n});\nif (success === null) {\n  shared.reject = true;\n  return;\n}\nif (!success) await setAnimusPoints(actor, animusPoints(actor) + 1);\n(shared.templateData.footnotes ??= []).push({ text: text(success ? \"SaveSucceeded\" : \"SaveFailed\") });",
+        "category": "use"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Mystic"
+    }
+  }
+}

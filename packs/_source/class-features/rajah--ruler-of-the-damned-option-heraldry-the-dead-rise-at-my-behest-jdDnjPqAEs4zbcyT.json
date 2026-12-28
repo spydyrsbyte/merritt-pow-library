@@ -1,0 +1,72 @@
+{
+  "_id": "jdDnjPqAEs4zbcyT",
+  "_key": "!items!jdDnjPqAEs4zbcyT",
+  "name": "The Dead Rise At My Behest",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "xiE2Ex8cBN1Ioqab",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "2dVEucuNt8eyFBUZ": {
+        "_id": "2dVEucuNt8eyFBUZ",
+        "name": "The Dead Rise At My Behest",
+        "sort": 0,
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "tag": "theDeadRiseAtMyBehest",
+    "abilityType": "sp",
+    "description": {
+      "value": "<p>Benefit: You gain the ability to cast lesser animate dead as an at-will spell-like ability. When casting any spell granted by this heraldry you must spend the normal material components required to do so.</p><p>At 5th level, you may instead cast animate dead using this feature. When creating variant undead using this ability you do not need to be able to cast additional spells as part of their creation (such as the haste spell for a fast zombie). Additionally, you may entitle undead you create using this class feature with your title veils shaped using rajah veil slots. As a full-round action you may remove a title veil from an undead creature you entitled using those title veils.</p><p>Special: This heraldry may be selected an additional time starting at 11th level and 15th level. Selecting this heraldry an additional time once grants you the ability to additionally cast create undead as an at-will spell like ability. Selecting this heraldry two additional instead grants you the ability to cast create greater undead using this feature.</p>"
+    },
+    "tags": [
+      "Heraldry"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.archetypes.Item.xIJI82m6aT83T6qr"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

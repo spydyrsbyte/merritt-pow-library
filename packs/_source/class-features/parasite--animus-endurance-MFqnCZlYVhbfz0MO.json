@@ -1,0 +1,26 @@
+{
+  "_id": "MFqnCZlYVhbfz0MO",
+  "_key": "!items!MFqnCZlYVhbfz0MO",
+  "name": "Animus Endurance",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "rvhJENF9fQMsvqM9",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "tag": "animusEnduranceBuff",
+    "description": {
+      "value": "<p>Temporary hit points from animus.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

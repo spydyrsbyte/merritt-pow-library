@@ -1,0 +1,35 @@
+{
+  "_id": "Y0kBbl5Jef8vbQJv",
+  "_key": "!items!Y0kBbl5Jef8vbQJv",
+  "name": "Glyph: Drowning Curse",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "7DcpxXI1BsH1NCwk",
+  "sort": 6029000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "contextNotes": {
+      "BWPQcdJXOjAa0Z8p": {
+        "target": "fort",
+        "text": "At the start of each turn a successful save lets you act normally for one round."
+      }
+    },
+    "conditions": [
+      "nauseated"
+    ],
+    "tag": "glyphDrowningCurse",
+    "description": {
+      "value": "<p>Choking: nauseated and unable to speak.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

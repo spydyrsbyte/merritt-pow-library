@@ -1,0 +1,123 @@
+{
+  "_id": "sAxshERhXhHU13va",
+  "_key": "!items!sAxshERhXhHU13va",
+  "name": "Victorious Presence",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "ax7Ma54NgrmGBYzf",
+  "sort": 6047000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "7dGkei4hm7FsEtac": {
+        "_id": "7dGkei4hm7FsEtac",
+        "name": "Adopt (move action, free from 7th level)",
+        "sort": 0,
+        "activation": {
+          "type": "move"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "n3weo9iYOCfQsfPe": {
+        "_id": "n3weo9iYOCfQsfPe",
+        "name": "Foe Brought Down",
+        "sort": 100000,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "rdJE2ea1": {
+        "_id": "rdJE2ea1",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The preternatural skill at arms that a warlord of at this level possesses is enough to win any battle. At 9th level, any foe that the warlord brings to 0 or fewer hit points in battle immediately fuels his hunger for the win, granting him and his allies within 30-ft. of his position the character's class level plus warlord initiation modifier in temporary hit points. These hit points endure until they are lost or until the end of the encounter, whichever occurs first. Damage inflicted on the warlord is deducted from his temporary hit points first before being deducted from his normal hit point total.</p>"
+    },
+    "tag": "victoriousPresence",
+    "tags": [
+      "Tactical Presence"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "7dGkei4hm7FsEtac": {
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.oqZpqOkPDwnZQuGv",
+              "level": "max(0, @initiation)"
+            }
+          ],
+          "group": {
+            "name": "tacticalPresence",
+            "max": "1 + gte(@classLevel, 11) + gte(@classLevel, 15)"
+          }
+        },
+        "n3weo9iYOCfQsfPe": {
+          "needs": {
+            "tag": "victoriousPresenceAdoptedBuff",
+            "name": "Victorious Presence"
+          },
+          "to": "allies",
+          "feet": 30,
+          "temporary": {
+            "uuid": "Compendium.merritt-pow-library.class-features.Item.FA1gvABpReOq6zO6",
+            "amount": "@classLevel + @initiation"
+          }
+        }
+      }
+    }
+  }
+}

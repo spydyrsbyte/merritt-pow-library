@@ -1,0 +1,286 @@
+{
+  "_id": "gp8TUqtgBBxuta4z",
+  "_key": "!items!gp8TUqtgBBxuta4z",
+  "name": "Bushi",
+  "type": "merritt-qol.archetype",
+  "img": "icons/sundries/books/book-worn-brown-grey.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": {
+      "value": "<p>Bushi are honorable and noble warriors who specialize in Iaijutsu, the art of the draw cut. With a single swing of his katana, a bushi can cleave through armor, bones and organs as easily as straw. Bushi follow the code of bushido and exemplify the virtues of righteousness, courage, benevolence, respect, honesty, honor and loyalty.</p><h4>Converting Your Character</h4><p>The bushi is a class template suitable for use with the stalker, warlord and warder classes. When converting a character to a bushi, the character loses or changes the following class features. A character can still take the bushi class template even if they also have an archetype that alters their maneuvers readied ability (so long as they still have the ability to recover a single maneuver as a standard action to give up):</p><h4>Stalker</h4><ul><li>The stalker gives up the ability to recover a single maneuver as a standard action.</li><li>The stalker gives up the blending and improved blending class features.</li><li>The stalker gives up the stalker art at 1st level.</li><li>The stalker can choose to take a bushido in place of a stalker art. This alters stalker arts, but does not make the bushi class template incompatible with archetypes that also alter the stalker arts class feature.</li></ul><h4>Warlord</h4><ul><li>The warlord gives up the ability to recover a single maneuver as a standard action.</li><li>The warlord gives up their first two bonus feats (at 1st and 6th level).</li><li>The warlord gives up the tactical presence, dual presence, and warlord's presence class features.</li></ul><h4>Warder</h4><ul><li>The warder gives up the ability to recover a single maneuver as a standard action.</li><li>The warder gives up their first two bonus feats (at 3rd and 8th level).</li><li>The warder gives up proficiency with heavy armor.</li><li>The warder gives up the clad in steel, steel defense, and born of steel class features.</li></ul><p>Maneuvers: A bushi trades one of his available disciplines for the Mithral Current discipline, and gains Perform as a class skill. He otherwise learns, readies, and initiates maneuvers as a standard member of his base class.</p><p>This ability alters maneuvers.</p><p>Iaido (Ex): In addition to his normal maneuver recovery, a bushi can recover his maneuvers by sheathing his blade and taking a brief moment of quiet contemplation. When he sheathes a weapon (normally a move action), he recovers one maneuver. He cannot recover more than one maneuver per round this way, no matter how many weapons he sheathes or how many times he sheathes an individual weapon per round, nor can he use a maneuver in the same round it is recovered in this way. A bushi cannot use this ability to recover a maneuver in the same round in which it was initiated.</p><p>Iaido Training (Ex): At 1st level, a bushi gains Exotic Weapon Proficiency (katana) and Exotic Weapon Proficiency (wakizashi) as bonus feats, even if he does not meet their prerequisites.</p><p>Quick Draw (Ex): At 1st level, a bushi gains Quick Draw as a bonus feat, even if he does not meet the prerequisites. In addition, the bushi may sheathe his weapon without provoking attacks of opportunity.</p><p>Mixed Combat (Ex): At 6th level, a bushi gains Mixed Combat as a bonus feat, even if he does not meet the prerequisites. In addition, the bushi is considered to be threatening all adjacent squares even if his weapon is sheathed, and can draw his weapon when making any attack (including attacks of opportunity).</p><p>Bushido (Su): As a bushi grows in power, he gains access to abilities through the refinement of his spirit and his weapon by adhering to the principles of bushido.</p><p>A stalker bushi can choose to take a bushido in place of a stalker art at 3rd, 7th, 11th, 15th, and 19th levels. This ability does not cause the bushi class template to be incompatible with other archetypes that alter the stalker arts class feature.</p><p>A warlord bushi selects a bushido to gain at 2nd, 5th, 7th, 9th, 11th, and 15th levels.</p><p>A warder bushi selects a bushido to gain at 3rd, 6th, 8th, 13th, 15th, and 19th levels.</p><p>A bushi gains bushidos from the following list:</p><p>Benevolence: The bushi's kindness and concern for his allies takes on a supernatural quality. The bushi can spend a swift action to grant all allies within 30 feet a number of temporary hit points equal to the bushi's initiator level. These temporary hit points do not stack with other temporary hit points, and last for one minute or until depleted.</p><p>Courage: The bushi becomes immune to nonmagical fear effects. In addition, he gains a +4 bonus on saves against fear effects, and can grant this bonus to his allies within 60 feet for a number of rounds equal to his bushi initiation modifier as a swift action.</p><p>Honesty: The Universal Truth speaks to the bushi, allowing him to detect falsehood wherever it may hide. The bushi can use discern lies as a spell-like ability with a caster level equal to his initiator level. He can use this ability for a number of rounds per day equal to his initiation modifier, although these rounds need not be consecutive.</p><p>Honor: The bushi knows that honorable combat is the only true test of a warrior, and that the most honorable combat is a one-on-one duel. Whenever the bushi hits a creature with an attack, he gains a +1 bonus on attack and damage rolls against that creature until the end of his next turn. This bonus increases by +1 for every four initiator levels the bushi possesses. A bushi does not get an additional benefit from attacking a creature multiple times, although he loses the bonus if he does not attack the creature for one round.</p><p>Loyalty: The bushi's strong sense of loyalty to friends and allies allows him to instinctively know when they are in danger. As a standard action, the bushi can mark an ally, allowing him to know the relative position and general condition of the marked allies as if they were under the effects of both a deathwatch'and a status spell. This mark lasts for a number of hours equal to the bushi's initiator level, and functions as long as both the bushi and the target are on the same plane. The bushi can activate this ability a number of times per day equal to his bushi initiation modifier (minimum 1).</p><p>Respect: The bushi respects all life, and knows that the strength of his allies support his own strength. Whenever the bushi uses the aid another action, he uses his bushi initiation modifier (minimum +2) instead the normal aid another bonus granted to his allies.</p><p>Righteousness: The bushi knows right from wrong on an inherent, instinctual level. He can gains the ability to use detect chaos, detect evil, detect good, and detect law as spell-like abilities at-will, with a caster level equal to his initiator level.</p>"
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "class": "warlord",
+    "classSource": {
+      "uuid": "Compendium.merritt-pow-library.classes.Item.9mzty1unJLLSaaAN",
+      "name": "Warlord"
+    },
+    "classSkills": [
+      "perform"
+    ],
+    "features": [
+      {
+        "id": "Aw2bly03wCmBZ74J",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.1eJGzAQNkSGI78LI",
+          "name": "Iaido"
+        }
+      },
+      {
+        "id": "fTh0CMtDaI0wdmtU",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.EfXHGcVTqtstiDuy",
+          "name": "Iaido Training"
+        }
+      },
+      {
+        "id": "bqjEG3VlUaDJdOlB",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.pf1.feats.Item.BJBC4lbo7xGWPsKJ",
+          "name": "Exotic Weapon Proficiency"
+        }
+      },
+      {
+        "id": "d6BW1GgkXPHLIA73",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.9UyGsqJKNBjFvVQJ",
+          "name": "Quick Draw"
+        }
+      },
+      {
+        "id": "LuExta8xkEdSqLxp",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.pf1.feats.Item.WKIVfdosc5SqYzmP",
+          "name": "Quick Draw"
+        }
+      },
+      {
+        "id": "8zCUqOrfEpZAdOSi",
+        "level": 1,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.5bTWgukntQrZEsDz",
+          "name": "Maneuvers Readied (Warlord)",
+          "level": 1
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.JuRdzpLroQy4IMoO",
+          "name": "Maneuvers (Bushi)"
+        }
+      },
+      {
+        "id": "4iWs1mlDUDjP2wuN",
+        "level": 1,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.r8AsMJBKTygvDn6X",
+          "name": "Bonus Feat (Warlord)",
+          "level": 1
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.HFHkuaReVHzlm9OB",
+          "name": "Bonus Feat (Bushi)"
+        }
+      },
+      {
+        "id": "cFNhDnrMtUI5ZMOQ",
+        "level": 2,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.qituBMcvQGOcgSaF",
+          "name": "Tactical Presence",
+          "level": 2
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.eW4aGpKNHFHGGptL",
+          "name": "Bushido"
+        }
+      },
+      {
+        "id": "HTxDbMOUrY1D9l7R",
+        "level": 2,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.l7ueOE0tM0lMIpTH",
+          "name": "Warning Presence",
+          "level": 2
+        },
+        "gained": {
+          "uuid": "",
+          "name": ""
+        }
+      },
+      {
+        "id": "rInS1eSwmCIImbPW",
+        "level": 2,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.p8n6oMO6kpFiknZy",
+          "name": "Indomitable Presence",
+          "level": 2
+        },
+        "gained": {
+          "uuid": "",
+          "name": ""
+        }
+      },
+      {
+        "id": "FJHQpZZwf9lnF320",
+        "level": 5,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.1Zy1HB0rEo1hv22g",
+          "name": "Taskmaster's Presence",
+          "level": 5
+        },
+        "gained": {
+          "uuid": "",
+          "name": ""
+        }
+      },
+      {
+        "id": "yVfchw7ctOTMJCdH",
+        "level": 5,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.U1bfOFB2KYLZAcYY",
+          "name": "Rallying Presence",
+          "level": 5
+        },
+        "gained": {
+          "uuid": "",
+          "name": ""
+        }
+      },
+      {
+        "id": "O9WWZK4zvOOtq6XV",
+        "level": 6,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.vpZiGsBnubInNlIX",
+          "name": "Mixed Combat"
+        }
+      },
+      {
+        "id": "Shw4pvnFBkTm0fHB",
+        "level": 9,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.qmrh2RFQZiG4J3mQ",
+          "name": "Gladiator's Presence",
+          "level": 9
+        },
+        "gained": {
+          "uuid": "",
+          "name": ""
+        }
+      },
+      {
+        "id": "f4VnTOLiFAHG909t",
+        "level": 9,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.sAxshERhXhHU13va",
+          "name": "Victorious Presence",
+          "level": 9
+        },
+        "gained": {
+          "uuid": "",
+          "name": ""
+        }
+      },
+      {
+        "id": "vNQBQ3wnEVeT2u7l",
+        "level": 11,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.8WDle1z4cCde3iWj",
+          "name": "Dual Tactical Presence",
+          "level": 11
+        },
+        "gained": {
+          "uuid": "",
+          "name": ""
+        }
+      },
+      {
+        "id": "ceLCPu4u0U3hCHHv",
+        "level": 15,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.ge14suOJptfpbTZC",
+          "name": "Warlord's Presence",
+          "level": 15
+        },
+        "gained": {
+          "uuid": "",
+          "name": ""
+        }
+      }
+    ],
+    "statistics": {
+      "removed": {
+        "classSkills": [],
+        "weaponProf": [],
+        "armorProf": []
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "sourcebook": "merritt-pow.path-of-war",
+      "initiator": {
+        "disciplines": {
+          "added": [
+            "mithral-current"
+          ],
+          "removed": []
+        }
+      }
+    }
+  }
+}

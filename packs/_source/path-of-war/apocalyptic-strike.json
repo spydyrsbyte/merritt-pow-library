@@ -1,0 +1,141 @@
+{
+  "_id": "FNnb4zci6QtODtrK",
+  "_key": "!items!FNnb4zci6QtODtrK",
+  "name": "Apocalyptic Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "QG3cbad7TCgy4C7Q",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "black-seraph",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [
+      "Evil"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Black Seraph (Strike) [Evil]</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Black Seraph maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> 40-ft</p>\n<p><strong>Area</strong> 40-ft-radius burst centered on you</p>\n<p><strong>Duration</strong> Instant</p>\n<p><strong>Saving Throw</strong> Reflex half</p>\n<hr>\n<p>This master level technique of the Black Seraph discipline allows its disciples to bring forth the true power of destruction from the darkness within. By letting out a cry of rage and driving his weapon into the ground at his feet, he lets forth a burst of destructive energy to all surrounding him, friend or foe. This destructive wrath inflicts 16d6 points of profane damage to all targets within a 40-ft radius burst, centered on the initiator. The power of this blast is such that it may daze all affected creatures for one round with unholy agony that were not quick enough to avoid the worst of the assault. Those caught within the blast of dark energy may attempt a Reflex save (DC 18 + initiation modifier) for half damage and to negate the dazed condition.</p>",
+      "summary": "Damaging attack which deals 16d6 in 40-ft radius and daze opponents within for one round."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "55",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "fHMoPMWvrH988LR6": {
+        "_id": "fHMoPMWvrH988LR6",
+        "name": "Initiate",
+        "activation": {
+          "type": "standard",
+          "cost": 1,
+          "unchained": {
+            "type": "action",
+            "cost": 2
+          }
+        },
+        "actionType": "other",
+        "damage": {
+          "parts": [
+            {
+              "formula": "16d6",
+              "types": [
+                "profane"
+              ]
+            }
+          ]
+        },
+        "areaTemplate": {
+          "type": "circle",
+          "size": "40",
+          "origin": {
+            "self": true
+          }
+        },
+        "range": {
+          "units": "ft",
+          "value": "40"
+        },
+        "target": {
+          "value": "40-ft-radius burst centered on you"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "save": {
+          "type": "ref",
+          "dc": "@initiator.dc",
+          "description": "half and negates dazed"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "VNwc5jY3": {
+        "name": "Dazed, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Dazed (Apocalyptic Strike)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "dazed"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Apocalyptic_Strike"
+    }
+  }
+}

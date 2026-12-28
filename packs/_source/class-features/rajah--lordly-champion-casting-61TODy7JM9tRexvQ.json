@@ -1,0 +1,33 @@
+{
+  "_id": "61TODy7JM9tRexvQ",
+  "_key": "!items!61TODy7JM9tRexvQ",
+  "name": "Casting",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "b74cIioRg7BnXSrY",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "casting",
+    "description": {
+      "value": "<p>A lordly champion may combine spheres and talents to create magical effects. A lordly champion is considered a Mid-Caster. (Note: all casters may select a casting tradition the first time they gain the casting class feature.)</p><p><em>This replaces the rajah's maneuvers, maneuvers readied, stances known, veilweaving, and empowered titles class features.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

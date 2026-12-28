@@ -1,0 +1,125 @@
+{
+  "_id": "xanwGV3BwqNjOj1h",
+  "_key": "!items!xanwGV3BwqNjOj1h",
+  "name": "Sorcerer's Gaze",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "d19tJnpWcrM9RzC3",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "cursed-razor",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Cursed Razor (Boost)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Cursed Razor maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> 1 round</p>\n<hr>\n<p>By channeling the magical energies within, you pick out the weak places in protections both magical and mundane and strike down those who cower behind them. After initiating this boost, your attacks until the start of your next turn ignore the AC bonus granted to targets by cover less than total cover, deflection bonuses to AC, and any miss chance (including the miss chance from total concealment, although you still need to choose the correct square if you cannot see your target). Total cover provides its normal benefits against your attacks.</p>",
+      "summary": "Your attacks ignore ignore concealment, miss chances, and deflection bonuses to AC for one round."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "112",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "toKzZwWPm7JxKAA2": {
+        "_id": "toKzZwWPm7JxKAA2",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "gNYPDyBa": {
+        "name": "Sorcerer's Gaze, 1 round",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Sorcerer's Gaze",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "RDYBNWQl": {
+                  "weaponOnly": true,
+                  "always": true,
+                  "note": "ignores cover, deflection bonuses and miss chances",
+                  "label": "Sorcerer's Gaze"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Sorcerer's_Gaze"
+    }
+  }
+}

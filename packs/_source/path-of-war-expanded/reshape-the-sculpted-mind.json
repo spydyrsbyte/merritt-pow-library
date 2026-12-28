@@ -1,0 +1,151 @@
+{
+  "_id": "JbbP0nTjuc2KcY7G",
+  "_key": "!items!JbbP0nTjuc2KcY7G",
+  "name": "Reshape the Sculpted Mind",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "tJX3JozhJy3RlEeE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "sleeping-goddess",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [
+      "Mind-affecting"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sleeping Goddess (Strike) [Mind-affecting]</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Sleeping Goddess maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee or ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>Your intimate acquaintance with the nature of the mind allows you to strike it where it's most vulnerable. Make an attack. If it hits, it deals weapon damage as normal plus an additional 1d4 points of Intelligence, Wisdom, or Charisma damage (your choice), and the target must succeed at a Will save (DC 15 + your initiation modifier) or be affected by one of the following effects, depending on the type of ability damage selected. A target that is immune to ability damage still suffers this additional effect.</p>\n<p>:<em>Intelligence:</em> The target's ability to express its thoughts is dampened, causing it to be unable to communicate with others, even by telepathy, for a number of rounds equal to the Intelligence damage dealt by this strike. The target can still hear others, but anything it says or tries to convey nonverbally is completely unintelligible, even to a creature under the effect of a tongues spell or similar effect. Spells that require verbal components suffer a 50% chance of failure while the target is affected by this strike.</p>\n<p>:<em>Wisdom:</em> The target loses its grasp on reality, causing it to become confused for a number of rounds equal to the Wisdom damage dealt by this strike.</p>\n<p>:<em>Charisma:</em> The target's confidence and ability to believe in itself is shattered, causing it to become frightened for a number of rounds equal to the Charisma damage dealt by this strike. At the end of each of the target's turns while it is frightened, it can attempt another save to end this effect. This use of this strike is considered a fear effect.</p>\n<p><strong>Augment:</strong> You can augment this maneuver in one or more of the following ways:</p>\n<ul><li>For every 2 power points you spend, the ability damage dealt by this strike increases by one.</li><li>If you expend your psionic focus while initiating this strike, you ignore any immunity to mind-affecting effects or fear effects the target possesses. Instead, a normally-immune target gains a +5 resistance bonus on its saving throw.</li></ul>",
+      "summary": "Your attack deals 1d4 damage to a mental ability score and may damage the opponent's mind temporarily."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "160",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "negates the additional effect"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "C0GZiu41": {
+        "name": "Intelligence: cannot communicate",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Intelligence: cannot communicate",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1d4",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Cannot communicate; verbal spells fail 50% of the time.</p>"
+            }
+          },
+          "flags": {}
+        }
+      },
+      "ynFMCXmf": {
+        "name": "Confused, 1d4 rounds",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Confused (Reshape the Sculpted Mind)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1d4",
+              "end": "initiative"
+            },
+            "conditions": [
+              "confused"
+            ]
+          },
+          "flags": {}
+        }
+      },
+      "7v8Yc5Hk": {
+        "name": "Frightened, 1d4 rounds",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Frightened (Reshape the Sculpted Mind)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1d4",
+              "end": "initiative"
+            },
+            "conditions": [
+              "frightened"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "bKebh5Gl": {
+        "text": "[[1d4]] Intelligence, Wisdom or Charisma damage (+1 per 2 power points)",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Reshape_the_Sculpted_Mind"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "_id": "Wl3bjbPATpsfSp7j",
+  "_key": "!items!Wl3bjbPATpsfSp7j",
+  "name": "Extra Stamina",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "gtBx8NAgAD1mKqOY",
+  "sort": 6009000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Voltaic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "4-6",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "changes": {
+      "d4Vmu6sM": {
+        "_id": "d4Vmu6sM",
+        "formula": "gte(@class.unlevel, 8) + gte(@class.unlevel, 16)",
+        "target": "bonusFeats",
+        "type": "untyped"
+      }
+    },
+    "description": {
+      "value": "<p>At 8th level and again at 16th level the voltaic gains Extra Stamina as a bonus feat.</p>"
+    },
+    "tag": "extraStamina",
+    "tags": [
+      "Path of the Storm"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

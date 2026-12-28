@@ -1,0 +1,96 @@
+{
+  "_id": "XEsok6jq6pqiXM9P",
+  "_key": "!items!XEsok6jq6pqiXM9P",
+  "name": "Draconic Claws",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5097000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 1st level, you grow claws. These claws are treated as natural weapons, allowing you to make two claw attacks as a full attack, using your full base attack bonus. These attacks deal 1d6 points of damage each (1d4 if you are Small) plus your Strength modifier.</p>\n<p>At 4th level, these claws are considered magic weapons for the purpose of overcoming damage reduction.</p>\n<p>At 8th level, the damage increases to 1d8 points (1d6 if you are Small).</p>\n<p>At 12th level, these claws deal an additional 1d6 points of damage of your energy type on a hit.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "actions": {
+      "CaafLfSgsrZGMiO5": {
+        "_id": "CaafLfSgsrZGMiO5",
+        "sort": 0,
+        "name": "Claws",
+        "activation": {
+          "type": "attack"
+        },
+        "range": {
+          "units": "melee"
+        },
+        "target": {
+          "value": ""
+        },
+        "actionType": "mwak",
+        "ability": {
+          "attack": "str",
+          "damage": "str",
+          "critMult": 2
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, ifelse(gte(@class.unlevel, 8), 8, 6), @size)",
+              "types": [
+                "slashing"
+              ]
+            }
+          ]
+        },
+        "extraAttacks": {
+          "type": "custom",
+          "manual": [
+            {
+              "formula": "0",
+              "name": "Claws 2"
+            }
+          ]
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "notes": {
+          "effect": [
+            "From 4th level these count as magic weapons for overcoming damage reduction."
+          ]
+        }
+      }
+    },
+    "scriptCalls": {
+      "PWRc11fC": {
+        "_id": "PWRc11fC",
+        "name": "Extra damage",
+        "value": "if (usedItem !== item || rollData.critCount > 0) return;\nif ((item.$meta.class?.system.level ?? 0) < 12) return;\nparts.push({ base: `1d6[${item.name}]`, extra: [], damageType: [\"%energy%\"], type: \"normal\" });",
+        "category": "merritt-qol-damage"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "energy": "%energy%",
+      "whileAnimus": 3
+    }
+  }
+}

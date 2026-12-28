@@ -1,0 +1,53 @@
+{
+  "_id": "0qRSi2wlo9HhpsJD",
+  "_key": "!items!0qRSi2wlo9HhpsJD",
+  "name": "Scent Tracker",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "X96OD09ELoWLiaVp",
+  "sort": 6063000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "changes": {
+      "XoVA1i1b": {
+        "_id": "XoVA1i1b",
+        "formula": "max(30, @traits.senses.sc.total)",
+        "target": "sensesc",
+        "type": "untyped",
+        "operator": "set",
+        "priority": -1
+      }
+    },
+    "contextNotes": {
+      "kNv7CtHx8sRuEOQm": {
+        "target": "skill.survival",
+        "text": "+4 insight bonus to track."
+      }
+    },
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The parasite gains the Scent universal monster ability and a +4 insight bonus to Survival checks made to track.</p>"
+    },
+    "tag": "scentTracker",
+    "tags": [
+      "Mutation"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

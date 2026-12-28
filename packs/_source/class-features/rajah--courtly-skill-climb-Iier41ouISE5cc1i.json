@@ -1,0 +1,44 @@
+{
+  "_id": "Iier41ouISE5cc1i",
+  "_key": "!items!Iier41ouISE5cc1i",
+  "name": "Courtly Skill (Climb)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "cEoaeS15ykH0fPvp",
+  "sort": 6031000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "Bt6P6bxq": {
+        "_id": "Bt6P6bxq",
+        "formula": "ifelse(gte(@class.unlevel, 12), 3, 2)",
+        "target": "skill.climb",
+        "type": "untyped"
+      }
+    },
+    "tag": "courtlySkillClimb",
+    "description": {
+      "value": "<p>Bonus on Climb checks from Warrior of the Court.</p>"
+    },
+    "tags": [
+      "Warrior of the Court"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

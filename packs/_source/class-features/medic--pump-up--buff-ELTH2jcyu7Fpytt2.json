@@ -1,0 +1,41 @@
+{
+  "_id": "ELTH2jcyu7Fpytt2",
+  "_key": "!items!ELTH2jcyu7Fpytt2",
+  "name": "Pump Up",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 4035000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "tag": "medicPumpUp",
+    "description": {
+      "value": "<p>Under the effects of a boost shared through Pump Up. Fatigued for 1 round after the end of the next turn.</p>"
+    },
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "turnEnd"
+    },
+    "scriptCalls": {
+      "cBqnxjKC": {
+        "_id": "cBqnxjKC",
+        "name": "Fatigue afterwards",
+        "value": "if (state || !actor?.items.has(item.id)) return;\nconst { buff, rounds, factor } = item.getFlag(\"merritt-pow\", \"aftermath\");\nconst exhausted = actor.statuses.has(\"exhausted\");\nawait game.modules.get(\"merritt-pow\").api.placeBuff({\n  source: actor,\n  target: actor,\n  buff,\n  unique: true,\n  duration: rounds ?? factor * (Number(item.system.duration.value) || 1),\n  conditions: [exhausted ? \"exhausted\" : \"fatigued\"]\n});",
+        "category": "toggle"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "aftermath": {
+        "buff": "Compendium.merritt-pow-library.class-features.Item.3s7Zpxtbsakx8K2X",
+        "rounds": 1
+      }
+    }
+  }
+}

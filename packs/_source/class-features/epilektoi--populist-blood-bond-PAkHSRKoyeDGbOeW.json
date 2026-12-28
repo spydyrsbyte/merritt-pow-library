@@ -1,0 +1,33 @@
+{
+  "_id": "PAkHSRKoyeDGbOeW",
+  "_key": "!items!PAkHSRKoyeDGbOeW",
+  "name": "Blood Bond",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "fMg2I5jnlya7ViFW",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "tag": "bloodBond",
+    "description": {
+      "value": "<p>When the populist readies their maneuvers, they may select a number of allies to form a blood bond with them equal to their initiation modifier. So long as a creature is blood bonded, it cannot be killed by hit point damage so long as another creature in the same blood bond has more than 0 hit points. If a creature would take damage sufficient to kill them, they instead take damage until they are 1 away from their death threshold and another creature in the blood bond must take the remaining damage in their place. This damage may not be further redirected or reduced. If no creatures in the blood bond are above 0 HP, they all die. If a creature is no longer within Medium range (100 ft + 10 ft/ thornbearer level) of the populist, it is no longer blood bonded. If the populist has the ability to remain conscious at negative hit points, they are considered to be at 1 HP for the purposes of this ability as long as they are alive. No other creatures in the blood bond count as having 1 HP if they have the ability to remain conscious. A creature may only be part of one blood bond at a time.</p><p><em>This ability replaces delayed damage pool.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,74 @@
+{
+  "_id": "ovBT351AoXbUDbLH",
+  "_key": "!items!ovBT351AoXbUDbLH",
+  "name": "Rapid Current",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "KWjzt4OBa1xazN1X",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "mithral-current",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Mithral Current (Strike)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Mithral Current maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>You unleash a rapid flurry of attacks at an enemy, carving deep wounds into their flesh. Make two melee attacks at your full base attack bonus. Each attack that hits deals weapon damage as normal plus an additional 3d6 points of damage. If you drew your weapon as part of this strike, you can make a make one additional attack at your full base attack bonus. If it hits, it deals weapon damage as normal, and does not gain bonus damage from this strike.</p>",
+      "summary": "You make two melee attacks, dealing +3d6 damage on each. If you drew your weapon as part of this strike, you can make a third attack that does not deal additional damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "132-133",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "(3*lt(@attackCount,2))d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "2",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Rapid_Current",
+      "attackOptions": {
+        "8B8nMRJT": {
+          "any": true,
+          "label": "Weapon drawn as part of this",
+          "attacks": "1"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "_id": "aONWxutmU8PD6sEM",
+  "_key": "!items!aONWxutmU8PD6sEM",
+  "name": "Warped Glass Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "5NmXHJgPMtFpEE5C",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "shattered-mirror",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [
+      "Mind-affecting"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Shattered Mirror (Strike) [Mind-affecting]</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> 2 Shattered Mirror maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> Creature struck</p>\n<p><strong>Duration</strong> Special (see text)</p>\n<hr>\n<p>You re-write the perceptions of your victim with a blow, turning friend and enemy alike into horrific nightmares that can only be opposed. When you initiate this maneuver, make a melee attack. If you hit, it deals normal weapon damage plus 4d6 and your victim must succeed at a Will save (DC 16 + your initiation modifier) or lose all ability to tell friend from foe for a number of rounds equal to your initiation modifier. A creature so affected treats all other creatures as hostile, forgets all friendships, and targets the closest creature to it or the last creature that dealt damage to it in preference to other targets.</p>",
+      "summary": "Your melee attack deals +4d6 damage and causes the target to lose the ability to tell friend from foe."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "153",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "4d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "negates"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "imSmOVoy": {
+        "name": "Foes everywhere",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Foes everywhere",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiation",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Treats every other creature as hostile.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Warped_Glass_Strike"
+    }
+  }
+}

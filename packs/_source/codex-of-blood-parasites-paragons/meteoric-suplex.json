@@ -1,0 +1,83 @@
+{
+  "_id": "yqBmgF0QW6vJmUoJ",
+  "_key": "!items!yqBmgF0QW6vJmUoJ",
+  "name": "Meteoric Suplex",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "SaRA8kMa0cUEmcoG",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "brutal-crocodile",
+    "level": 7,
+    "prerequisite": 3,
+    "descriptors": [
+      "G"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Brutal Crocodile (Strike) [G]</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Three Brutal Crocodile Maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action or [G]</p>\n<p><strong>Range</strong> Melee, see text</p>\n<p><strong>Target</strong> See text</p>\n<p><strong>Duration</strong> Instant</p>\n<p><strong>Saving Throw</strong> see text</p>\n<hr>\n<p>Lunging from the ground at high speed, you slam your target into the dirt, injuring any unfortunate enough to stand in the way. You must be grappling a creature to initiate this maneuver. Make a charge attack against a creature within charge range of you, ignoring any difficult terrain between you. This attack deals 10d10 damage to the target as well as the grappled creature on a successful hit. In addition, any creatures within 15 feet of where you end your charge take 2d10 damage (Reflex save for half, DC 17 + your initiation modifier).</p>",
+      "summary": "Make a leaping charge against another target using grappled creature as a weapon, deals 10d10 damage to both creatures and causes splash damage."
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "65",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "10d10",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "44H46Czc": {
+        "text": "Within 15 ft.: @Damage[2d10]{2d10 damage}, @Save[ref;dc=@initiator.dc] half",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Meteoric_Suplex",
+      "attackOptions": {
+        "1anqoikN": {
+          "any": true,
+          "label": "Charge",
+          "attack": "2",
+          "checked": true
+        }
+      }
+    }
+  }
+}

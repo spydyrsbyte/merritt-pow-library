@@ -1,0 +1,89 @@
+{
+  "_id": "qU3sHd5T1sr8Jn29",
+  "_key": "!items!qU3sHd5T1sr8Jn29",
+  "name": "Animus (Mystic)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 103000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>A mystic's martial prowess is in part fueled by a reservoir of roiling, turbulent energy within her soul, and the passion and danger of combat causes this arcane energy to overflow outwards. This power, called animus, waxes and wanes with a mystic's use of her maneuvers in battle. Outside combat, a mystic has no animus to spend, but her inner power can still be used for more subtle arcane arts. Her levels in mystic count as arcane spellcaster levels for the purposes of qualifying for prerequisites (such as those of item creation feats or the Arcane Strike feat), and if a mystic ever develops arcane spellcasting from another class, she may add her mystic level to her levels in that class to determine her overall caster level for the purposes of item creation feats.</p>\n<p>When a mystic enters combat, she gains an animus pool equal to 1 + her mystic initiation modifier (minimum 1) at the start of her first turn, and adds one point of animus to her animus pool at the start of each of her turns thereafter. Her animus pool persists for one minute after the last enemy combatant is defeated or the encounter otherwise ends. At the end of any round in which the mystic initiates a maneuver, she adds an additional point of animus to her pool. Certain abilities, such as some class features, maneuvers, and feats, require the mystic to expend points of animus to use.</p>\n<p>The primal power of animus can be used in several ways—the foremost of which is the augmentation of maneuvers. A mystic can spend points of animus to augment her maneuvers in the following ways, depending on her class level. If the mystic has the ability to augment her maneuvers in other ways, such as from another class feature or the maneuver itself, this cannot be combined with the augments granted by her animus class feature; she must choose which augmentation type to use when initiating the maneuver.</p>\n<p>Starting at 1st level, a mystic can spend a single point of animus to augment a maneuver as part of that maneuver's initiation action to apply one of the following effects to it (if applicable):</p>\n<ul><li><em>Enhance Maneuver</em>: For each point of animus spent, the mystic adds a cumulative +2 insight bonus to all d20 rolls made (including attack rolls, combat maneuver checks, and skill checks) when initiating that maneuver (maximum of three animus may be spent on this augmentation); if the maneuver allows the user to make multiple attacks, then this bonus only applies to the first attack.</li><li><em>Increase DC</em>: For each point of animus spent, the save DC of that maneuver increases by 1.</li></ul>\n<p>When the mystic reaches 4th level, she can spend up to two points of animus on maneuver augmentation, rather than one, and she gains access to the following additional augmentations:</p>\n<ul><li><em>Anima Burn</em>: The mystic adds 1/2 her class level to damage rolls made during that maneuver. This augment costs two points of animus, and can only be applied once to a given maneuver.</li><li><em>Increase Potency</em>: For each point of animus spent, the mystic may ignore 10 points of energy resistance or 5 points of damage reduction.</li></ul>\n<p>When the mystic reaches 9th level, she can spend up to three points of animus on maneuver augmentation, and gains access to the following additional augmentation:</p>\n<ul><li><em>Animus Rush</em>: The mystic make move up to her base movement speed as part of the initiation action for the maneuver before initiating the strike. This is a teleportation effect and the mystic must clearly see her destination. This augmentation costs three points of animus.</li><li><em>Increase Range</em>: The mystic may target a creature within 30 feet with a strike that normally uses a melee attack. Resolve the strike normally, as if the targeted creature was within the mystic's melee reach. This augmentation costs two points of animus.</li></ul>\n<p>At 13th level, a mystic can spend up to four points of animus on maneuver augmentation, and at 19th level, she can spend up to five points of animus per augmentation.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "9-15",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "mysticAnimus",
+    "scriptCalls": {
+      "pO8AvPpA": {
+        "_id": "pO8AvPpA",
+        "name": "Animus augmentations",
+        "value": "const [app, element] = args;\nconst { usedManeuver, animusPoints } = game.modules.get(\"merritt-pow\").api;\nconst { config } = app.shared;\nconst text = (key, data = {}) => game.i18n.format(`MERRITT_POW.Mystic.${key}`, data);\nconst nameOf = (key) => `merrittPowExtraAnimus.${key}`;\nconst level = item.$meta.class?.system.level ?? 0;\nconst augments = [\n  { key: \"enhance\", label: \"EnhanceManeuver\", costs: [1, 2, 3], data: (cost) => ({ bonus: 2 * cost }) },\n  { key: \"dc\", label: \"IncreaseDC\", costs: [1, 2, 3, 4, 5], data: (cost) => ({ bonus: cost }) },\n  { key: \"burn\", label: \"AnimaBurn\", level: 4, costs: [2], data: () => ({ bonus: Math.floor(level / 2) }) },\n  { key: \"potency\", label: \"IncreasePotency\", level: 4, costs: [1, 2, 3, 4, 5], data: (cost) => ({ energy: 10 * cost, damage: 5 * cost }) },\n  { key: \"rush\", label: \"AnimusRush\", level: 9, strike: true, costs: [3], data: () => ({}) },\n  { key: \"range\", label: \"IncreaseRange\", level: 9, strike: true, costs: [2], data: () => ({}) }\n];\nfor (const previous of element.querySelectorAll(\".merritt-pow-augments\")) previous.remove();\nconst maneuver = usedManeuver(app.shared);\nconst initiator = item.$meta.initiator;\nconst own = Number(config.merrittPowAnimusPoints) || 0;\nconst section = element.querySelector(\"section[data-tooltip-class]\") ?? element.querySelector(\"section\");\nif (!section || !maneuver || !initiator || maneuver.$meta.initiator !== initiator || own) {\n  for (const { key } of augments) delete config[nameOf(key)];\n  return;\n}\nconst limit = 1 + [4, 9, 13, 19].filter((needed) => needed <= level).length;\nlet left = Math.min(limit, animusPoints(actor) - (Number(config[nameOf(\"element\")]) || 0));\nconst open = augments.filter((augment) => (augment.level ?? 1) <= level && (!augment.strike || maneuver.system.subType === \"strike\"));\nfor (const augment of augments) {\n  const cost = Number(config[nameOf(augment.key)]) || 0;\n  augment.chosen = open.includes(augment) && augment.costs.includes(cost) && cost <= left ? cost : 0;\n  left -= augment.chosen;\n  config[nameOf(augment.key)] = String(augment.chosen);\n}\nconst { createFormGroup, createSelectInput } = foundry.applications.fields;\nconst groups = open.flatMap((augment) => {\n  const costs = augment.costs.filter((cost) => cost <= left + augment.chosen);\n  if (!costs.length) return [];\n  const options = [{ value: \"0\", label: text(\"NoAugment\") }, ...costs.map((cost) => ({ value: String(cost), label: text(`${augment.label}Option`, { cost, ...augment.data(cost) }) }))];\n  return [createFormGroup({ label: text(augment.label), input: createSelectInput({ name: nameOf(augment.key), value: String(augment.chosen), options }) })];\n});\nif (!groups.length) return;\nconst fieldset = document.createElement(\"fieldset\");\nfieldset.className = \"merritt-pow-augments\";\nconst legend = document.createElement(\"legend\");\nlegend.textContent = item.name;\nfieldset.append(legend, ...groups);\nconst before = [...section.querySelectorAll(\".merritt-pow-strike, .merritt-pow-animus, .merritt-pow-element-damage\")].at(-1);\nif (before) before.after(fieldset);\nelse section.prepend(fieldset);",
+        "category": "merritt-qol-custom"
+      },
+      "bVSH7yCb": {
+        "_id": "bVSH7yCb",
+        "name": "Enhance Maneuver",
+        "value": "const [, , , { rollData, changes, options }] = args;\nconst shared = options?.shared;\nconst maneuver = game.modules.get(\"merritt-pow\").api.usedManeuver(shared);\nconst points = Number(shared?.config?.[\"merrittPowExtraAnimus.enhance\"]) || 0;\nif (!points || !maneuver || maneuver.$meta.initiator !== item.$meta.initiator || rollData.attackCount > 0) return;\nchanges.push(new pf1.models.components.MetaChange({\n  formula: String(2 * points),\n  operator: \"add\",\n  target: \"attack\",\n  type: \"insight\",\n  value: 2 * points,\n  flavor: game.i18n.localize(\"MERRITT_POW.Mystic.EnhanceManeuver\")\n}));",
+        "category": "merritt-qol-custom"
+      },
+      "KCl2o5RL": {
+        "_id": "KCl2o5RL",
+        "name": "Anima Burn",
+        "value": "const [, options, { changes }] = args;\nconst shared = options?.shared;\nconst maneuver = game.modules.get(\"merritt-pow\").api.usedManeuver(shared);\nconst bonus = Math.floor((item.$meta.class?.system.level ?? 0) / 2);\nif (!Number(shared?.config?.[\"merrittPowExtraAnimus.burn\"]) || !maneuver || maneuver.$meta.initiator !== item.$meta.initiator || !bonus) return;\nchanges.push(new pf1.models.components.MetaChange({\n  formula: String(bonus),\n  operator: \"add\",\n  target: \"damage\",\n  type: \"untyped\",\n  value: bonus,\n  flavor: game.i18n.localize(\"MERRITT_POW.Mystic.AnimaBurn\")\n}));",
+        "category": "merritt-qol-custom"
+      },
+      "Lc8YgesW": {
+        "_id": "Lc8YgesW",
+        "name": "Apply augmentations",
+        "value": "const [{ shared }] = args;\nconst { config } = shared;\nconst text = (key, data = {}) => game.i18n.format(`MERRITT_POW.Mystic.${key}`, data);\nconst maneuver = game.modules.get(\"merritt-pow\").api.usedManeuver(shared);\nif (!maneuver || maneuver.$meta.initiator !== item.$meta.initiator) return;\nconst spent = (key) => Number(config[`merrittPowExtraAnimus.${key}`]) || 0;\nconst total = [\"enhance\", \"dc\", \"burn\", \"potency\", \"rush\", \"range\"].reduce((sum, key) => sum + spent(key), 0);\nif (!total) return;\nif (Number(config.merrittPowAnimusPoints)) {\n  ui.notifications.warn(text(\"MixedAugments\"));\n  return false;\n}\nconst level = item.$meta.class?.system.level ?? 0;\nconst limit = 1 + [4, 9, 13, 19].filter((needed) => needed <= level).length;\nif (total > limit) {\n  ui.notifications.warn(text(\"OverLimit\", { limit }));\n  return false;\n}\nif (spent(\"dc\") && shared.saveDC) shared.saveDC += spent(\"dc\");\nconst notes = [\n  spent(\"enhance\") && text(\"EnhanceManeuverNote\", { bonus: 2 * spent(\"enhance\") }),\n  spent(\"dc\") && text(\"IncreaseDCNote\", { bonus: spent(\"dc\") }),\n  spent(\"burn\") && `${text(\"AnimaBurn\")}: ${text(\"AnimaBurnOption\", { bonus: Math.floor(level / 2), cost: 2 })}`,\n  spent(\"potency\") && text(\"IncreasePotencyNote\", { energy: 10 * spent(\"potency\"), damage: 5 * spent(\"potency\") }),\n  spent(\"rush\") && text(\"AnimusRushNote\"),\n  spent(\"range\") && text(\"IncreaseRangeNote\")\n].filter(Boolean);\n(shared.templateData.footnotes ??= []).push(...notes.map((note) => ({ text: note })));",
+        "category": "merritt-qol-custom"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Mystic"
+    },
+    "merritt-qol": {
+      "scriptHooks": {
+        "pO8AvPpA": {
+          "hook": "renderActionDialog",
+          "runOn": "user"
+        },
+        "bVSH7yCb": {
+          "hook": "pf1.action.attack.configure",
+          "runOn": "user"
+        },
+        "KCl2o5RL": {
+          "hook": "pf1.action.damage.configure",
+          "runOn": "user"
+        },
+        "Lc8YgesW": {
+          "hook": "pf1.action.prepared",
+          "runOn": "user"
+        }
+      }
+    }
+  }
+}

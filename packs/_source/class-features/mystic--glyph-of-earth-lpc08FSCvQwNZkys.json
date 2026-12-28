@@ -1,0 +1,88 @@
+{
+  "_id": "lpc08FSCvQwNZkys",
+  "_key": "!items!lpc08FSCvQwNZkys",
+  "name": "Glyph of Earth",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 4003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "tag": "glyphOfEarth",
+    "description": {
+      "value": "<p>The dour, steadfast nature of earth allows the mystic's allies to better stand their ground and weather assaults</p><p><strong>At 3rd level:</strong> this glyph makes allies more difficult to move against their will. Affected allies gain a bonus to their CMD equal to the mystic's initiation modifier.</p><p><strong>At 8th level:</strong> affected allies gain DR/adamantine equal to the mystic's initiation modifier.</p><p><strong>At 13th level:</strong> affected allies gain resistance to all energy types equal to the mystic's class level.</p><p><strong>At 19th level:</strong> the first time during the encounter that an affected ally is reduced to 0 or fewer hit points, they are instead reduced to 0 hit points and automatically stabilize. Their hit points cannot be reduced below 0 for the rest of the round. Once this effect triggers on an ally, that ally cannot gain its effect again until the end of the encounter. In addition, affected are allies are immune to bleed damage.</p>"
+    },
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "changes": {
+      "vht87DYK": {
+        "_id": "vht87DYK",
+        "formula": "@item.dFlags.modifier",
+        "target": "cmd",
+        "type": "untyped"
+      }
+    },
+    "contextNotes": {
+      "1bo68Ximhe2lUEX3": {
+        "target": "fort",
+        "text": "Immune to bleed damage."
+      }
+    },
+    "dr": [
+      {
+        "formula": "@dFlags.glyphOfEarth.modifier",
+        "types": [
+          "adamantine"
+        ]
+      }
+    ],
+    "eres": [
+      {
+        "formula": "@dFlags.glyphOfEarth.level",
+        "types": [
+          "acid"
+        ]
+      },
+      {
+        "formula": "@dFlags.glyphOfEarth.level",
+        "types": [
+          "cold"
+        ]
+      },
+      {
+        "formula": "@dFlags.glyphOfEarth.level",
+        "types": [
+          "electric"
+        ]
+      },
+      {
+        "formula": "@dFlags.glyphOfEarth.level",
+        "types": [
+          "fire"
+        ]
+      },
+      {
+        "formula": "@dFlags.glyphOfEarth.level",
+        "types": [
+          "sonic"
+        ]
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "levelNeeded": {
+        "1bo68Ximhe2lUEX3": 19,
+        "dr": 8,
+        "eres": 13
+      }
+    }
+  }
+}

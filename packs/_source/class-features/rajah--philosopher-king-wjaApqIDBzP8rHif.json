@@ -1,0 +1,191 @@
+{
+  "_id": "wjaApqIDBzP8rHif",
+  "_key": "!items!wjaApqIDBzP8rHif",
+  "name": "Philosopher King",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FXUBousSM7NHrdJF",
+  "sort": 6021000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "xyOoHS60": {
+        "_id": "xyOoHS60",
+        "formula": "2",
+        "target": "skill.knowledge.arcana",
+        "type": "circumstance"
+      },
+      "1CDZfBhT": {
+        "_id": "1CDZfBhT",
+        "formula": "2",
+        "target": "skill.knowledge.dungeoneering",
+        "type": "circumstance"
+      },
+      "fw1W1NCb": {
+        "_id": "fw1W1NCb",
+        "formula": "2",
+        "target": "skill.knowledge.engineering",
+        "type": "circumstance"
+      },
+      "FfqcnCjp": {
+        "_id": "FfqcnCjp",
+        "formula": "2",
+        "target": "skill.knowledge.geography",
+        "type": "circumstance"
+      },
+      "H0L1EW0H": {
+        "_id": "H0L1EW0H",
+        "formula": "2",
+        "target": "skill.knowledge.history",
+        "type": "circumstance"
+      },
+      "LvjGNKfH": {
+        "_id": "LvjGNKfH",
+        "formula": "2",
+        "target": "skill.knowledge.local",
+        "type": "circumstance"
+      },
+      "dIf6QoEF": {
+        "_id": "dIf6QoEF",
+        "formula": "2",
+        "target": "skill.knowledge.nature",
+        "type": "circumstance"
+      },
+      "7UeesAOy": {
+        "_id": "7UeesAOy",
+        "formula": "2",
+        "target": "skill.knowledge.nobility",
+        "type": "circumstance"
+      },
+      "UYG37R3L": {
+        "_id": "UYG37R3L",
+        "formula": "2",
+        "target": "skill.knowledge.planes",
+        "type": "circumstance"
+      },
+      "1HLygAjQ": {
+        "_id": "1HLygAjQ",
+        "formula": "2",
+        "target": "skill.knowledge.religion",
+        "type": "circumstance"
+      }
+    },
+    "actions": {
+      "f33znG6dm3Tm8abG": {
+        "_id": "f33znG6dm3Tm8abG",
+        "name": "Comprehend Languages",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "3",
+            "per": "day"
+          }
+        }
+      },
+      "DUJr3KuawPcwqiZM": {
+        "_id": "DUJr3KuawPcwqiZM",
+        "name": "Detect Magic",
+        "sort": 100000,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "fC0xhlV0cIdyUO1y": {
+        "_id": "fC0xhlV0cIdyUO1y",
+        "name": "Read Magic",
+        "sort": 200000,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "TLdVo0gpbU7v6Tlq": {
+        "_id": "TLdVo0gpbU7v6Tlq",
+        "name": "Erase",
+        "sort": 300000,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "YQ9hyNFT1F1PpPjc": {
+        "_id": "YQ9hyNFT1F1PpPjc",
+        "name": "Arcane Mark",
+        "sort": 400000,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "abilityType": "sp",
+    "description": {
+      "value": "<p>You gain the ability to cast <em>comprehend languages </em>spell three times per day as a spell-like ability, and <em>detect magic</em>, <em>read magic</em>, <em>erase</em>, and <em>arcane mark </em>at will as spell-like abilities. In addition, you gain a +2 circumstance bonus to all knowledge skills. Whenever you successfully use the Aid Another action in aiding someone on a knowledge skill check, they gain an additional +2 bonus.</p>"
+    },
+    "tag": "philosopherKing",
+    "tags": [
+      "Heraldry"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

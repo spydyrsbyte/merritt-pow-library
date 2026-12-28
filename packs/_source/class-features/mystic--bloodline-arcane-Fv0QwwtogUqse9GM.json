@@ -1,0 +1,50 @@
+{
+  "_id": "Fv0QwwtogUqse9GM",
+  "_key": "!items!Fv0QwwtogUqse9GM",
+  "name": "Arcane Bloodline",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5073000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "tag": "bloodstainedBloodline",
+    "description": {
+      "value": "<p><em>While others of your kin may be powerful wizards and sorcerers, the eldritch nature of the blood coursing through your veins transforms you into a spell-breaking terror.</em></p><p><b>Bonus Feats:</b> </p>\n<ul>\n<li>@UUID[Compendium.pf1.feats.h9nHYLxXvIXBTmup]{Combat Reflexes}</li>\n<li>@UUID[Compendium.pf1.feats.QaMwiDFQdDwycTUO]{Disruptive}*</li>\n<li>@UUID[Compendium.pf1.feats.Uuiu3p982omhMEPj]{Improved Initiative}</li>\n<li>@UUID[Compendium.pf1.feats.iAbIGhm7T2OK9Brt]{Iron Will}</li>\n<li>@UUID[Compendium.pf1.feats.FUW5mIXHNBBIQ1Sq]{Power Attack}</li>\n<li>@UUID[Compendium.pf1.feats.WKIVfdosc5SqYzmP]{Quick Draw}</li>\n<li>@UUID[Compendium.pf1.feats.yE3hVOvBq9rx6TAw]{Spellbreaker}*</li>\n</ul>\n<p>(Your bloodrager levels count as fighter levels for the purposes of qualifying for any feats marked with an asterisk [*].) This stacks with any levels in fighter you have.</p>\n<p><b>Bonus Spells:</b> </p>\n<ul>\n<li>@UUID[Compendium.pf1.spells.49yc9dpr4kvgki2s]{Magic Missile} (7th)</li>\n<li>@UUID[Compendium.pf1.spells.oylikodnyku2zewu]{Invisibility} (10th)</li>\n<li>@UUID[Compendium.pf1.spells.m84969gni5iu4bdt]{Lightning Bolt} (13th), </li>\n<li>@UUID[Compendium.pf1.spells.ojwg1ki98tq8xyh9]{Dimension Door} (16th)</li>\n</ul>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "tags": [
+      "Bloodline (Bloodstained Scion)"
+    ],
+    "links": {
+      "supplements": [
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.LrE26zDOXnyJsZur",
+          "level": 2,
+          "name": "Disruptive Bloodrage"
+        },
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.qdzzZmbBHIVGNp98",
+          "level": 20,
+          "name": "Caster's Bane"
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,77 @@
+{
+  "_id": "SdpwaRUyhJoYQ1uc",
+  "_key": "!items!SdpwaRUyhJoYQ1uc",
+  "name": "Stance of the Inner Eye",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "uKZ4B2u7gVOYTfUl",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "nTUHLnF5": {
+        "_id": "nTUHLnF5",
+        "formula": "@item.dFlags.bonus",
+        "target": "ac",
+        "type": "insight"
+      },
+      "aZTDMhu4": {
+        "_id": "aZTDMhu4",
+        "formula": "@item.dFlags.bonus",
+        "target": "attack",
+        "type": "insight"
+      },
+      "TWJ79xJo": {
+        "_id": "TWJ79xJo",
+        "formula": "@item.dFlags.bonus",
+        "target": "damage",
+        "type": "insight"
+      },
+      "UyPH8y7l": {
+        "_id": "UyPH8y7l",
+        "formula": "@item.dFlags.bonus",
+        "target": "cmb",
+        "type": "insight"
+      },
+      "0eMPtozn": {
+        "_id": "0eMPtozn",
+        "formula": "@item.dFlags.bonus",
+        "target": "allSavingThrows",
+        "type": "insight"
+      }
+    },
+    "tag": "innerEye",
+    "description": {
+      "value": "<p>Insight bonus to AC, attack rolls, damage rolls, combat maneuver checks and saving throws. It does not apply when denied the Dexterity bonus.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "signatureStance": true,
+      "attackOptions": {
+        "precision": {
+          "always": true,
+          "quiet": true,
+          "types": [
+            "mwak",
+            "rwak"
+          ],
+          "dice": {
+            "count": "1 + gte(@item.level, 7)",
+            "size": "6"
+          },
+          "damageTypes": [
+            "precision"
+          ]
+        }
+      }
+    }
+  }
+}

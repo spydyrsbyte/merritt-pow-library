@@ -1,0 +1,51 @@
+{
+  "_id": "y84aFr9oqF3HOQhc",
+  "_key": "!items!y84aFr9oqF3HOQhc",
+  "name": "Akashic Crucible",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "VQr0PZe01RNKsgvJ",
+  "sort": 1009000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>At 10th level, the akashic fires that burn within the kipchak have grown white hot. The kipchak is always considered to have the benefits of dance of the reforged without having to initiate the stance. They may continue to gain these benefits while they adopt any other martial stance that they know and continue to gain the benefits of both stances. Additionally, the bonus to DCs from their hammer and anvil class feature increases to +2. Finally, they may use the greater transformative ability as a free action.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Kipchak"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Apocryphal Disciplines — Intoxicating Petal",
+        "pages": "15-17",
+        "publisher": "Studio M—"
+      }
+    ],
+    "changes": {
+      "m3oHkGU1": {
+        "_id": "m3oHkGU1",
+        "formula": "floor(@class.unlevel / 2) * eq(@dFlags.danceOfTheReforged.initiator, 0)",
+        "target": "damage",
+        "type": "untyped"
+      }
+    },
+    "contextNotes": {
+      "WpuwwClM3Saja27V": {
+        "target": "effect",
+        "text": "Dance of the Reforged is always active; Greater Transformative is a free action."
+      }
+    },
+    "tag": "akashicCrucible"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Kipchak"
+    }
+  }
+}

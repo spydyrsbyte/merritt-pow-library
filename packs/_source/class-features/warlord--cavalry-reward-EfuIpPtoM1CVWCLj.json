@@ -1,0 +1,36 @@
+{
+  "_id": "EfuIpPtoM1CVWCLj",
+  "_key": "!items!EfuIpPtoM1CVWCLj",
+  "name": "Cavalry Gambit",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U0EWqhojOpVLboqG",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "tag": "cavalryRewardBuff",
+    "description": {
+      "value": "<p>Morale bonus on attacks of opportunity against the target of the gambit.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "attackOptions": {
+        "aoo": {
+          "label": "Cavalry Gambit: attack of opportunity on the target",
+          "attack": "@item.level",
+          "type": "morale"
+        }
+      }
+    }
+  }
+}

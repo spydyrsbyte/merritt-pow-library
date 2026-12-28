@@ -1,0 +1,78 @@
+{
+  "_id": "4ikmezCDpEFJrIIg",
+  "_key": "!items!4ikmezCDpEFJrIIg",
+  "name": "Blazing Comet Trail",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "YDJlZSE7HncZnmpV",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "sagitta-stellaris",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [
+      "Rain",
+      "Trail"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sagitta Stellaris (Strike) [Rain, Trail]</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 standard action, or [Rain]</p>\n<p><strong>Range</strong> Ranged attack, [Trail] 90 ft.</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>Imbued with the light of the heavens, your arrow sears a path across the battlefield where it flew. Make a 90-foot trail ranged attack. If it hits, it deals weapon damage as normal, and the creature hit is affected as if they entered the trail. Enemies entering the trail take force damage equal to your initiation modifier. The damage increases by your initiation modifier every 5 levels past 1st (total damage of double your initiation modifier at 6th level, triple at 11th level, and so on).</p>",
+      "summary": "Your attack’s trail sears those who pass through it."
+    },
+    "sources": [
+      {
+        "title": "Legendary Classes: Sagitta Stellaris",
+        "pages": "5",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "strike": {
+      "weapon": "ranged",
+      "attackBonus": "",
+      "damage": "@initiator.mod*(1+floor((@initiator.level-1)/5))",
+      "damageTypes": [
+        "force"
+      ],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "ojLK6Z6O": {
+        "text": "Trail 90 ft.: enemies entering it take @Damage[@initiator.mod*(1+floor((@initiator.level-1)/5));types=force]{force damage}.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Blazing_Comet_Trail"
+    }
+  }
+}

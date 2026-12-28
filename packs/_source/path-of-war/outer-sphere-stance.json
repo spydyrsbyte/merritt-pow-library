@@ -1,0 +1,109 @@
+{
+  "_id": "y6dhWXfoGiIbmC1r",
+  "_key": "!items!y6dhWXfoGiIbmC1r",
+  "name": "Outer Sphere Stance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "CxgX2S63C5iu5kxU",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "thrashing-dragon",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Thrashing Dragon (Stance)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>The Thrashing Dragon disciple flips both of his blades down and concentrates solely on slaying his foe without heed to his own life. When wielding two weapons while in this stance, the disciple gains +1d6 points of damage with his weapons and suffers a -2 penalty to AC. The AC penalty to this decreases by 1 once the character's initiator level reaches 8th, and is negated at 16th initiator level. Upon reaching 10th initiator level, the bonus damage increases to 2d6.</p>",
+      "summary": "When wielding two weapons, disciple inflicts an additional 1d6 points of damage per attack, -2 to AC."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "110",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "jg4AH8Zj8PRwHwP6": {
+        "_id": "jg4AH8Zj8PRwHwP6",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "changes": {
+      "JtznrD9g": {
+        "_id": "JtznrD9g",
+        "formula": "-2+gte(@initiator.level, 8)+gte(@initiator.level, 16)",
+        "target": "ac",
+        "type": "untyped"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Outer_Sphere_Stance",
+      "attackOptions": {
+        "fB4bOu89": {
+          "weaponOnly": true,
+          "label": "Two-weapon fighting",
+          "dice": {
+            "count": "(1+gte(@initiator, 10))",
+            "size": "6"
+          },
+          "checked": true
+        }
+      }
+    }
+  }
+}

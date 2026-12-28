@@ -1,0 +1,77 @@
+{
+  "_id": "ZQ10nFJ9rJIcuSft",
+  "_key": "!items!ZQ10nFJ9rJIcuSft",
+  "name": "Renewal",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "rvhJENF9fQMsvqM9",
+  "sort": 104000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>When a parasite's martial power is beginning to waver or that few options remain available for use, they can pause to draw upon the new experiences of the conflict, formulating new strategies and adaptations while repairing himself. As a full-round action, a parasite can spend one point of animus to grant himself all their remaining withheld maneuvers, then immediately expend them. As there are no remaining maneuvers to be granted, a new set of maneuvers is granted to the parasite at the end of their turn, as normal. When the parasite does this, the parasite recovers 1d6 hit points for every remaining point of animus in their pool.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "actions": {
+      "hU8NdcB08xTUZEdv": {
+        "_id": "hU8NdcB08xTUZEdv",
+        "name": "Renewal",
+        "sort": 0,
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "elMgoZ33": {
+        "_id": "elMgoZ33",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "showInCombat": true,
+    "tag": "renewal"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Parasite",
+      "use": {
+        "hU8NdcB08xTUZEdv": {
+          "animus": 1,
+          "expendWithheld": true,
+          "healing": "max(0, @animusPoints - 1)d6"
+        }
+      }
+    }
+  }
+}

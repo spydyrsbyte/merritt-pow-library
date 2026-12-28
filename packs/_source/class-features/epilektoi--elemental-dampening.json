@@ -1,0 +1,48 @@
+{
+  "_id": "KEm9Sr6Fv4PtFrWB",
+  "_key": "!items!KEm9Sr6Fv4PtFrWB",
+  "name": "Elemental Dampening",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "StYFnC7d359oHJjh",
+  "sort": 3002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "class": "epilektoi",
+    "tags": [
+      "Implacability"
+    ],
+    "description": {
+      "value": "<p><strong>Benefit:</strong> The epilektoi gains resistance 5 to a single element of their choice. For every 4 levels after 2nd, they gain an additional 5 resistance to that element. This resistance stacks with other forms of resistance.</p>\n<p><strong>Special:</strong> This implacability may be taken more than once. Each time, the epilektoi gains resistance to another element.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "4-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "eres": [
+      {
+        "formula": "5 + 5 * floor((@class.unlevel - 2) / 4)",
+        "types": []
+      }
+    ],
+    "tag": "elementalDampening"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Epilektoi_Implacability"
+    }
+  }
+}

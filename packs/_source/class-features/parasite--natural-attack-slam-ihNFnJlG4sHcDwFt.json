@@ -1,0 +1,68 @@
+{
+  "_id": "ihNFnJlG4sHcDwFt",
+  "_key": "!items!ihNFnJlG4sHcDwFt",
+  "name": "Slam",
+  "type": "attack",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "rvhJENF9fQMsvqM9",
+  "sort": 6038000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "natural",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "actions": {
+      "SmSyJvcDuDIHudBa": {
+        "_id": "SmSyJvcDuDIHudBa",
+        "name": "Slam",
+        "sort": 0,
+        "activation": {
+          "type": "attack"
+        },
+        "range": {
+          "units": "melee"
+        },
+        "target": {
+          "value": ""
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "actionType": "mwak",
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 4, @size + @dFlags.largerSlam.step)",
+              "types": [
+                "bludgeoning"
+              ]
+            }
+          ]
+        },
+        "ability": {
+          "attack": "str",
+          "damage": "str",
+          "critMult": 2
+        }
+      }
+    },
+    "description": {
+      "value": "<p>Natural attack from the Natural Attacks mutation. Untick the primary attack box for a secondary attack.</p>"
+    },
+    "tag": "naturalAttackSlam"
+  },
+  "effects": [],
+  "flags": {}
+}

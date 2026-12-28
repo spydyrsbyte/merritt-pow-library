@@ -1,0 +1,78 @@
+{
+  "_id": "ZsQQgM165eCdXiqj",
+  "_key": "!items!ZsQQgM165eCdXiqj",
+  "name": "Elusive Shadow",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FAwVhvMnE2conGzA",
+  "sort": 509000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The harbinger's unnatural alacrity protects her from harm as she shies away from whirling blades and streaking spells alike. Starting at 5th level, a harbinger gains a +2 dodge bonus to her AC and Reflex saves during any round in which she has moved at least 10 feet (including by teleportation effects such as omenwalk).</p>"
+    },
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "scriptCalls": {
+      "tG0oMu9C": {
+        "_id": "tG0oMu9C",
+        "name": "Count movement",
+        "value": "const [document, movement, , user] = args;\nif (user !== game.user || movement.method === \"undo\" || !document.combatant?.combat?.started) return;\nconst buff = actor.itemTypes.buff.find((other) => other.system.tag === \"elusiveShadowMoving\");\nif (!buff || buff.isActive) return;\nconst moved = (item.getFlag(\"merritt-pow\", \"moved\") ?? 0) + Math.max(movement.passed.distance, canvas.grid.measurePath([movement.origin, movement.destination]).distance);\nawait item.setFlag(\"merritt-pow\", \"moved\", moved);\nif (moved >= pf1.utils.convertDistance(10)[0]) await buff.setActive(true);",
+        "category": "merritt-qol-custom"
+      },
+      "LXVjNdWL": {
+        "_id": "LXVjNdWL",
+        "name": "Start counting again",
+        "value": "if (item.getFlag(\"merritt-pow\", \"moved\")) await item.setFlag(\"merritt-pow\", \"moved\", 0);\nconst buff = actor.itemTypes.buff.find((other) => other.system.tag === \"elusiveShadowMoving\");\nif (buff?.isActive) await buff.setActive(false);",
+        "category": "merritt-qol-turn-start"
+      },
+      "U28WRWFM": {
+        "_id": "U28WRWFM",
+        "name": "Stop counting",
+        "value": "if (item.getFlag(\"merritt-pow\", \"moved\")) await item.setFlag(\"merritt-pow\", \"moved\", 0);\nconst buff = actor.itemTypes.buff.find((other) => other.system.tag === \"elusiveShadowMoving\");\nif (buff?.isActive) await buff.setActive(false);",
+        "category": "merritt-qol-combat-end"
+      }
+    },
+    "links": {
+      "supplements": [
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.Xp0IaegkBlUgsrmr"
+        }
+      ]
+    },
+    "tag": "elusiveShadow"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Harbinger"
+    },
+    "merritt-qol": {
+      "scriptHooks": {
+        "tG0oMu9C": {
+          "hook": "moveToken",
+          "runOn": "user"
+        }
+      }
+    }
+  }
+}

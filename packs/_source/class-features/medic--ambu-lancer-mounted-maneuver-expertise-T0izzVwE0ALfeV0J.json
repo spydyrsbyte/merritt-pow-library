@@ -1,0 +1,53 @@
+{
+  "_id": "T0izzVwE0ALfeV0J",
+  "_key": "!items!T0izzVwE0ALfeV0J",
+  "name": "Mounted Maneuver Expertise",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "B1NZPkixknzdJGcp",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ],
+    "actions": {
+      "9UJPDq4toYVcpjuV": {
+        "_id": "9UJPDq4toYVcpjuV",
+        "name": "Mounted Maneuver Expertise",
+        "sort": 0,
+        "activation": {
+          "type": "move"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "tag": "mountedManeuverExpertise",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>Starting at 1st level, an ambu-lancer and her trusty steed are so in tune with each other that they can work as one when performing maneuvers. Whenever an ambu-lancer is mounted and uses a maneuver with a movement component (such as making a charge attack, or taking an extra move action), the ambu-lancer can have her mount take the appropriate movement in her place. If the maneuver allows the ambu-lancer to make a charge attack, both she and hers mount are considered to be charging. This ability replaces the share spells ability that normal animal companions gain.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

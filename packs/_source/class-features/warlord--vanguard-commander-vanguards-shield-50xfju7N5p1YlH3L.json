@@ -1,0 +1,44 @@
+{
+  "_id": "50xfju7N5p1YlH3L",
+  "_key": "!items!50xfju7N5p1YlH3L",
+  "name": "Vanguard's Shield",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "yNA5YwgTOH906MQo",
+  "sort": 6009000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "vanguardsShield",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The vanguard commander is lightning fast with his shield for both defense and offense. Whenever the vanguard initiates a melee strike or uses a counter to defend against an attack from an adjacent foe, he may make a shield bash attempt as free action at his full base attack bonus against that creature.</p><p><em>This replaces the tactical assistance class feature.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

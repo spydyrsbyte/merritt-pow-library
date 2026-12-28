@@ -1,0 +1,126 @@
+{
+  "_id": "HdnUDABauXx84F8A",
+  "_key": "!items!HdnUDABauXx84F8A",
+  "name": "Enduring Shell",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "NYv2Jy0frkHmyirj",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "iron-tortoise",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Iron Tortoise (Counter)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<hr>\n<p>By tightening up behind his shield and dropping low under its protective aegis, the disciple of the Iron Tortoise learns to minimize the risk he suffers from spells and effects that would cause him to rely solely on reflexes. The initiator throws up his shield when he is forced to make a Fortitude or Reflex save and uses it to help mitigate the harm he is about to endure. The initiator may add his total shield bonus to AC to a single Fortitude or Reflex save when using this counter.</p>",
+      "summary": "Add your shield bonus to AC to a saving throw attempt."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "70",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "G6uRxi537Nnq6g0F": {
+        "_id": "G6uRxi537Nnq6g0F",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "tkH9pouW": {
+        "name": "Enduring Shell, this turn",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Enduring Shell",
+          "img": "icons/skills/melee/shield-block-gray-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "turn",
+              "end": "turnEnd"
+            },
+            "changes": {
+              "HkpHEXhL": {
+                "_id": "HkpHEXhL",
+                "formula": "@ac.shield.total",
+                "target": "fort",
+                "type": "untyped"
+              },
+              "D34Iy9Wp": {
+                "_id": "D34Iy9Wp",
+                "formula": "@ac.shield.total",
+                "target": "ref",
+                "type": "untyped"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Enduring_Shell"
+    }
+  }
+}

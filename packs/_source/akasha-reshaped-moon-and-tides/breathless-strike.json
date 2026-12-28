@@ -1,0 +1,67 @@
+{
+  "_id": "XcF1YEItNUgdAr5v",
+  "_key": "!items!XcF1YEItNUgdAr5v",
+  "name": "Breathless Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "Qu0StDAIZmUkOrPW",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "surging-shark",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Surging Shark (Strike)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee or ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>You steal precious air from your foe's lungs. Make an attack. If it hits, it deals an additional 1d6 damage. Additionally, your foe must make a Fortitude save (DC 12 + initiation modifier) or they lose and you gain a number of rounds of air equal to your initiation modifier. Stealing air has no effect on water-breathing creatures underwater, nor air-breathing creatures above water. This is a supernatural maneuver.</p>\n<p><strong>Call of the Deep:</strong> Instead of stealing rounds of air, you may temporarily steal a water-breathing creature's ability to breathe underwater. They immediately gain a number of rounds of air equal to twice their Constitution modifier. This effect lasts for a number of rounds equal to your initiation modifier. If they run out of air, they begin to drown. If you hit a creature under this effect with this strike again, you may steal these rounds of air as normal. If you have the ability to use call of the deep effects above water, you may use this to prevent an air-breathing creature from breathing, potentially causing them to suffocate.</p>",
+      "summary": "Steal air from a foe’s lungs."
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Moon and Tides",
+        "pages": "6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "1d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "fort",
+        "dc": "",
+        "description": "or loses [[@initiator.mod]] rounds of air, which you gain"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Breathless_Strike"
+    }
+  }
+}

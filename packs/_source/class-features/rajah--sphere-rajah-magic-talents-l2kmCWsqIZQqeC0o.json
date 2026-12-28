@@ -1,0 +1,33 @@
+{
+  "_id": "l2kmCWsqIZQqeC0o",
+  "_key": "!items!l2kmCWsqIZQqeC0o",
+  "name": "Magic Talents",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "TuKmubBE7ZBIpt8B",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "magicTalents",
+    "description": {
+      "value": "<p>A sphere rajah gains 1 magic talent every time they gain a caster level. This does not stack with caster levels gained from other sources.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,67 @@
+{
+  "_id": "UZN0BE0E3PuoXoWS",
+  "_key": "!items!UZN0BE0E3PuoXoWS",
+  "name": "Alacrity on Wing",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "CxgX2S63C5iu5kxU",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "thrashing-dragon",
+    "level": 7,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Thrashing Dragon (Counter)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> 2 Thrashing Dragon maneuvers</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>With reflexes honed from many combats, the disciple may react to danger with speed so great he may even attack multiple times while he evades the unlucky attacker. The initiator makes an Acrobatics check opposed by the target's attack roll. If successful the attack is negated and the initiator may make a melee attack with two wielded weapons or unarmed strikes, each dealing an additional +2d6 points of damage.</p>",
+      "summary": "Make an opposed Acrobatics check against an opponent’s attack roll, evade the attack and you may make an attack against the target with both weapons with +2d6 damage as part of this immediate action."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "115",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "2d6",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "2",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "acrobatics",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Alacrity_on_Wing"
+    }
+  }
+}

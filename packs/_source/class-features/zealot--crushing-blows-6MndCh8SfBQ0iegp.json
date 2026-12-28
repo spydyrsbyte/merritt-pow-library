@@ -1,0 +1,99 @@
+{
+  "_id": "6MndCh8SfBQ0iegp",
+  "_key": "!items!6MndCh8SfBQ0iegp",
+  "name": "Crushing Blows",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "nstySrj5J6Qd9QHH",
+  "sort": 6037000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "nDf3UM3IEqDdM8RH": {
+        "target": "attack",
+        "text": "While focused, ignores [[2 * (1 + floor(@class.unlevel / 5))]] points of hardness and damage reduction."
+      }
+    },
+    "actions": {
+      "fZSPMcGKESb4VboP": {
+        "_id": "fZSPMcGKESb4VboP",
+        "name": "Expend Focus",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "your collective"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "scriptCalls": {
+      "S3LX0rRv": {
+        "_id": "S3LX0rRv",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>By striking at the fundamental nature of the objects and creatures he wishes to destroy, the zealot can shatter them as easily as brittle vessels. At 4th level, as long as the zealot is psionically focused, his attacks ignore hardness and damage reduction up to double the intensity of his zeal. In addition, the zealot can expend his psionic focus as a free action to allow each member of his collective attacks to ignore hardness and automatically overcome damage reduction with their attacks for one round.</p>"
+    },
+    "tag": "crushingBlows",
+    "tags": [
+      "Mission"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "fZSPMcGKESb4VboP": {
+          "to": "bearers",
+          "tag": "collectiveMember",
+          "selfToo": true,
+          "needs": {
+            "tag": "psionicFocus",
+            "name": "Psionic Focus"
+          },
+          "ends": "psionicFocus",
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.XOz0pPJ8HbkI3yN2"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

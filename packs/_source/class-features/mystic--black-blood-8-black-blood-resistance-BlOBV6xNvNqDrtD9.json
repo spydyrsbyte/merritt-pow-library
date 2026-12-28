@@ -1,0 +1,66 @@
+{
+  "_id": "BlOBV6xNvNqDrtD9",
+  "_key": "!items!BlOBV6xNvNqDrtD9",
+  "name": "Black Blood Resistances",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5077000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 8th level, you gain resistance 5 to cold and a +2 bonus on saving throws against ability drain, death effects, disease, energy drain, paralysis, and poison.</p>\n<p>At 16th level, this resistance increases to 10 and the saving throw bonus increases to +4.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "contextNotes": {
+      "WmYvlFO8TLOFSu88": {
+        "target": "allSavingThrows",
+        "text": "+[[ifelse(gte(@class.unlevel, 16), 4, 2)]] against ability drain, death effects, disease, energy drain, paralysis and poison."
+      }
+    },
+    "eres": [
+      {
+        "formula": "ifelse(gte(@class.unlevel, 16), 10, 5)",
+        "types": [
+          "cold"
+        ]
+      }
+    ],
+    "tags": [
+      "8th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.hsLz8hUVbdN4sLiX"
+        ],
+        "not": []
+      }
+    }
+  }
+}

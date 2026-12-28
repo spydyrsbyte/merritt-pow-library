@@ -1,0 +1,32 @@
+{
+  "_id": "pibj2TPSIEEqiiwD",
+  "_key": "!items!pibj2TPSIEEqiiwD",
+  "name": "Glyph: Shadowmeld",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "7DcpxXI1BsH1NCwk",
+  "sort": 6017000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "contextNotes": {
+      "YGHOtyK10fEnLov1": {
+        "target": "ac",
+        "text": "20% miss chance from concealment."
+      }
+    },
+    "tag": "glyphShadowmeld",
+    "description": {
+      "value": "<p>Concealment (20% miss chance).</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

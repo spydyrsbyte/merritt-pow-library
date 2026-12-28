@@ -1,0 +1,73 @@
+{
+  "_id": "Enm6K7TYzRGaGGEw",
+  "_key": "!items!Enm6K7TYzRGaGGEw",
+  "name": "Intercepting Shade",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "O59Ch05sdgm30CsX",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "solar-wind",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Solar Wind (Counter)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal, or weapon's first range increment</p>\n<p><strong>Target</strong> You or ally</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>Sometimes a good offense can be used as a good defense, so the Solar Wind discipline learns, as he uses his range to dissuade attacks by his sheer skill and exceptional aim. The initiator makes an opposed attack roll against his foe's attack roll on an incoming attack (such as an arrow or thrown weapon, a charging barbarian, or a skillful slash from a sword, but not a spell or similar attack) targeting himself or an ally he can see within his weapon's first range increment; if successful then the attack is negated.</p>",
+      "summary": "Make an opposed attack against an incoming attack against you or nearby ally, success negates the attack."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "97",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "ranged",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "Pjo4Hm1e": {
+        "text": "Opposed attack roll: this attack deals no damage.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Intercepting_Shade"
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "_id": "jNcek2jyPAyCvhVS",
+  "_key": "!items!jNcek2jyPAyCvhVS",
+  "name": "Warleader",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U0EWqhojOpVLboqG",
+  "sort": 306000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>The warlord excels in the theater of war because he knows how best to work with his allies. At 3rd level, the warlord becomes an ever more capable commander and may share tactics with his allies. First, the warlord gains a teamwork feat as a bonus feat (he must meet the prerequisites for this feat to select it). As a standard action that the warlord performs, the warlord and allies within 30- ft. of him can share teamwork feats that they possess with each other, acting as if they both possessed the teamwork feat that they are sharing. The warlord can only share one teamwork feat at a time, either one of his own (with all allies within 30-ft. of him) or an ally's (in which case only the warlord receives the ability to use the teamwork feat he does not possess). The warlord and allies retain the use of this feat for 3 + the warlord's initiation modifier in rounds. The warlord can use this ability a number of times per day equal to 1 + his warlord initiation modifier, plus one additional time per day at 7th level and four warlord levels thereafter.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "4YiQMhHF": {
+        "_id": "4YiQMhHF",
+        "formula": "1",
+        "target": "bonusFeats",
+        "type": "untyped"
+      }
+    },
+    "actions": {
+      "EBeEt5Vhh6GtYm1B": {
+        "_id": "EBeEt5Vhh6GtYm1B",
+        "name": "Share a Teamwork Feat",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "allies within 30 ft."
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "duration": {
+          "value": "max(1, 3 + @abilities.cha.mod)",
+          "units": "round"
+        }
+      }
+    },
+    "scriptCalls": {
+      "7v4Y0HEX": {
+        "_id": "7v4Y0HEX",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "uses": {
+      "per": "day",
+      "value": 3,
+      "maxFormula": "max(1, 1 + @abilities.cha.mod + max(0, floor((@class.unlevel - 3) / 4)))"
+    },
+    "tag": "warleader"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Warlord",
+      "use": {
+        "EBeEt5Vhh6GtYm1B": {
+          "level": 3,
+          "spend": {
+            "tag": "warleader",
+            "cost": 1
+          },
+          "to": "allies",
+          "feet": 30,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.lOnCfi7Y0bDZdhlP",
+              "duration": "3 + @initiation"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

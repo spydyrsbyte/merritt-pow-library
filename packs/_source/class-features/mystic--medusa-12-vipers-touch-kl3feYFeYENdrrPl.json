@@ -1,0 +1,120 @@
+{
+  "_id": "kl3feYFeYENdrrPl",
+  "_key": "!items!kl3feYFeYENdrrPl",
+  "name": "Viper's Touch",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 12th level, you grow two sets of venomous claws resembling the teeth of a serpent. These claws are primary natural attacks that deal 1d8 points of damage (1d6 if you are Small). The claws also gain the following poison ability:</p>\n<p><b>Viper’s Venom:</b> <em>Claw</em>—injury; <em>save </em>Fort DC 10 + half the bloodrager’s level + the bloodrager’s Constitution modifier; <em>frequency</em> 1/round for 4 rounds; <em>effect </em>1d3 Str damage; <em>cure</em> 1 save.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "actions": {
+      "5WabZILT7Am01HjL": {
+        "_id": "5WabZILT7Am01HjL",
+        "sort": 0,
+        "name": "Venomous Claws",
+        "activation": {
+          "type": "attack"
+        },
+        "range": {
+          "units": "melee"
+        },
+        "target": {
+          "value": ""
+        },
+        "actionType": "mwak",
+        "ability": {
+          "attack": "str",
+          "damage": "str",
+          "critMult": 2
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 8, @size)",
+              "types": [
+                "piercing",
+                "slashing"
+              ]
+            }
+          ]
+        },
+        "extraAttacks": {
+          "type": "custom",
+          "manual": [
+            {
+              "formula": "0",
+              "name": "Venomous Claws 2"
+            }
+          ]
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "DLoe0MWhOSR2j5ST": {
+        "_id": "DLoe0MWhOSR2j5ST",
+        "sort": 100000,
+        "name": "Viper's Venom",
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "spec"
+        },
+        "target": {
+          "value": "the creature hit"
+        },
+        "actionType": "save",
+        "save": {
+          "type": "fort",
+          "dc": "10 + floor(@class.unlevel / 2) + @abilities.con.mod",
+          "description": "1/round for 4 rounds, 1d3 Str damage, cure 1 save"
+        }
+      }
+    },
+    "tags": [
+      "12th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.q5psc0WaQb9uSrat"
+        ],
+        "not": []
+      }
+    }
+  }
+}

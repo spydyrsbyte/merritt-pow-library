@@ -1,0 +1,55 @@
+{
+  "_id": "G9PUGxEdgeW54ehU",
+  "_key": "!items!G9PUGxEdgeW54ehU",
+  "name": "Beast Shape IV (Large Magical Beast)",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5070000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p>The form of a Large magical beast.</p>"
+    },
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "AfEjfc95": {
+        "_id": "AfEjfc95",
+        "formula": "1",
+        "target": "size",
+        "type": "untyped"
+      },
+      "AWf0t5O4": {
+        "_id": "AWf0t5O4",
+        "formula": "6",
+        "target": "str",
+        "type": "size"
+      },
+      "1GrDrWM3": {
+        "_id": "1GrDrWM3",
+        "formula": "-2",
+        "target": "dex",
+        "type": "size"
+      },
+      "6Zc8My5y": {
+        "_id": "6Zc8My5y",
+        "formula": "2",
+        "target": "con",
+        "type": "size"
+      },
+      "V0DuZER1": {
+        "_id": "V0DuZER1",
+        "formula": "6",
+        "target": "nac",
+        "type": "untyped"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

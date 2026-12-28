@@ -1,0 +1,33 @@
+{
+  "_id": "viDdE9LAn8DvnO7p",
+  "_key": "!items!viDdE9LAn8DvnO7p",
+  "name": "Reduced Veilweaving",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "KD1zXhaRzf4BGSqX",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "reducedVeilweaving",
+    "description": {
+      "value": "<p>Their focus on calling upon champions and their equipment limits the mahesvara's ability to manipulate akashic energies for other creations. The mahesvara may shape 1 veil at 1st level, gaining the ability to shape an additional veil at 4th level and every four levels thereafter (for a total of 6 titles shaped at 20th level). The mahesvara gains 1 title bind at 5th level, and an additional title bind at 10th level and every 5 levels thereafter (for a total of 4 binds at 20th level).</p><p><em>This ability modifies veilweaving.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

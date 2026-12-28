@@ -1,0 +1,33 @@
+{
+  "_id": "j7CDmZu9trEtCkW3",
+  "_key": "!items!j7CDmZu9trEtCkW3",
+  "name": "Kshatriya's Mandate",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "CtEIjRe1nM9a8SgA",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "kshatriyasMandate",
+    "description": {
+      "value": "<p>Whenever the kshatriya uses their royal mandate ability they regain their martial focus rather than being able to swap a readied maneuver. They may still reallocate their essence as part of this ability.</p><p><em>This ability modifies the rajah's royal mandate ability. A kshatriya may still take other archetypes that modify or remove their royal mandate ability.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

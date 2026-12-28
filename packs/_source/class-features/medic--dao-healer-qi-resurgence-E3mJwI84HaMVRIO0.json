@@ -1,0 +1,61 @@
+{
+  "_id": "E3mJwI84HaMVRIO0",
+  "_key": "!items!E3mJwI84HaMVRIO0",
+  "name": "Qi Resurgence",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "skwjGjte07kPw7SH",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ],
+    "actions": {
+      "2l2VBzeUAG1H8niu": {
+        "_id": "2l2VBzeUAG1H8niu",
+        "name": "Qi Resurgence",
+        "sort": 0,
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "tag": "qiResurgence",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>When a dao healer's power begins to wane and they find themselves without options, they can pause to center themselves, drawing the energy of the world around them in as they gain a moment of peace and calm. As a full-round action, a dao healer can spend one point of animus to grant themselves all their remaining withheld maneuvers, then immediately expend them. As there are no remaining maneuvers to be granted, a new set of maneuvers is granted to the dao healer at the end of their turn, as normal. When the dao healer does this, they and all allies within 30ft gain 1d4 temporary hit points for every remaining point of animus the dao healer possesses and a bonus on Fortitude saves equal to her medic initiation modifier for one round.</p><p>These temporary hit points last for one minute or until lost, and do not stack with temporary hit points gained from other sources (or from additional uses of Qi Resurgence). They may instead choose to reduce these temporary hit points by an amount up to the dao healer's initiation modifier to gain that number as additional healing or damage to their next initiated maneuver that is used before the end of their next turn.</p><p>If the dao healer had no uses of Prana Mudra remaining when they use this ability, they may expend 2 additional points of animus as part of using Qi Resurgence to regain 1 use of Prana Mudra.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

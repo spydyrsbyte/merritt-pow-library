@@ -1,0 +1,67 @@
+{
+  "_id": "zEOVhCQBWbKqVcUR",
+  "_key": "!items!zEOVhCQBWbKqVcUR",
+  "name": "Battlecaster's Strike",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FqozexpMaXYlMZUD",
+  "sort": 407000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 4th level, the bladecaster learns techniques that allow him to unleash his offensive magic through the medium of his weapon, delivering magic at melee or range with equal potency. When the bladecaster initiates a martial strike, as a swift action he may cast an arcane spell (with a range of touch and a level equal to or less than the level of the strike initiated) against the same target as the strike. These spells must have a range of touch. If the bladecaster would provoke an attack of opportunity for casting a spell within a threatened square, he may attempt to cast defensively as normal. He may utilize this ability a number of times per day equal to 1 + the bladecaster's initiator modifier (minimum of 1).</p>"
+    },
+    "associations": {
+      "classes": [
+        "Bladecaster"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "141-144",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "jC9AotxBjeeYJOmf": {
+        "_id": "jC9AotxBjeeYJOmf",
+        "name": "Cast a Touch Spell",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "touch"
+        },
+        "target": {
+          "value": "target of the strike"
+        },
+        "uses": {
+          "cost": "1"
+        }
+      }
+    },
+    "uses": {
+      "per": "day",
+      "value": 3,
+      "maxFormula": "max(1, 1 + @initiation)"
+    },
+    "tag": "battlecastersStrike"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Bladecaster"
+    }
+  }
+}

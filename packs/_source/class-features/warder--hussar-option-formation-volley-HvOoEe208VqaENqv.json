@@ -1,0 +1,71 @@
+{
+  "_id": "HvOoEe208VqaENqv",
+  "_key": "!items!HvOoEe208VqaENqv",
+  "name": "Volley",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "rEBRsUg2KNLZcy3A",
+  "sort": 6010000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "Ff1KEfZHYEfWkH9r": {
+        "_id": "Ff1KEfZHYEfWkH9r",
+        "name": "Volley",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "ft",
+          "value": "5"
+        },
+        "target": {
+          "value": "ally"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "actionType": "other",
+        "areaTemplate": {
+          "type": "circle",
+          "size": "5"
+        }
+      }
+    },
+    "tag": "volley",
+    "description": {
+      "value": "<p>Allies in the Volley formation gain a +2 bonus on ranged attack rolls. At 10th level, ranged attacks made by these allies ignore all concealment less than total concealment. At 15th level, allies in the formation gain the ability to launch a hail of deadly bolts or arrows that affects a 5-foot-radius burst within their weapon's first range increment as a standard action. This attack deals 1d6 points of damage per character level of the ally to any creature in the area. Creatures in the area may make a Reflex Save (DC 10 + 1/2 that ally's Hit Dice + that ally's Dexterity modifier) to halve this damage. Damage reduction applies as normal to this damage, although it is treated as if it had been dealt by the ally's weapon for the purposes of overcoming it.</p><p>Range: 5 feet.</p>"
+    },
+    "tags": [
+      "Formation"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 5,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

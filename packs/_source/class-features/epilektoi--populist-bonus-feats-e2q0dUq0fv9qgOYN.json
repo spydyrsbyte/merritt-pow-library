@@ -1,0 +1,33 @@
+{
+  "_id": "e2q0dUq0fv9qgOYN",
+  "_key": "!items!e2q0dUq0fv9qgOYN",
+  "name": "Bonus Feats",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "fMg2I5jnlya7ViFW",
+  "sort": 6008000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "tag": "bonusFeats",
+    "description": {
+      "value": "<p>The populist may choose from either Combat or Teamwork feats when selecting their bonus feats. They must still meet the prerequisites.</p><p><em>This ability alters bonus feats.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

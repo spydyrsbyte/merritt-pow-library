@@ -1,0 +1,33 @@
+{
+  "_id": "EZq0cUstgh5WfxT4",
+  "_key": "!items!EZq0cUstgh5WfxT4",
+  "name": "Flagellation of Vines",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "YHVG86DhTGpDvHGe",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "tag": "flagellationOfVines",
+    "description": {
+      "value": "<p>At first level, whenever the thornbearer recovers maneuvers because they had no maneuvers remaining to be granted, their aura of thorns grows in intensity. Until the beginning of their next turn, when an enemy triggers their aura of thorns, the thornbearer takes half of the damage in place of that ally.</p><p>The thornbearer's battle prayer grants reduced damage reduction. Their DR/– is equal to the bonus to saving throws granted by their battle prayer.</p><p><em>This ability alters battle prayer.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

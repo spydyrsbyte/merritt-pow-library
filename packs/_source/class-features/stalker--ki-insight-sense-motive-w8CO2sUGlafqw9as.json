@@ -1,0 +1,34 @@
+{
+  "_id": "w8CO2sUGlafqw9as",
+  "_key": "!items!w8CO2sUGlafqw9as",
+  "name": "Ki Insight (Sense Motive)",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U9qxHGiBL6aGnHAq",
+  "sort": 6038000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "changes": {
+      "DwaD29pj": {
+        "_id": "DwaD29pj",
+        "formula": "4",
+        "target": "skill.senseMotive",
+        "type": "insight"
+      }
+    },
+    "tag": "kiInsightSenseMotiveBuff",
+    "description": {
+      "value": "<p>+4 insight bonus on one Sense Motive check.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

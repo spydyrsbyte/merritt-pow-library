@@ -1,0 +1,80 @@
+{
+  "_id": "Ry9LGvPzuH7FBPqT",
+  "_key": "!items!Ry9LGvPzuH7FBPqT",
+  "name": "Perfect Reader",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "oyU2WgfDQXl2ACED",
+  "sort": 1013000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 10th level, the empathic armsmaster becomes capable of perceiving the emotional state of any entity that he wishes so long as it possesses emotions. The empathic armsmaster automatically reads the emotional auras of all creatures within 30 feet of his location. Also, when he spends a full-round action to regain maneuvers as part of his exceptional empath abilities, he doubles the bonus of empathic intuition against creatures within 30 feet for one minute.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Empathic Armsmaster"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Adepts of the Inward Eye",
+        "pages": "5-8",
+        "publisher": "Total Party Kill Games"
+      }
+    ],
+    "actions": {
+      "MpXFJ591QghLi5VE": {
+        "_id": "MpXFJ591QghLi5VE",
+        "name": "Read All within 30 Feet",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "all creatures within 30 ft."
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "heY0AGJW": {
+        "_id": "heY0AGJW",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "perfectReader"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Empathic_Armsmaster",
+      "use": {
+        "MpXFJ591QghLi5VE": {
+          "to": "targets",
+          "max": 99,
+          "feet": 30,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.GzYOCmyjOHAqjk1I",
+              "duration": "ifelse(gte(@classLevel, 6), 60, 1)",
+              "unique": true
+            }
+          ]
+        }
+      }
+    }
+  }
+}

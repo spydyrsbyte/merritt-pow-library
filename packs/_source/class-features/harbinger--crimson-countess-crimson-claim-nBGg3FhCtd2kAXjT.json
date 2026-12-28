@@ -1,0 +1,39 @@
+{
+  "_id": "nBGg3FhCtd2kAXjT",
+  "_key": "!items!nBGg3FhCtd2kAXjT",
+  "name": "Crimson Claim",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "uxiPmECGmwJQOljC",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "crimsonClaim",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>Starting at 1st level, a crimson countess deals 1d4 damage to each creature Claimed by her at the start of each of her turns. This damage increases to 2d4 at 6th level, 3d4 at 10th level, 4d4 at 14th level, and 5d4 at 18th level.</p><p><em>This ability replaces ill tidings.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "HUlfZhFDdZt00snl",
+  "_key": "!items!HUlfZhFDdZt00snl",
+  "name": "Heroic Spirit",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "y5dCm2juA2ykXQgG",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "tag": "heroicSpirit",
+    "description": {
+      "value": "<p>The shonen hero's siphon ability does not impose a penalty on creatures. Instead, they may challenge a creature (as the samurai class feature) affected by their siphon. Their samurai level for this ability is equal to their parasite level. They do not have daily uses of this challenge ability, they can only challenge creatures by spending two points of animus. They may use either ranged or melee weapons and still gain the benefits of their challenge. The shonen hero cannot change their challenge target unless that target is defeated. For the purposes of this ability, being defeated means either being brought to zero hit points or fewer, being knocked unconscious, fleeing, or surrendering. Falsely surrendering or fleeing and attacking afterwards allows the shonen hero to immediately reactivate the challenge on the target (allowing for multiple challenge targets at once, if necessary). When attacking a creature who falsely surrendered or fled, the shonen hero deals double damage. Defeating the target of their challenge grants 3 points of animus.</p><p>At 3rd level, the shonen hero gains the challenge ability of a single cavalier or samurai order of their choice. At 11th level, they gain the samurai's demanding challenge class feature.</p><p><em>This ability alters siphon.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

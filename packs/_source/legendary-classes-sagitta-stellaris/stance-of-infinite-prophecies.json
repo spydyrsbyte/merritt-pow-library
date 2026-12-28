@@ -1,0 +1,90 @@
+{
+  "_id": "MGWUHpOnTsEn0dFO",
+  "_key": "!items!MGWUHpOnTsEn0dFO",
+  "name": "Stance of Infinite Prophecies",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "YDJlZSE7HncZnmpV",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "sagitta-stellaris",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sagitta Stellaris (Stance)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Sagitta Stellaris maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>By briefly committing to dozens of attack plans and then receiving scattered future visions of their outcomes, you can assess a creature's defenses before you even act. Once per round in combat as a free action, you may focus on a creature you can see or have line of effect to. For the next round, you ignore any percentage-based miss chances it has against your attacks, and you can immediately learn one of the following about the creature:</p>\n<ul><li>Its armor class and CMD</li><li>Its bonus to a saving throw against an effect your party has access to, or the answer to which of its saving throws has the lowest bonus</li><li>Exact details on two categories out of its DR, resistances, immunities, spell resistance, or vulnerabilities</li><li>The trigger and intent of a readied action it is currently holding</li><li>The presence of any abilities to react to being attacked, and their source (the martial disciplines it knows counters from, schools of magic it knows immediate action spells from, etc)</li></ul>\n<p>This foresight is extremely narrow, and does not tell you anything else you may notice on actually attacking them. Effects that guard from divination (such as the nondetection spell), or the creature being an invalid target (such as an illusion), may cause this assessment to fail completely. You learn that it failed, but not the reason why, and do not ignore the creature's miss chances. At 16th initiator level, effects that protect from divination do not stop this effect from working unless they also guard against the discern location spell.</p>\n<p>In addition, when in this stance you can focus to gain a perfect glance into an immediate future possibility. As a free action, you activate this ability and declare you are looking into the future, and continue taking your turn as normal. At the end of that turn, you must choose to either accept that future, in which case gameplay carries on, or avoid that future, which undoes all outcomes and consequences since you declared this ability's activation. All actions and resources spent, damage done, and any other events and effects that occurred during that time are reversed, and nobody remembers they happened except you, and then you take the remainder of your turn again. You can make this decision even if dead or unable to act.</p>\n<p>Once you activate this ability, you cannot use it again until you spend 10 minutes on your class' method to ready maneuvers (even if you do not change any of your maneuvers readied). This applies even if you decided to not undo any events.</p>\n<p>When activated outside of combat, you instead decide whether to revert the future after 1 round, allowing you enough time to see the immediate consequences of your actions.</p>",
+      "summary": "Scout out enemies by surveying the future to learn their defences and ignore miss chances, and you can 'undo' turns."
+    },
+    "sources": [
+      {
+        "title": "Legendary Classes: Sagitta Stellaris",
+        "pages": "13-14",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "Gmd1MQFgachDI00M": {
+        "_id": "Gmd1MQFgachDI00M",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Stance_of_Infinite_Prophecies"
+    }
+  }
+}

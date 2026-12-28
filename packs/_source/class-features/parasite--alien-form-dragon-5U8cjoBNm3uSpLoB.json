@@ -1,0 +1,43 @@
+{
+  "_id": "5U8cjoBNm3uSpLoB",
+  "_key": "!items!5U8cjoBNm3uSpLoB",
+  "name": "Alien Form (Dragon)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "X96OD09ELoWLiaVp",
+  "sort": 6046004,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "description": {
+      "value": "<p>The parasite is treated as the dragon type instead of its original type whenever that would be beneficial.</p>"
+    },
+    "tag": "alienFormDragon",
+    "tags": [
+      "Alien Form"
+    ],
+    "contextNotes": {
+      "5IW3rB9CiB69Vpht": {
+        "target": "effect",
+        "text": "Treated as the dragon type whenever beneficial (Alien Form)."
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

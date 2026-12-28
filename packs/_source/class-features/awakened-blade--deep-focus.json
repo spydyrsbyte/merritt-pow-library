@@ -1,0 +1,139 @@
+{
+  "_id": "uGnn6J0ZfdnCuASq",
+  "_key": "!items!uGnn6J0ZfdnCuASq",
+  "name": "Deep Focus",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "uKZ4B2u7gVOYTfUl",
+  "sort": 104000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>The character gains the Deep Focus psionic feat as a bonus feat at 1st level.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Awakened Blade"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "137-139",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "plH8sXhVChVzc8o0": {
+        "_id": "plH8sXhVChVzc8o0",
+        "name": "Gain Focus",
+        "sort": 0,
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "o1eESd56KUAt3Btm": {
+        "_id": "o1eESd56KUAt3Btm",
+        "name": "Gain Subconscious Focus",
+        "sort": 100000,
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "ABBfYlmYZYT7iBv0": {
+        "_id": "ABBfYlmYZYT7iBv0",
+        "name": "Use the Subconscious Focus",
+        "sort": 200000,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "TIJy3Sn6": {
+        "_id": "TIJy3Sn6",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "deepFocus"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Awakened_Blade",
+      "use": {
+        "plH8sXhVChVzc8o0": {
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.UuYjIYwtAMjQb0fJ"
+            }
+          ]
+        },
+        "o1eESd56KUAt3Btm": {
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.mDFpBHe8JC59Bx3i"
+            }
+          ]
+        },
+        "ABBfYlmYZYT7iBv0": {
+          "needs": {
+            "tag": "subconsciousFocus",
+            "name": "Subconscious Focus"
+          },
+          "ends": "subconsciousFocus",
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.UuYjIYwtAMjQb0fJ"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "_id": "81jGBge7160OAbgE",
+  "_key": "!items!81jGBge7160OAbgE",
+  "name": "Blazing Vitality",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5167000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>When tensions run high and your emotions flare, you let forth waves of restorative energy from within. At 8th level, you emit a 10-foot-radius aura of energizing fire while bloodraging. Any ally that ends their turn within this aura gains a number of temporary hit points equal to your Constitution modifier. These temporary hit points last for 1 minute.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "actions": {
+      "Vky51v0MoUfj8RCU": {
+        "_id": "Vky51v0MoUfj8RCU",
+        "sort": 0,
+        "name": "Allies in the Aura",
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "ft",
+          "value": "10"
+        },
+        "target": {
+          "value": "allies ending their turn within 10 feet"
+        }
+      }
+    },
+    "scriptCalls": {
+      "SfmlkRpc": {
+        "_id": "SfmlkRpc",
+        "name": "Temporary hit points",
+        "value": "const { applyAid, alliesWithin } = game.modules.get(\"merritt-pow\").api;\nconst amount = actor.system.abilities.con.mod;\nconst allies = alliesWithin(actor, [...game.user.targets], 10);\nif (!allies.length) {\n  ui.notifications.warn(game.i18n.format(\"MERRITT_POW.Candle.Ally\", { feet: 10 }));\n  shared.reject = true;\n  return;\n}\nif (amount < 1) return;\nfor (const ally of allies) await applyAid({ source: item, target: ally.actor, aid: { temporary: { buff: item.getFlag(\"merritt-pow\", \"buffs\").vitality, amount } } });\n(shared.templateData.footnotes ??= []).push({ text: `${allies.map(({ name }) => name).join(\", \")}: ${game.i18n.format(\"MERRITT_POW.Candle.Temporary\", { points: amount })}` });",
+        "category": "use"
+      }
+    },
+    "tags": [
+      "8th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3,
+      "buffs": {
+        "vitality": "Compendium.merritt-pow-library.class-features.Item.pqsAtXn98nUFFsmg"
+      }
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.OevK84qABFMPk4o1"
+        ],
+        "not": []
+      }
+    }
+  }
+}

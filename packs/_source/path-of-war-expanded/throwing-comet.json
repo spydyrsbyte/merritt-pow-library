@@ -1,0 +1,97 @@
+{
+  "_id": "4ThBXMBj5zvAxti3",
+  "_key": "!items!4ThBXMBj5zvAxti3",
+  "name": "Throwing Comet",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "JAiZLBB2NhQyIKqf",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "piercing-thunder",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Piercing Thunder (Strike)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Piercing Thunder maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> 30 ft.</p>\n<p><strong>Area</strong> 30-ft. line</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>With an overhand spin, you hurl your polearm at your enemies, decimating their ranks in a whirling path. When you initiate this maneuver, you throw your weapon, creating a 30-foot line that deals damage to each creature in the area as if you had hit them with an attack with a weapon you are wielding (including damage from magical properties or other bonuses), plus an additional 8d6 points of damage, and knocks them prone. Use the same damage roll for each creature. Creatures caught in the line can make a Reflex save (DC 15 + your initiation modifier) to take half damage and not fall prone.</p>\n<p>After resolving this maneuver, the weapon you threw lands in the furthest square from you at the end of the line. If it is enchanted with a property such as returning or teleporting, or you otherwise have the ability to cause thrown weapons to return to you, it does so normally as if you had made an attack with it.</p>",
+      "summary": "Hurl your weapon as a 30-foot line, dealing +8d6 damage and possibly knocking opponents prone."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "139-140",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "8d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "ref",
+        "dc": "",
+        "description": "half and negates prone"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "0JsSVG0d": {
+        "name": "Prone",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Prone (Throwing Comet)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "conditions": [
+              "prone"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "n0TKiDv2": {
+        "text": "30-ft. line: the damage applies to each creature, no attack roll.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Throwing_Comet"
+    }
+  }
+}

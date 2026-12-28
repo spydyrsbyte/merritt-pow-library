@@ -1,0 +1,34 @@
+{
+  "_id": "Hqq2PphAlwbZ1yA7",
+  "_key": "!items!Hqq2PphAlwbZ1yA7",
+  "name": "Soulburning",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "zA4pXMDYBxfXtDc0",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "soulburning",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>When combating his target, the soul hunter can use his ki to cause disharmony within a Claimed creature's very life energy, causing the foe's own ki to erupt into life-destroying energy. Some describe the pain experienced as being the worst that any could endure, like something was inside their very spirit and devouring it whole. When making an attack or initiating a martial maneuver against his Claimed target, the soul hunter may force this subtle disharmony to become a geyser of agony, as the soul hunter's ki causes the target's life energies to ignite. This inflicts an additional 1d6 points of damage at 1st level upon a successful attack, and this damage increases by an additional 1d6 points of damage every four soul hunter levels. Stalker arts that utilize deadly strikes use soulburning instead, and function as written with the following caveat: Soulburning cannot be done against targets that do not have vital forces (this includes constructs, oozes, and undead with an Intelligence score of 0.)</p><p><em>This replaces the stalker's deadly strikes ability.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

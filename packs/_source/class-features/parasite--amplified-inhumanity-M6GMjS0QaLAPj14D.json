@@ -1,0 +1,61 @@
+{
+  "_id": "M6GMjS0QaLAPj14D",
+  "_key": "!items!M6GMjS0QaLAPj14D",
+  "name": "Amplified Inhumanity",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "X96OD09ELoWLiaVp",
+  "sort": 6047000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "changes": {
+      "hH6Kq9uq": {
+        "_id": "hH6Kq9uq",
+        "formula": "1",
+        "target": "bonusFeats",
+        "type": "untyped"
+      }
+    },
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The parasite gains a single heritage feat as a bonus feat. This ability can be selected an additional time starting at 6th level and every 4 levels thereafter.</p>"
+    },
+    "tag": "amplifiedInhumanity",
+    "tags": [
+      "Mutation"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": [
+          1,
+          6,
+          10,
+          14,
+          18
+        ],
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

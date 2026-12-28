@@ -1,0 +1,96 @@
+{
+  "_id": "iMkkKCCyrGaYjhsx",
+  "_key": "!items!iMkkKCCyrGaYjhsx",
+  "name": "Eldritch Consumption",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "LQ3e0BGYAyYJO70w",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "elemental-flux",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Elemental Flux (Counter)</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> One Elemental Flux maneuver</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>You have such an intimate understanding of the underlying nature of magic that you can capture its essence and feast on it to rejuvenate yourself. You can initiate this counter in response to being targeted by a spell, spell-like ability, power, or psi-like ability. Make a Spellcraft check (DC 11 + the effect's caster or manifester level). If you succeed, the effect is countered, and you heal 5 hit points per level of the effect you countered.</p>",
+      "summary": "Make a Spellcraft check to negate a spell or power targeting you; if you succeed, you heal 5 hit points per level of the effect."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "118",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "QmsfwyT8PPGkNjTY": {
+        "_id": "QmsfwyT8PPGkNjTY",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "spellcraft",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "acrFA8LO": {
+        "text": "Success: the effect is countered and you heal 5 hit points per level of the effect.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Eldritch_Consumption"
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "_id": "uFcvqmBqZrZ9J8H4",
+  "_key": "!items!uFcvqmBqZrZ9J8H4",
+  "name": "Embrace the Shadows",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "GFGdZ9PZ9rGt7LnH",
+  "sort": 305000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 3rd level, the umbral blade learns a signature stance of his new existence being half in shadow. This ability is a supernatural ability and a Veiled Moon stance of 3rd level. To enter this stance requires a swift action, and the character forgoes any stance that the character currently is using to use <em>Embrace the Shadows</em>. While in this stance, the character's form and features change, his skin becoming mottled heavily with inky black shadow and his eyes, hair, nails, and teeth turn pitch black. Maneuvers of the Steel Serpent, Thrashing Dragon, and Veiled Moon disciplines have their saving throw DC's increased by 2. He gains a +2 profane bonus per umbral blade level to his Intimidate checks due to his fearsome appearance and he automatically fails any Handle Animal check he makes due to his unnatural form. Additionally, this stance improves the umbral blade's natural armor bonus to AC by +2, and he gains a +2 profane bonus to saving throws as his form becomes very resilient. Lastly, he gains a +2 profane bonus to Stealth checks per umbral blade level while in this stance.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Umbral Blade"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "149-151",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "MjE0CIP803tIdZTZ": {
+        "_id": "MjE0CIP803tIdZTZ",
+        "name": "Enter the Stance",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "S6MH3gmtX41hBsxF": {
+        "_id": "S6MH3gmtX41hBsxF",
+        "name": "Leave the Stance",
+        "sort": 100000,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "7tC3IO7z": {
+        "_id": "7tC3IO7z",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "embraceTheShadows"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Umbral_Blade",
+      "use": {
+        "MjE0CIP803tIdZTZ": {
+          "stance": true,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.HaxJlHxOT72dGdiW",
+              "level": "@classLevel",
+              "values": {
+                "initiation": "@initiation",
+                "initiator": "@initiator"
+              }
+            }
+          ]
+        },
+        "S6MH3gmtX41hBsxF": {
+          "replaces": [
+            "Compendium.merritt-pow-library.class-features.Item.HaxJlHxOT72dGdiW"
+          ]
+        }
+      }
+    }
+  }
+}

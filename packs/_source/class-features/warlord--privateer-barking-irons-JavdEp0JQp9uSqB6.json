@@ -1,0 +1,44 @@
+{
+  "_id": "JavdEp0JQp9uSqB6",
+  "_key": "!items!JavdEp0JQp9uSqB6",
+  "name": "Barking Irons",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "vHWKBSjla4qeG7Jq",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "barkingIrons",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 1st level, a privateer gains proficiency with firearms.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

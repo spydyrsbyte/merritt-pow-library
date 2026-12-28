@@ -1,0 +1,67 @@
+{
+  "_id": "90Zqq0F6JxrCpZ6W",
+  "_key": "!items!90Zqq0F6JxrCpZ6W",
+  "name": "Spectral Steed",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "MEZHTWXrH4fmao98",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "BxMLwXcHuJTRJPGY": {
+        "_id": "BxMLwXcHuJTRJPGY",
+        "name": "Spectral Steed",
+        "sort": 0,
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "1"
+        }
+      }
+    },
+    "tag": "spectralSteed",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 1st level, an omen rider gains the ability to call forth a mount composed of spectral bone, ghostly plasm, and ghoulish sinew. This beast is roughly shaped as a heavy horse, sized appropriately for the harbinger. The omen rider can magically call their mount to their side as a full-round action a number of times per day equal to 3 + the omen rider's initiation modifier. When she does, the mount immediately appears adjacent to the omen rider. The mount can be dismissed as a move action. A spectral steed has insubstantial hooves that make no sound and what seems to be a saddle, bit, and bridle. It does not fight and cannot attack, but other animals shun it and refuse to attack it.</p><p>The spectral steed's AC is equal to the omen rider's, and it has a number of hit points equal to half her maximum hit points (minimum 10). In addition, it gains the benefits of any miss chances, immunities, and resistances the omen rider has. The spectral steed is not affected by effects that target an area, nor is it vulnerable to effects that do not deal hit point damage. The spectral steed always acts on the omen rider's initiative. If it loses all its hit points, the spectral steed disappears, but a new one may be summoned if the omen rider desires. A spectral steed has a base land speed of 40 feet at 1st level, which increases by 10 feet at 3rd level and every two levels thereafter (up to a maximum of 100 feet). It can bear its rider's weight and up to 50 pounds of other equipment, plus another 10 pounds per omen rider level. The spectral steed gains certain powers according to the omen rider's level. A spectral steed's abilities include those of mounts of lower levels.</p><ul><li>Starting at 3rd level, the omen rider's spectral steed can ride over sandy, muddy, or even swampy ground without difficulty or decrease in speed.</li><li>Starting at 6th level, the omen rider's spectral steed can tread on any liquid as if it were firm ground, as if it were under the effect of a water walk spell.</li><li>At 9th level, the omen rider's spectral steed gains a fly speed equal to its land speed, with average maneuverability. Its modifier on Fly checks is equal to the omen rider's initiator level + the omen rider's initiation modifier.</li><li>Starting at 12th level, the omen rider can conjure her spectral steed beneath her, summoning it and mounting it in the same action. In addition, she can summon her spectral steed as an immediate action.</li></ul><p>The omen rider and her spectral steed are so in tune with each other that they can work as one when performing maneuvers. Whenever an omen rider is mounted and uses a maneuver with a movement component (such as making a charge attack, or taking an extra move action), the omen rider can have her spectral steed make the appropriate move action in her place. Both the omen rider and spectral steed gain any benefits from the omen rider's maneuvers that would normally apply to the initiator (such as resistances, healing, temporary hit points, and the effects of counters). If the maneuver allows the initiator to make a charge attack, both the spectral steed and omen rider are considered to be charging.</p><p><em>This ability replaces ill tidings and grim news.</em></p>"
+    },
+    "uses": {
+      "per": "day",
+      "value": 3,
+      "maxFormula": "max(1, 3 + @initiation)"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

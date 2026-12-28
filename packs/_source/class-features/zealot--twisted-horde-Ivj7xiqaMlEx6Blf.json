@@ -1,0 +1,82 @@
+{
+  "_id": "Ivj7xiqaMlEx6Blf",
+  "_key": "!items!Ivj7xiqaMlEx6Blf",
+  "name": "Twisted Horde",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "nstySrj5J6Qd9QHH",
+  "sort": 6031000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "pf3WqG0mqjVUppoC": {
+        "_id": "pf3WqG0mqjVUppoC",
+        "name": "Ignore Stains",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "your collective"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "l4KfvZUX": {
+        "_id": "l4KfvZUX",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>As long as the zealot maintains psionic focus, all creatures within his collective are affected by the gifts as well as stains of any corruption manifestations possessed by other creatures within the collective. If he expends psionic focus, he may cause all creatures within the collective to ignore any stains of their corruptions for 1 round.</p>"
+    },
+    "tag": "twistedHorde",
+    "tags": [
+      "Mission"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "pf3WqG0mqjVUppoC": {
+          "needs": {
+            "tag": "psionicFocus",
+            "name": "Psionic Focus"
+          },
+          "ends": "psionicFocus",
+          "note": "Creatures in the collective ignore the stains of their corruptions for 1 round."
+        }
+      }
+    }
+  }
+}

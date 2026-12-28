@@ -1,0 +1,33 @@
+{
+  "_id": "sUmcDvWCtHSWoiNt",
+  "_key": "!items!sUmcDvWCtHSWoiNt",
+  "name": "Hellfire Strike",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5125000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p>Melee attacks are <em>flaming</em> for 1 round, and <em>flaming burst</em> from 12th level.</p>"
+    },
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "scriptCalls": {
+      "rfNrfdLB": {
+        "_id": "rfNrfdLB",
+        "name": "Flaming",
+        "value": "if (![\"mwak\", \"msak\"].includes(actionUse.action.actionType)) return;\nconst burst = (item.system.level ?? 0) >= 12 ? Math.max(1, (actionUse.action.ability?.critMult ?? 2) - 1) : 0;\nconst dice = rollData.critCount > 0 ? (rollData.critCount === 1 && burst ? `${burst}d10` : \"\") : \"1d6\";\nif (dice) parts.push({ base: `${dice}[${item.name}]`, extra: [], damageType: [\"fire\"], type: \"normal\" });",
+        "category": "merritt-qol-damage"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

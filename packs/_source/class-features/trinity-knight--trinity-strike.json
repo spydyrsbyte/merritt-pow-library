@@ -1,0 +1,76 @@
+{
+  "_id": "epqOB8hOwJFBGNb0",
+  "_key": "!items!epqOB8hOwJFBGNb0",
+  "name": "Trinity Strike",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "KZKsg0lP0RqpmJCo",
+  "sort": 1004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 10th level, the trinity knight can make a trinity strike. When doing so, they perform an attack action or initiate a strike normally requiring a standard action, while also casting, manifesting, or activating any combination of two spells, powers, or supernatural abilities (that cannot be maneuvers) against a single target (regardless of normal area-of-effect) they hit from the attack action or initiated strike maneuver.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Trinity Knight"
+      ]
+    },
+    "sources": [
+      {
+        "title": "City of Seven Seraphs",
+        "pages": "228-229",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "actions": {
+      "QQxziH0CutLVrJAq": {
+        "_id": "QQxziH0CutLVrJAq",
+        "name": "Trinity Strike",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "melee"
+        },
+        "target": {
+          "value": "one target"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "KWC5BCwL": {
+        "_id": "KWC5BCwL",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "trinityStrike"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Trinity_Knight",
+      "use": {
+        "QQxziH0CutLVrJAq": {
+          "initiate": {
+            "types": [
+              "strike"
+            ],
+            "standard": true,
+            "count": 1
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "_id": "vdZGzTJAUjI6Yc1P",
+  "_key": "!items!vdZGzTJAUjI6Yc1P",
+  "name": "Cartwheel Axe Kick",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "kWPKj6e88jo0cqTB",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "broken-blade",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Broken Blade (Strike)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>With a quick handspring into a cartwheel or flip, the disciple of the Broken Blade levels a powerful axe kick at his foe. The initiator must make an Acrobatics check with a DC of 15; if successful the initiator may either move 10-ft. towards or away from a target creature without provoking attacks of opportunity. The initiator makes his unarmed attack roll (before he moves if he's moving away, or after he moves if he's approaching a target) and if successful, this kick inflicts an additional 2d6 points of damage.</p>",
+      "summary": "Make an Acrobatics check and move 10-ft. to or from adjacent enemy, unarmed strike inflicts an additional 2d6 damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "57",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "2d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "acrobatics",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "8gP8BWGp": {
+        "text": "Move 10 ft. before or after the attack without provoking if the Acrobatics check beat DC 15.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Cartwheel_Axe_Kick"
+    }
+  }
+}

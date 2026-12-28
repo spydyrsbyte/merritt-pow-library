@@ -1,0 +1,39 @@
+{
+  "_id": "ZAnZEhICgObhrqNs",
+  "_key": "!items!ZAnZEhICgObhrqNs",
+  "name": "Harvest",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FZGr2gWUuIXg6C8s",
+  "sort": 6009000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "harvest",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 16th level, the rosethorn princess can make attacks of opportunity through her blossoms, spending her own attacks of opportunity to let blossoms attack when a creature would provoke one from them. Her blossoms each threaten an area out to 10 ft. around them, use the attack bonus of the rosethorn princess (including her strength or dexterity modifier, accursed will, and the enhancement bonus of any one weapon she is wielding) and her combat maneuver defense, and on hit deal 4d8 magical piercing damage and inflict the entangled condition for 1 round. The rosethorn princess can make an additional number of attacks of opportunity each round equal to half her intelligence modifier.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

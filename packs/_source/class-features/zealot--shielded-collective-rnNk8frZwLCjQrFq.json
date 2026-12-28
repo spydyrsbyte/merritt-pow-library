@@ -1,0 +1,83 @@
+{
+  "_id": "rnNk8frZwLCjQrFq",
+  "_key": "!items!rnNk8frZwLCjQrFq",
+  "name": "Shielded Collective",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "z4eLKBTafVyh2Pyd",
+  "sort": 6021000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "WHaAm96S5Gk91aI8": {
+        "_id": "WHaAm96S5Gk91aI8",
+        "name": "Transfer Temporary Hit Points",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "unlimited"
+        },
+        "target": {
+          "value": "one member of your collective"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "KCWmpHHw": {
+        "_id": "KCWmpHHw",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>As a free action, the zealot can expend 3 power points to transfer any amount of temporary hp he currently possesses to another ally in his collective. This temporary hp lasts for 1 round/level or the normal duration, whichever is shorter.</p>"
+    },
+    "tag": "shieldedCollective",
+    "tags": [
+      "Conviction"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "WHaAm96S5Gk91aI8": {
+          "to": "bearer",
+          "tag": "collectiveMember",
+          "tagName": "Collective",
+          "spend": {
+            "tag": "powerPoints",
+            "cost": 3
+          }
+        }
+      }
+    }
+  }
+}

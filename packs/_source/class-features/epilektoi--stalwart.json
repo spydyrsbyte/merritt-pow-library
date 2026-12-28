@@ -1,0 +1,52 @@
+{
+  "_id": "KpS2QkzAPzgLYOSy",
+  "_key": "!items!KpS2QkzAPzgLYOSy",
+  "name": "Stalwart",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "StYFnC7d359oHJjh",
+  "sort": 3017000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "class": "epilektoi",
+    "tags": [
+      "Implacability"
+    ],
+    "description": {
+      "value": "<p><strong>Prerequisites:</strong> Epilektoi level 4th</p>\n<p><strong>Benefit:</strong> Whenever an epilektoi succeeds at a Fortitude or Will save against an effect that has a reduced effect on a successful save, they instead negate the effect.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "4-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "contextNotes": {
+      "M0bvqrSjN2sEIQAM": {
+        "target": "fort",
+        "text": "On a success against an effect that has a reduced effect on a successful save, negate the effect."
+      },
+      "fE7yewLNDg5RTJ0g": {
+        "target": "will",
+        "text": "On a success against an effect that has a reduced effect on a successful save, negate the effect."
+      }
+    },
+    "tag": "stalwart"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Epilektoi_Implacability"
+    }
+  }
+}

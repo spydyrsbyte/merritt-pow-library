@@ -1,0 +1,74 @@
+{
+  "_id": "t7LYcFFeyUNcSbKy",
+  "_key": "!items!t7LYcFFeyUNcSbKy",
+  "name": "Superior Reach",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "MIrJ6ZrPOFz0pAwu",
+  "sort": 407000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 4th level, As long as the landsknecht only attacks with a single weapon wielded in one hand during his turn, he increases his melee reach with that weapon by 5 feet.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Landsknecht"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "67-69",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "SMAc5TMk4rdCbA0B": {
+        "_id": "SMAc5TMk4rdCbA0B",
+        "name": "Fight with One Weapon",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "YM7wqItD": {
+        "_id": "YM7wqItD",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "superiorReach"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Landsknecht",
+      "use": {
+        "SMAc5TMk4rdCbA0B": {
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.MlhQQGEKp8QAf1pm"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

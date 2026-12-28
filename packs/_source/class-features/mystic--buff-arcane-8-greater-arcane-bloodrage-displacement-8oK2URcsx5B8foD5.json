@@ -1,0 +1,29 @@
+{
+  "_id": "8oK2URcsx5B8foD5",
+  "_key": "!items!8oK2URcsx5B8foD5",
+  "name": "Displacement",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5063000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p>Attacks have a 50% miss chance.</p>"
+    },
+    "duration": {
+      "units": "perm"
+    },
+    "contextNotes": {
+      "n1lbD41e8Xq3DLvf": {
+        "target": "ac",
+        "text": "50% miss chance (displacement)."
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

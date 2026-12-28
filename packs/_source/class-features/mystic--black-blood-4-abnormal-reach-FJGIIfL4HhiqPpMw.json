@@ -1,0 +1,60 @@
+{
+  "_id": "FJGIIfL4HhiqPpMw",
+  "_key": "!items!FJGIIfL4HhiqPpMw",
+  "name": "Abnormal Reach",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5076000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 4th level, your limbs elongate; your reach increases by 5 feet.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "changes": {
+      "6f4xJEQu": {
+        "_id": "6f4xJEQu",
+        "formula": "5",
+        "target": "reach",
+        "type": "untyped"
+      }
+    },
+    "tags": [
+      "4th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.hsLz8hUVbdN4sLiX"
+        ],
+        "not": []
+      }
+    }
+  }
+}

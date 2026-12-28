@@ -1,0 +1,99 @@
+{
+  "_id": "wH8Hwr58IiNXGx5R",
+  "_key": "!items!wH8Hwr58IiNXGx5R",
+  "name": "Banyan Burst",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "TYvJAsSnSLiEsJ5K",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "intoxicating-petal",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [
+      "Sprout"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Intoxicating Petal (Strike) [Sprout]</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Intoxicating Petal maneuvers</p>\n<p><strong>Initiation Action</strong> 1 full round action</p>\n<p><strong>Range</strong> Self</p>\n<p><strong>Area</strong> Close (25 ft. + 5 ft./2 levels)</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>There is nowhere your roots do not reach, your vines do not grasp. This maneuver causes plants to burst out of you to strike at all foes within Close range. They must make a Reflex save or take your weapon damage + 12d6 additional damage and become afflicted with [sprout 10]. A successful save halves both the damage and the amount of sprout inflicted.</p>",
+      "summary": ""
+    },
+    "sources": [
+      {
+        "title": "Apocryphal Disciplines — Intoxicating Petal",
+        "pages": "8",
+        "publisher": "Studio M—"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "12d6",
+      "damageTypes": [],
+      "activation": "full",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "ref",
+        "dc": "",
+        "description": "half damage and sprout"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "Kyx4JR5W": {
+        "name": "Sprout 10",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Sprout 10",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "description": {
+              "value": "<p>Sprout: [[10]] stacks.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "Dv5DbbI6": {
+        "text": "All foes within close range take the damage, no attack roll.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Banyan_Burst"
+    }
+  }
+}

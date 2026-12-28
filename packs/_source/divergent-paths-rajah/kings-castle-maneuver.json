@@ -1,0 +1,122 @@
+{
+  "_id": "KgDaMMqvGof6Hk6F",
+  "_key": "!items!KgDaMMqvGof6Hk6F",
+  "name": "King's Castle (maneuver)",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "dpmL6rIAEca3V1xs",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "radiant-dawn",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Radiant Dawn (Counter)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Radiant Dawn maneuvers</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Close (25 ft. + 5 ft./2 levels)</p>\n<p><strong>Target</strong> You and one ally</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>Your faithful respond to your call for help. You may initiate this counter in response to being attacked. One willing ally (other than you) teleports to a space adjacent to you and gains temporary hit points equal to your initiator level, as well as DR/– equal to your initiation modifier, both of which last for 1 round. Resolve the attack against the teleported ally instead of yourself. After the attack is resolved, the ally teleported may make a single melee or ranged attack at their highest base attack bonus against the creature that attacked you. This attack does not provoke attacks of opportunity.</p>\n<p><strong>Essence:</strong> Each point of essence invested into this maneuver increases the temporary hit points granted by this maneuver by 6, the damage reduction by 1, and the damage made by that ally’s next attack by 1d6.</p>",
+      "summary": "Instantly draw an ally to your side to absorb a hit and retaliate."
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "28",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "ydlbwhgU7Efahezx": {
+        "_id": "ydlbwhgU7Efahezx",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "You and one ally"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "pd91moDs": {
+        "name": "Temporary hit points, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "@initiator",
+        "buff": {
+          "name": "King's Castle (maneuver)",
+          "img": "icons/skills/melee/shield-block-gray-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>DR [[@initiation]]/-.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "qPsVs2Jq": {
+        "text": "Essence: +6 temporary hit points, +1 damage reduction and +1d6 damage per point.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/King's_Castle_(maneuver)"
+    }
+  }
+}

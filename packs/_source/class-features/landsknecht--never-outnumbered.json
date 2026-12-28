@@ -1,0 +1,50 @@
+{
+  "_id": "teTneyAyLEIEjfmw",
+  "_key": "!items!teTneyAyLEIEjfmw",
+  "name": "Never Outnumbered",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "MIrJ6ZrPOFz0pAwu",
+  "sort": 204000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The landsknecht’s elite training makes them ideally suited for fighting against the odds. Starting at 2nd level, a landsknecht gains a +1 bonus on attack and damage rolls whenever he threatens two or more opponents. This bonus increases by +1 at 5th level and again at 8th level.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Landsknecht"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "67-69",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "neverOutnumbered"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Landsknecht",
+      "attackOptions": {
+        "outnumbered": {
+          "label": "Never Outnumbered",
+          "types": [
+            "mwak",
+            "rwak"
+          ],
+          "attack": "1 + gte(@classLevel, 5) + gte(@classLevel, 8)",
+          "damage": "1 + gte(@classLevel, 5) + gte(@classLevel, 8)",
+          "note": "threatening two or more opponents"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "_id": "V0i5LcLi3tu2dMDi",
+  "_key": "!items!V0i5LcLi3tu2dMDi",
+  "name": "Font of Animus (Bloodstained Scion)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 1513500,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 15th level, a mystic gains the ability to draw in energy from the world around her, converting it into animus to fuel her own primal power. As a move action, the mystic can add a number of points of animus to her animus pool equal to 1d6 + her mystic initiation modifier. Unlike other animus abilities, this may be used outside of combat to generate a small pool of animus that persists for one minute outside of combat. A mystic cannot use this ability multiple times to accumulate animus; additional attempts only reset her animus pool to 1d6 + her mystic initiation modifier. The mystic may use this a number of times per day equal to her mystic initiation modifier + 1 (minimum of 1).</p>"
+    },
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "9-15",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "fontOfAnimusScion",
+    "uses": {
+      "per": "day",
+      "value": 1,
+      "maxFormula": "max(1, 1 + @abilities.cha.mod)"
+    },
+    "actions": {
+      "BckCBGJHGuGzrVs6": {
+        "_id": "BckCBGJHGuGzrVs6",
+        "sort": 0,
+        "name": "Font of Animus",
+        "activation": {
+          "type": "move"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    },
+    "scriptCalls": {
+      "BgT5pE3G": {
+        "_id": "BgT5pE3G",
+        "name": "Draw animus",
+        "value": "const { animusPoints, setAnimusPoints, applyAid } = game.modules.get(\"merritt-pow\").api;\nconst initiator = item.$meta.initiator;\nif (!initiator) {\n  ui.notifications.warn(\"MERRITT_POW.Mystic.NoInitiator\", { localize: true });\n  shared.reject = true;\n  return;\n}\nconst combat = game.combats.find((other) => other.started && other.combatants.some((combatant) => combatant.actor === actor));\nconst roll = await new Roll.defaultImplementation(`1d6 + ${initiator.system.settings.modifier.value}`).evaluate({ allowInteractive: false });\nconst adds = combat && item.getFlag(\"merritt-pow\", \"fontCombat\") !== combat.id;\nawait setAnimusPoints(actor, adds ? animusPoints(actor) + roll.total : roll.total);\nif (combat) await item.setFlag(\"merritt-pow\", \"fontCombat\", combat.id);\nelse await applyAid({ source: item, target: actor, aid: { buffs: [{ buff: item.getFlag(\"merritt-pow\", \"buffs\").pool }] } });\n(shared.templateData.footnotes ??= []).push({ text: `${roll.formula} = ${roll.total}. ${game.i18n.format(\"MERRITT_POW.Mystic.AnimusGained\", { points: animusPoints(actor) })}` });",
+        "category": "use"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Mystic",
+      "buffs": {
+        "pool": "Compendium.merritt-pow-library.class-features.Item.NYsdI7ulBEjYtPeg"
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "_id": "eaeV3jBs5t4Vib0S",
+  "_key": "!items!eaeV3jBs5t4Vib0S",
+  "name": "Maneuvers (Kipchak)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "VQr0PZe01RNKsgvJ",
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>A kipchak adds two disciplines of their choice to their list of available disciplines. If they do not have that discipline's associated skill as a class skill, they gain it as a class skill.</p>\n<p>At every even-number level, a kipchak gains new maneuvers known from any discipline they have access to (either from a martial disciple class or from the Martial Training feat). They must meet a maneuver's prerequisites to learn it. The character adds their full kipchak levels to their initiator level to determine their total initiator level and their highest-level maneuvers known.</p>\n<p>At 3rd, 6th, and 9th levels, they gain additional maneuvers readied per day.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Kipchak"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Apocryphal Disciplines — Intoxicating Petal",
+        "pages": "15-17",
+        "publisher": "Studio M—"
+      }
+    ],
+    "actions": {
+      "e4e3KGA8sHiT2Rvp": {
+        "_id": "e4e3KGA8sHiT2Rvp",
+        "name": "Choose",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    },
+    "scriptCalls": {
+      "ICngP2W4": {
+        "_id": "ICngP2W4",
+        "name": "Choose",
+        "value": "if (action.name !== \"Choose\") return;\nshared.reject = true;\ngame.modules.get(\"merritt-pow\").api.openChoices(item);",
+        "category": "use"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Kipchak",
+      "disciplines": {
+        "list": [],
+        "choice": [
+          {
+            "count": 2,
+            "options": [],
+            "alignment": ""
+          }
+        ]
+      }
+    }
+  }
+}

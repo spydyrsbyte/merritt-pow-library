@@ -1,0 +1,66 @@
+{
+  "_id": "tGRleEOhDISbB7ZQ",
+  "_key": "!items!tGRleEOhDISbB7ZQ",
+  "name": "Sea Dog",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "iN560S1AlZZdkRi0",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "Uc9lNaCG2vb6y0cv": {
+        "target": "skill.profession",
+        "text": "+[[max(1, floor(@class.unlevel / 2))]] on Profession (Sailor)"
+      }
+    },
+    "tag": "seaDog",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 1st level, the privateer gains Knowledge (dungeoneering), Knowledge (geography), Knowledge (local), Profession (sailor), and Swim as class skills if they are not already class skills for the privateer. In addition, he gains a bonus on skill checks with these skills equal to 1/2 his class level.</p>"
+    },
+    "changes": {
+      "bCUvuQ4H": {
+        "_id": "bCUvuQ4H",
+        "formula": "max(1, floor(@class.unlevel / 2))",
+        "target": "skill.knowledge.dungeoneering",
+        "type": "untyped"
+      },
+      "KEK7QrHy": {
+        "_id": "KEK7QrHy",
+        "formula": "max(1, floor(@class.unlevel / 2))",
+        "target": "skill.knowledge.geography",
+        "type": "untyped"
+      },
+      "qdqCuS2a": {
+        "_id": "qdqCuS2a",
+        "formula": "max(1, floor(@class.unlevel / 2))",
+        "target": "skill.knowledge.local",
+        "type": "untyped"
+      },
+      "U2gLN7Yv": {
+        "_id": "U2gLN7Yv",
+        "formula": "max(1, floor(@class.unlevel / 2))",
+        "target": "skill.swim",
+        "type": "untyped"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

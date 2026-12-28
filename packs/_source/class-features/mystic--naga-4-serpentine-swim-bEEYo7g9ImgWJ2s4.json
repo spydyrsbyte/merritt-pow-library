@@ -1,0 +1,60 @@
+{
+  "_id": "bEEYo7g9ImgWJ2s4",
+  "_key": "!items!bEEYo7g9ImgWJ2s4",
+  "name": "Serpentine Swim",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5157000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "sp",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 4th level, you can swim sinuously, like a snake. You gain a swim speed equal to your base speed.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "changes": {
+      "HSw3VBNG": {
+        "_id": "HSw3VBNG",
+        "formula": "@movement.land.base",
+        "target": "swimSpeed",
+        "type": "base"
+      }
+    },
+    "tags": [
+      "4th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.Jm8cQVN9pqREDw1D"
+        ],
+        "not": []
+      }
+    }
+  }
+}

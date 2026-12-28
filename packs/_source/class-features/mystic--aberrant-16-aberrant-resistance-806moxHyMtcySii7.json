@@ -1,0 +1,58 @@
+{
+  "_id": "806moxHyMtcySii7",
+  "_key": "!items!806moxHyMtcySii7",
+  "name": "Aberrant Resistance",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5034000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 16th level, you are immune to disease, exhaustion, fatigue, and poison, and to the staggered condition.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "contextNotes": {
+      "D3LuzekMakmMkXoc": {
+        "target": "fort",
+        "text": "Immune to disease, exhaustion, fatigue, poison and staggered."
+      }
+    },
+    "tags": [
+      "16th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.lmN00KIVxMz9dAri"
+        ],
+        "not": []
+      }
+    }
+  }
+}

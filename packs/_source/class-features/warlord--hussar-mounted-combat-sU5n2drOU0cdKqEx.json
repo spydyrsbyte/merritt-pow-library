@@ -1,0 +1,44 @@
+{
+  "_id": "sU5n2drOU0cdKqEx",
+  "_key": "!items!sU5n2drOU0cdKqEx",
+  "name": "Mounted Combat",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "BmkGRdHSPeavY5Uh",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "mountedCombat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 1st level, a hussar gains Mounted Combat as a bonus feat, even if he does not meet the prerequisites.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

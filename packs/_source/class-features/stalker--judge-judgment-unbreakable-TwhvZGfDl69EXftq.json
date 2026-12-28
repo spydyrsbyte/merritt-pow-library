@@ -1,0 +1,33 @@
+{
+  "_id": "TwhvZGfDl69EXftq",
+  "_key": "!items!TwhvZGfDl69EXftq",
+  "name": "Unbreakable",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "05R8EDIqOFxgdOdw",
+  "sort": 6009000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "unbreakable",
+    "description": {
+      "value": "<p>The judge is shielded by a dark haze, gaining 2 points of energy resistance against one energy type (acid, cold, electricity, fire, or sonic) chosen when the judgment is declared. The protection increases by 2 for every four judge levels he possesses.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

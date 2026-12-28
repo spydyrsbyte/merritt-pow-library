@@ -1,0 +1,70 @@
+{
+  "_id": "3SuQIEZP3xbLEqYV",
+  "_key": "!items!3SuQIEZP3xbLEqYV",
+  "name": "Unstoppable",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5094000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 16th level, any critical threats you score are automatically confirmed. Any critical threats made against you confirm only if the second roll results in a natural 20 (or is automatically confirmed).</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "changes": {
+      "HyHGRGzK": {
+        "_id": "HyHGRGzK",
+        "formula": "100",
+        "target": "critConfirm",
+        "type": "untyped"
+      }
+    },
+    "contextNotes": {
+      "9WazpDuStu6HY6Wc": {
+        "target": "critical",
+        "text": "Critical threats are confirmed automatically."
+      },
+      "BHUXsgZSrrV4B3pc": {
+        "target": "ac",
+        "text": "Critical threats against you confirm only on a natural 20."
+      }
+    },
+    "tags": [
+      "16th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.RBruZa7DS0NEUnbG"
+        ],
+        "not": []
+      }
+    }
+  }
+}

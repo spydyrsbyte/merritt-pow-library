@@ -1,0 +1,38 @@
+{
+  "_id": "vDTa9ZUlaQN6QKPv",
+  "_key": "!items!vDTa9ZUlaQN6QKPv",
+  "name": "Eternal Candle",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 5235000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "tag": "eternalCandle",
+    "description": {
+      "value": "<p>At 20th level, the knight-chandler transcends to something more than mortal, her fierce soul transforms her body with its overflowing light. Her type changes to Outsider, and she gains the Native and Good subtypes. In addition, she ceases aging, and her minimum illumination becomes equal to her knight-chandler initiation modifier; increasing as normal during combat and resetting to her new minimum after spending one minute outside combat. Finally, the knight-chandler gains the ability to initiate two boosts with the same swift action, expending each as normal.</p><p><em>This ability replaces glyph mastery.</em></p>"
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "28-30",
+        "publisher": "Dreamscarred Press"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "illuminationMinimum": true
+    }
+  }
+}

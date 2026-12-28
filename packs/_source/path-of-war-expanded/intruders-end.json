@@ -1,0 +1,129 @@
+{
+  "_id": "YD6xjF7wMjaBhgWV",
+  "_key": "!items!YD6xjF7wMjaBhgWV",
+  "name": "Intruder's End",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "TbWeWUeS1PJpvqJe",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "eternal-guardian",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [
+      "Teleportation"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Eternal Guardian (Counter) [Teleportation]</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> One Eternal Guardian maneuver</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> 1 round</p>\n<hr>\n<p>You declare an area to be your protected sanctum, and dare any foe to try their hand at entering your sanctum. With each opportunity, you warp space, teleporting across your domain to attack before returning. After initiating this counter, your threatened area increases to 20 feet for one round. This overlaps with, rather than stacking with, any natural reach you otherwise have; if your natural reach is greater than 20 feet, it is not reduced. In addition, for the duration of this boost, you gain a +2 circumstance bonus on attack rolls while making attacks of opportunity and can make a number of additional attacks of opportunity this round equal to your initiation modifier. This stacks with the Combat Reflexes feat and other effects that increase the number of attacks of opportunity you can make in a round.</p>",
+      "summary": "You dare your foes to enter your protected sanctum, dramatically increasing your threatened area and gaining additional attacks of opportunity."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "124-125",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "267QADsmD88eSQSm": {
+        "_id": "267QADsmD88eSQSm",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "LkY4yCTK": {
+        "name": "Intruder's End, 1 round",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Intruder's End",
+          "img": "icons/skills/melee/shield-block-gray-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Threatened area 20 ft. [[@initiation]] more attacks of opportunity.</p>"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "uusjSkiV": {
+                  "weaponOnly": true,
+                  "label": "Attack of opportunity",
+                  "attack": "2"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Intruder's_End"
+    }
+  }
+}

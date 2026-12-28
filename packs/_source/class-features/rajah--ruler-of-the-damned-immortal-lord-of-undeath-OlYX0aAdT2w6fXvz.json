@@ -1,0 +1,34 @@
+{
+  "_id": "OlYX0aAdT2w6fXvz",
+  "_key": "!items!OlYX0aAdT2w6fXvz",
+  "name": "Immortal Lord of Undeath",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "xiE2Ex8cBN1Ioqab",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "immortalLordOfUndeath",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 20th level, if the ruler of the damned is not already an undead creature they gain the lich template . If they are already an undead creature, they gain a phylactery and the rejuvenation ability of a lich. If they are a type of undead that can already restore themselves if destroyed, they may choose to restore themselves using their phylactery or through their other method of restoration upon their destruction.</p><p>Additionally, the ruler of the damned's veils and class features are always considered to have 1 more point of essence invested into them than they have, even if that would put the amount over her normal maximum.</p><p><em>This replaces the rajah's earthbound immortal class feature.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

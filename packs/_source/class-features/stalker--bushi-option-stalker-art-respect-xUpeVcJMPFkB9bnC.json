@@ -1,0 +1,48 @@
+{
+  "_id": "xUpeVcJMPFkB9bnC",
+  "_key": "!items!xUpeVcJMPFkB9bnC",
+  "name": "Respect",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "zBnDmp8aCFMHDlqH",
+  "sort": 6010000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "respect",
+    "description": {
+      "value": "<p>The bushi respects all life, and knows that the strength of his allies support his own strength. Whenever the bushi uses the aid another action, he uses his bushi initiation modifier (minimum +2) instead the normal aid another bonus granted to his allies.</p>"
+    },
+    "tags": [
+      "Stalker Art"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.archetypes.Item.RB89oiNWsoNjzX2x"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

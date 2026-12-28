@@ -1,0 +1,58 @@
+{
+  "_id": "S5lE12uNsk9yiyl7",
+  "_key": "!items!S5lE12uNsk9yiyl7",
+  "name": "Honor",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "zBnDmp8aCFMHDlqH",
+  "sort": 6008000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "kWRLsNDA3VkcJPzc": {
+        "target": "attack",
+        "text": "Whenever the bushi hits a creature with an attack, he gains a +1 bonus on attack and damage rolls against that creature until the end of his next turn."
+      },
+      "HQByQWkKvKD82Hbd": {
+        "target": "damage",
+        "text": "Whenever the bushi hits a creature with an attack, he gains a +1 bonus on attack and damage rolls against that creature until the end of his next turn."
+      }
+    },
+    "tag": "honor",
+    "description": {
+      "value": "<p>The bushi knows that honorable combat is the only true test of a warrior, and that the most honorable combat is a one-on-one duel. Whenever the bushi hits a creature with an attack, he gains a +1 bonus on attack and damage rolls against that creature until the end of his next turn. This bonus increases by +1 for every four initiator levels the bushi possesses. A bushi does not get an additional benefit from attacking a creature multiple times, although he loses the bonus if he does not attack the creature for one round.</p>"
+    },
+    "tags": [
+      "Stalker Art"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": true,
+        "requires": [
+          "Compendium.merritt-pow-library.archetypes.Item.RB89oiNWsoNjzX2x"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

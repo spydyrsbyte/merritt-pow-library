@@ -1,0 +1,96 @@
+{
+  "_id": "lvGaEWTrTd2CbyIP",
+  "_key": "!items!lvGaEWTrTd2CbyIP",
+  "name": "Enraging Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "NYv2Jy0frkHmyirj",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "iron-tortoise",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Iron Tortoise (Strike)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature of Intelligence 1 or higher.</p>\n<p><strong>Saving Throw</strong> Will partial</p>\n<hr>\n<p>The defensive nature of the Iron Tortoise teaches the disciple to protect his allies, and to do so, he must focus the attentions of his foes on him. Make a melee attack, and if successful, the strike inflicts an additional 10 points of damage. The aggravating pain of this wound can cause a foe to react violently against the initiator, forcing it to make a Will save (DC 12 + initiation modifier) or it must attack him at its next available action. This attack must be a melee attack if the target his anything in hand that could be used as a weapon or an improvised weapon (this includes bows wielded as clubs, and natural weapons), otherwise he may choose a different attack method, but he must attack the initiator. Additionally, he gains a -2 penalty to attack the initiator of this strike due to the anger incited by the initiator.</p>",
+      "summary": "Melee attack deals an additional 10 points of damage, chance to make target angry and attack you."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "70-71",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "10",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "or it must attack you in melee"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "6UN9BlrJ": {
+        "name": "Enraging Strike, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Enraging Strike",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "contextNotes": {
+              "cAVgvoGn": {
+                "target": "attack",
+                "text": "-2 against the initiator"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Enraging_Strike"
+    }
+  }
+}

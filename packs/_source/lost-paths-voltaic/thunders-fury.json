@@ -1,0 +1,84 @@
+{
+  "_id": "1lCSyxPgS3b4Dg2I",
+  "_key": "!items!1lCSyxPgS3b4Dg2I",
+  "name": "Thunder's Fury",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "wbzsktBCZItAZ9aH",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "spark-of-battle",
+    "level": 7,
+    "prerequisite": 0,
+    "descriptors": [
+      "Electricity"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Spark of Battle (Strike) [Electricity]</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee + 5 feet</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>The initiator chains up to three powerful thrusts together in lightning succession. Temporarily increasing their melee reach by 5 feet, the initiator makes a single powerful attack at their full base attack bonus against an enemy, adding twice their Strength bonus (instead of their standard Strength bonus) and 5d6 points of electricity damage to the attack. The initiator may repeat this attack at the same bonus until he misses, or until he has made a total of three attacks in this manner.</p>\n<p><strong>Special: </strong>If the initiator has the Spark of Inspiration feat, they may spend an additional stamina point to activate this maneuver as a full round action and make the granted attacks as part of a charge (adding the attack bonus for charging to all three attacks).</p>",
+      "summary": "You make three vicious thrust attacks that explode with thunderous force."
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "18-19",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "5d6+@abilities.str.mod",
+      "damageTypes": [
+        "electric"
+      ],
+      "activation": "standard",
+      "attacks": "3",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "fOkWsSU8": {
+        "text": "Stops at the first miss. Reach +5 ft.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Thunder's_Fury",
+      "attackOptions": {
+        "8CjG1I8b": {
+          "any": true,
+          "label": "Stamina: charge",
+          "attack": "2"
+        }
+      }
+    }
+  }
+}

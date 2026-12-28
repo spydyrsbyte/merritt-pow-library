@@ -1,0 +1,55 @@
+{
+  "_id": "ZDxlcbnBgSHl4wTU",
+  "_key": "!items!ZDxlcbnBgSHl4wTU",
+  "name": "Burning Bow",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Ymv08isuZBR2bZpU",
+  "sort": 102000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>Starting at first level, a phoenix champion deals an additional 1d6 points of fire damage on any ranged attack he makes as part of a maneuver. This stacks with the flaming weapon special ability and similar effects.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Phoenix Champion"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "69-71",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "burningBow"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Phoenix_Champion",
+      "attackOptions": {
+        "burn": {
+          "always": true,
+          "quiet": true,
+          "types": [
+            "rwak"
+          ],
+          "maneuver": true,
+          "dice": {
+            "count": "1",
+            "size": "6"
+          },
+          "damageTypes": [
+            "fire"
+          ]
+        }
+      }
+    }
+  }
+}

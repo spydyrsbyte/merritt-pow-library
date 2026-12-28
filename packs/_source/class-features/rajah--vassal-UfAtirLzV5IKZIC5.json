@@ -1,0 +1,24 @@
+{
+  "_id": "UfAtirLzV5IKZIC5",
+  "_key": "!items!UfAtirLzV5IKZIC5",
+  "name": "Entitled by a Rajah",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Zyiy3QcxumEX7dNr",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "perm"
+    },
+    "tag": "rajahVassal",
+    "description": {
+      "value": "<p>This ally carries a title of the rajah, who can initiate maneuvers through the ally's space.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "ZcUmlKcD8MAoBe5L",
+  "_key": "!items!ZcUmlKcD8MAoBe5L",
+  "name": "Spell Casting",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "wdDSsSQFB9vEaCYz",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "spellCasting",
+    "description": {
+      "value": "<p>The abhyasi casts arcane spells and cantrips as a Magus of their rajah level, using Intelligence as their casting ability score. Any rajah class feature or ability that references their initiation modifier or their Charisma, instead uses their casting ability score. They have a spellbook, and gain spells each level as if they were a magus.</p><p><em>This replaces the rajah's maneuvers, maneuvers readied, and stances known class features.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

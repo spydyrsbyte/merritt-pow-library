@@ -1,0 +1,79 @@
+{
+  "_id": "gHwpcQSskpEVCNcu",
+  "_key": "!items!gHwpcQSskpEVCNcu",
+  "name": "Elemental Glyph",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 308000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>Starting at 3rd level, a mystic learns to aid her friends with the arcane power of the elements. Although at first this surging energy was raw and unformed, she has begun to master this ability, and can use it to empower her allies, granting them benefits in combat. As a move action, the mystic can spend one point of animus to apply an elemental glyph to a number of allies equal to her mystic initiation modifier modifier within her sight. The effect of this glyph depends on the element it is associated with, but all glyphs last for a number of rounds equal to 1 + the mystic's initiation modifier. A mystic is not limited to casting glyphs of her active element(as darkness, illumination, and metal have no elemental type). Allies may only be affected by one of her glyphs at a time, with new glyphs ending the current glyph in effect and replacing it on the affected ally. The benefits of these glyphs are cumulative (for example, an 8th level mystic grants both the 3rd level and 8th level benefits to her allies). Different glyphs from different mystics may apply to the same target. Glyphs are supernatural abilities and not subject to spells or effects like dispel magic but do not function within an antimagic field or similar effect.</p>\n<p><em>Air</em>: The glyph of air fills the mystic's allies with energy and speed.</p>\n<ul><li>At 3rd level, all movement speeds possessed by each ally under the effect of the glyph gain a +10-foot enhancement bonus to speed. In addition allies may choose to make one turn of up to 90 degrees while making charge attacks.</li><li>At 8th level, this enhancement bonus to movement speed increases to 30 feet, and they may make Acrobatics checks to jump as if they had a running start.</li><li>At 13th level, allies affected by the glyph of air gain the ability to move up to 30 feet as a swift action. This movement provokes attacks of opportunity as normal.</li><li>At 19th level, whenever one of the mystic's allies uses the glyph of air's swift action movement ability, they can make a single attack with a weapon they are wielding at their highest base attack bonusat any point during this movement.</li></ul>\n<p><em>Darkness</em>: Though darkness often connotates evil, for the mystic its shroud offers both protection and insight, allowing the mystic's allies tactical avenues that they would otherwise be unable to access.</p>\n<ul><li>At 3rd level, allies affected by the glyph of darkness gain concealment (20% miss chance).</li><li>At 8th level, affected allies gain darkvision and the effects of a see invisibility spell out to a range of 60 feet.</li><li>At 13th level, affected allies are shrouded in a pitch-black veil, gaining total concealment (50% miss chance).</li><li>At 19th level, affected allies gain the blindsight trait with a range of 30 feet.</li></ul>\n<p><em>Earth</em>: The dour, steadfast nature of earth allows the mystic's allies to better stand their ground and weather assaults</p>\n<ul><li>At 3rd level, this glyph makes allies more difficult to move against their will. Affected allies gain a bonus to their CMD equal to the mystic's initiation modifier.</li><li>At 8th level, affected allies gain DR/adamantine equal to the mystic's initiation modifier.</li><li>At 13th level, affected allies gain resistance to all energy types equal to the mystic's class level.</li><li>At 19th level, the first time during the encounter that an affected ally is reduced to 0 or fewer hit points, they are instead reduced to 0 hit points and automatically stabilize. Their hit points cannot be reduced below 0 for the rest of the round. Once this effect triggers on an ally, that ally cannot gain its effect again until the end of the encounter. In addition, affected are allies are immune to bleed damage.</li></ul>\n<p><em>Fire</em>: The unquenchable flames of passion drive the mystic's allies to feats of glory.</p>\n<ul><li>At 3rd level, affected allies gain a circumstance bonus on attack rolls equal to 1/4 the mystic's class level (minimum +1).</li><li>At 8th level, affected allies add 1/2 the mystic's class level as fire damage to attacks they make.</li><li>At 13th level, affected allies' attacks ignore a number of points of energy resistance equal to the mystic's class level.</li><li>At 19th level, whenever an affected ally is targeted by a melee attack, the attacker takes fire damage equal to the mystic's class level, regardless of whether or not the attack hits.</li></ul>\n<p><em>Illumination</em>: The light of the universe reveals truth wherever it hides.</p>\n<ul><li>At 3rd level, affected allies' attacks ignore the miss chance from concealment granted to targets by anything less than total concealment.</li><li>At 8th level, affected allies gain a circumstance bonus on Will saving throws against illusion spells and effects equal to the mystic's initiation modifier.</li><li>At 13th level, affected allies gain the effects of a true seeing spell out to a range of 30 feet.</li><li>At 19th level, affected allies are protected from any falsehood, gaining the effects of a mind blank spell.</li></ul>\n<p><em>Metal</em>: Sturdy and unyielding like the forged iron from which it takes its name, the glyph of metal imparts resolute strength to the mystic's allies.</p>\n<ul><li>At 3rd level, affected allies increase their natural armor bonus to AC by an amount equal to 1/4 the mystic's class level (minimum +1).</li><li>At 8th level, affected allies gain a circumstance bonus on Fortitude saves equal to 1/4 the mystic's class level (minimum +1).</li><li>At 13th level, affected allies' attacks ignore a number of points of damage reduction and hardness equal to the mystic's initiation modifier.</li><li>At 19th level, affected allies gain damage reduction/– equal to the mystic's initiation modifier and gain spell resistance equal to 15 + the mystic's class level.</li></ul>\n<p><em>Water</em>: Fluid and changeable, the glyph of water grants allies flexibility in both their movement and their thinking.</p>\n<ul><li>At 3rd level, affected allies gain a circumstance bonus to their CMB and on Swim checks equal to the mystic's initiation modifier.</li><li>At 8th level, affected allies ignore difficult terrain when they move.</li><li>At 13th level, affected allies gain the effects of a freedom of movement spell.</li><li>At 19th level, affected allies gain fast healing 10.</li></ul>"
+    },
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "9-15",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "elementalGlyph",
+    "actions": {
+      "b0csOz8g1PMKFtkY": {
+        "_id": "b0csOz8g1PMKFtkY",
+        "sort": 0,
+        "name": "Elemental Glyph",
+        "activation": {
+          "type": "move"
+        },
+        "range": {
+          "units": "seeText"
+        },
+        "target": {
+          "value": "allies within sight, up to your initiation modifier"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "9BdwKbzk": {
+        "_id": "9BdwKbzk",
+        "name": "Place glyphs",
+        "value": "const { animusPoints, setAnimusPoints, applyAid } = game.modules.get(\"merritt-pow\").api;\nconst text = (key, data = {}) => game.i18n.format(`MERRITT_POW.Mystic.${key}`, data);\nconst stop = (message) => {\n  ui.notifications.warn(message);\n  shared.reject = true;\n};\nconst initiator = item.$meta.initiator;\nif (!initiator) return stop(text(\"NoInitiator\"));\nconst modifier = initiator.system.settings.modifier.value;\nif (modifier < 1) return stop(text(\"Unready\"));\nconst points = animusPoints(actor);\nif (points < 1) return stop(game.i18n.format(\"MERRITT_POW.Animus.TooFew\", { cost: 1, points }));\nconst targeted = new Map([...game.user.targets].filter((target) => target.actor).map((target) => [target.actor.uuid, { actor: target.actor, name: target.name }]));\nconst targets = targeted.size ? [...targeted.values()] : [{ actor, name: token?.name ?? actor.name }];\nif (targets.length > modifier) return stop(text(\"TooManyAllies\", { count: modifier }));\nconst glyphs = item.getFlag(\"merritt-pow\", \"glyphs\");\nconst mastery = points >= 2 && actor.items.some((other) => other.type === \"feat\" && other.isActive && other.system.tag === \"glyphMastery\");\nconst labelOf = (key) => text(`Glyphs.${key}`);\nconst { createFormGroup, createSelectInput } = foundry.applications.fields;\nconst options = Object.keys(glyphs).map((key) => ({ value: key, label: labelOf(key) }));\nconst select = (name, label, blank) => createFormGroup({ label: text(label), input: createSelectInput({ name, options: blank ? [{ value: \"\", label: text(\"NoGlyph\") }, ...options] : options }) }).outerHTML;\nconst picked = await foundry.applications.api.DialogV2.prompt({\n  window: { title: item.name },\n  classes: [\"merritt-pow\"],\n  content: select(\"first\", \"Glyph\") + (mastery ? select(\"second\", \"GlyphSecond\", true) : \"\"),\n  ok: { label: text(\"Choose\"), callback: (event, button) => [button.form.elements.first.value, button.form.elements.second?.value] },\n  rejectClose: false\n});\nif (!picked) {\n  shared.reject = true;\n  return;\n}\nconst chosen = [...new Set(picked.filter(Boolean))];\nconst rounds = 1 + modifier;\nconst level = item.$meta.class?.system.level ?? 0;\nconst aid = {\n  replaces: Object.values(glyphs),\n  buffs: chosen.map((key) => ({ buff: glyphs[key], level, duration: rounds, dictionary: { modifier, level } }))\n};\nconst placed = [];\nfor (const target of targets) {\n  if (!await applyAid({ source: item, target: target.actor, aid })) break;\n  placed.push(target.name);\n}\nif (!placed.length) {\n  shared.reject = true;\n  return;\n}\nawait setAnimusPoints(actor, points - chosen.length);\n(shared.templateData.footnotes ??= []).push({ text: text(\"GlyphPlaced\", { glyphs: chosen.map(labelOf).join(\", \"), names: placed.map((name) => foundry.utils.escapeHTML(name)).join(\", \"), rounds }) });",
+        "category": "use"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Mystic",
+      "glyphs": {
+        "air": "Compendium.merritt-pow-library.class-features.Item.xkyBmI17zuQlja8G",
+        "darkness": "Compendium.merritt-pow-library.class-features.Item.TaTGQsVyjeyrelqf",
+        "earth": "Compendium.merritt-pow-library.class-features.Item.lpc08FSCvQwNZkys",
+        "fire": "Compendium.merritt-pow-library.class-features.Item.AiEIChdotowkINJ6",
+        "illumination": "Compendium.merritt-pow-library.class-features.Item.adlNVpvQWVDYIJab",
+        "metal": "Compendium.merritt-pow-library.class-features.Item.zVGYmEBntgPkWBWa",
+        "water": "Compendium.merritt-pow-library.class-features.Item.aCYcXzwniQrYGH5a"
+      }
+    }
+  }
+}

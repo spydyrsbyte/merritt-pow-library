@@ -1,0 +1,122 @@
+{
+  "_id": "RXwgYjLwoKLsCPCu",
+  "_key": "!items!RXwgYjLwoKLsCPCu",
+  "name": "Mithral Lightning Stance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "KWjzt4OBa1xazN1X",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "mithral-current",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Mithral Current (Stance)</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Mithral Current maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>With blinding movements and rapid, graceful strikes, you are able to travel across the battlefield and bring death to any who would try to oppose you. While you maintain this stance, you gain a +10-foot enhancement bonus to each of your speeds and a +6 dodge bonus to your AC against attacks of opportunity. Your weapons are treated as silver for the purposes of vulnerabilities and overcoming damage reduction, and whenever an opponent makes an attack of opportunity against you, you can make a melee attack against them after their attack resolves. If it hits, it deals weapon damage as normal plus an additional 3d6 points of damage. In addition, all attacks you make as part of counter maneuvers deal an additional 3d6 points of damage on a successful hit, and you can sheath your weapon once per round as a free action that does not provoke attacks of opportunity, even if it isn't your turn.</p>",
+      "summary": "Your speed increases by 10 feet, you gain a +6 dodge bonus to your AC against attacks of opportunity, your weapons are treated as silver, and once per round, you can sheath your weapon as a free action that does not provoke attacks of opportunity. In addition, you can make an attack against any creature that makes an attack of opportunity against you, dealing +3d6 damage. Your attacks as part of counters deal +3d6 damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "134",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "iwfGdX1UHq5D29oM": {
+        "_id": "iwfGdX1UHq5D29oM",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "contextNotes": {
+      "GUU0jjRr": {
+        "target": "ac",
+        "text": "+6 dodge against attacks of opportunity"
+      }
+    },
+    "changes": {
+      "bzrEh5o7": {
+        "_id": "bzrEh5o7",
+        "formula": "10",
+        "target": "landSpeed",
+        "type": "enh"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Mithral_Lightning_Stance",
+      "attackOptions": {
+        "w7ZNoU2J": {
+          "label": "Counter, or answer to an attack of opportunity",
+          "dice": {
+            "count": "3",
+            "size": "6"
+          },
+          "types": [
+            "mwak"
+          ]
+        },
+        "YlzYg4nU": {
+          "always": true,
+          "weaponOnly": true,
+          "note": "counts as silver",
+          "label": "Mithral Lightning Stance"
+        }
+      }
+    }
+  }
+}

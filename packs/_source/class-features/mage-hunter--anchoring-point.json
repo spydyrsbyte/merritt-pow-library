@@ -1,0 +1,86 @@
+{
+  "_id": "77Oswwajltrmvt4w",
+  "_key": "!items!77Oswwajltrmvt4w",
+  "name": "Anchoring Point",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "sIksUoPKsmq6r5br",
+  "sort": 205000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The mage hunter’s foes are often known to use magical means to escape from him, and the <em>Grimoire Serpentis Ferra</em> has taught him a few tricks to prevent his foes from escaping so easily. As part of a successful martial strike, the mage hunter expends a 1st or higher-level spell slot as a free action and may attempt to target the foe with a <em>dimensional anchor</em> effect as a supernatural ability. Anchoring point lasts for a number of minutes equal to the level of the expended spell slot.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Mage Hunter"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "146-149",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "fJXPZQxXCCR7dNrP": {
+        "_id": "fJXPZQxXCCR7dNrP",
+        "name": "Anchor the Foe",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "unlimited"
+        },
+        "target": {
+          "value": "foe hit with a martial strike"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "rQVokz2m": {
+        "_id": "rQVokz2m",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "anchoringPoint"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Mage_Hunter",
+      "use": {
+        "fJXPZQxXCCR7dNrP": {
+          "to": "target",
+          "slot": {
+            "kinds": [
+              "arcane"
+            ]
+          },
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.OHKwEcqqCz00uwRF",
+              "duration": "@slot"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

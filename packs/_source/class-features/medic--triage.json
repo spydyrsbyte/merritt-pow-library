@@ -1,0 +1,140 @@
+{
+  "_id": "wdJqToEU9DJTtbg0",
+  "_key": "!items!wdJqToEU9DJTtbg0",
+  "name": "Triage",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 104000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>A medic must be able to react immediately to any danger that threatens her allies. At 1st level, a medic gains the ability to perform a triage as a swift action. When she does, she can move up to her speed, so long as she ends her movement adjacent to an ally. That ally is healed for a number of hit points equal to three times the medic's initiator level. This increases to four times her initiator level at 7th level and five times her initiator level at 14th level. In addition, she can apply the effects of one of her medic's expertises (see page X) to the ally, if applicable. The medic can also perform a triage on herself; she does not move when she does so. A medic can use this ability three times per encounter at 1st level, plus one additional time per encounter at 4th level and every three levels thereafter.</p>\n<p>Alternatively, the medic can take a full round action to apply her triage to multiple allies at once. If she does so, she can move up to twice her speed; this movement ignores difficult terrain and does not provoke attacks of opportunity. Any ally that the medic is adjacent to at any point during this movement is healed for the medic's triage amount. In addition, the medic can apply the normal number of medic's expertises for a medic of her level to each healed ally. Each ally can only benefit from the full-round use of triage's healing once per use of the ability. Using triage in this way costs two uses of the ability.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Medic",
+        "pages": "2-7",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "CB8IwomMLZ8s3aA6": {
+        "_id": "CB8IwomMLZ8s3aA6",
+        "name": "Triage",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "target": {
+          "value": "one adjacent ally, or you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "S9BA7Ko0mpSAI0ai": {
+        "_id": "S9BA7Ko0mpSAI0ai",
+        "name": "Triage Several Allies",
+        "sort": 0,
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "target": {
+          "value": "every ally she is adjacent to during her movement"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "uses": {
+      "per": "combat",
+      "value": 3,
+      "maxFormula": "3 + floor((@class.unlevel - 1) / 3)"
+    },
+    "scriptCalls": {
+      "d3jI1FBP": {
+        "_id": "d3jI1FBP",
+        "name": "Triage",
+        "value": "const MODULE = \"merritt-pow\";\nconst { applyAid, alliesNear, distanceBetween, chooseManeuvers } = game.modules.get(MODULE).api;\nconst text = (key, data = {}) => game.i18n.format(`MERRITT_POW.Medic.${key}`, data);\nconst stop = (key, data) => {\n  ui.notifications.warn(text(key, data));\n  shared.reject = true;\n};\nconst request = shared.request ?? item.getFlag(MODULE, \"requests\")?.[action.id] ?? {};\nconst settings = item.getFlag(MODULE, \"triage\");\nconst buffs = item.getFlag(MODULE, \"buffs\");\nconst initiator = item.$meta.initiator;\nconst level = item.$meta.class?.system.level ?? 0;\nconst initiatorLevel = initiator?.system.settings.level ?? level;\nconst modifier = Math.max(0, initiator?.system.settings.modifier.value ?? 0);\nconst expertise = (key) => actor.items.find((other) => other.type === \"feat\" && other.isActive && other.getFlag(MODULE, \"expertise\") === key);\nconst nameOf = (key) => expertise(key)?.name ?? key;\nconst animusPoints = actor.getFlag(MODULE, \"animusPoints\") ?? 0;\n\nconst targeted = [...game.user.targets].filter((target) => target.actor);\nconst chosen = request.self || (!targeted.length && !request.several && !request.animus) ? [{ actor, name: token?.name ?? actor.name, token }] : targeted.map((target) => ({ actor: target.actor, name: target.name, token: target }));\nif (!chosen.length) return stop(\"TargetAllies\");\nif (chosen.length > 1 && !request.several && !request.animus) return stop(\"OneAlly\");\nif (request.animus && chosen.length > 1 && actor.items.filter((other) => other.getFlag(MODULE, \"expertise\") === \"appliedExpertise\").length < 2) return stop(\"OneAlly\");\nif (!request.several && !request.animus && chosen[0].actor !== actor) {\n  if (!token) return stop(\"NoToken\");\n  const range = pf1.utils.convertDistance(request.range ?? 5)[0];\n  if (distanceBetween(token, chosen[0].token) > range) return stop(\"OutOfRange\", { name: chosen[0].name, range });\n}\n\nconst resuscitates = settings.revives && actor.items.some((other) => other.type === \"feat\" && other.isActive && other.system.tag === \"resuscitation\");\nconst targets = [];\nfor (const target of chosen) {\n  const self = target.actor === actor;\n  const careful = expertise(\"carefulHealer\");\n  if (self && request.several && !careful) {\n    stop(\"NotSelf\", { name: target.name });\n    return;\n  }\n  if (settings.livingOnly && target.actor.system.traits?.living === false) return stop(\"NotLiving\", { name: target.name });\n  const { hp } = target.actor.system.attributes;\n  const dead = target.actor.statuses.has(\"dead\") || hp.value <= -target.actor.system.abilities.con.total;\n  if (dead) {\n    const since = target.actor.effects.find((effect) => effect.statuses.has(\"dead\"))?.start?.time;\n    if (!resuscitates || (Number.isFinite(since) && game.time.worldTime - since > CONFIG.time.roundTime)) return stop(\"Dead\", { name: target.name });\n  }\n  targets.push({ ...target, self, dead, counted: self && request.several && careful.getFlag(MODULE, \"triageOption\")?.counts ? 1 : 0 });\n}\n\nconst limit = request.animus ? 1 : settings.limits.filter(([needed]) => needed <= level).at(-1)?.[1] ?? 1;\nconst conditionIds = [\"fatigued\", \"sickened\", \"staggered\", \"shaken\", ...(expertise(\"improvedRecoveringTouch\") ? [\"blind\", \"dazed\", \"deaf\", \"exhausted\", \"frightened\", \"nauseated\", \"paralyzed\", \"stunned\"] : [])];\nconst conditionsOn = (target) => conditionIds.filter((id) => target.actor.statuses.has(id));\nconst damagedAbilities = (target) => Object.entries(target.actor.system.abilities).filter(([, ability]) => ability.damage > 0);\nconst donors = (target) => [...new Map([[actor.uuid, { actor, name: actor.name }], ...(token ? alliesNear(token, 5).map((other) => [other.actor.uuid, { actor: other.actor, name: other.name }]) : [])]).values()].filter((donor) => donor.actor !== target.actor);\nconst applies = {\n  recoveringTouch: (target) => conditionsOn(target).length > 0,\n  revitalizingTouch: (target) => damagedAbilities(target).length > 0 && modifier > 0,\n  bloodTransfusion: (target) => donors(target).length > 0,\n  fortifyingTouch: () => modifier > 0,\n  invigoratingTouch: () => modifier > 0\n};\nconst useApplies = {\n  wrathfulHealing: () => modifier > 0 && targets.some((target) => !target.self),\n  pumpUp: () => targets.some((target) => !target.self) && (initiator?.system.usableManeuvers ?? []).some((maneuver) => maneuver.system.subType === \"boost\"),\n  inspiringTouch: () => expertise(\"inspiringTouch\").charges > 0\n};\nconst options = actor.items.filter((other) => other.type === \"feat\" && other.isActive && other.getFlag(MODULE, \"triageOption\"))\n  .map((other) => ({ key: other.getFlag(MODULE, \"expertise\"), name: other.name, ...other.getFlag(MODULE, \"triageOption\") }));\nconst optionsFor = (scope) => [...new Map(options.filter((option) => option.scope === scope).map((option) => [option.key, option])).values()];\nconst useOptions = request.animus ? [] : optionsFor(\"use\").filter((option) => useApplies[option.key]?.() ?? true);\nconst targetOptions = targets.map((target) => optionsFor(\"target\").filter((option) => applies[option.key]?.(target) ?? true));\n\nconst { createFormGroup, createSelectInput, createCheckboxInput } = foundry.applications.fields;\nconst select = (name, label, entries, blank) => createFormGroup({ label, input: createSelectInput({ name, options: entries, ...(blank !== undefined && { blank }) }) }).outerHTML;\nconst checkbox = (name, label) => {\n  const input = createCheckboxInput({ name });\n  input.dataset.expertise = \"\";\n  return createFormGroup({ label, input }).outerHTML;\n};\nconst numbers = (from, to) => Array.from({ length: Math.max(0, to - from + 1) }, (_, index) => ({ value: String(from + index), label: String(from + index) }));\nconst details = {\n  recoveringTouch: (target, name) => Array.from({ length: Math.min(conditionsOn(target).length, expertise(\"improvedRecoveringTouch\") ? 2 : 1) }, (_, index) => select(`${name}.${index}`, text(\"Condition\"), conditionsOn(target).map((id) => ({ value: id, label: pf1.registry.conditions.get(id).name })), \"\")).join(\"\"),\n  revitalizingTouch: (target, name) => damagedAbilities(target).map(([id, ability]) => select(`${name}.${id}`, pf1.config.abilities[id], numbers(0, Math.min(ability.damage, modifier)))).join(\"\"),\n  bloodTransfusion: (target, name) => select(`${name}.donor`, text(\"Donor\"), donors(target).map((donor) => ({ value: donor.actor.uuid, label: donor.name })))\n    + select(`${name}.amount`, text(\"BloodDrawn\"), numbers(1, 2 * Math.max(...donors(target).map((donor) => donor.actor.system.abilities.con.total))))\n};\nlet answers = {};\nif (useOptions.length || targetOptions.some((list) => list.length)) {\n  const content = [\n    ...(useOptions.length ? [`<fieldset data-use><legend>${text(\"WholeUse\")}</legend>${useOptions.map((option) => checkbox(`use.${option.key}`, option.name)).join(\"\")}</fieldset>`] : []),\n    ...targets.map((target, index) => `<fieldset data-target=\"${index}\"><legend>${foundry.utils.escapeHTML(target.name)}</legend>${targetOptions[index].map((option) => checkbox(`t${index}.${option.key}`, option.name) + (details[option.key]?.(target, `t${index}.${option.key}Detail`) ?? \"\")).join(\"\") || `<p class=\"hint\">${text(\"NoExpertise\")}</p>`}</fieldset>`)\n  ].join(\"\");\n  answers = await foundry.applications.api.DialogV2.prompt({\n    window: { title: action.name },\n    classes: [\"merritt-pow\", \"medic-dialog\"],\n    position: { width: 440 },\n    content: `<p class=\"hint\">${limit >= 99 ? text(\"NoLimit\") : text(\"Limit\", { count: limit })}</p>${content}`,\n    ok: { label: text(\"Apply\"), callback: (event, button) => new foundry.applications.ux.FormDataExtended(button.form).object },\n    render: (event, dialog) => {\n      const boxes = (selector) => [...dialog.element.querySelectorAll(`${selector} input[data-expertise]`)];\n      const checked = (list) => list.filter((box) => box.checked).length;\n      const update = () => {\n        const shared = boxes(\"[data-use]\");\n        const lists = targets.map((target, index) => ({ list: boxes(`[data-target=\"${index}\"]`), counted: target.counted }));\n        const used = lists.map(({ list, counted }) => checked(list) + counted + checked(shared));\n        lists.forEach(({ list }, index) => list.forEach((box) => { box.disabled = !box.checked && used[index] >= limit; }));\n        shared.forEach((box) => { box.disabled = !box.checked && Math.max(...used) >= limit; });\n      };\n      boxes(\"fieldset\").forEach((box) => box.addEventListener(\"change\", update));\n      update();\n    },\n    rejectClose: false\n  });\n  if (!answers) {\n    shared.reject = true;\n    return;\n  }\n}\nconst usesOption = (key) => !!answers[`use.${key}`];\nconst picked = targets.map((target, index) => targetOptions[index].map((option) => option.key).filter((key) => answers[`t${index}.${key}`]));\nif (request.animus && picked.some((keys) => !keys.length)) return stop(\"ChooseExpertise\");\n\nconst extraCost = [\"empoweredTriage\", \"maximizedTriage\"].filter(usesOption).length;\nconst cost = request.animus ? 0 : (request.costEach ? request.costEach * targets.length : request.cost ?? 1) + extraCost;\nif (item.charges < cost) return stop(\"NoTriage\", { cost, charges: item.charges });\nconst animus = request.animus ? 2 + targets.length - 1 : 0;\nif (animus > animusPoints) return stop(\"NoAnimus\", { cost: animus, points: animusPoints });\n\nlet boost = null;\nif (usesOption(\"pumpUp\")) {\n  const pick = await chooseManeuvers({\n    title: nameOf(\"pumpUp\"),\n    confirm: \"MERRITT_POW.Harbinger.Initiate\",\n    choices: [{ name: \"boost\", label: \"MERRITT_POW.Medic.Boost\", items: initiator.system.usableManeuvers.filter((maneuver) => maneuver.system.subType === \"boost\") }]\n  });\n  boost = pick ? await actor.items.get(pick.boost).use() : null;\n  if (!boost || boost.error) {\n    shared.reject = true;\n    return;\n  }\n}\n\nconst notes = [];\nlet amount = 0;\nif (!request.animus) {\n  let formula = `${initiatorLevel * (settings.multipliers?.filter(([needed]) => needed <= level).at(-1)[1] ?? 0)}`;\n  if (settings.dice) {\n    const dice = 1 + Math.floor((level - 1) / 2);\n    const healingBoost = expertise(\"improvedHealingBoost\") ? level : expertise(\"healingBoost\") ? Math.floor(level / 2) : 0;\n    formula = `${dice}d${expertise(\"greaterMedicalTraining\") ? 8 : 6} + ${level + healingBoost}`;\n    if (usesOption(\"empoweredTriage\")) formula = `${Math.floor(level / 3)}d6 + ${formula}`;\n  }\n  const roll = await new Roll.defaultImplementation(formula).evaluate({ maximize: usesOption(\"maximizedTriage\"), allowInteractive: false });\n  amount = Math.floor(roll.total * (request.ratio ?? 1));\n  if (settings.dice) notes.push(text(\"Rolled\", { formula, total: roll.total }));\n}\n\nfor (const [index, target] of targets.entries()) {\n  const keys = picked[index];\n  const aid = { healing: amount, buffs: [], ...(target.dead && { revive: true }) };\n  const done = [];\n  if (keys.includes(\"revitalizingTouch\")) {\n    let left = modifier;\n    aid.healing = 0;\n    aid.abilityDamage = {};\n    for (const [id] of damagedAbilities(target)) {\n      const points = Math.min(left, Number(answers[`t${index}.revitalizingTouchDetail.${id}`]) || 0);\n      left -= points;\n      if (points) aid.abilityDamage[id] = points;\n    }\n    done.push(`${nameOf(\"revitalizingTouch\")} (${Object.entries(aid.abilityDamage).map(([id, points]) => `${pf1.config.abilities[id]} ${points}`).join(\", \")})`);\n  }\n  if (keys.includes(\"invigoratingTouch\")) {\n    aid.healing = 0;\n    aid.buffs.push({ buff: buffs.fastHealing, level: modifier, duration: 10 });\n    done.push(nameOf(\"invigoratingTouch\"));\n  }\n  if (keys.includes(\"fortifyingTouch\")) {\n    aid.buffs.push({ buff: buffs.fortifyingTouch, level: modifier });\n    done.push(nameOf(\"fortifyingTouch\"));\n  }\n  if (keys.includes(\"recoveringTouch\")) {\n    aid.removeConditions = [0, 1].map((slot) => answers[`t${index}.recoveringTouchDetail.${slot}`]).filter(Boolean);\n    done.push(`${nameOf(\"recoveringTouch\")} (${aid.removeConditions.map((id) => pf1.registry.conditions.get(id).name).join(\", \")})`);\n  }\n  if (keys.includes(\"bloodTransfusion\")) {\n    const donor = donors(target).find((other) => other.actor.uuid === answers[`t${index}.bloodTransfusionDetail.donor`]);\n    const drawn = Number(answers[`t${index}.bloodTransfusionDetail.amount`]) || 0;\n    if (!await applyAid({ source: item, target: donor.actor, aid: { nonlethal: drawn } })) return void (shared.reject = true);\n    aid.healing += drawn;\n    const over = drawn - donor.actor.system.abilities.con.total;\n    done.push(`${nameOf(\"bloodTransfusion\")} (${donor.name}, ${drawn})${over > 0 ? ` ${text(\"BloodSave\", { name: donor.name, dc: 15 + over })}` : \"\"}`);\n  }\n  if (usesOption(\"inspiringTouch\")) aid.temporary = { buff: buffs.temporary, amount: level, duration: 1 + modifier };\n  if (boost && !target.self) aid.buffs.push({ buff: buffs.pumpUp });\n  for (const option of targetOptions[index].filter(({ key, note, check }) => keys.includes(key) && (note || check))) {\n    if (option.check) {\n      const roll = await new Roll.defaultImplementation(`1d20 + ${initiatorLevel}`).evaluate({ allowInteractive: false });\n      done.push(`${option.name}: ${text(\"CasterLevelCheck\", { total: roll.total })} ${option.note}`);\n    }\n    else done.push(`${option.name}: ${option.note}`);\n  }\n  if (!await applyAid({ source: item, target: target.actor, aid })) return void (shared.reject = true);\n  notes.push([aid.healing ? text(\"Healed\", { name: target.name, amount: aid.healing }) : target.name, ...done].join(\"; \"));\n}\n\nconst own = [];\nif (usesOption(\"wrathfulHealing\")) own.push({ buff: buffs.wrathfulHealing, level: modifier });\nif (boost) own.push({ buff: buffs.pumpUp });\nif (own.length) await applyAid({ source: item, target: actor, aid: { buffs: own } });\nif (usesOption(\"inspiringTouch\")) await expertise(\"inspiringTouch\").addCharges(-1);\nif (cost) await item.addCharges(-cost);\nif (animus) await actor.setFlag(MODULE, \"animusPoints\", animusPoints - animus);\nnotes.push(...useOptions.filter((option) => usesOption(option.key) && option.note).map((option) => `${option.name}: ${option.note}`));\nif (!request.animus && !request.still) notes.push(...optionsFor(\"free\").filter((option) => !option.selfOnly || targets.some((target) => target.self)).map((option) => `${option.name}: ${option.note}`));\nif (shared.templateData) (shared.templateData.footnotes ??= []).push(...notes.map((note) => ({ text: note })));",
+        "category": "use"
+      }
+    },
+    "tag": "triage"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Medic",
+      "requests": {
+        "CB8IwomMLZ8s3aA6": {
+          "cost": 1
+        },
+        "S9BA7Ko0mpSAI0ai": {
+          "cost": 2,
+          "several": true
+        }
+      },
+      "buffs": {
+        "fastHealing": "Compendium.merritt-pow-library.class-features.Item.bHefZB7kn4QicJhe",
+        "fortifyingTouch": "Compendium.merritt-pow-library.class-features.Item.K3a7eDueBzeNDJ14",
+        "wrathfulHealing": "Compendium.merritt-pow-library.class-features.Item.C3vUAGRzEDVguAnr",
+        "pumpUp": "Compendium.merritt-pow-library.class-features.Item.ELTH2jcyu7Fpytt2",
+        "temporary": "Compendium.merritt-pow-library.class-features.Item.MAdtbYLlDMmMD07f"
+      },
+      "triage": {
+        "revives": true,
+        "multipliers": [
+          [
+            1,
+            3
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            14,
+            5
+          ]
+        ],
+        "limits": [
+          [
+            1,
+            1
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            10,
+            3
+          ],
+          [
+            15,
+            4
+          ],
+          [
+            20,
+            99
+          ]
+        ]
+      }
+    }
+  }
+}

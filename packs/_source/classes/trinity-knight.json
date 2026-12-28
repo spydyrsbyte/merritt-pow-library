@@ -1,0 +1,87 @@
+{
+  "_id": "RdxogWSRKNF2dYzl",
+  "_key": "!items!RdxogWSRKNF2dYzl",
+  "name": "Trinity Knight",
+  "type": "class",
+  "img": "icons/skills/melee/weapons-crossed-swords-black-gray.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "prestige",
+    "tag": "trinityKnight",
+    "hd": 10,
+    "bab": "high",
+    "skillsPerLevel": 2,
+    "savingThrows": {
+      "fort": {
+        "value": "high"
+      },
+      "ref": {
+        "value": "low"
+      },
+      "will": {
+        "value": "high"
+      }
+    },
+    "classSkills": [
+      "bluff",
+      "diplomacy",
+      "heal",
+      "intimidate",
+      "knowledge.arcana",
+      "perception",
+      "spellcraft"
+    ],
+    "description": {
+      "value": "<p>Warriors who train to blend their psychic potential and spiritual virtues with their combat style, the Eight Jeweled Orders each maintain a core of trinity knights. Leaders and specialists they find themselves involved in nearly any significant conflict that the Eternal Dawning spearheads.</p>\n<p><strong>Hit Dice:</strong> d10</p>\n<p><strong>Requirements:</strong></p>\n<ul><li><strong>Base attack bonus</strong> +5</li><li>Levels in three non-prestige classes, two of which must have the following abilities: the ability to cast 1st level spells from a single distinct source, spherecasting CL 1st, essence pool of 3, or manifest 1st level powers. Source type may not repeat or stack.</li><li><strong>Feat:</strong> Trinity Warrior</li><li><strong>Skills:</strong> Knowledge (martial, religion, or history) 5 ranks, Spellcraft 5 ranks</li><li><strong>Special:</strong> Must be a member of the Eternal Dawning.</li></ul>\n<p><strong>Class Skills:</strong> The trinity knight's class skills (and the key ability for each skill) are Bluff (Cha), Diplomacy (Cha), Heal (Wis), Intimidate (Cha), Knowledge (arcana) (Int), Perception (Wis), and Spellcraft (Int).</p>\n<p><strong>Skills Points at Each Level:</strong> 2 + Int modifier</p>\n<p>All of the following are features of the trinity knight prestige class.</p><h3>Weapon and Armor Proficiency</h3><p>Trinity knights gain proficiency with martial weapons and light and medium armor.</p>"
+    },
+    "sources": [
+      {
+        "title": "City of Seven Seraphs",
+        "pages": "228-229",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "links": {
+      "supplements": [
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.0Gk3ym5ttQCrnTk0"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.atEv8ywyZUuuNds8"
+        },
+        {
+          "level": 2,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.ZPBwjumG9K0A8ccD"
+        },
+        {
+          "level": 6,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.vZGlIRG3I1hYURuU"
+        },
+        {
+          "level": 10,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.epqOB8hOwJFBGNb0"
+        }
+      ]
+    },
+    "weaponProf": [
+      "martial"
+    ],
+    "armorProf": [
+      "lgt",
+      "med"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Trinity_Knight",
+      "sourcebook": ""
+    }
+  }
+}

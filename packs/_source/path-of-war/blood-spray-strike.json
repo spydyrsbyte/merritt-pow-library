@@ -1,0 +1,73 @@
+{
+  "_id": "XSLlJpkcsuRuJW2t",
+  "_key": "!items!XSLlJpkcsuRuJW2t",
+  "name": "Blood-Spray Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "mHv9O2b6nkbBb5Fk",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "primal-fury",
+    "level": 7,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Primal Fury (Strike)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Two Primal Fury maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>The Primal Fury disciple makes a chest-ruining arterial strike on his foe, causing the enemy to suffer grievous amounts of injury. The initiator makes an attack against a target foe and if successful, inflicts an additional 8d6 points of damage and inflicts 2d4 points of Constitution damage due to striking vital areas and organs. If the target is immune to critical hits, the target does not suffer this Constitution damage.</p>",
+      "summary": "Melee attack adds 8d6 damage and inflicts 2d4 points of Constitution damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "81",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "8d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "Bs59PKcp": {
+        "text": "[[2d4]] Constitution damage",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Blood-Spray_Strike"
+    }
+  }
+}

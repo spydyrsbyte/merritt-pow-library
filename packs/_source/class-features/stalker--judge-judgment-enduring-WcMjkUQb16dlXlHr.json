@@ -1,0 +1,33 @@
+{
+  "_id": "WcMjkUQb16dlXlHr",
+  "_key": "!items!WcMjkUQb16dlXlHr",
+  "name": "Enduring",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "05R8EDIqOFxgdOdw",
+  "sort": 6007000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "enduring",
+    "description": {
+      "value": "<p>This judgment makes the judge resistant to harm, granting DR 1/magic. This DR increases by 1 for every five levels he possesses. At 10th level, this DR changes from magic to an alignment (chaotic, evil, good, or lawful) that is opposite the judge's. If he is neutral, the judge does not receive this increase.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

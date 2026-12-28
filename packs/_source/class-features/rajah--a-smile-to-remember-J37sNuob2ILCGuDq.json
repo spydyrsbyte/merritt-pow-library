@@ -1,0 +1,75 @@
+{
+  "_id": "J37sNuob2ILCGuDq",
+  "_key": "!items!J37sNuob2ILCGuDq",
+  "name": "A Smile to Remember",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FXUBousSM7NHrdJF",
+  "sort": 6013000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "c5rYvTx3": {
+        "_id": "c5rYvTx3",
+        "formula": "max(0, @abilities.cha.mod - @abilities.wis.mod)",
+        "target": "skill.senseMotive",
+        "type": "untyped"
+      }
+    },
+    "actions": {
+      "hae4HuSbqFK5h8O5": {
+        "_id": "hae4HuSbqFK5h8O5",
+        "name": "Implant a Memory",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "one creature you speak with"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "1",
+            "per": "day"
+          }
+        },
+        "actionType": "save",
+        "save": {
+          "type": "will",
+          "dc": "10 + floor(@class.unlevel / 2) + @abilities.cha.mod",
+          "description": "Will negates"
+        }
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>With a smile, you can cause many to lower their guard, learning something about them in the process. You may use your initiation modifier when making Sense Motive checks instead of your Wisdom modifier. In addition, once per day, by speaking with an individual, you may implant a memory in the individual, causing them to recall speaking or interacting with you within the last twenty four hours, with the details left up to the GM  (although these details never bring you harm or ill will). The individual may make a will save (DC 10 + 1/2 your rajah level + your initiation modifier) to resist, but if they fail, the memory is completely believable and the individual fills in any gaps of logic for the memory.</p>"
+    },
+    "tag": "aSmileToRemember",
+    "tags": [
+      "Heraldry"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,106 @@
+{
+  "_id": "uiEHIVeSTDh5MTiy",
+  "_key": "!items!uiEHIVeSTDh5MTiy",
+  "name": "Decree of Vengeance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "dpmL6rIAEca3V1xs",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "radiant-dawn",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Radiant Dawn (Counter)</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Radiant Dawn maneuvers</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Close (25 ft. + 5 ft./2 levels)</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>You and your allies rise in revenge against your assailants. You may initiate this counter after an attack is resolved against you or an ally within close range. You or another ally threatening the attacker (or with the attacker within the first range increment of a ready ranged weapon) may perform an attack action to make a single attack or initiate a strike with an initiation action of 1 standard action against that attacker. Your ally may use your Sun’s Gleam ability in place of this attack, using your abilities in place of their own score modifiers if they so wish.</p>\n<p>You also heal yourself and allies within close range (25 feet + 5 feet per 2 initiator levels) for a total number of hit points equal to eight times your initiation modifier, divided as you choose between you and your allies.</p>\n<p><strong>Essence:</strong> Each point of essence invested into this counter increases the total amount of healing done by 10 hit points, and allows another ally within range to perform an attack action or initiate a standard-action strike against the attacker. This healing is split up between targets normally.</p>",
+      "summary": "You or an ally may initiate a strike against a target who has attacked you, healing in the process."
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "30",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "9woIqdxVsbJUrn0O": {
+        "_id": "9woIqdxVsbJUrn0O",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "One creature"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "YWwxs0Hb": {
+        "name": "Heal",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "8*@initiation",
+        "temporary": "",
+        "buff": {}
+      }
+    },
+    "notes": {
+      "cyqvredg": {
+        "text": "Essence: +10 healing per point.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Decree_of_Vengeance"
+    }
+  }
+}

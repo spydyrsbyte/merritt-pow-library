@@ -1,0 +1,38 @@
+{
+  "_id": "UxWBuaZxYRRJsa3m",
+  "_key": "!items!UxWBuaZxYRRJsa3m",
+  "name": "Lantern Guidance",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 5226000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "tag": "candleGuidance",
+    "description": {
+      "value": "<p>A bonus on caster level checks, manifester level checks and skill checks.</p>"
+    },
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "w1k8lqNh": {
+        "_id": "w1k8lqNh",
+        "formula": "@dFlags.candleGuidance.modifier",
+        "target": "skills",
+        "type": "untyped"
+      }
+    },
+    "contextNotes": {
+      "rmndXf0MzasltA5c": {
+        "target": "cl",
+        "text": "+[[@dFlags.candleGuidance.modifier]] on caster level and manifester level checks."
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

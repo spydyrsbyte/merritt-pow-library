@@ -1,0 +1,34 @@
+{
+  "_id": "LaBpWQjofF74QVPD",
+  "_key": "!items!LaBpWQjofF74QVPD",
+  "name": "Grappler Gambit",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U0EWqhojOpVLboqG",
+  "sort": 6009000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "perm"
+    },
+    "tag": "grapplerRewardBuff",
+    "description": {
+      "value": "<p>Morale bonus on damage dealt with grapple checks while the opponent is pinned.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "attackOptions": {
+        "grapple": {
+          "label": "Grappler Gambit: damage as part of the grapple",
+          "damage": "@item.level",
+          "type": "morale"
+        }
+      }
+    }
+  }
+}

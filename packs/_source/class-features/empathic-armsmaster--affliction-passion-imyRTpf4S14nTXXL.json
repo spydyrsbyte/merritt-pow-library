@@ -1,0 +1,29 @@
+{
+  "_id": "imyRTpf4S14nTXXL",
+  "_key": "!items!imyRTpf4S14nTXXL",
+  "name": "Empathic Affliction: Passion",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "oyU2WgfDQXl2ACED",
+  "sort": 6010000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "conditions": [
+      "staggered"
+    ],
+    "tag": "afflictionPassionBuff",
+    "description": {
+      "value": "<p>Staggered.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

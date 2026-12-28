@@ -1,0 +1,63 @@
+{
+  "_id": "Ekk2MhU02P22rs9P",
+  "_key": "!items!Ekk2MhU02P22rs9P",
+  "name": "Sorrow's Shadow",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "XMO8dbtnaJHqCbxq",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "q2s1p2R762sjjFzF": {
+        "_id": "q2s1p2R762sjjFzF",
+        "name": "Sorrow's Shadow",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "1",
+            "per": "round"
+          }
+        }
+      }
+    },
+    "tag": "sorrowsShadow",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 4th level, a ravenlord's dark messenger's type changes to magical beast and it gains Toughness as a bonus feat. Do not recalculate its base attack bonus, hit points (except those granted by Toughness), saving throws, or skills. In addition, the dark messenger can change its size once per round as a free action. At 4th level, it can become Small or Medium size, at 10th level, up to Large size, and at 16th level, up to Huge size. The dark messenger cannot use this ability to become smaller than Small size. The dark messenger's ability scores do not change when it uses this ability.</p><p><em>This ability replaces massacre.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

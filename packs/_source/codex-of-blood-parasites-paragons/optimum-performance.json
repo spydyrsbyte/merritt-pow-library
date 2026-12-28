@@ -1,0 +1,137 @@
+{
+  "_id": "EMLMApLrympn7Ioo",
+  "_key": "!items!EMLMApLrympn7Ioo",
+  "name": "Optimum Performance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "hkqz3Yhqfmk1d5cT",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "mangled-gear",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Mangled Gear (Boost)</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> One Mangled Gear Maneuver</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> close (25 feet + 5 feet/2 levels)</p>\n<p><strong>Target</strong> One weapon</p>\n<p><strong>Duration</strong> 1 round</p>\n<hr>\n<p>You create an energy field around a weapon which enables it to perform to its greatest potential. The weapon deals an additional +2d6 damage on the next hit and ignores damage reduction and hardness.</p>",
+      "summary": "Next attack made with a weapon deals +2d6 additional damage and ignores hardness."
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "76-77",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "OD4Nh8zmgepdAzgI": {
+        "_id": "OD4Nh8zmgepdAzgI",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "One weapon"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "V2uaLdJ7": {
+        "name": "Optimum Performance",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Optimum Performance",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "8B7ZnMSO": {
+                  "weaponOnly": true,
+                  "always": true,
+                  "dice": {
+                    "count": "2",
+                    "size": "6"
+                  },
+                  "first": true,
+                  "once": true,
+                  "note": "ignores damage reduction and hardness",
+                  "label": "Optimum Performance"
+                },
+                "xZ8D2zxF": {
+                  "weaponOnly": true,
+                  "label": "Not this weapon",
+                  "damage": "0",
+                  "quiet": true
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Optimum_Performance"
+    }
+  }
+}

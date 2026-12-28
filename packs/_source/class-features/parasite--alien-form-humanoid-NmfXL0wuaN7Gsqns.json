@@ -1,0 +1,43 @@
+{
+  "_id": "NmfXL0wuaN7Gsqns",
+  "_key": "!items!NmfXL0wuaN7Gsqns",
+  "name": "Alien Form (Humanoid)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "X96OD09ELoWLiaVp",
+  "sort": 6046006,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "description": {
+      "value": "<p>The parasite is treated as the humanoid type instead of its original type whenever that would be beneficial.</p>"
+    },
+    "tag": "alienFormHumanoid",
+    "tags": [
+      "Alien Form"
+    ],
+    "contextNotes": {
+      "puRYrZQSDMs7XckO": {
+        "target": "effect",
+        "text": "Treated as the humanoid type whenever beneficial (Alien Form)."
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

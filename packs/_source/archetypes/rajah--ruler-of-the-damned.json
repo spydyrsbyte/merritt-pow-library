@@ -1,0 +1,109 @@
+{
+  "_id": "xIJI82m6aT83T6qr",
+  "_key": "!items!xIJI82m6aT83T6qr",
+  "name": "Ruler of the Damned",
+  "type": "merritt-qol.archetype",
+  "img": "icons/sundries/books/book-worn-brown-grey.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": {
+      "value": "<p>With their divine blessings these rulers command the undead to rise at their behest and act as their servants, death itself obeying their every whim.</p><p>Entitle the Damned (Su): The ruler of the damned cannot entitle creatures normally using a title veil shaped using a rajah veil slot. Instead, they may only entitle corpses or undead creatures created using this class feature. Whenever the ruler of the damned entitles a corpse it is animated as per lesser animate dead with a caster level equal to the ruler of the damned's veilweaving level. The title is placed upon the created undead creature, and the created undead immediately stands up from prone without provoking attacks of opportunity. Undead created in this way count against the ruler of the damned's hit dice cap for animate dead, but do not require any material components to create. Mindless undead created in this way know how to and can be commanded to use the abilities of any veils that are entitled with.</p><p>If the ruler of the damned entitles a corpse during combat the created undead creature does not roll initiative, it instead treats it initiative as the ruler of the damned's current initiative -1 and acts after them in the turn order. If a title veil entitling an undead creature in this way is suppressed or unshaped, or if that title is removed from the entitled undead creature, the entitled undead creature stops being animated by this veil and becomes a corpse once again. If such a creature is entitled with multiple title veils, it only stops being animated if all of those veils are suppressed or removed. If a title is applied to that same corpse once again, it is returned to unlife at the same hit points it had when the effect ended with the same choices made during the original use of this ability (whether it is a zombie or a skeleton, and so on). The same applies if it is animated as an undead through other sources as well. Corpses no longer animated by this ability can still be healed as if they were an undead creature, restoring any lost hit points dealt to them while they were animated.</p><p>If the undead created by entitling it would be destroyed, any veils entitled to it return to the ruler of the damned and can be entitled to a new corpse. As a full-round action you can also remove a title from an undead creature created using this class</p><p>feature.</p><p>At 7th level, this ability instead animates the undead creatures it creates as per animate dead. This otherwise follows the same restrictions and gains the same benefits as per the base effects of this ability.</p><p>When creating variant undead using this ability the ruler of the damned does not need to be able to cast additional spells</p><p>as part of their creation (such as the haste spell for a fast zombie). The ruler of the damned may only create mindless undead using this ability, they cannot create skeletal champions or zombie lords.</p><p>This modifies the rajah's veilweaving class feature.</p><p>Disciplines of the Ruler: Rather than disciplines normally available to a rajah, the disciplines available to the ruler of the damned are Black Seraph, Cursed Razor, Eternal Guardian, Unquiet Grave, and one discipline of the ruler of the damned's choice.</p><p>This modifies the rajah's maneuvers class feature, but not for the purposes of archetype compatability.'</p><p>Servants of Undeath: Whenever the ruler of the damned selects a heraldry that would grant an ability to their unseen servants, it instead grants those abilities to undead creatures they create using their entitle the damned class feature. Daily uses of these abilities are shared between all undead created by that feature.</p><p>This replaces the rajah's house of servants class feature.</p><p>Immortal Lord of Undeath (Ex): At 20th level, if the ruler of the damned is not already an undead creature they gain the lich template . If they are already an undead creature, they gain a phylactery and the rejuvenation ability of a lich. If they are a type of undead that can already restore themselves if destroyed, they may choose to restore themselves using their phylactery or through their other method of restoration upon their destruction.</p><p>Additionally, the ruler of the damned's veils and class features are always considered to have 1 more point of essence invested into them than they have, even if that would put the amount over her normal maximum.</p><p>This replaces the rajah's earthbound immortal class feature.</p><h4>Ruler of the Damned Heraldries</h4><p>The following heraldries may be selected by a ruler of the damned:</p><h4>Lord of Those Who Live in Death (Su)</h4><h4>Prerequisite: Ruler of the damned archetype</h4><p>Benefit: As a standard action you can attempt to bend undead creatures within 30 feet of you to your will. Each undead creature within 30 feet must make a Will saving throw (DC 10 + 1/2 your rajah level + your initiation modifier). Undead creatures that fail this saving throw fall under your control, obeying your command to the best of your ability as if under the effects of control undead. Intelligent undead who succeed on this saving throw are immune to further attempts to control them by you for 24 hours, and intelligent undead who fail their saving throws against this ability may make a new saving throw every 24 hours, ending the effect and gaining immunity to further attempts by you for 24 hours on a successful save. You can control any number of undead using this ability, so long as their total Hit Dice do not exceed your rajah level. If an undead creature is under the control of another creature, you must make an opposed Charisma check whenever your orders conflict.</p><p>Special: If you have the Walk Freely Among The Dead heraldry, using this ability against a mindless undead creature does not count as threatening them and will not cause them to attack you.</p><h4>The Dead Rise At My Behest (Sp)</h4><h4>Prerequisite: Ruler of the damned archetype</h4><p>Benefit: You gain the ability to cast lesser animate dead as an at-will spell-like ability. When casting any spell granted by this heraldry you must spend the normal material components required to do so.</p><p>At 5th level, you may instead cast animate dead using this feature. When creating variant undead using this ability you do not need to be able to cast additional spells as part of their creation (such as the haste spell for a fast zombie). Additionally, you may entitle undead you create using this class feature with your title veils shaped using rajah veil slots. As a full-round action you may remove a title veil from an undead creature you entitled using those title veils.</p><p>Special: This heraldry may be selected an additional time starting at 11th level and 15th level. Selecting this heraldry an additional time once grants you the ability to additionally cast create undead as an at-will spell like ability. Selecting this heraldry two additional instead grants you the ability to cast create greater undead using this feature.</p><h4>Walk Freely Among The Death (Ex)</h4><h4>Prerequisite: Ruler of the damned archetype</h4><p>Benefit: Mindless undead have their starting attitudes towards you and your allies within your presence increased to Indifferent and will not actively try to attack you or inflict harm upon you unless threatened by you or your allies or if ordered to by an intelligent creature that controls them. If you leave the presence of your allies, mindless undead return to their normal starting attitude towards that ally (normally Hostile).</p><p>Additionally, intelligent undead notice and respect your divine right to rule. They are less likely to openly attack you without reason and you gain a +5 bonus on Diplomacy and Intimidate checks made against them.</p><table><tr><th>If the ruler of the dead shapes The Risen Dead veil, when they entitle a corpse using that veil the corpse risen by that veil follows the rules for that veil rather than those of their entitle the damned class feature. The created undead can be still entitled with their other veils, as per the entitle the damned feature, but if The Risen Dead is removed or suppressed the undead creature stops being animated, as per the effects of that veil.</th></tr></table>"
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "class": "rajah",
+    "classSource": {
+      "uuid": "Compendium.merritt-pow-library.classes.Item.XRxYpO4bFAkl8txA",
+      "name": "Rajah"
+    },
+    "features": [
+      {
+        "id": "CCctzbhea4j0zFRv",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.2hs0v853zKQhfHDl",
+          "name": "Entitle the Damned"
+        }
+      },
+      {
+        "id": "TJGeoQOlbYrA2OTN",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.ndRQ6lfMnnLv2Mlb",
+          "name": "Disciplines of the Ruler"
+        }
+      },
+      {
+        "id": "7DBTy5fJxDX7cgm1",
+        "level": 1,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.Gw99UbqCd1ALW82r",
+          "name": "Maneuvers (Rajah)",
+          "level": 1
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.R1bRJf23mzIQJTPl",
+          "name": "Maneuvers (Ruler of the Damned)"
+        }
+      },
+      {
+        "id": "2ahaRJHFyMacGFqB",
+        "level": 2,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.TGTfWAT1DT633lUl",
+          "name": "House of Servants",
+          "level": 2
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.s3BrsevTVtz3rrVK",
+          "name": "Servants of Undeath"
+        }
+      },
+      {
+        "id": "Rg8cC4S2WipmBYQY",
+        "level": 20,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.pTAApbHBBBn913OD",
+          "name": "Earthbound Immortal",
+          "level": 20
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.OlYX0aAdT2w6fXvz",
+          "name": "Immortal Lord of Undeath"
+        }
+      }
+    ],
+    "statistics": {
+      "removed": {
+        "classSkills": [],
+        "weaponProf": [],
+        "armorProf": []
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "sourcebook": "merritt-pow.divergent-paths-rajah"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "_id": "4r9ODbpNS1QGn07r",
+  "_key": "!items!4r9ODbpNS1QGn07r",
+  "name": "Enhanced Biology (Fortitude)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "X96OD09ELoWLiaVp",
+  "sort": 6078000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "changes": {
+      "CCdlDH8N": {
+        "_id": "CCdlDH8N",
+        "formula": "@abilities.cha.mod",
+        "target": "fort",
+        "type": "untyped"
+      }
+    },
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The parasite's body and mind are particularly well-adapted to fending off certain dangers. Choose Fortitude, Reflex, or Will saving throws. The parasite adds their initiation modifier to that type of saving throw in addition to whatever ability modifier is normally used to calculate it. This mutation can be selected multiple times, once for each type of saving throw.</p>"
+    },
+    "tag": "enhancedBiologyFortitude",
+    "tags": [
+      "Mutation"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

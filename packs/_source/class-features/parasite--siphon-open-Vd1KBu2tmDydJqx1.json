@@ -1,0 +1,34 @@
+{
+  "_id": "Vd1KBu2tmDydJqx1",
+  "_key": "!items!Vd1KBu2tmDydJqx1",
+  "name": "Siphon: Open",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "rvhJENF9fQMsvqM9",
+  "sort": 6012000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "changes": {
+      "sTqprlva": {
+        "_id": "sTqprlva",
+        "formula": "-@item.level",
+        "target": "ac",
+        "type": "untyped"
+      }
+    },
+    "tag": "siphonOpen",
+    "description": {
+      "value": "<p>The target takes a penalty to AC</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

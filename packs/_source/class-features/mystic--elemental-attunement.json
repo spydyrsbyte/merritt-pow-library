@@ -1,0 +1,146 @@
+{
+  "_id": "oxjV2xUR6BckeSq8",
+  "_key": "!items!oxjV2xUR6BckeSq8",
+  "name": "Elemental Attunement",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 104000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>A mystic contains incredible elemental power within her body, surging energies that constantly flow through her blood and muscle. Bringing these energies to bear is as easy as breathing for a mystic, shifting the flow of power with the subtle movements of her martial stances. When a mystic readies her maneuvers, she may select one of the following elements (and associated energy type) to be her active element: air (electricity), earth (acid), fire (fire), and water (cold).</p>\n<p>After readying maneuvers, a mystic can change her active element by taking a standard action to focus inwards, or by expending one point of animus as a free action while assuming a new stance. Whenever she initiates a maneuver that deals damage, she may spend one point of animus as part of its initiation action to change all damage the maneuver deals to her active element's associated energy type. For example, if a mystic whose active element is currently air initiated the cursed fate Veiled Moon strike, she could spend one point of animus to change her attack's damage (including the strike's bonus damage) to from her weapon's normal damage type to electricity damage.</p>\n<p>If the mystic has access to the Elemental Flux discipline, then her active element from this class feature is the same as her active element for Elemental Flux maneuvers. If she is psionic, she can change her active energy type whenever she changes her active element, and vice versa. Her active energy type need not match her active element.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "9-15",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "elementalAttunement",
+    "actions": {
+      "MMBxIAE4r9yf1gMo": {
+        "_id": "MMBxIAE4r9yf1gMo",
+        "sort": 0,
+        "name": "Choose Element (readying maneuvers)",
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "UrUTxUDOeaYHRnDV": {
+        "_id": "UrUTxUDOeaYHRnDV",
+        "sort": 100000,
+        "name": "Focus Inwards",
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "VX8T1HdqWsVA61Qg": {
+        "_id": "VX8T1HdqWsVA61Qg",
+        "sort": 200000,
+        "name": "Shift with a New Stance",
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "dSz7a8gc": {
+        "_id": "dSz7a8gc",
+        "name": "Choose active element",
+        "value": "const { animusPoints, setAnimusPoints, elementEnergy } = game.modules.get(\"merritt-pow\").api;\nconst text = (key, data = {}) => game.i18n.format(`MERRITT_POW.Mystic.${key}`, data);\nconst stop = (message) => {\n  ui.notifications.warn(message);\n  shared.reject = true;\n};\nconst initiator = item.$meta.initiator;\nif (!initiator) return stop(text(\"NoInitiator\"));\nconst cost = item.getFlag(\"merritt-pow\", \"requests\")?.[action.id]?.animus ?? 0;\nif (animusPoints(actor) < cost) return stop(game.i18n.format(\"MERRITT_POW.Animus.TooFew\", { cost, points: animusPoints(actor) }));\nconst labelOf = (element) => ({ element: game.i18n.localize(`MERRITT_POW.Element.${element}`), energy: pf1.registry.damageTypes.get(elementEnergy[element]).name });\nconst { createFormGroup, createSelectInput } = foundry.applications.fields;\nconst input = createSelectInput({\n  name: \"element\",\n  value: initiator.system.maneuvers.activeElement || \"air\",\n  options: Object.keys(elementEnergy).map((element) => ({ value: element, label: `${labelOf(element).element} (${labelOf(element).energy})` }))\n});\nconst element = await foundry.applications.api.DialogV2.prompt({\n  window: { title: action.name },\n  classes: [\"merritt-pow\"],\n  content: createFormGroup({ label: text(\"ChooseElement\"), input }).outerHTML,\n  ok: { label: text(\"Choose\"), callback: (event, button) => button.form.elements.element.value },\n  rejectClose: false\n});\nif (!element) {\n  shared.reject = true;\n  return;\n}\nawait initiator.update({ \"system.maneuvers.activeElement\": element });\nif (cost) await setAnimusPoints(actor, animusPoints(actor) - cost);\n(shared.templateData.footnotes ??= []).push({ text: text(\"ActiveElement\", labelOf(element)) });",
+        "category": "use"
+      },
+      "lkmAHbhx": {
+        "_id": "lkmAHbhx",
+        "name": "Elemental damage option",
+        "value": "const [app, element] = args;\nconst { usedManeuver, animusPoints, elementEnergy } = game.modules.get(\"merritt-pow\").api;\nconst { config } = app.shared;\nconst name = \"merrittPowExtraAnimus.element\";\nfor (const previous of element.querySelectorAll(\".merritt-pow-element-damage\")) previous.remove();\nconst maneuver = usedManeuver(app.shared);\nconst initiator = item.$meta.initiator;\nconst energy = elementEnergy[initiator?.system.maneuvers.activeElement];\nconst section = element.querySelector(\"section[data-tooltip-class]\") ?? element.querySelector(\"section\");\nconst others = Object.entries(config).filter(([key]) => key.startsWith(\"merrittPowExtraAnimus.\") && key !== name).reduce((sum, [, points]) => sum + (Number(points) || 0), Number(config.merrittPowAnimusPoints) || 0);\nif (!section || !maneuver || !energy || maneuver.$meta.initiator !== initiator || animusPoints(actor) - others < 1) {\n  delete config[name];\n  return;\n}\nconfig[name] = Number(config[name]) ? \"1\" : \"0\";\nconst text = (key, data = {}) => game.i18n.format(`MERRITT_POW.Mystic.${key}`, data);\nconst { createFormGroup, createSelectInput } = foundry.applications.fields;\nconst input = createSelectInput({\n  name,\n  value: config[name],\n  options: [{ value: \"0\", label: text(\"NoAugment\") }, { value: \"1\", label: text(\"DamageToElementOption\", { energy: pf1.registry.damageTypes.get(energy).name }) }]\n});\nconst group = createFormGroup({ label: text(\"DamageToElement\"), input });\ngroup.classList.add(\"merritt-pow-element-damage\");\nconst before = [...section.querySelectorAll(\".merritt-pow-strike, .merritt-pow-animus\")].at(-1);\nif (before) before.after(group);\nelse section.prepend(group);",
+        "category": "merritt-qol-custom"
+      },
+      "2QFCVj7r": {
+        "_id": "2QFCVj7r",
+        "name": "Elemental damage",
+        "value": "const [, options, { parts }] = args;\nconst { usedManeuver, elementEnergy } = game.modules.get(\"merritt-pow\").api;\nconst shared = options?.shared;\nconst maneuver = usedManeuver(shared);\nconst initiator = item.$meta.initiator;\nconst energy = elementEnergy[initiator?.system.maneuvers.activeElement];\nif (!Number(shared?.config?.[\"merrittPowExtraAnimus.element\"]) || !energy || !maneuver || maneuver.$meta.initiator !== initiator) return;\nfor (const part of parts) part.damageType = [energy];",
+        "category": "merritt-qol-custom"
+      },
+      "HTTGif2P": {
+        "_id": "HTTGif2P",
+        "name": "Elemental damage note",
+        "value": "const [{ shared }] = args;\nconst { usedManeuver, elementEnergy } = game.modules.get(\"merritt-pow\").api;\nconst maneuver = usedManeuver(shared);\nconst initiator = item.$meta.initiator;\nconst energy = elementEnergy[initiator?.system.maneuvers.activeElement];\nif (!Number(shared.config[\"merrittPowExtraAnimus.element\"]) || !energy || !maneuver || maneuver.$meta.initiator !== initiator) return;\n(shared.templateData.footnotes ??= []).push({ text: game.i18n.format(\"MERRITT_POW.Mystic.DamageToElementNote\", { energy: pf1.registry.damageTypes.get(energy).name }) });",
+        "category": "merritt-qol-custom"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Mystic",
+      "requests": {
+        "VX8T1HdqWsVA61Qg": {
+          "animus": 1
+        }
+      }
+    },
+    "merritt-qol": {
+      "scriptHooks": {
+        "lkmAHbhx": {
+          "hook": "renderActionDialog",
+          "runOn": "user"
+        },
+        "2QFCVj7r": {
+          "hook": "pf1.action.damage.configure",
+          "runOn": "user"
+        },
+        "HTTGif2P": {
+          "hook": "pf1.action.prepared",
+          "runOn": "user"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "_id": "Mm2E5WMw8xpyhNKM",
+  "_key": "!items!Mm2E5WMw8xpyhNKM",
+  "name": "Branching Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "TYvJAsSnSLiEsJ5K",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "intoxicating-petal",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Intoxicating Petal (Strike)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee or ranged attack</p>\n<p><strong>Target</strong> One or two creatures</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>The verdant energies of the Intoxicating Petal flow from your weapon, growing to better strike your foes. Make a single attack. If it hits, it deals damage as normal and you may make a second attack against a different creature within 10 feet of the original target. If using a ranged weapon, this second attack does not consume ammunition or require your weapon to be reloaded.</p>",
+      "summary": ""
+    },
+    "sources": [
+      {
+        "title": "Apocryphal Disciplines — Intoxicating Petal",
+        "pages": "3",
+        "publisher": "Studio M—"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Branching_Strike",
+      "attackOptions": {
+        "mVC9SLaU": {
+          "any": true,
+          "label": "Second creature within 10 ft.",
+          "attacks": "1",
+          "checked": true
+        }
+      }
+    }
+  }
+}

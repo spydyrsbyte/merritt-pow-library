@@ -1,0 +1,33 @@
+{
+  "_id": "sNzhBy5cTxT9dbqT",
+  "_key": "!items!sNzhBy5cTxT9dbqT",
+  "name": "Heraldries of Corruption",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "o09TajffG7ctHtAx",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "heraldriesOfCorruption",
+    "description": {
+      "value": "<p>Whenever the corrupt monarch would gain a heraldry, they may choose to take a corruption feat in its place. The corrupt monarch must meet the prerequisites of these feats when doing so. If one of these feats would grant the corrupt monarch 1 point of essence, that essence is corrupted essence instead.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

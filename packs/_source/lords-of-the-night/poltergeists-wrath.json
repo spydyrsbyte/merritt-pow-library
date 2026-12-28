@@ -1,0 +1,93 @@
+{
+  "_id": "CxnMPdc9DruYcMgy",
+  "_key": "!items!CxnMPdc9DruYcMgy",
+  "name": "Poltergeist's Wrath",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "eVTOhEgrbvD6VYpE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "unquiet-grave",
+    "level": 7,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Unquiet Grave (Strike)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> 3 Unquiet Grave strikes</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Medium (100 ft. plus 10 ft. per level)</p>\n<p><strong>Target</strong> 1 creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>You strike out with your weapon and emit a wave of rage and sorrow that brings your victim to their knees. Choose a creature within range, then make a melee attack against that creature (even if you don't threaten the chosen creature). If it hits, it deals weapon damage as normal, plus an additional 6d8 points of negative energy damage, and your victim is knocked prone (no save).</p>",
+      "summary": "Make a melee attack at range, deal an additional 6d8 negative energy damage and your victim is knocked prone by phantasmal wrath."
+    },
+    "sources": [
+      {
+        "title": "Lords of the Night",
+        "pages": "46",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "6d8",
+      "damageTypes": [
+        "negative"
+      ],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "3jcJkt5V": {
+        "name": "Prone",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Prone (Poltergeist's Wrath)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "conditions": [
+              "prone"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Poltergeist's_Wrath"
+    }
+  }
+}

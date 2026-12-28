@@ -1,0 +1,85 @@
+{
+  "_id": "oVG0XF2jFsOLLFY1",
+  "_key": "!items!oVG0XF2jFsOLLFY1",
+  "name": "Staff of the Sun King",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "wdDSsSQFB9vEaCYz",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "ETtO2H7736KITFLI": {
+        "_id": "ETtO2H7736KITFLI",
+        "name": "Staff of the Sun King",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "ft",
+          "value": "10"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "actionType": "save",
+        "save": {
+          "type": "ref",
+          "dc": "10 + floor(@class.unlevel / 2) + @abilities.cha.mod",
+          "description": "negates"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(ceil(@class.unlevel / 2))d6",
+              "types": [
+                "untyped"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "tag": "staffOfTheSunKing",
+    "description": {
+      "value": "<p>When the abhyasi casts a spell that affects an enemy, that enemy erupts with purifying akashic flame. Your enemies within 10 feet of the affected enemy must succeed at a Reflex save or take 1d6 points of damage per odd-numbered class level. This does not affect the initial target of the spell. The DC of this saving throw is equal to 10 + 1/2 the abhyasi's class level + their casting modifier. This damage comes from an akashic pulse of power, and as such is not reduced by damage reduction, hardness, resistances, or immunities. If the abhyasi affects multiple enemies with a single spell, they choose only one of them to be affected by this ability.</p>"
+    },
+    "tags": [
+      "Abhyasi's Crossroads"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

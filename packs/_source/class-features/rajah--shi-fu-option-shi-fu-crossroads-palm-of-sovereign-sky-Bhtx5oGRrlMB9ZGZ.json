@@ -1,0 +1,46 @@
+{
+  "_id": "Bhtx5oGRrlMB9ZGZ",
+  "_key": "!items!Bhtx5oGRrlMB9ZGZ",
+  "name": "Palm of Sovereign Sky",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "IM0bC0f0wr19RIwJ",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "palmOfSovereignSky",
+    "description": {
+      "value": "<p>When making an attack, maneuver, or martial art attack through their pupillage ability the Shi Fu may use their Wisdom modifier in place of their Strength or Dexterity modifier. In addition, when making non-pupillage attacks they can use their Wisdom modifier in place of their Strength or Dexterity modifier for the roll. If they do, they do not add their Strength modifier (or any ability score substituted for it) to the damage roll, though other abilities that add damage above and beyond the normal modifiers still function normally.</p>"
+    },
+    "tags": [
+      "Shi Fu Crossroads"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

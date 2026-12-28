@@ -1,0 +1,30 @@
+{
+  "_id": "SKeYlyRZC8WKrMc6",
+  "_key": "!items!SKeYlyRZC8WKrMc6",
+  "name": "Lantern Ward",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 5225000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "tag": "candleWard",
+    "description": {
+      "value": "<p>Immunity to death effects, and a bonus on saving throws against the psi-like abilities, psionic powers, spell-like abilities, spells and supernatural abilities of undead creatures.</p>"
+    },
+    "duration": {
+      "units": "perm"
+    },
+    "contextNotes": {
+      "eJ4lwV2ncuIlYHAE": {
+        "target": "allSavingThrows",
+        "text": "Immune to death effects. +[[@dFlags.candleWard.modifier]] against the spells, powers and supernatural abilities of undead creatures."
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

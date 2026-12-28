@@ -1,0 +1,109 @@
+{
+  "_id": "U6PaJkVNGbVBNhR7",
+  "_key": "!items!U6PaJkVNGbVBNhR7",
+  "name": "Shadow Blade",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "GFGdZ9PZ9rGt7LnH",
+  "sort": 102000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The umbral blade's mind is permanently connected to the Plane of Shadow by his bond with the essence of a creature of darkness and fear. His soul is profoundly affected by this, and his pact with this force is bound to his very flesh.</p>\n<p>Whenever he wields a weapon from the associated weapon groups of the Veiled Moon discipline, as a swift action the blade may be changed and altered by his promise to this darkness, resulting in it becoming a blade of ephemeral shadow and writhing smoke (when wielding multiple weapons or using a double weapon, both weapons or both weapon ends are enveloped with this darkness when it is called as the same swift action). This supernatural shadow blade inflicts an additional 1d6 points of cold damage when used. In other aspects it functions as a traditional weapon. As the shadow blade is comprised of his soul's dark energies and the energies that he wields as a Veiled Moon disciple, he may add his initiation modifier to the weapon's damage in place of his Strength modifier, and may always use Weapon Finesse with his shadow blade due to its lightened weight from its ephemeral nature. This effect ends when the umbral blade is no longer wielding an enveloped weapon or at will (a thrown shadow blade weapon will retain its properties until after it has been thrown, discharging when it comes to rest).</p>"
+    },
+    "associations": {
+      "classes": [
+        "Umbral Blade"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "149-151",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "ayXgQSdfmKQX2L9k": {
+        "_id": "ayXgQSdfmKQX2L9k",
+        "name": "Call the Shadow",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "A6rv7303sGBOb1nc": {
+        "_id": "A6rv7303sGBOb1nc",
+        "name": "Dismiss the Shadow",
+        "sort": 100000,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "JELLBpdD": {
+        "_id": "JELLBpdD",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "shadowBlade"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Umbral_Blade",
+      "use": {
+        "ayXgQSdfmKQX2L9k": {
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.JP0RBcVrQwRyWAYL",
+              "values": {
+                "initiation": "@initiation"
+              }
+            }
+          ]
+        },
+        "A6rv7303sGBOb1nc": {
+          "replaces": [
+            "Compendium.merritt-pow-library.class-features.Item.JP0RBcVrQwRyWAYL"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "_id": "Ybp6gWonh2pNEaFg",
+  "_key": "!items!Ybp6gWonh2pNEaFg",
+  "name": "Lord of the Pridelands",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "1EVrH0JljGO6tpWJ",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "golden-lion",
+    "level": 9,
+    "prerequisite": 4,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Golden Lion (Strike)</p>\n<p><strong>Level</strong> 9</p>\n<p><strong>Prerequisites</strong> 4 Golden Lion maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> 60-ft.</p>\n<p><strong>Target</strong> Allies</p>\n<p><strong>Duration</strong> One round</p>\n<hr>\n<p>Proving he is the undisputed master of war, the Golden Lion master calls for absolute and crushing victory through overwhelming force of numbers. This ability is greatly feared by the master's enemies, because this can turn even the most green of soldier into a capable warrior. For every ally within the 60ft. range of this boost, the initiator and each of these allies gains a +2 morale bonus to hit, damage, AC, and saving throws for one round (to a maximum of +10).</p>",
+      "summary": "You and your allies gain +2 to hit, damage, AC, and saves for each and every ally within 60-ft for one round (maximum +10)."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "69",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "QCmHsKnlG2muReV0": {
+        "_id": "QCmHsKnlG2muReV0",
+        "name": "Initiate",
+        "activation": {
+          "type": "standard",
+          "cost": 1,
+          "unchained": {
+            "type": "action",
+            "cost": 2
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "ft",
+          "value": "60"
+        },
+        "target": {
+          "value": "Allies"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "Ys6fQoDA": {
+        "name": "Bonuses per ally in range, also for each ally",
+        "to": "self",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Bonuses per ally in range, also for each ally",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>+2 morale bonus to attack, damage, armor class and saving throws per ally within 60 ft., to a maximum of +10.</p>"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "meRuR1Hq": {
+                  "weaponOnly": true,
+                  "label": "Allies within 60 ft.",
+                  "amount": "5",
+                  "attack": "2*@amount",
+                  "type": "morale",
+                  "damage": "2*@amount"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Lord_of_the_Pridelands"
+    }
+  }
+}

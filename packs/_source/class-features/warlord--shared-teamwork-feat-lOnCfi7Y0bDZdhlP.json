@@ -1,0 +1,26 @@
+{
+  "_id": "lOnCfi7Y0bDZdhlP",
+  "_key": "!items!lOnCfi7Y0bDZdhlP",
+  "name": "Shared Teamwork Feat",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U0EWqhojOpVLboqG",
+  "sort": 6057000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "tag": "sharedTeamworkFeatBuff",
+    "description": {
+      "value": "<p>The warlord and allies count as having the shared teamwork feat.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

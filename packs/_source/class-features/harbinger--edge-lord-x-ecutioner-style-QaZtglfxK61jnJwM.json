@@ -1,0 +1,39 @@
+{
+  "_id": "QaZtglfxK61jnJwM",
+  "_key": "!items!QaZtglfxK61jnJwM",
+  "name": "X-Ecutioner Style",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "SKAGDEZxVx53lWIP",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "xEcutionerStyle",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>Starting at 7th level, an edge lord’s mastery of his favored weapon advances. He gains Mixed Combat and Weapon Focus (Katana) as bonus feats, even if he does not meet their prerequisites.</p><p><em>his ability replaces sorcerous deception.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

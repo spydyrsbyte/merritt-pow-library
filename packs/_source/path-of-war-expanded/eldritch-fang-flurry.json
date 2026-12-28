@@ -1,0 +1,164 @@
+{
+  "_id": "aFlKIlK0MfDGOFWZ",
+  "_key": "!items!aFlKIlK0MfDGOFWZ",
+  "name": "Eldritch Fang Flurry",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "LQ3e0BGYAyYJO70w",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "elemental-flux",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [
+      "Force"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Elemental Flux (Boost) [Force]</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Elemental Flux maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> 1 round</p>\n<hr>\n<p>Striking at your foes with elemental fury, you aim to disable his opponents in addition to harming them. After initiating this boost, all attacks you make for one round deal an additional 3d6 points of force damage and automatically overcome damage reduction. In addition, any opponent hit by one of your attacks must succeed at a Fortitude save (DC 16 + your initiation modifier) or become blinded for one round. Multiple hits do not extend the duration of this blinding effect, though they do prompt multiple saves.</p>",
+      "summary": "Your attacks for one round deal +3d6 force damage, overcome damage reduction, and a struck creature must make a Fortitude save or become blinded for one round."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "120",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "EKXWRsMcamsFU2YT": {
+        "_id": "EKXWRsMcamsFU2YT",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "Mu9eJHBS": {
+        "name": "Eldritch Fang Flurry, 1 round",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Eldritch Fang Flurry",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "anGYreZU": {
+                  "weaponOnly": true,
+                  "always": true,
+                  "dice": {
+                    "count": "3",
+                    "size": "6"
+                  },
+                  "damageTypes": [
+                    "force"
+                  ],
+                  "save": {
+                    "type": "fort",
+                    "dc": "10+6+@initiation",
+                    "description": "negates blinded"
+                  },
+                  "note": "overcomes damage reduction",
+                  "label": "Eldritch Fang Flurry"
+                }
+              }
+            }
+          }
+        }
+      },
+      "SVGzQW1a": {
+        "name": "Blinded, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Blinded (Eldritch Fang Flurry)",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "blind"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Eldritch_Fang_Flurry"
+    }
+  }
+}

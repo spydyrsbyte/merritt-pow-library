@@ -1,0 +1,40 @@
+{
+  "_id": "A9P9cz34eXgoFd9S",
+  "_key": "!items!A9P9cz34eXgoFd9S",
+  "name": "Ill Intentions",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FAwVhvMnE2conGzA",
+  "sort": 4001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "tag": "illIntentionsPenalty",
+    "description": {
+      "value": "<p>Flanked by a harbinger and an ally: –2 penalty on saving throws and skill checks.</p>"
+    },
+    "duration": {
+      "value": "1",
+      "units": "round",
+      "end": "initiative"
+    },
+    "changes": {
+      "cUIkcoPE": {
+        "_id": "cUIkcoPE",
+        "formula": "-2",
+        "target": "allSavingThrows",
+        "type": "untyped"
+      },
+      "OSPKfXWy": {
+        "_id": "OSPKfXWy",
+        "formula": "-2",
+        "target": "skills",
+        "type": "untyped"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

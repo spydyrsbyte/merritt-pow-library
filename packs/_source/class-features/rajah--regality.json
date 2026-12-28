@@ -1,0 +1,111 @@
+{
+  "_id": "PxUzckoLKSFSWJ2e",
+  "_key": "!items!PxUzckoLKSFSWJ2e",
+  "name": "Regality",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Zyiy3QcxumEX7dNr",
+  "sort": 1012000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 10th level, a rajah rises above the concerns of the mortal body and mind. She becomes immune to fear effects, and the essence capacity of all of her veils and class feature essence receptacles increases by one (This does not affect akashic items, maneuvers, or other non-listed receptacles). The rajah may invest essence in this ability as if it were a veil, gaining an insight bonus on saving throws equal to the amount of essence invested into this ability.</p>\n<p>At this point, the rajah's akashic essence and her martial might begin to meld into one. If the rajah does not know any maneuvers from the Radiant Dawn discipline, she gains bonus essence equal to the total number of her maneuvers known divided by 3. Maneuvers from other classes or feats do not count towards this total. If the rajah ever learns any maneuvers from the Radiant Dawn discipline, she loses this bonus essence.</p>\n<p><em>(Editor's Note: This table is Library-original material and assumes you are not multiclassing. For more information, see the Akashic Rules page.)</em></p>"
+    },
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "3812lf5autXbZKe5": {
+        "target": "will",
+        "text": "Immune to fear effects."
+      }
+    },
+    "actions": {
+      "b8lkrLTvaUwRBFGN": {
+        "_id": "b8lkrLTvaUwRBFGN",
+        "name": "Invest Essence",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "aoFIHL0rO3UcvtG3": {
+        "_id": "aoFIHL0rO3UcvtG3",
+        "name": "Withdraw Essence",
+        "sort": 100000,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "48Q6TN7Q": {
+        "_id": "48Q6TN7Q",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "regality"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Rajah",
+      "use": {
+        "b8lkrLTvaUwRBFGN": {
+          "amount": {
+            "max": "2 + floor(@attributes.hd.total / 6)",
+            "label": "essence"
+          },
+          "spend": {
+            "tag": "essencePool",
+            "cost": "@amount"
+          },
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.QK3qGF0jxus7ER75",
+              "level": "@amount"
+            }
+          ]
+        },
+        "aoFIHL0rO3UcvtG3": {
+          "replaces": [
+            "Compendium.merritt-pow-library.class-features.Item.QK3qGF0jxus7ER75"
+          ]
+        }
+      }
+    }
+  }
+}

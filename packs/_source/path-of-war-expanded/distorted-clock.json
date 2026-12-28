@@ -1,0 +1,96 @@
+{
+  "_id": "BAVwzfHQRfSIwtpd",
+  "_key": "!items!BAVwzfHQRfSIwtpd",
+  "name": "Distorted Clock",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "uhzMCCIjgOj0H18D",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "riven-hourglass",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Riven Hourglass (Stance)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>Magic is a fickle thing that wanes in power as the sands glitter through the hourglass of existence. You halt this progression within yourself, sustaining abilities that would normally only last a few minutes. You can apply the effects of the Extend Spell metamagic feat (or Extend Power metapsionic feat) to a single beneficial extract, power, psi-like ability, spell, or or spell-like ability cast upon you for as long as you maintain this stance. Leaving this stance causes the duration to resume as normal (each round of the effect spent as half of a round while in this stance). Starting at initiator level 10, you may extend a second effect. In addition, you gain a +2 circumstance bonus on saving throws against harmful effects with a duration of longer than instantaneous.</p>",
+      "summary": "You extend the effects of beneficial spells and powers, and gain resistance against harmful spell effects."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "142",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "YzhCkoLi94xjqdCD": {
+        "_id": "YzhCkoLi94xjqdCD",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "contextNotes": {
+      "g9EnhaZc": {
+        "target": "allSavingThrows",
+        "text": "+2 circumstance against effects with a duration"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Distorted_Clock"
+    }
+  }
+}

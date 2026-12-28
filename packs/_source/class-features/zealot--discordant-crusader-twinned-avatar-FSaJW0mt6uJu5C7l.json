@@ -1,0 +1,58 @@
+{
+  "_id": "FSaJW0mt6uJu5C7l",
+  "_key": "!items!FSaJW0mt6uJu5C7l",
+  "name": "Twinned Avatar",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Iv376XFHaOAaF8yQ",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "5jFxahJXekynDAgL": {
+        "_id": "5jFxahJXekynDAgL",
+        "name": "Twinned Avatar",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "tag": "twinnedAvatar",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 16th level, the discordant crusader can enter a two stances, one each from the Black Seraph and Silver Crane Disciplines, with a single swift action. Doing so is taxing for the discordant crusader, and he can only maintain the stances together for a number of rounds equal to 3 + his discordant crusader initiation modifier. These rounds do not need to be consecutive, but after he reaches this maximum he must wait an equal number of rounds before he can use this ability again. At 20th level, the discordant crusader can maintain a Black Seraph and a Silver Crane stance together indefinitely.</p><p><em>This ability replaces metaphysical transcendence.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

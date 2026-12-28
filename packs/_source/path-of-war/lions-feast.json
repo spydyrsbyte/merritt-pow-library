@@ -1,0 +1,117 @@
+{
+  "_id": "uOXTTbSoAInnC5uM",
+  "_key": "!items!uOXTTbSoAInnC5uM",
+  "name": "Lion's Feast",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "1EVrH0JljGO6tpWJ",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "golden-lion",
+    "level": 6,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Golden Lion (Boost)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> All adjacent allies</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> 1 round</p>\n<hr>\n<p>As the thrill of a successful hunt invigorates a pride of lions on the plains, so does the thrill of victory over foes invigorate the disciple's allies. By initiating this boost as a swift action, enemies that are subsequently reduced to 0 or fewer hit points within 20-ft. of the initiator grant all adjacent allies to the initiator temporary hit points equal to twice the fallen enemy's Hit Dice.</p>",
+      "summary": "For one round any enemies that are slain in combat within 20 ft. of you grant any adjacent allies to you temporary hit points equal to twice the creature's Hit Dice."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "68",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "x0eqHnpQYPsJKU0j": {
+        "_id": "x0eqHnpQYPsJKU0j",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "spec"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "XyMI6uhZ": {
+        "name": "Temporary hit points per fallen foe",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Temporary hit points per fallen foe",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Twice the Hit Dice of the fallen enemy in temporary hit points.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Lion's_Feast"
+    }
+  }
+}

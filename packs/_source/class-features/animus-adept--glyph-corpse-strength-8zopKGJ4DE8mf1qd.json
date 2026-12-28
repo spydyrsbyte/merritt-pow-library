@@ -1,0 +1,44 @@
+{
+  "_id": "8zopKGJ4DE8mf1qd",
+  "_key": "!items!8zopKGJ4DE8mf1qd",
+  "name": "Glyph: Corpse Strength",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "7DcpxXI1BsH1NCwk",
+  "sort": 6018000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "changes": {
+      "aTnhKedv": {
+        "_id": "aTnhKedv",
+        "formula": "4",
+        "target": "str",
+        "type": "profane"
+      }
+    },
+    "contextNotes": {
+      "LMp513GS09g7Few0": {
+        "target": "allSavingThrows",
+        "text": "+2 against negative energy, negative levels, ability damage, drain and penalties."
+      },
+      "w6BXsPd6ZcxuTswT": {
+        "target": "effect",
+        "text": "Healed by negative energy and harmed by positive energy."
+      }
+    },
+    "tag": "glyphCorpseStrength",
+    "description": {
+      "value": "<p>The strength and nature of the undead.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

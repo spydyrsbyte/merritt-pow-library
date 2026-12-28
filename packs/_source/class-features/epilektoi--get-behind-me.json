@@ -1,0 +1,48 @@
+{
+  "_id": "fEGhe1nwWO67ILsz",
+  "_key": "!items!fEGhe1nwWO67ILsz",
+  "name": "Get Behind Me",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "StYFnC7d359oHJjh",
+  "sort": 3006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "class": "epilektoi",
+    "tags": [
+      "Implacability"
+    ],
+    "description": {
+      "value": "<p><strong>Benefit:</strong> The epilektoi gains King's Castle as a bonus feat, even if they do not meet the prerequisites. When they ready their maneuvers, they may treat a number of creatures up to their initiation modifier as though they had this feat.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "4-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "links": {
+      "supplements": [
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.heHBmaRhy1kGdv7x"
+        }
+      ]
+    },
+    "tag": "getBehindMe"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Epilektoi_Implacability"
+    }
+  }
+}

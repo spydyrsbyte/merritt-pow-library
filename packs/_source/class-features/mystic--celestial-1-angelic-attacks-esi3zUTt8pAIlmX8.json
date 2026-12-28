@@ -1,0 +1,44 @@
+{
+  "_id": "esi3zUTt8pAIlmX8",
+  "_key": "!items!esi3zUTt8pAIlmX8",
+  "name": "Angelic Attacks",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5082000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 1st level, your melee attacks are considered good-aligned weapons for the purpose of bypassing damage reduction. Furthermore, when you deal damage with a melee attack to an evil outsider, you deal an additional 1d6 points of damage. This additional damage stacks with effects such as @UUID[Compendium.pf1.spells.zujht80bgjdk9cyb]{Align Weapon} and those granted by a weapon with the <a href=\"https://www.aonprd.com/MagicWeaponsDisplay.aspx?ItemName=Holy\">holy</a> weapon special ability.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "contextNotes": {
+      "b1tEOyOauRtMRwDH": {
+        "target": "melee",
+        "text": "Counts as good for overcoming damage reduction. [[1d6]] more damage against evil outsiders."
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    }
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "_id": "rBEyTBn4HsKDS5tv",
+  "_key": "!items!rBEyTBn4HsKDS5tv",
+  "name": "Maneuvers Readied (Warder)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "RxdDO0s67G2kHPu4",
+  "sort": 101000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>A warder can ready three of her five starting maneuvers, but as she advances in level and learns more maneuvers, she must choose which maneuvers to ready. She readies her maneuvers by going over battle tactics, through weapon drills, or spending time meditating in prayer for 10 minutes. The maneuvers she chooses remain readied until she decides to repeat this again and change them. Any given maneuver may only be readied once. Warders do not need to sleep or be well rested to ready their maneuvers; any time they spend 10 minutes in practice or meditation, they can change their readied maneuvers. She begins an encounter with all readied maneuvers unexpended, regardless of how many times she may have already used them since she chose them. When the warder initiates a maneuver, she expends it for the current encounter, so each of her readied maneuver can be used once per encounter (until they are recovered, see below).</p>\n<p>For a warder to recover expended maneuvers, she must take stock of her situation to plan for her next movement. By focusing entirely on a defensive position to prepare her next move, she is able to regain maneuvers expended to assist her to victory. By taking a full round action to plan her next move (activating her defensive focus class feature, see below), she recovers a number of expended maneuvers equal to her warder initiation modifier (minimum of 2). Alternately, she may take a brief pause in battle and recover a single maneuver of her choosing by spending a standard action on her turn.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "mT0kXeTMUKRIplKv": {
+        "_id": "mT0kXeTMUKRIplKv",
+        "name": "Recover a Maneuver",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "QP44qIY6yBhpVO42": {
+        "_id": "QP44qIY6yBhpVO42",
+        "name": "Recover Maneuvers (Defensive Focus)",
+        "sort": 100000,
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "scriptCalls": {
+      "tgvTADHA": {
+        "_id": "tgvTADHA",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "showInCombat": true,
+    "tag": "maneuversReadied"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Warder",
+      "use": {
+        "mT0kXeTMUKRIplKv": {
+          "recover": 1,
+          "recoverOnly": true
+        },
+        "QP44qIY6yBhpVO42": {
+          "recover": "max(2, @initiation)",
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.WEa82qfqrZLANxIX",
+              "values": {
+                "reach": "5 + 5 * floor(@initiator / 5)",
+                "cmd": "max(0, @initiation) + @classLevel"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

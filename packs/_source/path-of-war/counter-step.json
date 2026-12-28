@@ -1,0 +1,90 @@
+{
+  "_id": "EcFHiKtJtqpec1Jp",
+  "_key": "!items!EcFHiKtJtqpec1Jp",
+  "name": "Counter Step",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "kWPKj6e88jo0cqTB",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "broken-blade",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Broken Blade (Counter)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>With a twist of his body or a nimble hop, the disciple of the Broken Blade avoids a blow with a practiced step. The initiator makes an opposed Acrobatics check against an attacker's melee attack roll. If successful, the initiator may make an immediate 5 ft. step to a location that is not being threatened by his attacker without provoking attacks of opportunity. If no such square exists, then this counter cannot be used.</p>",
+      "summary": "Make an opposed Acrobatics check against target's melee attack roll, 5 ft. step to avoid attack range."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "58",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "5sLLS6uEHF7A8rLS": {
+        "_id": "5sLLS6uEHF7A8rLS",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "acrobatics",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Counter_Step"
+    }
+  }
+}

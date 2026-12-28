@@ -1,0 +1,24 @@
+{
+  "_id": "lMiAG7PRGBmOuAxn",
+  "_key": "!items!lMiAG7PRGBmOuAxn",
+  "name": "Deadly Strike Ready",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U9qxHGiBL6aGnHAq",
+  "sort": 6035000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "combat"
+    },
+    "tag": "deadlyStrikeReady",
+    "description": {
+      "value": "<p>The next attack this encounter adds deadly strike damage if it hits.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

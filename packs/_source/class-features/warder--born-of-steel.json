@@ -1,0 +1,44 @@
+{
+  "_id": "J6Ot5gsBlKjIgjCL",
+  "_key": "!items!J6Ot5gsBlKjIgjCL",
+  "name": "Born of Steel",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "RxdDO0s67G2kHPu4",
+  "sort": 1913000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 19th level, the warder is so at home in her armor that it is like a second skin, protecting her with its familiar embrace. When wearing medium or heavy armor, the warder is more resistant to critical hits. When a critical threat is rolled against him, the warder may add her warder initiation modifier to her AC against the critical confirmation roll.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "hkRWESXe8nCJmTFO": {
+        "target": "ac",
+        "text": "+[[gte(@armor.type, 2) * max(0, @abilities.int.mod)]] against rolls to confirm critical hits (medium or heavy armor)."
+      }
+    },
+    "tag": "bornOfSteel"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Warder"
+    }
+  }
+}

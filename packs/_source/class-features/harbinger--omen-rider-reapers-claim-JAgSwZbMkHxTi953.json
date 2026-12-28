@@ -1,0 +1,39 @@
+{
+  "_id": "JAgSwZbMkHxTi953",
+  "_key": "!items!JAgSwZbMkHxTi953",
+  "name": "Reaper's Claim",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "MEZHTWXrH4fmao98",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "reapersClaim",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 8th level, the omen rider is able to drink deep of the ambrosia of a fallen foe and strengthen themselves or their steed. Whenever the omen rider reduces a creature she has Claimed to 0 or fewer hit points, she and her spectral steed gain a number of temporary hit points equal to twice that creature's Hit Dice instead of recovering maneuvers. These temporary hit points last until the end of the encounter.</p><p><em>This ability replaces ill intentions.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

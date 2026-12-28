@@ -1,0 +1,37 @@
+{
+  "_id": "D6z6YCwPw7DL7941",
+  "_key": "!items!D6z6YCwPw7DL7941",
+  "name": "Stances Known (Epilektoi)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "StYFnC7d359oHJjh",
+  "sort": 103000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>An epilektoi begins their career with knowledge of one stance from any discipline open to them. At 2nd, 5th, 9th, 11th, 15th, and 18th levels, they can select an additional stance to learn. Unlike maneuvers, stances are not expended and the epilektoi does not have to ready them. All the stances they know are available to them at all times, and they can change the stance they are currently maintaining as a swift action. A stance is an extraordinary ability unless otherwise stated in the stance or discipline description.</p>\n<p>Unlike with maneuvers, an epilektoi cannot learn a new stance at higher levels in place of one they already know.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "tag": "stancesKnown"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Epilektoi"
+    }
+  }
+}

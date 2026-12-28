@@ -1,0 +1,43 @@
+{
+  "_id": "IafRbRUDdI0gauGp",
+  "_key": "!items!IafRbRUDdI0gauGp",
+  "name": "Bonus Feats",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "F3XnHZ0KXO7BcKLq",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "bonusFeats",
+    "description": {
+      "value": "<p>A steelfist commando can select Rogue Talents in place of his warlord bonus feats. Starting at 14th level, he can also select advanced rogue talents.</p><p><em>This ability alters bonus feats, but does not cause the steelfist commando archetype to be incompatible with other archetypes that alter the bonus feats class feature.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

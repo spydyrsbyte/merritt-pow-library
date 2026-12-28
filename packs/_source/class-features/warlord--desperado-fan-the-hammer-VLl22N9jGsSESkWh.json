@@ -1,0 +1,44 @@
+{
+  "_id": "VLl22N9jGsSESkWh",
+  "_key": "!items!VLl22N9jGsSESkWh",
+  "name": "Fan the Hammer",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "gKEo8unJt6ltNzCr",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "fanTheHammer",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>A desperado's hands are lightning-quick, and he seemingly seemingly draws, fires, and reloads his weapons on pure instinct. At 2nd level, a desperado gains Rapid Reload as a bonus feat, even if he does not meet the prerequisites, and applies that feat to any firearm he wields. At 5th level, a desperado can reload a two-handed firearm as if it were a one-handed firearm, and a one-handed firearm as if it were a hand or light crossbow. At 9th level, a desperado no longer provokes attacks of opportunity when firing or reloading his firearm.</p><p><em>This replaces tactical presence (indomitable presence).</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,36 @@
+{
+  "_id": "kx6ivto3REMiH6fL",
+  "_key": "!items!kx6ivto3REMiH6fL",
+  "name": "Stances (Phoenix Champion)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Ymv08isuZBR2bZpU",
+  "sort": 101000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>At 4th level and again at 6th level and 10th level, a phoenix champion learns a new stance from any of the disciplines available to him as a phoenix champion. He must meet the stance's prerequisites to learn it, as normal.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Phoenix Champion"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "69-71",
+        "publisher": "Dreamscarred Press"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Phoenix_Champion"
+    }
+  }
+}

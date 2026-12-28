@@ -1,0 +1,94 @@
+{
+  "_id": "d1WGfEqinD7oAzwi",
+  "_key": "!items!d1WGfEqinD7oAzwi",
+  "name": "Soul Candle",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 5216000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "tag": "soulCandle",
+    "description": {
+      "value": "<p>At 1st level, a knight-chandler creates a flickering ball of energy formed from a combination of arcane power and her own soulstuff, known as her candle. The knight-chandler's candle is a fist-sized mote of light that normally hovers in the knight-chandler's space, and has the following properties:</p><ul><li>The candle is not a creature or an object and is not subject to attacks of any kind.</li><li>The candle sheds bright light out to a distance of 5 feet per point of illumination the knight-chandler has in her illumination pool (see below), and normal light for an equal distance beyond that.</li><li>Once per round as a free action, the knight-chandler can will her candle to move up to her speed. The candle's movement is not inhibited in any way by difficult terrain or environmental conditions, although it cannot move through solid objects. The candle remains within one mile of its creator at all times; the knight-chandler may not move the candle beyond that radius, and if she attempts to move further than one mile from her candle, it floats along gently at the limit of its range. If the knight-chandler moves outside this range faster than the candle can follow (for example, by teleportation), the candle appears one round later in a random space precisely one mile from the knight-chandler.</li><li>If the candle is in the knight-chandler's space, she can instruct it to move with her; it moves when she does, remaining in her space until directed elsewhere. In addition, the knight-chandler may include her candle in teleportation effects that affect her. If she does so, it arrives in the same space she does.</li><li>As a swift action, the knight-chandler may summon her candle to her space from wherever it is.</li><li>Allies within 15 feet of the candle gain resistance to the knight-chandler's active element's associated energy type equal to the number of points in the knight-chandler's illumination pool, up to a maximum of the knight-chandler's class level plus her knight-chandler initiation modifier.</li></ul><p>Unlike other supernatural abilities, a knight-chandler's candle is not completely suppressed when it or the knight-chandler is within an antimagic field or similar effect. If the knight-chandler or her candle enters the area of such an effect, the candle immediately dims, shedding normal light with a radius of 5 feet, rather than its bright light. It loses all other abilities (including those gained through other class features) except for the knight-chandler's ability to direct it to move once per round as a free action. The candle regains its full power once both it and the knight-chandler remove themselves from the area of effect suppressing the ability.</p>"
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "28-30",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "2SvPwjgZNFQ1DzN3": {
+        "_id": "2SvPwjgZNFQ1DzN3",
+        "sort": 0,
+        "name": "Summon the Candle",
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "GA6jy60n2JYlEgjb": {
+        "_id": "GA6jy60n2JYlEgjb",
+        "sort": 100000,
+        "name": "Move the Candle",
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "1",
+            "per": "round"
+          }
+        }
+      }
+    },
+    "scriptCalls": {
+      "ZEbwufEB": {
+        "_id": "ZEbwufEB",
+        "name": "Summon or move the candle",
+        "value": "const { summonCandle, moveCandle } = game.modules.get(\"merritt-pow\").api;\nconst moves = !!item.getFlag(\"merritt-pow\", \"requests\")?.[action.id]?.move;\nif (!await (moves ? moveCandle(item) : summonCandle(item))) shared.reject = true;",
+        "category": "use"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "candle": {
+        "buff": "Compendium.merritt-pow-library.class-features.Item.UDYHV191Vd5xTg6g"
+      },
+      "requests": {
+        "GA6jy60n2JYlEgjb": {
+          "move": true
+        }
+      }
+    }
+  }
+}

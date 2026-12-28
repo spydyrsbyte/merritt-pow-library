@@ -1,0 +1,28 @@
+{
+  "_id": "lgc7XNOCUm8A60WU",
+  "_key": "!items!lgc7XNOCUm8A60WU",
+  "name": "Tenacious Survivor",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "StYFnC7d359oHJjh",
+  "sort": 4003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "feat",
+    "description": {
+      "value": "<p><em>Your spirit lingers long after any other's would have passed on.</em></p>\n<p><strong>Prerequisites:</strong> Con 13, Diehard, Endurance, half-orc or orc.</p>\n<p><strong>Benefit:</strong> When you are killed by hit point damage, your soul lingers in your body for a number of rounds equal to your Constitution bonus. You are still dead, but a creature can make a DC 10 Heal check as a standard action to realize that you can still be saved. You can be healed by magic as if you were alive. If you are healed enough hit points that you would no longer be dead, you are alive again, but you gain one permanent negative level.</p>"
+    },
+    "sources": [
+      {
+        "title": "Advanced Race Guide",
+        "pages": "58",
+        "publisher": "Paizo Inc."
+      }
+    ],
+    "tag": "tenaciousSurvivor"
+  },
+  "effects": [],
+  "flags": {}
+}

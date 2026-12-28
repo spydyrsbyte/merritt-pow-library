@@ -1,0 +1,29 @@
+{
+  "_id": "YtIXun9KxLNsTfwB",
+  "_key": "!items!YtIXun9KxLNsTfwB",
+  "name": "Empathic Affliction: Anger",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "oyU2WgfDQXl2ACED",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "conditions": [
+      "flatFooted"
+    ],
+    "tag": "afflictionAngerBuff",
+    "description": {
+      "value": "<p>Flat-footed until the end of the armsmaster's next turn.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

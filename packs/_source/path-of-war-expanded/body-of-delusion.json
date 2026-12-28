@@ -1,0 +1,90 @@
+{
+  "_id": "9WbQ9IUMl3385KCY",
+  "_key": "!items!9WbQ9IUMl3385KCY",
+  "name": "Body of Delusion",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "tJX3JozhJy3RlEeE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "sleeping-goddess",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sleeping Goddess (Counter)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal or 60 ft. (see text)</p>\n<p><strong>Target</strong> You or one ally (see text)</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>The most basic tenet of the Sleeping Goddess discipline is that a strong enough belief, channeled through the lens of psionic power, can do anything. With this technique, you momentarily enter a state of denial, asserting through your power that you are not and will not be harmed. You can initiate this counter when you take damage from a melee or ranged attack. Make an Autohypnosis check, using your opponent's attack roll as the DC. If you succeed, you take only half damage from the attack, although any other effects of the attack are resolved normally.</p>\n<p><strong>Augment:</strong> You can augment this maneuver in one or more of the following ways:</p>\n<ul><li>For every power point you spend, you gain a +1 bonus on your Autohypnosis check.</li><li>If you spend 3 power points, you take no damage from the attack on a successful Autohypnosis check, rather than half.</li><li>If you spend 5 power points, you are completely unaffected by the attack on a successful Autohypnosis check, taking no damage and ignoring any additional effects of the attack.</li><li>If you expend your psionic focus while initiating this counter, you can use it in response to an attack damaging an ally within 60 feet. Make an Autohypnosis check as normal, then apply the effects of this counter to that ally rather than yourself.</li></ul>",
+      "summary": "Make an Autohypnosis check to halve damage taken from an attack."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "154-155",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "z9iWtpm2GBe4FB3v": {
+        "_id": "z9iWtpm2GBe4FB3v",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You or one ally (see text)"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "autohypnosis",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Body_of_Delusion"
+    }
+  }
+}

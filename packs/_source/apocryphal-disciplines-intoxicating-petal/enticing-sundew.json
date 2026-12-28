@@ -1,0 +1,73 @@
+{
+  "_id": "spvAAv4yrsZCHtCU",
+  "_key": "!items!spvAAv4yrsZCHtCU",
+  "name": "Enticing Sundew",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "TYvJAsSnSLiEsJ5K",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "intoxicating-petal",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Intoxicating Petal (Counter)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Intoxicating Petal maneuvers</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>Draw them in, devour them before they know what happened. When you or an ally within Close range is attacked, you may move up to your speed towards the attacking creature. If your movement ends with the attacker within your reach (if you are wielding a melee weapon) or within your weapon's first range increment (for a ranged weapon), make an attack roll against a DC equal to the foe's attack roll. If successful, you negate the attack and may heal yourself and allies within Close range (25 feet + 5 feet per 2 initiator levels) for an amount equal to three times the number of sprout stacks on the countered creature, divided as you choose between yourself and your allies.</p>",
+      "summary": ""
+    },
+    "sources": [
+      {
+        "title": "Apocryphal Disciplines — Intoxicating Petal",
+        "pages": "6",
+        "publisher": "Studio M—"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "533wlkqq": {
+        "text": "Opposed attack roll: this attack deals no damage.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Enticing_Sundew"
+    }
+  }
+}

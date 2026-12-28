@@ -1,0 +1,48 @@
+{
+  "_id": "qpnBjULVQ40L4Ikz",
+  "_key": "!items!qpnBjULVQ40L4Ikz",
+  "name": "Omenwalk",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FAwVhvMnE2conGzA",
+  "sort": 4004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The harbinger gains the ability to teleport up to her speed as a move action. The harbinger does not need line of effect or line of sight to her destination, although she still provokes attacks of opportunity for leaving a threatened square when using this ability.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "actions": {
+      "hF326w2bQ78d0ATu": {
+        "_id": "hF326w2bQ78d0ATu",
+        "name": "Omenwalk",
+        "sort": 0,
+        "activation": {
+          "type": "move"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    },
+    "tag": "omenwalk",
+    "tags": [
+      "Grim News"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {}
+  }
+}

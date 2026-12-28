@@ -1,0 +1,75 @@
+{
+  "_id": "hT0QpNJ3n6eB5bLJ",
+  "_key": "!items!hT0QpNJ3n6eB5bLJ",
+  "name": "Infinite Reflections",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "5NmXHJgPMtFpEE5C",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "shattered-mirror",
+    "level": 7,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Shattered Mirror (Strike)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Three Shattered Mirror maneuver</p>\n<p><strong>Initiation Action</strong> 1 full-round action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>As your blade connects, you seem to vanish, before reappearing around your opponent several times in succession and delivering blow after blow. Make a melee attack. If it hits, it deals weapon damage as normal, and you can make another melee attack with a –4 penalty on your attack roll. If that attack hits, you can make a further melee attack at a –8 penalty. You continue to repeat this process, taking a cumulative –4 penalty for each additional attack, until you miss an attack or you reduce your target to 0 or fewer hit points. You must direct all of these attacks at the same creature.</p>",
+      "summary": "You deliver a cascade of melee attacks."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "153",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "-4*@attackCount",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "full",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Infinite_Reflections",
+      "attackOptions": {
+        "uxhUiEYL": {
+          "any": true,
+          "label": "Further attacks until a miss",
+          "amount": "10",
+          "attacks": "@amount"
+        }
+      }
+    }
+  }
+}

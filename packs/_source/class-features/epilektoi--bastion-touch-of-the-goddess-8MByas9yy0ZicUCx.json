@@ -1,0 +1,34 @@
+{
+  "_id": "8MByas9yy0ZicUCx",
+  "_key": "!items!8MByas9yy0ZicUCx",
+  "name": "Touch of the Goddess",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "I2ttZGIrZyECDNp7",
+  "sort": 6011000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "tag": "touchOfTheGoddess",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 13th level the bastion gains the ability to channel more of the power of the sleeping goddess through their mind to further bolster themselves. Whenever they change their emotional attunement the bastion may choose to split their focus to gain a second, lesser emotional attunement. This alters the following abilities based on the chosen emotional attunements:</p><ul><li>Whispered Prayer: The bastion instead gains energy resistance to each active energy type granted by the chosen emotional attunements equal to their surge intensity, if multiple emotions grant the same active energy type then this resistance stacks.</li><li>Surge of Devotion: The risk of psychic enervation when using a surge of devotion increases to 20% (or 40% when expending psionic focus to fully pay for the maneuver using the surge).</li><li>Blessing of Fervor: The bastion gains both the 3rd and 8th level benefits from their primary emotional attunement and the 3rd level benefit from the secondary attunement. At 19th level they also gain the 13th level benefit from the primary attunement and the 8th level ability from the secondary attunement.</li><li>Attuned Counterpoint: The bastion splits the bonus energy damage between the chosen emotional attunements (if they differ) as they choose, and when expending psionic focus may pick which of the granted elements to deal half the damage from the maneuver as.</li><li>Resurgence of Faith: The bastion randomizes each emotional attunement, with any duplicate results rerolled.</li></ul><p><em>This ability replaces Intervention.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

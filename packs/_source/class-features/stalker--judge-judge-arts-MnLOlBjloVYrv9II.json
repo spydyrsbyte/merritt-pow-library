@@ -1,0 +1,33 @@
+{
+  "_id": "MnLOlBjloVYrv9II",
+  "_key": "!items!MnLOlBjloVYrv9II",
+  "name": "Judge Arts",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "05R8EDIqOFxgdOdw",
+  "sort": 6013000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "judgeArts",
+    "description": {
+      "value": "<p>As a judge gains experience, he learns a number of arts that aid him and confound his foes. Starting at 7th level, a judge gains one art; he gains an additional art for every four levels of judge attained after 7th level. A judge cannot select an individual art more than once (unless noted). Judges select their starting arts from the stalker arts list, or may select the following:</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

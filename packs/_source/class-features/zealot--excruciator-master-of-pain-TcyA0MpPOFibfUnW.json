@@ -1,0 +1,45 @@
+{
+  "_id": "TcyA0MpPOFibfUnW",
+  "_key": "!items!TcyA0MpPOFibfUnW",
+  "name": "Master of Pain",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "q9AtKwTZqtuFDF9j",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "vjRpX5Jxi8j1SjIQ": {
+        "target": "fort",
+        "text": "Immune to pain effects and the bleeding condition."
+      }
+    },
+    "tag": "masterOfPain",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 14th level, the excruciator has become so accustomed to suffering that injuries no longer trouble them. The excruciator becomes immune to pain effects and the bleeding condition. The excruciator gains one point of temporary point of essence when targeted by a pain effect or when they reduce a creature to 0 hit points (this counts as essence gained through cosmic agony for determining the max amount of temporary essence that the excruciator can have).</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

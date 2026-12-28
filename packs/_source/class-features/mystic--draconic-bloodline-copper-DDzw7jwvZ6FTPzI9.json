@@ -1,0 +1,80 @@
+{
+  "_id": "DDzw7jwvZ6FTPzI9",
+  "_key": "!items!DDzw7jwvZ6FTPzI9",
+  "name": "Draconic Bloodline (Copper)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "tag": "draconicBloodlineCopper",
+    "tags": [
+      "Dragon Type"
+    ],
+    "description": {
+      "value": "<p>The dragon the bloodline descends from. Energy type: acid. Breath weapon: 60-ft. line.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "links": {
+      "supplements": [
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.XEsok6jq6pqiXM9P",
+          "level": 2,
+          "name": "Draconic Claws"
+        },
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.esVkemIKdAuvPo7t",
+          "level": 20,
+          "name": "Power of Wyrms"
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "tokens": [
+        {
+          "token": "%energy%",
+          "text": "acid"
+        },
+        {
+          "token": "%energyName%",
+          "text": "acid"
+        },
+        {
+          "token": "%shape%",
+          "text": "line"
+        },
+        {
+          "token": "%length%",
+          "text": "60"
+        }
+      ],
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.e0AFpCYTSlkhwS4w"
+        ],
+        "not": []
+      }
+    }
+  }
+}

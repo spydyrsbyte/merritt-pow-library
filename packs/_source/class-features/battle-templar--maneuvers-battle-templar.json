@@ -1,0 +1,88 @@
+{
+  "_id": "3TorYQmkOV37HaiO",
+  "_key": "!items!3TorYQmkOV37HaiO",
+  "name": "Maneuvers (Battle Templar)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "RoWyA6lRaJ8NpQKR",
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>A battle templar adds Black Seraph (if he is evil-aligned) or Silver Crane (if he is good-aligned) to his list of available disciplines. If the battle templar is neither good nor evil, he chooses between the two disciplines. If he does not have that discipline's associated skill as a class skill, he gains it as a class skill.</p>\n<p>At each even level, a battle templar gains new maneuvers known from his chosen discipline, the Golden Lion discipline and two disciplines of his choosing that he previously had access to (either from a martial disciple class or through the Martial Training feat). The battle templar must meet a maneuver's prerequisite to learn it. The character adds his full battle templar levels to his initiator level to determine his total initiator level and his highest-level maneuvers known.</p>\n<p>At 3rd, 6th, and 9th levels, the battle templar gains additional maneuvers readied per day.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Battle Templar"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "139-141",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "xd2VBlHsU4KHx95D": {
+        "_id": "xd2VBlHsU4KHx95D",
+        "name": "Choose",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    },
+    "scriptCalls": {
+      "UE8MVbDc": {
+        "_id": "UE8MVbDc",
+        "name": "Choose",
+        "value": "if (action.name !== \"Choose\") return;\nshared.reject = true;\ngame.modules.get(\"merritt-pow\").api.openChoices(item);",
+        "category": "use"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Battle_Templar",
+      "disciplines": {
+        "list": [
+          "golden-lion"
+        ],
+        "choice": [
+          {
+            "count": 1,
+            "options": [
+              "black-seraph",
+              "silver-crane"
+            ],
+            "alignment": ""
+          }
+        ]
+      }
+    }
+  }
+}

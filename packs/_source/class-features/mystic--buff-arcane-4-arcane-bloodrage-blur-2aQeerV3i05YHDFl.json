@@ -1,0 +1,29 @@
+{
+  "_id": "2aQeerV3i05YHDFl",
+  "_key": "!items!2aQeerV3i05YHDFl",
+  "name": "Blur",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5054000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p>Attacks have a 20% miss chance.</p>"
+    },
+    "duration": {
+      "units": "perm"
+    },
+    "contextNotes": {
+      "X1tSZYKRWSh2wu9G": {
+        "target": "ac",
+        "text": "20% miss chance (blur)."
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

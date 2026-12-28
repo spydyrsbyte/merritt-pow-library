@@ -1,0 +1,80 @@
+{
+  "_id": "Irt7QCoTk3B8PrGY",
+  "_key": "!items!Irt7QCoTk3B8PrGY",
+  "name": "Echoes of Steel (Excruciator)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "q9AtKwTZqtuFDF9j",
+  "sort": 412000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>As a zealot continues to mold the hearts and minds of those around them, his collective begins to copy his words and his deeds, working to advance his cause. At 4th level, this manifests in the ability to temporarily psychically transfer the zealot's techniques.</p>\n<p>When the zealot initiates a maneuver at least one level below his maximum maneuver level known, he can spend 1 power point per maneuver level to grant another member of his collective the ability to initiate that maneuver one time within 1 minute or until the zealot chooses to recover the maneuver. This is not considered an augment and does not count against the maximum amount of power points the zealot can spend on the maneuver.</p>\n<p>The maneuver becomes a known and readied maneuver for that ally, using the zealot's initiator level and initiation modifier. After the zealot's ally initiates the maneuver or 1 minute passes, it is expended and the echo ends. This does not cause the creature to unlearn a maneuver it knows from other sources.</p>\n<p>If the zealot recovers the granted maneuver, this ability ends immediately and the maneuver is removed from the ally. This ability does not allow a creature to have two of the same maneuver readied. The zealot can only have one echoed maneuver at a time; using this ability ends any previous use. A creature can only have an echoed maneuver from one zealot at a time, but a creature may end any echoed maneuver on them as a free action (even if it isn't their turn).</p>\n<p>At 11th level, the zealot can grant up to two echoed maneuvers at a time. Any given creature may still only know one echoed maneuver at one time. Granting another echoed maneuver while the zealot already has two maneuvers echoed causes the oldest echoed maneuver to be expended and removed from the creature benefiting from it.</p><p><strong>Excruciator:</strong> not gained at level 11.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "oEnVUqxr0RA3F8c7": {
+        "_id": "oEnVUqxr0RA3F8c7",
+        "name": "Echo a Maneuver",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "unlimited"
+        },
+        "target": {
+          "value": "one member of your collective"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute"
+        }
+      }
+    },
+    "scriptCalls": {
+      "x4vujN4l": {
+        "_id": "x4vujN4l",
+        "name": "Echo a maneuver",
+        "value": "const { bearersOf, applyAid, canSpend, spendPool, chooseManeuvers } = game.modules.get(\"merritt-pow\").api;\nconst stop = (key, data = {}) => {\n  if (key) ui.notifications.warn(game.i18n.format(`MERRITT_POW.Feature.${key}`, data));\n  shared.reject = true;\n};\nconst initiator = item.$meta.initiator;\nif (!initiator) return stop(\"NoInitiator\");\nconst members = bearersOf(actor, \"collectiveMember\").filter((member) => member !== actor && [...game.user.targets].some((target) => target.actor === member));\nif (members.length !== 1) return stop(\"Bearer\", { name: \"Collective\" });\nconst known = Object.values(initiator._source.system.maneuvers.known).flat().map((id) => actor.items.get(id)).filter(Boolean);\nconst top = Math.max(0, ...known.map((maneuver) => maneuver.system.level));\nconst types = item.getFlag(\"merritt-pow\", \"echoTypes\");\nconst items = known.filter((maneuver) => maneuver.system.level < top && (!types || types.includes(maneuver.system.subType)));\nif (!items.length) return stop(\"NoManeuver\");\nconst picked = await chooseManeuvers({ title: item.name, confirm: \"MERRITT_POW.Feature.Choose\", choices: [{ name: \"maneuver\", label: \"MERRITT_POW.Feature.Maneuver\", items }] });\nif (!picked) return stop();\nconst maneuver = actor.items.get(picked.maneuver);\nconst cost = maneuver.system.level;\nif (cost && !canSpend(actor, { tag: \"powerPoints\", cost })) return stop();\nconst { level, modifier } = initiator.system.settings;\nconst link = `@UUID[${maneuver.uuid}]{${maneuver.name}}`;\nconst text = game.i18n.format(\"MERRITT_POW.Feature.Echoed\", { link, level, modifier: modifier.value });\nconst buff = item.getFlag(\"merritt-pow\", \"buffs\").echo;\nconst held = game.modules.get(\"merritt-pow\").api.placedBuffs(item);\nconst limit = (item.$meta.class?.system.level ?? 0) >= 11 ? 2 : 1;\nconst others = held.filter((other) => other.actor !== members[0]);\nfor (const other of others.slice(0, Math.max(0, others.length + 1 - limit))) await applyAid({ source: item, target: other.actor, aid: { replaces: [buff] } });\nawait applyAid({ source: item, target: members[0], aid: { buffs: [{ buff, level, system: { description: { value: `<p>${text}</p>` } } }] } });\nif (cost) await spendPool(actor, \"powerPoints\", cost);\n(shared.templateData.footnotes ??= []).push({ text: `${members[0].name}: ${text}` });",
+        "category": "use"
+      }
+    },
+    "tag": "echoesOfSteel"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Zealot",
+      "buffs": {
+        "echo": "Compendium.merritt-pow-library.class-features.Item.6PcxBjIz7mdpi1dC"
+      }
+    }
+  }
+}

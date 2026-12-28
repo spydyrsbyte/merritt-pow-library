@@ -1,0 +1,226 @@
+{
+  "_id": "aZBqaiodEYTADmsW",
+  "_key": "!items!aZBqaiodEYTADmsW",
+  "name": "Phoenix Wing Strike",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Ymv08isuZBR2bZpU",
+  "sort": 304000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 3rd level, a phoenix champion learns the first of his order's secret maneuvers, the <em>phoenix wing strike</em>. The phoenix champion can expend a readied strike of any level as a standard action to use this ability. When he does so, he creates a 30-foot cone of mystical fire and light that deals 1d6 points of damage per initiator level to any creature caught within the area. Half of this damage is fire damage and the other half is sacred damage. Creatures caught within the blast can make a Reflex save (DC 10 + 1/2 the phoenix champion's initiator level + the phoenix champion's highest initiation modifier) to take half damage. This ability is considered to be a 5th-level strike of the Silver Crane, Solar Wind, and Tempest Gale disciplines. Once the phoenix champion has used this ability, he cannot use it again until he recovers his maneuvers.</p>\n<p>At 6th level, the phoenix champion further unlocks the power of his order. When he expends a Silver Crane, Solar Wind, or Tempest Gale maneuver to use his Phoenix Wing Strike, he applies one of the following effects to the blast:</p>\n<ul><li><em>Silver Crane:</em> One ally within 30 feet of the phoenix champion is healed a number of hit points equal to 1/2 the damage roll of the blast. If that ally is within the area of the blast, they do not take damage from it.</li><li><em>Solar Wind:</em> Any creature that fails its save is also blinded for one round.</li><li><em>Tempest Gale:</em> The phoenix champion makes trip attempt against each creature that fails its save. He makes a single combat maneuver check with a sacred bonus equal to his initiation modifier and compares it to the CMDs of an affected creatures. These combat maneuver attempts do not provoke attacks of opportunity.</li></ul>"
+    },
+    "associations": {
+      "classes": [
+        "Phoenix Champion"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "69-71",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "V6HtfWgZtTCZodgr": {
+        "_id": "V6HtfWgZtTCZodgr",
+        "name": "Phoenix Wing Strike",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "all creatures in the cone"
+        },
+        "uses": {
+          "cost": "1"
+        },
+        "actionType": "save",
+        "save": {
+          "type": "ref",
+          "dc": "10 + floor(@initiator / 2) + @initiation",
+          "description": "half"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(floor(@initiator / 2))d6",
+              "types": [
+                "fire"
+              ]
+            },
+            {
+              "formula": "(ceil(@initiator / 2))d6",
+              "types": [
+                "untyped"
+              ]
+            }
+          ]
+        },
+        "areaTemplate": {
+          "type": "cone",
+          "size": "30"
+        }
+      },
+      "rE0G7wufKCToI8mS": {
+        "_id": "rE0G7wufKCToI8mS",
+        "name": "Silver Crane: Heal an Ally",
+        "sort": 100000,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "one ally"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "waNNP78eZ2VAhKbm": {
+        "_id": "waNNP78eZ2VAhKbm",
+        "name": "Solar Wind: Blind",
+        "sort": 200000,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "creatures that failed the save"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "n81mu6ftyN0i1H6a": {
+        "_id": "n81mu6ftyN0i1H6a",
+        "name": "Tempest Gale: Trip",
+        "sort": 300000,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "creatures that failed the save"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "actionType": "rcman",
+        "ability": {
+          "attack": "_default"
+        },
+        "attackBonus": "max(0, @initiation)[Sacred]"
+      },
+      "CNPanmlvx5lySKnZ": {
+        "_id": "CNPanmlvx5lySKnZ",
+        "name": "Ready Again",
+        "sort": 400000,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "xzz9vD8m": {
+        "_id": "xzz9vD8m",
+        "name": "Ready the strike after recovery",
+        "value": "if (action.name !== \"Ready Again\") return;\nawait item.addCharges(1);",
+        "category": "use"
+      },
+      "lgQUmAO9": {
+        "_id": "lgQUmAO9",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "uses": {
+      "per": "combat",
+      "value": 1,
+      "maxFormula": "1"
+    },
+    "showInCombat": true,
+    "tag": "phoenixWingStrike"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Phoenix_Champion",
+      "use": {
+        "V6HtfWgZtTCZodgr": {
+          "expend": {
+            "types": [
+              "strike"
+            ],
+            "count": 1
+          },
+          "note": "The second half of the damage is sacred."
+        },
+        "rE0G7wufKCToI8mS": {
+          "level": 6,
+          "to": "target",
+          "feet": 30,
+          "amount": {
+            "max": "120",
+            "label": "(half the damage)"
+          },
+          "healing": "@amount"
+        },
+        "waNNP78eZ2VAhKbm": {
+          "level": 6,
+          "to": "targets",
+          "max": 99,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.jsRGgTKBKrcAWOZo"
+            }
+          ]
+        },
+        "n81mu6ftyN0i1H6a": {
+          "level": 6
+        }
+      }
+    }
+  }
+}

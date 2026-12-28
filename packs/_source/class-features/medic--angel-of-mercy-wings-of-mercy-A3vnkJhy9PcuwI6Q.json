@@ -1,0 +1,57 @@
+{
+  "_id": "A3vnkJhy9PcuwI6Q",
+  "_key": "!items!A3vnkJhy9PcuwI6Q",
+  "name": "Wings of Mercy",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "dy2UN6kbfHSrgUqK",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ],
+    "actions": {
+      "NT5mPzyo8MwclSe4": {
+        "_id": "NT5mPzyo8MwclSe4",
+        "name": "Wings of Mercy",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "duration": {
+          "value": "@class.unlevel",
+          "units": "minute"
+        }
+      }
+    },
+    "tag": "wingsOfMercy",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 12th level, the angel of mercy can grow wings to carry her towards those in need of her aid. Growing or retracting these wings is a free action, and the angel of mercy gains a fly speed equal to her movement speed, with good maneuverability. She can only use these wings to fly for 1 minute per class level, but does not have to use them consecutively. However, she must use them in 1 minute increments.</p><p><em>This ability replaces the medic's expertise gained at 12th level.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,39 @@
+{
+  "_id": "FeKiWBqEKr5fbIUP",
+  "_key": "!items!FeKiWBqEKr5fbIUP",
+  "name": "Woodland Stride",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FZGr2gWUuIXg6C8s",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "woodlandStride",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>Starting at 2nd level, a rosethorn princess may move through any sort of undergrowth (such as natural thorns, briars, overgrown areas, and similar terrain) at her normal speed and without taking damage or suffering any other impairment. Thorns, briars, and overgrown areas that have been magically manipulated to impede motion, however, still affect her.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

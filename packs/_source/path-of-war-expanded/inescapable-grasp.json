@@ -1,0 +1,90 @@
+{
+  "_id": "9FPmxl3JbzaVSQlC",
+  "_key": "!items!9FPmxl3JbzaVSQlC",
+  "name": "Inescapable Grasp",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "TbWeWUeS1PJpvqJe",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "eternal-guardian",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Eternal Guardian (Stance)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Eternal Guardian maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>Your resolution is absolute, and those affected by your ill will find themselves unable to act freely. While you maintain this stance, Cursed creatures you threaten cannot take 5-foot steps or use the Withdraw action, and any such creature that leaves its square provokes an attack of opportunity from you, even if its movement would not otherwise provoke attacks of opportunity (such as with the Spring Attack feat or a teleportation effect).</p>",
+      "summary": "Cursed creatures you threaten cannot take 5-foot steps or use the withdraw action, and their movement provokes attacks of opportunity from you even if they otherwise would not."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "127",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "x7IxDOXxTmRKLVwZ": {
+        "_id": "x7IxDOXxTmRKLVwZ",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Inescapable_Grasp"
+    }
+  }
+}

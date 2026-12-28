@@ -1,0 +1,474 @@
+{
+  "_id": "Hn4BEtymIahwW4ct",
+  "_key": "!items!Hn4BEtymIahwW4ct",
+  "name": "Dao Healer",
+  "type": "merritt-qol.archetype",
+  "img": "icons/sundries/books/book-worn-brown-grey.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": {
+      "value": "<p>By utilizing the universal vital energy that flows through all things, legendary feats can be accomplished. All things come together as part of the Dao under the Taiji. Through the practice of moving meditation and calming mantras a dao healer can learn to manipulate that energy or Qi around them to help or harm. The practice of this comprehensive martial and medicinal path is referred to as Qigong.</p><p>Class abilities modified or replaced by this archetype: Proficiencies, both Medic's Expertise gained at 1st level, Maneuvers, Maneuvers Readied, Stances Known, Triage, Improved Triage</p><p>Proficiencies: A dao healer is proficient with all simple and martial weapons and with light armor, but not with shields.</p><p>This modifies and replaces proficiencies</p><p>Qigong (Su): A dao healer converts external energies in the world around them known as 'Qi' into internal energies through a practice known as qigong. This energy can be used gently to heal or forcefully to harm living and nonliving things, but this qi is inherently difficult to control and manipulate. Choose between intelligence, wisdom, or charisma. Once made this choice may not be changed. The chosen ability modifier is used as the dao healer's veilweaving and initiation modifier.</p><p>At 1st level the dao healer learns to harness this energy to heal and harm, thrusting it into an opponent and disrupting their physiology or bolstering a wounded ally. A dao healer starts with 1d4 qigong, gaining an additional d4 at 3rd level and every 3 dao healer levels thereafter.</p><p>The dao healer may use this ability to harm their foes, gaining a melee touch attack that is treated as a light weapon with a critical range of 20 with a critical modifier of x2 that deals piercing damage equal to their qigong dice plus their initiation modifier. They may use this touch attack in place of a melee weapon, and it may be utilized with two-weapon fighting. They may treat your Qigong as a weapon associated with weapon groups from their known disciplines for the purpose of feats and effects.</p><p>This ability replaces both the medic's expertise normally gained at 1st level.</p><table><tr><th>Qigong's base damage/healing is 1d4 + initiation modifier. The additional dice granted by levels is never multiplied on a critical hit or increased by Vital Strike or similar abilities or effects.</th></tr></table><p>Defensive Qigong (Su): When in combat a dao healer's qigong techniques reinforce their body with energy, warding off blows. Whenever the dao healer has at least one point of animus in theiranimus pool and they are not wearing armor heavier than light, they may add their initiation modifier as a bonus to their AC, up to their dao healer level. This bonus to AC applies even against touch attacks or when the dao healer is flat-footed. Note that the dao healer's defensive qigong comes into being at the start of their first turn in a combat (at the same time as their animus pool); meaning they do not gain this defense against attacks made before they act. The defensive qigong dissipates shortly after combat ends, at the same time the dao healer's animus pool does.</p><p>Maneuvers: The dao healer's martial path is stunted by their focus on manipulating internal energies, but they gain the ability to use these ever shifting energies to augment what martial prowess they do possess in exchange.</p><p>A dao healer begins their path with knowledge of five martial maneuvers. The disciplines available to them are Broken Blade, Elemental Flux, Golden Lion, Radiant Dawn and Steel Serpent.</p><p>The dao healer learns additional maneuvers at higher levels, as indicated on Table: Animus Archetype Maneuver Progression. The maximum level of maneuvers gained through dao healer levels is limited by those listed in that table as well, although this restriction does not apply to maneuvers added to their maneuvers known through other methods, such as prestige classes or the Advanced Study feat. They must meet a maneuver's prerequisite to learn it.</p><p>Upon reaching 4th level, and at every even numbered initiator level thereafter (6th, 8th, 10th, and so on), the dao healer can choose to learn a new maneuver in place of one they already know. In effect, they lose the old maneuver in exchange for the new one. They can choose a new maneuver of any level they like, as long as they observe the restriction on the highest-level maneuvers they know; the dao healer need not replace the old maneuver with a maneuver of the same level. They can swap only a single maneuver at any given level.</p><p>Maneuvers Readied: A dao healer can ready three of his five maneuvers known at 1st level, and as he advances in level and learns more maneuvers, he is able to ready more, but must still choose which maneuvers to ready. A dao healer must always ready his maximum number of maneuvers readied. He readies his maneuvers by meditating for ten minutes. The maneuvers he chooses remain readied until he decides to meditate again and change them. The dao healer does not need to sleep or rest for any long period of time in order to ready his maneuvers; any time he spends ten minutes in meditation, he can change his readied maneuvers.</p><p>A dao healer begins an encounter with all his readied maneuvers unexpended, regardless of how many times he might have already used them since she chose them. When he initiates a maneuver, he expends it for the current encounter, so each of his readied maneuvers can be used once per encounter (unless he recovers them, as described below).</p><p>Dao healers rely on surging, unstable conversion of forces to fuel their martial maneuvers. Because of this, they do not have full control over their readied maneuvers; when a dao healer readies their maneuvers, they select one of their readied maneuvers to be immediately granted to them for use at any time (when this maneuver is used outside of combat, they recover on their own in the following round), with the rest of their initially randomized maneuvers waiting to be granted in combat. The remainder of their readied maneuvers are withheld and currently inaccessible until combat begins. If they are able to act in a surprise round when combat begins, they are granted their maneuvers then as normal, but if caught unaware, they must wait until their initiative before these maneuvers are granted (beyond the initial one). At the end of each of their turns in combat, one previously withheld maneuver (randomly determined) is granted to them, and thus becomes accessible for their next turn and subsequent turns. They can freely choose to initiate any maneuver that is currently granted when their turn begins, but cannot initiate a withheld maneuver. If the dao healer chooses not to employ a maneuver in a given round, their currently granted maneuvers remain available, and a previously withheld maneuver is granted, as described above. In other words, it doesn't matter if they use their maneuvers or not—at the end of each of their turns, one withheld maneuver from their selection of readied maneuvers is granted. Over the course of a few rounds, all the dao healer's maneuvers will eventually be granted.</p><p>A dao healer can change the readied maneuver they have chosen to be immediately granted for use at any time by spending one minute in meditation.</p><p>If, at the end of the dao healer's turn, they cannot be granted a maneuver because there are no withheld maneuvers remaining, they recover all expended maneuvers, and a new group of readied maneuvers is granted, replacing the previously granted maneuvers if any remain unspent. They select one maneuver of their choice (and gain the remainder of their granted maneuvers as randomized selections, see below). At the end of their next turn, a withheld maneuver is granted to the dao healer, and the process of surging power begins again.</p><p>At 4th level and again at 8th, 12th, 16th, and 20th levels, the number of maneuvers granted to the dao healer at the beginning of an encounter and when he recovers his maneuvers increases by one.</p><p>Unlike the dao healer's initial granted maneuver, these additional maneuvers are randomly determined (for example, at the beginning of an encounter, an 8th level dao healer would choose one maneuver to have access to, then randomly be granted two more).</p><p>Stances: Dao healers begin play with knowledge of one stance from any discipline open to them. At 4th, 7th, 11th, and 13th levels, the dao healer selects an additional new stance from their chosen martial disciplines. Unlike maneuvers, stances are not expended and need not be readied. All the stances they know are available at all times, and the stance they are currently using can be changed as a swift action. A stance is an extraordinary ability unless otherwise stated in the stance description. Unlike with maneuvers, the dao healer cannot learn a new stance at higher levels in place of one they already know.</p><p>This alters and otherwise replaces the Maneuvers, Maneuvers Readied, and Stances abilities.</p><p>Animus (Su): A dao healer's power shifts and twists with the flow of battle as they convert the energy of the world around them into their own strength. This power, called animus, waxes and wanes with a dao healer's use of their maneuvers in battle. Outside combat, a dao healer has no animus to spend, but can spend time outside of combat to replicate animus-based abilities in a process that requires 1 minute per point of animus that would have been spent.</p><p>When a dao healer enters combat, they gain an animus pool equal to 1 + their dao healer initiation modifier (minimum 1) at the start of their first turn, and they add one point of animus to their animus pool at the start of each of their turns thereafter. Their animus pool persists for one minute after the last enemy combatant is defeated or the encounter otherwise ends. At the end of any round in which the dao healer heals an ally with qigong or initiates a maneuver, they add an additional point of animus to their pool. Certain abilities, such as some class features, maneuvers, and feats, require the dao healer to expend points of animus to use.</p><p>The primal power of animus can be used in several ways— the foremost of which is the augmentation of maneuvers. A dao healer can spend points of animus to augment their maneuvers in the following ways, depending on their class level. If the dao healer has the ability to augment their maneuvers in other ways, such as from another class feature or the maneuver itself, this cannot be combined with the augments granted by their animus class feature; they must choose which augmentation type to use when initiating the maneuver.</p><p>Starting at 1st level, a dao healer can spend a single point of animus to augment a maneuver. At 5th level and every 5 levels thereafter, they may spend an additional point of animus on augments for each maneuver (to a maximum of 5 at 20th level). Animus augments are used as part of a maneuver's initiation action to apply any of following effects to it (if applicable):</p><ul><li>Enhance Maneuver: For each point of animus spent, the dao healer adds a cumulative +2 insight bonus to all d20 rolls made (including attack rolls, combat maneuver checks, and skill checks) when initiating that maneuver (maximum of three animus may be spent on this augmentation); if the maneuver allows the user to make multiple attacks, then this bonus only applies to the first attack.</li><li>Increase DC: For each point of animus spent, the save DC of that maneuver increases by 1.</li></ul><p>When the dao healer reaches 8th level they gain access to the following additional augmentations:</p><ul><li>Golden Yang Form: If the dao healer spends 2 points of animus, they or a target of their maneuver may become a raw surging mass of animus for 1 round. While in this state, they become immune to critical hits and sneak attacks and increase any damage reduction and energy resistance they possess to an amount equal to 1/2 (rounded down, minimum 1) your dao healer level.</li><li>Animus Reinforcement: The dao healer adds 1/2 their dao healer level (rounded down, minimum 1) to any damage or healing caused by the maneuver. If this damage or healing occurs over time, this bonus is only added once at the beginning of the effect. This augment costs two points of animus, and can only be applied once to a given maneuver.</li></ul><p>When the dao healer reaches 16th level they gain access to the following additional augmentation:</p><ul><li>Ravenous Yin Form: The dao healer heals damage equal to half the amount of damage dealt with the maneuver (choosing a single target if the maneuver strikes more than one). This augment costs three points of animus, and can only be applied once to a given maneuver.</li><li>Purifying Mudra: The dao healer or a target of their maneuver may make a saving throw against a single ongoing effect which is currently affecting them that they failed a saving throw against previously, using the effect's original save DC. On a success, the effect immediately ends. This augmentation costs 2 points of animus, and can be applied multiple times to the same maneuver, choosing a different ongoing effect each time.</li></ul><p>Qi Resurgence (Su): When a dao healer's power begins to wane and they find themselves without options, they can pause to center themselves, drawing the energy of the world around them in as they gain a moment of peace and calm. As a full-round action, a dao healer can spend one point of animus to grant themselves all their remaining withheld maneuvers, then immediately expend them. As there are no remaining maneuvers to be granted, a new set of maneuvers is granted to the dao healer at the end of their turn, as normal. When the dao healer does this, they and all allies within 30ft gain 1d4 temporary hit points for every remaining point of animus the dao healer possesses and a bonus on Fortitude saves equal to her medic initiation modifier for one round.</p><p>These temporary hit points last for one minute or until lost, and do not stack with temporary hit points gained from other sources (or from additional uses of Qi Resurgence). They may instead choose to reduce these temporary hit points by an amount up to the dao healer's initiation modifier to gain that number as additional healing or damage to their next initiated maneuver that is used before the end of their next turn.</p><p>If the dao healer had no uses of Prana Mudra remaining when they use this ability, they may expend 2 additional points of animus as part of using Qi Resurgence to regain 1 use of Prana Mudra.</p><p>Prana Mudra: A dao healer may utilize complex sutra formulas and hand seals to forcibly infuse their power into others to bolster their internal energies. At 1st level, a dao healer gains the ability to perform a prana mudra as a swift action. When she does, she can move up to her speed, so long as she ends her movement adjacent to an ally. The dao healer may roll their qigong dice and add their initiation modifier, healing that ally for a number of hit points equal to twice the total rolled. This increases to three times at 7th level and four times 14th level. In addition, she can apply the effects of one of their known medic's expertises to the affected ally, if applicable. The dao healer can also perform a prana mudra on themself; and need not move when doing so. A dao healer can use this ability three times per encounter at 1st level, plus one additional time per encounter at 4th level and every three levels thereafter.</p><p>Alternatively, the dao healer can take a full round action and two uses of their prana mudra to aid multiple allies at once. If they do so, they can move up to twice her speed; this movement ignores difficult terrain and does not provoke attacks of opportunity. Any ally that the dao healer is adjacent to at any point during this movement is healed for the dao healer's prana mudra amount. In addition, the dao healer can apply the normal number of medic's expertises for a dao healer of her level to each healed ally. Each ally can only benefit from the full-round use of prana mudra's healing once per use of the ability.</p><p>This ability replaces, but qualifies as triage, for the purpose of feats and abilities</p><p>Veilweaving: A dao healer gains a limited ability to shape the magical power known as akasha into powerful veils. At third level they choose a number of veils equal to their veilweaving modifier (minimum 2) + 2 from the Guru, Radiant, or Volur veil lists and they treat those selected veils as their veil list. They know and can shape any veil from this list, gaining knowledge of an additional veil from the above lists to add to their known list of veils at 5th level and every odd level thereafter.</p><p>The DC for a saving throw against a veil's abilities is 10 + the number of points of essence invested in the veil + the dao healer's veilweaving modifier. The dao healer can only shape a limited number of veils per day. They can shape one veil at 3rd level, and gain the ability to shape 1 additional veil each day at 7th level and every four levels thereafter (for a maximum of 5 veils shaped at 19th level).</p><p>Veils are constructs of pure magic and are suppressed while in the area of an antimagic field or similar phenomena. A dao healer must have a good night's rest and must meditate for one hour to prepare their veils for the day.</p><p>Essence Pool: At 3rd level the dao healer also gains access to their own personal pool of essence, which can be invested into veils and other receptacles to increase their power. They gain 2 points of essence at third level, increasing by an additional point at every odd level thereafter with a bonus point of essence at 4th level, and every 4 levels after that (for a maximum of 15 essence at level 20); the dao healer's character level, as noted in the Akasha and Magic Interactions section, determines the maximum quantity of essence they can invest in any single veil. As a swift action, they can reallocate their essence investments into their veils and receptacles every round.</p><p>Low Chakra Binding: At 5th level, the dao healer gains access to a low chakra bind. Each day when they shape their veils, they can choose whether they wish to bind veils to the Feet or Hands slot. At 8th level, they additionally can choose between the Head slot, and can choose two binds rather than one.</p><p>Greater Prana Mudra: At 6th level, the dao healer can apply the effect of two medic's expertises of her choice to any use of her prana mudra ability.</p><p>At 10th level, the dao healer may spend up to 3 animus as part of using their prana mudra ability to increase their qigong by 2d4 for each animus spent.</p><p>Finally, at 15th level the dao healer may apply the effect of a third medic's expertise to their prana mudra.</p><p>This ability replaces, but qualifies as Improved Triage, for the purpose of feats and abilities</p><p>Improved Essence Capacity: Constant exposure to surging energies has increased the dao healer's essence capacity. At 7th and 14th level the capacity for all of the dao healer's essence receptacles increases by 1.</p><p>Middle Chakra Binding: At 10th level, the dao healer gains access to a middle chakra bind. Each day when they shape their veils, they can choose whether they wish to bind veils to the Writs, Shoulders, or Headband slots. At 14th level, they choose two binds rather than one.</p><p>High Chakra Binding: At 17th level, the dao healer gains access to a high chakra bind. Each day when they shape their veils, they can choose whether they wish to bind veils to the Neck or Belt slot.</p><h4>Archetype List</h4>"
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Medic",
+        "pages": "2-7",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "class": "medic",
+    "classSource": {
+      "uuid": "Compendium.merritt-pow-library.classes.Item.FCxpQeYaVFzo27NR",
+      "name": "Medic"
+    },
+    "classSkills": [
+      "spellcraft"
+    ],
+    "features": [
+      {
+        "id": "85zfpDWXWk99UwLu",
+        "level": 1,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.8mVp5XJiYWRFSi2T",
+          "name": "Medic's Expertise",
+          "level": 1,
+          "pick": "06lTbyESlo4DAlcG"
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.d4iUapBcWbi9HL2s",
+          "name": "Qigong"
+        }
+      },
+      {
+        "id": "pGSNTkndl6fITtjH",
+        "level": 1,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.8mVp5XJiYWRFSi2T",
+          "name": "Medic's Expertise",
+          "level": 1,
+          "pick": "klH9g5eTR6fGEoVw"
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.oKQAHJuvznUKNkVI",
+          "name": "Defensive Qigong"
+        }
+      },
+      {
+        "id": "FC4Y6GjAsj9wH6E6",
+        "level": 1,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.QgUzvUOI0DwM6uIH",
+          "name": "Stances Known (Medic)",
+          "level": 1
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.PwOgdx5Y56yVVEKB",
+          "name": "Stances"
+        }
+      },
+      {
+        "id": "lW7Vs20y7MANAUvN",
+        "level": 1,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.Qu5oPYDHG1XUXAD7",
+          "name": "Maneuvers Readied (Medic)",
+          "level": 1
+        },
+        "gained": {
+          "uuid": "",
+          "name": ""
+        }
+      },
+      {
+        "id": "g3mmCPVGbCmQoteZ",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.vFU5lRNlD3ShCJLI",
+          "name": "Animus"
+        }
+      },
+      {
+        "id": "4F9cIJ22r7o7mz2M",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.E3mJwI84HaMVRIO0",
+          "name": "Qi Resurgence"
+        }
+      },
+      {
+        "id": "cCtlMzRW0yMhR2nf",
+        "level": 1,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.wdJqToEU9DJTtbg0",
+          "name": "Triage",
+          "level": 1
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.s1VBoyiVDEC8p2RL",
+          "name": "Prana Mudra"
+        }
+      },
+      {
+        "id": "0kX6sjGAcTc40xxD",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.rwUiHnt0f6CSz4NI",
+          "name": "Veilweaving"
+        }
+      },
+      {
+        "id": "wY8P5GO2zVwfqq3z",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.k1bpqCzqXTFpGhd9",
+          "name": "Improved Essence Capacity"
+        }
+      },
+      {
+        "id": "8VLsAMXGC2uAmaAI",
+        "level": 1,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.LOQfDEypBPtrzLHG",
+          "name": "Maneuvers (Medic)",
+          "level": 1
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.y9Iq4PcA5Uuw14kY",
+          "name": "Maneuvers (Dao Healer)"
+        }
+      },
+      {
+        "id": "3uVq8fqmH3bstPXu",
+        "level": 3,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.u9bAXnKgW4IW0XSW",
+          "name": "Essence Pool"
+        }
+      },
+      {
+        "id": "Q1HEdW5HANgSZ4jU",
+        "level": 5,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.apczOGG62XjTdRbX",
+          "name": "Low Chakra Binding"
+        }
+      },
+      {
+        "id": "bEoAZmC6CAzivmCa",
+        "level": 6,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.1CRXbkEsHtkHw3a6",
+          "name": "Improved Triage",
+          "level": 5
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.0IVQsRMWCk5NdvJG",
+          "name": "Greater Prana Mudra"
+        }
+      },
+      {
+        "id": "Kcwyb4hc4m1UxCYC",
+        "level": 10,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.SN9OK58RYTwezJY5",
+          "name": "Middle Chakra Binding"
+        }
+      },
+      {
+        "id": "ocjlQhWSebizcB6H",
+        "level": 17,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.ySpBMvR2EiCxDnDe",
+          "name": "High Chakra Binding"
+        }
+      }
+    ],
+    "statistics": {
+      "removed": {
+        "classSkills": [],
+        "weaponProf": [],
+        "armorProf": [
+          "med",
+          "shl"
+        ]
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "initiator": {
+        "animus": "mystic",
+        "access": "granted",
+        "level": {
+          "delta": {
+            "1": {
+              "maneuvers": {
+                "known": -2,
+                "readied": 0,
+                "stances": 0,
+                "granted": {
+                  "initial": 1,
+                  "total": 1
+                }
+              }
+            },
+            "2": {
+              "maneuvers": {
+                "known": 0,
+                "readied": -1,
+                "stances": -1,
+                "granted": {
+                  "initial": 0,
+                  "total": 0
+                }
+              }
+            },
+            "3": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0,
+                "granted": {
+                  "initial": 0,
+                  "total": 0
+                }
+              }
+            },
+            "4": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 1,
+                "granted": {
+                  "initial": 0,
+                  "total": 1
+                }
+              }
+            },
+            "5": {
+              "maneuvers": {
+                "known": -1,
+                "readied": -1,
+                "stances": -1,
+                "granted": {
+                  "initial": 0,
+                  "total": 0
+                }
+              }
+            },
+            "6": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0,
+                "granted": {
+                  "initial": 0,
+                  "total": 0
+                }
+              }
+            },
+            "7": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 1,
+                "granted": {
+                  "initial": 0,
+                  "total": 0
+                }
+              }
+            },
+            "8": {
+              "maneuvers": {
+                "known": 0,
+                "readied": -1,
+                "stances": 0,
+                "granted": {
+                  "initial": 0,
+                  "total": 1
+                }
+              }
+            },
+            "9": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": -1,
+                "granted": {
+                  "initial": 0,
+                  "total": 0
+                }
+              }
+            },
+            "10": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 0,
+                "granted": {
+                  "initial": 0,
+                  "total": 0
+                }
+              }
+            },
+            "11": {
+              "maneuvers": {
+                "known": 0,
+                "readied": -1,
+                "stances": 0,
+                "granted": {
+                  "initial": 0,
+                  "total": 0
+                }
+              }
+            },
+            "12": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0,
+                "granted": {
+                  "initial": 0,
+                  "total": 1
+                }
+              }
+            },
+            "13": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 1,
+                "granted": {
+                  "initial": 0,
+                  "total": 0
+                }
+              }
+            },
+            "14": {
+              "maneuvers": {
+                "known": 1,
+                "readied": -1,
+                "stances": 0,
+                "granted": {
+                  "initial": 0,
+                  "total": 0
+                }
+              }
+            },
+            "15": {
+              "maneuvers": {
+                "known": -1,
+                "readied": 1,
+                "stances": -1,
+                "granted": {
+                  "initial": 0,
+                  "total": 0
+                }
+              }
+            },
+            "16": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0,
+                "granted": {
+                  "initial": 0,
+                  "total": 1
+                }
+              }
+            },
+            "17": {
+              "maneuvers": {
+                "known": 0,
+                "readied": -1,
+                "stances": 0,
+                "granted": {
+                  "initial": 0,
+                  "total": 0
+                }
+              }
+            },
+            "18": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": -1,
+                "granted": {
+                  "initial": 0,
+                  "total": 0
+                }
+              }
+            },
+            "19": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0,
+                "granted": {
+                  "initial": 0,
+                  "total": 0
+                }
+              }
+            },
+            "20": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0,
+                "granted": {
+                  "initial": 0,
+                  "total": 1
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

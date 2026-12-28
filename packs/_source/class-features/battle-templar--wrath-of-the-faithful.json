@@ -1,0 +1,65 @@
+{
+  "_id": "4cR3reNt8R8kxFHo",
+  "_key": "!items!4cR3reNt8R8kxFHo",
+  "name": "Wrath of the Faithful",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "RoWyA6lRaJ8NpQKR",
+  "sort": 709000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 7th level, the power of his faith fuses with the martial temper that brews within the battle templar, and when he casts his mighty divine spells, they inspire him to battle. When the battle templar casts a divine spell, the next martial strike he initiates within one minute of casting gains a morale bonus to damage rolls equal to the level of the spell cast.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Battle Templar"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "139-141",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "wrathOfTheFaithful"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Battle_Templar",
+      "attackOptions": {
+        "cast": {
+          "always": true,
+          "quiet": true,
+          "spells": true,
+          "any": true,
+          "spellKinds": [
+            "divine"
+          ],
+          "selfBuffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.t4scLTInRgPZYLZd",
+              "level": "max(1, @spellLevel)"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

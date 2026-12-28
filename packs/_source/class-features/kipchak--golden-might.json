@@ -1,0 +1,45 @@
+{
+  "_id": "DIvsARd5Xf2KCjWE",
+  "_key": "!items!DIvsARd5Xf2KCjWE",
+  "name": "Golden Might",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "VQr0PZe01RNKsgvJ",
+  "sort": 103000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>The kipchak gains bonus feats at 1st, 4th, and 7th level. They gain the following feats in the following order: Sunrise, High Noon, and Sunset. They ignore all the prerequisites of these feats. If the kipchak already has one of these feats, they gain the next feat in the order and they may gain a bonus akashic feat or combat feat at 7th level. They must meet the prerequisite of this bonus feat.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Kipchak"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Apocryphal Disciplines — Intoxicating Petal",
+        "pages": "15-17",
+        "publisher": "Studio M—"
+      }
+    ],
+    "changes": {
+      "b09mYxdD": {
+        "_id": "b09mYxdD",
+        "formula": "1 + gte(@class.unlevel, 4) + gte(@class.unlevel, 7)",
+        "target": "bonusFeats",
+        "type": "untyped"
+      }
+    },
+    "tag": "goldenMight"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Kipchak"
+    }
+  }
+}

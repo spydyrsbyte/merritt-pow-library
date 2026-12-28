@@ -1,0 +1,132 @@
+{
+  "_id": "X8Lx5LOB9a1t8BY0",
+  "_key": "!items!X8Lx5LOB9a1t8BY0",
+  "name": "Shatter Resistance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "LQ3e0BGYAyYJO70w",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "elemental-flux",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Elemental Flux (Boost)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Elemental Flux maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> 1 round</p>\n<hr>\n<p>You know that the might of the elements can overwhelm any defense. After initiating this boost, all attacks you make for one round ignore energy resistance of your targets, and creatures with an energy immunity still take half damage, rather than no damage. In addition, all of your attacks deal an additional 4d6 points of damage of your active element's associated energy type for the same duration.</p>\n<p><strong>Animus augmentation:</strong> You may spend two points of animus to lower the spell resistance possessed by those damaged by your attacks by 10 for the duration of this boost.</p>",
+      "summary": "Your attacks deal +4d6 energy damage for one round. In addition, you ignore energy resistance for one round, and creatures immune to energy damage take half damage, rather than none. You can augment to also reduce the spell resistance of creatures struck."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "120-121",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 2,
+      "maxPoints": "2",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "wVvypdLbQbX0gdmC": {
+        "_id": "wVvypdLbQbX0gdmC",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "jjd5RP9t": {
+        "name": "Shatter Resistance, 1 round",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Shatter Resistance",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "WlwjURlb": {
+                  "weaponOnly": true,
+                  "always": true,
+                  "dice": {
+                    "count": "4",
+                    "size": "6"
+                  },
+                  "damageTypes": [
+                    "activeElement"
+                  ],
+                  "note": "ignores energy resistance; immune creatures take half damage",
+                  "label": "Shatter Resistance"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Shatter_Resistance"
+    }
+  }
+}

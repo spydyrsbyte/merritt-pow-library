@@ -1,0 +1,70 @@
+{
+  "_id": "T1WPCxVfVfyOMn8c",
+  "_key": "!items!T1WPCxVfVfyOMn8c",
+  "name": "Easing Intercession",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "nstySrj5J6Qd9QHH",
+  "sort": 6044000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The zealot's counters deter further fighting. Starting at 8th level, the zealot can augment his counters in one or more of the following ways:</p><ul><li>For every 2 additional power points the zealot spends, he can allow one creature within 30 feet to attempt a new saving throw against an effect on them, even if they have already failed the initial save and would not normally be granted another. Poison and disease effects that can worsen on a failed saving throw do not count this saving throw as a failure when determining such effects if it is unsuccessful. A creature can only benefit from this ability once in regard to any individual effect.</li><li>If the zealot spends 3 additional power points, the creature whose attack or effect he successfully countered must attempt a saving throw against the counter's DC or be unable to attack the zealot or his allies for 1 round.</li></ul>"
+    },
+    "tag": "easingIntercession",
+    "tags": [
+      "Mission"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "attackOptions": {
+        "save": {
+          "label": "Easing Intercession: new saving throws (2 points each)",
+          "any": true,
+          "maneuver": "counter",
+          "own": true,
+          "amount": "floor((1 + floor(@initiator / 4)) / 2)",
+          "spend": {
+            "tag": "powerPoints",
+            "each": 2
+          },
+          "note": "@amount creature(s) within 30 feet can save again"
+        },
+        "deter": {
+          "label": "Easing Intercession: deter",
+          "any": true,
+          "maneuver": "counter",
+          "own": true,
+          "spend": {
+            "tag": "powerPoints",
+            "cost": 3
+          },
+          "note": "the countered creature saves against the counter's DC or cannot attack you or your allies for 1 round"
+        }
+      }
+    }
+  }
+}

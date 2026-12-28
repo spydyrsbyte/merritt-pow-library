@@ -1,0 +1,119 @@
+{
+  "_id": "NVOv2lQlwNTrQ5ue",
+  "_key": "!items!NVOv2lQlwNTrQ5ue",
+  "name": "Reduced Size III",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "X96OD09ELoWLiaVp",
+  "sort": 6089000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "actions": {
+      "uFgWB3m1Fe3nFzTF": {
+        "_id": "uFgWB3m1Fe3nFzTF",
+        "name": "Shrink",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "eALl8QGu25AuXYSa": {
+        "_id": "eALl8QGu25AuXYSa",
+        "name": "Return to Normal Size",
+        "sort": 100000,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "ZVG5RYmF": {
+        "_id": "ZVG5RYmF",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The parasite's size category decreases by 1, granting them a +2 size bonus to dexterity and a -2 size penalty to strength. They can suppress or reactivate this mutation as a standard action. If a parasite selects this mutation a second time, their size category can instead decrease by 2, increasing the dexterity bonus to +4 and the strength penalty to -4. If a parasite selects this mutation a third time, their size category can instead decrease by 3, the dexterity bonus increasing to +6 and the strength penalty increasing to -6. A parasite must be at least 4th level to select this mutation the first time, 8th level to select it a second, and 12th level to select it a third. If the parasite has somehow altered their size through another mutation (such as Face Changer), this change in size does not stack with any size changes as part of other mutations.</p>"
+    },
+    "tag": "reducedSizeIii",
+    "tags": [
+      "Mutation"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "uFgWB3m1Fe3nFzTF": {
+          "replaces": [
+            "Compendium.merritt-pow-library.class-features.Item.mBU4jxRxWzMXfHaP",
+            "Compendium.merritt-pow-library.class-features.Item.QS48wEeOAiLLqAVp",
+            "Compendium.merritt-pow-library.class-features.Item.S3LqzQcw2MAq2ttz"
+          ],
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.S3LqzQcw2MAq2ttz"
+            }
+          ],
+          "group": {
+            "name": "parasiteSize"
+          }
+        },
+        "eALl8QGu25AuXYSa": {
+          "replaces": [
+            "Compendium.merritt-pow-library.class-features.Item.mBU4jxRxWzMXfHaP",
+            "Compendium.merritt-pow-library.class-features.Item.QS48wEeOAiLLqAVp",
+            "Compendium.merritt-pow-library.class-features.Item.S3LqzQcw2MAq2ttz"
+          ]
+        }
+      }
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 12,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.class-features.Item.3C9euLhVUyQBMoWR"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

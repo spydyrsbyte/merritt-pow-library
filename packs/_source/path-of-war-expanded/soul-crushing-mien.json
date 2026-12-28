@@ -1,0 +1,173 @@
+{
+  "_id": "vbQsDUdGZFXCBGc6",
+  "_key": "!items!vbQsDUdGZFXCBGc6",
+  "name": "Soul-Crushing Mien",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "tJX3JozhJy3RlEeE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "sleeping-goddess",
+    "level": 7,
+    "prerequisite": 3,
+    "descriptors": [
+      "Mind-affecting"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sleeping Goddess (Counter) [Mind-affecting]</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Three Sleeping Goddess maneuvers</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal (see text)</p>\n<p><strong>Target</strong> You (see text)</p>\n<p><strong>Duration</strong> 1 round</p>\n<hr>\n<p>Your resolution proves dangerous, and able to damage minds that even slightly contact your own. You can initiate this maneuver when you are targeted or otherwise affected by an effect that requires a Will save. You gain a +4 bonus on that saving throw, and if you succeed, the originator of the effect becomes stunned for one round.</p>\n<p><strong>Augment:</strong> You can augment this maneuver in one or more of the following ways:</p>\n<ul><li>For every 2 power points you spend, the bonus on your Will save increases by +1.</li><li>If you expend your psionic focus while initiating this counter, the originator of the effect is dazed for one round if you succeed on your Will save, rather than stunned. The creature still drops held items, takes a –2 penalty to its AC, and loses its Dexterity bonus to its AC (if any) as if it were stunned.</li></ul>",
+      "summary": "Gain a +4 bonus on a Will save, and possibly stun the effect's originator."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "163",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "fCL1sZOEnSZUxVEx": {
+        "_id": "fCL1sZOEnSZUxVEx",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You (see text)"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "RVAcLTcL": {
+        "name": "Soul-Crushing Mien, this turn",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Soul-Crushing Mien",
+          "img": "icons/skills/melee/shield-block-gray-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "turn",
+              "end": "turnEnd"
+            },
+            "changes": {
+              "IxghRv07": {
+                "_id": "IxghRv07",
+                "formula": "4",
+                "target": "will",
+                "type": "untyped"
+              }
+            }
+          },
+          "flags": {}
+        }
+      },
+      "ybzeAYa4": {
+        "name": "Stunned, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Stunned (Soul-Crushing Mien)",
+          "img": "icons/skills/melee/shield-block-gray-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "stunned"
+            ]
+          },
+          "flags": {}
+        }
+      },
+      "dpHF1MlP": {
+        "name": "Dazed, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Dazed (Soul-Crushing Mien)",
+          "img": "icons/skills/melee/shield-block-gray-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "dazed"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Soul-Crushing_Mien"
+    }
+  }
+}

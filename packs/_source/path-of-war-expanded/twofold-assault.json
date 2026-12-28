@@ -1,0 +1,85 @@
+{
+  "_id": "FMcbYFqQLPQUcn3j",
+  "_key": "!items!FMcbYFqQLPQUcn3j",
+  "name": "Twofold Assault",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "tJX3JozhJy3RlEeE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "sleeping-goddess",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sleeping Goddess (Strike)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>You assault your opponent's mind and body at the same instant, overwhelming them utterly with a single blow. Make a melee attack. If it hits, it deals weapon damage as normal plus an additional 1d6 points of damage, and you can make a combat maneuver attempt against the target as a free action. This combat maneuver attempt does not provoke an attack of opportunity, and you use an Autohypnosis check in place of your combat maneuver check.</p>\n<p><strong>Augment:</strong> You can augment this maneuver in one or more of the following ways:</p>\n<ul><li>For every power point you spend, this strike deals an additional 1d6 points of damage.</li><li>If you expend your psionic focus while initiating this strike, you can make a second combat maneuver attempt against the target as a free action, using an Autohypnosis check in place of your combat maneuver check.</li></ul>",
+      "summary": "Your attack deals +1d6 damage and you may attempt a combat maneuver, using an Autohypnosis check in place of your combat maneuver check."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "157",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "1d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "74ag33hk": {
+        "text": "Free combat maneuver: @Skill[aut] against the CMD.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Twofold_Assault",
+      "attackOptions": {
+        "dIp3y3Cl": {
+          "any": true,
+          "label": "Power points",
+          "amount": "@initiator",
+          "dice": {
+            "count": "(@amount)",
+            "size": "6"
+          },
+          "dc": "floor(@amount/2)"
+        }
+      }
+    }
+  }
+}

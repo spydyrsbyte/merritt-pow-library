@@ -1,0 +1,125 @@
+{
+  "_id": "b15FsD09ddXM8pQE",
+  "_key": "!items!b15FsD09ddXM8pQE",
+  "name": "Conviction",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "0QoyAFa4DkfkzCm7",
+  "sort": 208000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>In addition to his purpose and plans, a zealot champions minor beliefs and practices. At 2nd level and every four levels thereafter, a zealot gains a conviction from the following list. Unless otherwise noted, a zealot cannot select an individual conviction more than once. Some convictions can only be taken if the zealot meets certain prerequisites first, as noted in the individual conviction's description.</p>\n<p>Zealot Conviction</p>"
+    },
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Zealot"
+    },
+    "merritt-qol": {
+      "picks": [
+        {
+          "id": "Ub7ZiG2RlZanNYxc",
+          "level": 2,
+          "name": "Conviction",
+          "filters": {
+            "tag": [
+              "Conviction"
+            ],
+            "class": [
+              "Zealot"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "LcVlptjGL5F2wEix",
+          "level": 6,
+          "name": "Conviction",
+          "filters": {
+            "tag": [
+              "Conviction"
+            ],
+            "class": [
+              "Zealot"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "2jmIEc2rLxYNLwLC",
+          "level": 10,
+          "name": "Conviction",
+          "filters": {
+            "tag": [
+              "Conviction"
+            ],
+            "class": [
+              "Zealot"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "6ONrQUrknequyExl",
+          "level": 14,
+          "name": "Conviction",
+          "filters": {
+            "tag": [
+              "Conviction"
+            ],
+            "class": [
+              "Zealot"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "GivVQLKOVCfc2edK",
+          "level": 18,
+          "name": "Conviction",
+          "filters": {
+            "tag": [
+              "Conviction"
+            ],
+            "class": [
+              "Zealot"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

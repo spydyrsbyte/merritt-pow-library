@@ -1,0 +1,50 @@
+{
+  "_id": "QMnjAvvQOj6nwIDV",
+  "_key": "!items!QMnjAvvQOj6nwIDV",
+  "name": "Altered Clothes",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Zyiy3QcxumEX7dNr",
+  "sort": 6010000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "cG7ZkovK": {
+        "_id": "cG7ZkovK",
+        "formula": "@item.dFlags.blf",
+        "target": "skill.bluff",
+        "type": "circumstance"
+      },
+      "f5GiTuVl": {
+        "_id": "f5GiTuVl",
+        "formula": "@item.dFlags.dis",
+        "target": "skill.disguise",
+        "type": "circumstance"
+      },
+      "klXSARAQ": {
+        "_id": "klXSARAQ",
+        "formula": "@item.dFlags.dip",
+        "target": "skill.diplomacy",
+        "type": "circumstance"
+      },
+      "Ob3PVhk8": {
+        "_id": "Ob3PVhk8",
+        "formula": "@item.dFlags.int",
+        "target": "skill.intimidate",
+        "type": "circumstance"
+      }
+    },
+    "tag": "alteredClothesBuff",
+    "description": {
+      "value": "<p>Clothes altered by a rajah's servants.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,52 @@
+{
+  "_id": "LGDg2c5QCX3pkbyO",
+  "_key": "!items!LGDg2c5QCX3pkbyO",
+  "name": "Thick Skin III (Chaotic)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "X96OD09ELoWLiaVp",
+  "sort": 6115000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "contextNotes": {
+      "EIo1PmvaHzZu8fC6": {
+        "target": "ac",
+        "text": "Damage reduction from Thick Skin also needs chaotic weapons to be overcome."
+      }
+    },
+    "description": {
+      "value": "<p>The parasite gains damage reduction equal to 1/2 their parasite level. This damage reduction is overcome by either bludgeoning, piercing, or slashing damage. This choice is made when this mutation is gained and cannot be changed. This mutation may be selected a second time once the parasite reaches 6th level. The damage reduction evolves to include either cold iron or silver (or another weapon material that is somewhat common in the setting, if the DM allows it). Weapons must include both the original damage type and the material type to overcome the parasite's damage reduction. This mutation may be selected a third time at 12th level. The parasite can choose to either add an alignment component to their damage reduction (good, evil, chaotic, lawful, or neutral), or double their damage reduction. If they choose an alignment, a weapon must have the correct damage type, material, and alignment to overcome their damage reduction.</p>"
+    },
+    "tag": "thickSkinIiiChaotic",
+    "tags": [
+      "Mutation"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 12,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

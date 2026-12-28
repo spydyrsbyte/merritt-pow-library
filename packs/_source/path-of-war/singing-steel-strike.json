@@ -1,0 +1,121 @@
+{
+  "_id": "UXyIU3Hhc9bZHBLv",
+  "_key": "!items!UXyIU3Hhc9bZHBLv",
+  "name": "Singing Steel Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "kWPKj6e88jo0cqTB",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "broken-blade",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Broken Blade (Strike)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Broken Blade maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> 1d4 rounds</p>\n<p><strong>Saving Throw</strong> Fortitude partial</p>\n<hr>\n<p>With a powerful strike to the head of the target, the disciple's fist hits as hard as meteoric iron and sets the jaw of the target loose and rings the proverbial bell of the unfortunate who was unlucky to face him. The initiator makes a melee attack against the target creature, and if successful, he inflicts an additional 8d6 points of damage and this forces the target to make a Fortitude save (DC 16 + initiation modifier) or be deafened and silenced for 1d4 rounds. If the target makes the save, then the target is only deafened for one round.</p>",
+      "summary": "Attack inflicts an additional 8d6 points of damage and on a failed save, deafens target and renders them unable to speak for 1d4 rounds."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "61",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "8d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "fort",
+        "dc": "",
+        "description": "reduces to deafened for 1 round"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "caUOCWDT": {
+        "name": "Deafened and silenced",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Deafened and silenced",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1d4",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Cannot speak.</p>"
+            },
+            "conditions": [
+              "deaf"
+            ]
+          },
+          "flags": {}
+        }
+      },
+      "dlh7dYyu": {
+        "name": "Deafened, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Deafened (Singing Steel Strike)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "deaf"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Singing_Steel_Strike"
+    }
+  }
+}

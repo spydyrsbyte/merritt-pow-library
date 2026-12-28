@@ -1,0 +1,46 @@
+{
+  "_id": "buPTFNFxahx3yYeg",
+  "_key": "!items!buPTFNFxahx3yYeg",
+  "name": "Eldritch Smite (Cold)",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FqozexpMaXYlMZUD",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "tag": "eldritchSmiteColdBuff",
+    "description": {
+      "value": "<p>Extra damage from a burned spell.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "attackOptions": {
+        "smite": {
+          "always": true,
+          "quiet": true,
+          "types": [
+            "mwak",
+            "rwak"
+          ],
+          "dice": {
+            "count": "@item.level",
+            "size": "6"
+          },
+          "damageTypes": [
+            "cold"
+          ]
+        }
+      }
+    }
+  }
+}

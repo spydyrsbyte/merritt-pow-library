@@ -1,0 +1,163 @@
+{
+  "_id": "HwmT54chuAYzAr1H",
+  "_key": "!items!HwmT54chuAYzAr1H",
+  "name": "Warlord's Gambit",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U0EWqhojOpVLboqG",
+  "sort": 103000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At his core, the warlord is a warrior who relies on both skill and daring; without this he is but any other combatant. By setting himself to danger, does his true skill shine, or so the motto of the warlord goes. At 1st level, a warlord selects two gambits from the gambits available to warlords. At 4th level and every four levels thereafter, a warlord selects an additional gambit to learn. Any gambit that would normally use the warlord's Charisma modifier to determine its effects instead uses his warlord initiation modifier, if it is a different ability. These gambits allow the warlord to recover maneuvers. Due to their reliance on the stresses of combat to bring out the best of the warlord, gambits cannot be used outside combat.</p>\n<p>A gambit has two aspects: a <em>risk</em> and a <em>reward</em>. A gambit's <em>risk</em> describes an action the warlord must take in order to play the gambit. The warlord begin a gambit as a swift action, then performs the gambit's <em>risk</em> action. He may add half his warlord initiation modifier as a luck bonus on any d20 rolls made while performing this action (such as the Acrobatics check of an acrobatic gambit, or the attack roll of a brave gambit). The warlord only gets this bonus if he spent the swift or immediate action required to begin the gambit; if taking the actions normally, he gains no additional benefits. If the warlord initiates a maneuver as part of a gambit, he cannot recover that maneuver when the gambit is completed (even if it's his only expended maneuver).</p>\n<p>If the warlord succeeds at his gambit's <em>risk</em>, he recovers a number of expended maneuvers equal to his warlord initiation modifier (minimum 2) and gains the <em>reward</em> listed in the gambit's description. Allies who would gain a benefit from the gambit's <em>reward</em> must be within 60 feet of the warlord and able to see him perform the gambit's <em>risk</em>. If the warlord fails his gambit (such as missing the charge attack of a brave gambit, or failing the saving throw of an unbreakable gambit), he suffers the gambit's <em>rake</em>, recovering only a single expended maneuver and taking a –2 penalty on all d20 rolls for one round.</p>\n<p>Warlord Gambit</p>"
+    },
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Warlord"
+    },
+    "merritt-qol": {
+      "picks": [
+        {
+          "id": "k0zXrwxEHMiloMjj",
+          "level": 1,
+          "name": "Warlord's Gambit",
+          "filters": {
+            "tag": [
+              "Gambit"
+            ],
+            "class": [
+              "Warlord"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "Gb2BA0esebwF2gxJ",
+          "level": 1,
+          "name": "Warlord's Gambit",
+          "filters": {
+            "tag": [
+              "Gambit"
+            ],
+            "class": [
+              "Warlord"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "GfNBTJlH0ZttFgOa",
+          "level": 4,
+          "name": "Warlord's Gambit",
+          "filters": {
+            "tag": [
+              "Gambit"
+            ],
+            "class": [
+              "Warlord"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "1SgqFCUvhmNVrIPE",
+          "level": 8,
+          "name": "Warlord's Gambit",
+          "filters": {
+            "tag": [
+              "Gambit"
+            ],
+            "class": [
+              "Warlord"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "Pd2CrHqIjlE69NCE",
+          "level": 12,
+          "name": "Warlord's Gambit",
+          "filters": {
+            "tag": [
+              "Gambit"
+            ],
+            "class": [
+              "Warlord"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "KuHgF7h4GE7RRoPN",
+          "level": 16,
+          "name": "Warlord's Gambit",
+          "filters": {
+            "tag": [
+              "Gambit"
+            ],
+            "class": [
+              "Warlord"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "HEmZDcnKgLneHkdN",
+          "level": 20,
+          "name": "Warlord's Gambit",
+          "filters": {
+            "tag": [
+              "Gambit"
+            ],
+            "class": [
+              "Warlord"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

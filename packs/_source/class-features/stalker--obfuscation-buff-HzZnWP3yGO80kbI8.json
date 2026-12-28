@@ -1,0 +1,32 @@
+{
+  "_id": "HzZnWP3yGO80kbI8",
+  "_key": "!items!HzZnWP3yGO80kbI8",
+  "name": "Obfuscation",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U9qxHGiBL6aGnHAq",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "minute",
+      "value": "1",
+      "end": "initiative"
+    },
+    "contextNotes": {
+      "abF1VqCoWP9qjgrD": {
+        "target": "skill.stealth",
+        "text": "Ignored by creatures that failed the Will save, while unarmed and moving at half speed."
+      }
+    },
+    "tag": "obfuscationBuff",
+    "description": {
+      "value": "<p>Others ignore the stalker's presence as with <em>cloud mind</em>, as long as the stalker holds no weapon and moves at half speed.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

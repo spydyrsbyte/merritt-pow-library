@@ -1,0 +1,90 @@
+{
+  "_id": "LWjuD8z2uCnkCb8X",
+  "_key": "!items!LWjuD8z2uCnkCb8X",
+  "name": "Direct the Pride",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "1EVrH0JljGO6tpWJ",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "golden-lion",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Golden Lion (Boost)</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> 1 Golden Lion maneuver</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Adjacent ally</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>Cooperation and teamwork form the backbone of tactical warfare, and through his knowledge of all of these things, the Golden Lion disciple may help direct the actions of his ally to greater effectiveness. As a swift action, the initiator targets an adjacent ally who has not yet acted this turn. That initiator may now act immediately following the Golden Lion disciple's action as if his initiative result was one lower than the disciple. The following round, the target of this boost returns to his previous initiative result.</p>",
+      "summary": "Target adjacent ally who has not acted this turn, move his initiative directly after yours for this turn, the following turn he returns to his former initiative."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "66",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "G79FN0s0D1TZHE4a": {
+        "_id": "G79FN0s0D1TZHE4a",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "spec"
+        },
+        "target": {
+          "value": "One creature"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Direct_the_Pride"
+    }
+  }
+}

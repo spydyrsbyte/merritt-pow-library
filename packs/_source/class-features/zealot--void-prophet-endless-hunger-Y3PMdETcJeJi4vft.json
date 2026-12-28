@@ -1,0 +1,64 @@
+{
+  "_id": "Y3PMdETcJeJi4vft",
+  "_key": "!items!Y3PMdETcJeJi4vft",
+  "name": "Endless Hunger",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Ycpy5Uh4mFORBh5V",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "D6q4FLtDaewtMZiY": {
+        "_id": "D6q4FLtDaewtMZiY",
+        "name": "Endless Hunger",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "actionType": "save",
+        "save": {
+          "type": "will",
+          "dc": "10 + @initiation",
+          "description": "plus the strike's level"
+        }
+      }
+    },
+    "tag": "endlessHunger",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 3rd level, the void prophet may attempt to add a creature who fails its saving throw against one of her strikes to her collective; if the strike does not normally allow a save, the creature must instead succeed at a Will save (DC 10 + the strike's level + the void prophet's initiation modifier) to avoid being added to the void prophet's collective. This is a free action that is part of the strike in question. If successful, the void prophet may not recover the strike that provoked this ability, though she may still recover 1 other maneuver as normal. The void prophet can only use this ability with strikes that allow a saving throw.</p><p><em>This ability replaces commitment.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

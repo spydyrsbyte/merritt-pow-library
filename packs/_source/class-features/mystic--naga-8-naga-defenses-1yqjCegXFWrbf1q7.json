@@ -1,0 +1,66 @@
+{
+  "_id": "1yqjCegXFWrbf1q7",
+  "_key": "!items!1yqjCegXFWrbf1q7",
+  "name": "Naga Defenses",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5158000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 8th level, when entering a bloodrage, you gain a +2 enhancement bonus to your natural armor bonus and a +4 bonus on saves against poison.</p>\n<p>At 16th level, the bonus to your natural armor increases to +4 and the bonus on saves against poison increases to +8.</p>\n<p>At 20th level, the bonus to your natural armor increases to +6, and you gain immunity to poison.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "changes": {
+      "QXLVbbDn": {
+        "_id": "QXLVbbDn",
+        "formula": "2 + 2 * gte(@class.unlevel, 16) + 2 * gte(@class.unlevel, 20)",
+        "target": "nac",
+        "type": "enh"
+      }
+    },
+    "contextNotes": {
+      "Cahf8Jt19q1evExK": {
+        "target": "fort",
+        "text": "+[[ifelse(gte(@class.unlevel, 16), 8, 4)]] against poison; immune from 20th level."
+      }
+    },
+    "tags": [
+      "8th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.Jm8cQVN9pqREDw1D"
+        ],
+        "not": []
+      }
+    }
+  }
+}

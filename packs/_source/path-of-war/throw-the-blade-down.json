@@ -1,0 +1,119 @@
+{
+  "_id": "sGRgu1yCtN1mTGBe",
+  "_key": "!items!sGRgu1yCtN1mTGBe",
+  "name": "Throw the Blade Down",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "kWPKj6e88jo0cqTB",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "broken-blade",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Broken Blade (Counter)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Broken Blade maneuvers</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> One melee attack</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Instant</p>\n<p><strong>Saving Throw</strong> Reflex partial</p>\n<hr>\n<p>With a nimble sidestep and sweeping kick, the disciple of the Broken Blade both avoids an attack and uses his attack's momentum to hurl him at the ground to land prone at his feet and at his fading mercy. The initiator makes an opposed Acrobatics check against the target's attack roll. If successful the initiator makes an immediate 5-ft. step to an adjacent square and the attacker moves 5-ft. to occupy his former square and the attacker must make a Reflex save (DC 15 + initiation modifier) to resist falling prone. The initiator may not use this counter on targets that are more than one size category larger than he is and neither 5-ft step provokes an attack of opportunity.</p>",
+      "summary": "Make an opposed Acrobatics check against target's attack roll, if successful, make a 5-ft. step and throw opponent to the ground in your previous space to land prone."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "60",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "o46J8O2oMs4t3GFh": {
+        "_id": "o46J8O2oMs4t3GFh",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "save",
+        "range": {
+          "units": "melee"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "save": {
+          "type": "ref",
+          "dc": "@initiator.dc",
+          "description": "negates prone"
+        }
+      }
+    },
+    "check": {
+      "skill": "acrobatics",
+      "bonus": ""
+    },
+    "effects": {
+      "VsN6yOxS": {
+        "name": "Prone",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Prone (Throw the Blade Down)",
+          "img": "icons/skills/melee/shield-block-gray-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "conditions": [
+              "prone"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Throw_the_Blade_Down"
+    }
+  }
+}

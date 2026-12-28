@@ -1,0 +1,148 @@
+{
+  "_id": "BDsOVKRZtxBYTu3G",
+  "_key": "!items!BDsOVKRZtxBYTu3G",
+  "name": "Fate's Rail Gun",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "YDJlZSE7HncZnmpV",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "sagitta-stellaris",
+    "level": 7,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sagitta Stellaris (Strike)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Three Sagitta Stellaris maneuvers</p>\n<p><strong>Initiation Action</strong> 1 full-round action</p>\n<p><strong>Range</strong> Ranged attack</p>\n<p><strong>Target</strong> One creature (see text)</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>Every journey on the rail of fate has an end. You rewrite an enemy's destiny to make that end happen now. Make a single ranged attack. You do not need to see a target or have line of effect to it, and the attack ignores miss chances. Your ranged attack automatically blasts a hole the size of the projectile through any intervening object or barrier with hardness less than 50 without stopping. All creatures except you and the target within 10 ft. of the path of the attack must make a Reflex save (DC 17 + your initiation modifier) or be pushed 15 feet away from it, and fall prone if not airborne. If they are directly within the line of fire, they instead take 10d6 damage on a failed save, and half on a success. All unattended large or smaller objects in range are pushed automatically.</p>\n<p>If the attack hits the main target, they take damage as normal plus an additional 14d6 points of damage, and must make three Fortitude saves in a row (DC 17 + your initiation modifier, affects objects), automatically passing the remaining saves once they succeed on any. If they fail one save, they are stunned for 1 round. If they fail two saves, they are stunned and paralyzed for 1 round. If they fail all three, they explode and die. The third fortitude save is a death effect.</p>",
+      "summary": "You charge a single shot with the destiny of your foe’s death."
+    },
+    "sources": [
+      {
+        "title": "Legendary Classes: Sagitta Stellaris",
+        "pages": "15",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "strike": {
+      "weapon": "ranged",
+      "attackBonus": "",
+      "damage": "14d6",
+      "damageTypes": [],
+      "activation": "full",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "fort",
+        "dc": "",
+        "description": "three saves in a row: stunned; stunned and paralyzed; death"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "D1FGnm5s": {
+        "name": "Stunned, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Stunned (Fate's Rail Gun)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "stunned"
+            ]
+          },
+          "flags": {}
+        }
+      },
+      "y4IpJTR0": {
+        "name": "Stunned and Paralyzed, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Stunned and Paralyzed (Fate's Rail Gun)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "stunned",
+              "paralyzed"
+            ]
+          },
+          "flags": {}
+        }
+      },
+      "6Yx5tFNp": {
+        "name": "Prone",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Prone (Fate's Rail Gun)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "conditions": [
+              "prone"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "Oth2xb2V": {
+        "text": "Ignores miss chances. In the line of fire: @Damage[10d6]{10d6 damage}, @Save[ref;dc=@initiator.dc] half; within 10 ft. pushed 15 ft. and prone.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Fate's_Rail_Gun"
+    }
+  }
+}

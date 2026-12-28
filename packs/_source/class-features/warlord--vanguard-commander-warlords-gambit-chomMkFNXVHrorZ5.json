@@ -1,0 +1,44 @@
+{
+  "_id": "chomMkFNXVHrorZ5",
+  "_key": "!items!chomMkFNXVHrorZ5",
+  "name": "Warlord's Gambit (Vanguard Commander)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "yNA5YwgTOH906MQo",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "warlordsGambit",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The vanguard commander gains access to a new gambit, the Guardian's Gambit, and gains this as one of his two initial gambits known.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

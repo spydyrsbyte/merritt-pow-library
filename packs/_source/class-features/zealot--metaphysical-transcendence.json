@@ -1,0 +1,42 @@
+{
+  "_id": "CsUkMwFgmwYhoSPE",
+  "_key": "!items!CsUkMwFgmwYhoSPE",
+  "name": "Metaphysical Transcendence",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "0QoyAFa4DkfkzCm7",
+  "sort": 1617000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 16th level, the zealot breaks the limitations between ideals and existence; as a word lasts beyond the life the one who spoke it, so the zealot and his allies persist beyond their own mortality. As long as their visions are still carried out, the zealot and his collective can not truly be destroyed. When a member of his collective dies, the creature's soul merges with his collective for up to one day per zealot level. During this time, it can be affected by Psionic Revivify, raise dead and similar abilities as if it died within 1 round, without need for the creature's corpse. The creature still counts towards the maximum number of creatures in his collective while merged. If the zealot dies, the creature's soul departs, killing it.</p>\n<p>At 20th level, when the zealot dies, he can choose to merge with his own collective. While he is merged with his collective, his collective continues to function and he can continue to use the Aid Another action, add creatures to his collective, remove creatures from his collective, and merge souls with his collective. Only if all other members of the zealot's collective die does the zealot die.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Zealot"
+    }
+  }
+}

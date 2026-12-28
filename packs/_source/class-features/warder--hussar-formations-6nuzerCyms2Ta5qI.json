@@ -1,0 +1,128 @@
+{
+  "_id": "6nuzerCyms2Ta5qI",
+  "_key": "!items!6nuzerCyms2Ta5qI",
+  "name": "Formations",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "rEBRsUg2KNLZcy3A",
+  "sort": 6011000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "HMbavv1WdRqlG3aD": {
+        "_id": "HMbavv1WdRqlG3aD",
+        "name": "Formations",
+        "sort": 0,
+        "activation": {
+          "type": "move"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "tag": "formations",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>As the hussar levels, he learns a number of formations that assist both himself and his allies. Adopting a formation is a move action for the hussar, and allies within range of someone in the formation can enter the formation as a free action. Formations have a limited range, as noted in the formation's description. In order for a hussar's ally to participate in a formation and gain its benefits, they must start their turn within range of another ally who is participating in the formation. Allies participating in a formation do not necessarily have to be within range of the hussar; they merely must be within range of another ally within the formation. A hussar may only have one formation active at a time, and if the hussar leaves a formation, all allies in the formation also leave that formation. A creature can only gain the benefits of one formation at any given time. The hussar selects one formation from the following list to learn at 5th, 8th, 11th, 14th, and 17th levels:</p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "picks": [
+        {
+          "id": "YpWdleLMcnTNJtFI",
+          "level": 5,
+          "name": "Formation",
+          "filters": {
+            "tag": [
+              "Formation"
+            ],
+            "class": [
+              "Warder"
+            ],
+            "pack": []
+          }
+        },
+        {
+          "id": "k53honEUYimcyxlz",
+          "level": 8,
+          "name": "Formation",
+          "filters": {
+            "tag": [
+              "Formation"
+            ],
+            "class": [
+              "Warder"
+            ],
+            "pack": []
+          }
+        },
+        {
+          "id": "4JGGq6X3g26luI8v",
+          "level": 11,
+          "name": "Formation",
+          "filters": {
+            "tag": [
+              "Formation"
+            ],
+            "class": [
+              "Warder"
+            ],
+            "pack": []
+          }
+        },
+        {
+          "id": "CS1DHOmuulDlNCSo",
+          "level": 14,
+          "name": "Formation",
+          "filters": {
+            "tag": [
+              "Formation"
+            ],
+            "class": [
+              "Warder"
+            ],
+            "pack": []
+          }
+        },
+        {
+          "id": "vSHwWwhnzDg0K7ao",
+          "level": 17,
+          "name": "Formation",
+          "filters": {
+            "tag": [
+              "Formation"
+            ],
+            "class": [
+              "Warder"
+            ],
+            "pack": []
+          }
+        }
+      ]
+    }
+  }
+}

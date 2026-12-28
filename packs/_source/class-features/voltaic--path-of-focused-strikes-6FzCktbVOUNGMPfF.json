@@ -1,0 +1,66 @@
+{
+  "_id": "6FzCktbVOUNGMPfF",
+  "_key": "!items!6FzCktbVOUNGMPfF",
+  "name": "Path of Focused Strikes",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "gtBx8NAgAD1mKqOY",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Voltaic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "4-6",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "description": {
+      "value": "<p>At 4th level may select a weapon and gain Weapon Focus as a bonus feat. Whenever the voltaic's martial flexibility feature's activated, the voltaic may select one additional feat each time they activate that class feature, but lose all temporary feats during any round they make an attack with anything other than their focus weapon.</p><p>At 8th level the voltaic gains Improved Critical with their focus weapon.</p><p>At 12th level the voltaic gains an additional feat during each use of martial flexibility.</p><p>At 16th level, you gain Critical Focus as a bonus feat.</p><p>At 20th level as a free action you may manifest your focus weapon from pure lightning dealing damage as a weapon with a +5 enhancement bonus but with all damage dealt as electricity.</p>"
+    },
+    "tag": "pathOfFocusedStrikes",
+    "tags": [
+      "Path of the Storm",
+      "Path of the Storm (Voltaic)"
+    ],
+    "links": {
+      "supplements": [
+        {
+          "uuid": "Compendium.pf1.feats.Item.n250dFlbykAIAg5Z",
+          "level": 4,
+          "name": "Weapon Focus"
+        },
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.yaF3XVEnpgKHBewF",
+          "level": 4,
+          "name": "Focused Flexibility"
+        },
+        {
+          "uuid": "Compendium.pf1.feats.Item.TbOPtIL8Fv8obXtP",
+          "level": 8,
+          "name": "Improved Critical"
+        },
+        {
+          "uuid": "Compendium.pf1.feats.Item.JNlMhMhcDO8wkXiw",
+          "level": 16,
+          "name": "Critical Focus"
+        },
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.SIL6HK1qoJEJgL9E",
+          "level": 20,
+          "name": "Weapon of Lightning"
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

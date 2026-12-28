@@ -1,0 +1,51 @@
+{
+  "_id": "uHDGQlhgGdHrdjOF",
+  "_key": "!items!uHDGQlhgGdHrdjOF",
+  "name": "Vigor",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "StYFnC7d359oHJjh",
+  "sort": 3020000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "class": "epilektoi",
+    "tags": [
+      "Implacability"
+    ],
+    "description": {
+      "value": "<p><strong>Prerequisites:</strong> Epilektoi level 6th</p>\n<p><strong>Benefit:</strong> The epilektoi gains fast healing equal to half their level. They may disable or enable this fast healing as a free action on their turn if they wish, even if they are unconscious.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "4-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "scriptCalls": {
+      "1KBsxbgr": {
+        "_id": "1KBsxbgr",
+        "name": "Fast healing",
+        "value": "if (actor.items.some((other) => other.type === \"feat\" && other.system.tag === \"divineRegeneration\" && other.isActive)) return;\nconst healing = Math.floor((item.$meta.class?.system.level ?? 0) / 2);\nconst { value, max } = actor.system.attributes.hp;\nconst pool = actor.system.resources.delayedDamagePool?.value ?? 0;\nif (healing && (value < max || pool)) await actor.applyDamage(-healing);",
+        "category": "merritt-qol-turn-start",
+        "priority": 10
+      }
+    },
+    "tag": "vigor"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Epilektoi_Implacability"
+    }
+  }
+}

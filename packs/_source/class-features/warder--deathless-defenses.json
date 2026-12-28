@@ -1,0 +1,163 @@
+{
+  "_id": "FwmJBFS49MgC4Xis",
+  "_key": "!items!FwmJBFS49MgC4Xis",
+  "name": "Deathless Defenses",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "RxdDO0s67G2kHPu4",
+  "sort": 2014000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 20th level, the warder can indefinitely hold a position to protect her allies, even if it may cost her her life. The warder must expend two uses of her armiger's mark ability as an immediate action to activate her deathless defenses. While this ability is active, the warder is capable of maintaining her defensive focus as a move action (but recovers no maneuvers unless she spends a full round to recover) but gains the full bonuses of her defensive focus. Additionally, she receives the benefits of her aegis ability as well. She is unable to die from hit point damage while this effect is in use. She may maintain the use of this ability each round at the cost of one use of her armiger's mark ability, or she may end it as a free action. Abilities or effects that don't inflict hit point damage, such as energy drainor ability damage, can still kill the warder. While this effect is in use, she is immune to mind-affecting abilities, as her focus prevents any from tampering with her mind. Once this ability ends, either voluntarily or if the character runs out uses of armiger's mark (assuming she is not dead), the warder is exhausted and must rest a full 8 hours to recover.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "rvZLEpUiz6nOArVg": {
+        "_id": "rvZLEpUiz6nOArVg",
+        "name": "Deathless Defenses",
+        "sort": 0,
+        "activation": {
+          "type": "immediate"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "a999N1JsBzu0GAwv": {
+        "_id": "a999N1JsBzu0GAwv",
+        "name": "Maintain (each round)",
+        "sort": 100000,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "8mevwJESAcTinhA2": {
+        "_id": "8mevwJESAcTinhA2",
+        "name": "Defensive Focus",
+        "sort": 200000,
+        "activation": {
+          "type": "move"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "azucPg1M0eE4XyQV": {
+        "_id": "azucPg1M0eE4XyQV",
+        "name": "End",
+        "sort": 300000,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "rBWLWjWC": {
+        "_id": "rBWLWjWC",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "deathlessDefenses"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Warder",
+      "use": {
+        "rvZLEpUiz6nOArVg": {
+          "spend": {
+            "tag": "armigersMark",
+            "cost": 2
+          },
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.YZESUSuVrjhoodeI"
+            }
+          ]
+        },
+        "a999N1JsBzu0GAwv": {
+          "spend": {
+            "tag": "armigersMark",
+            "cost": 1
+          },
+          "needs": {
+            "tag": "deathlessDefensesActive",
+            "name": "Deathless Defenses"
+          }
+        },
+        "8mevwJESAcTinhA2": {
+          "needs": {
+            "tag": "deathlessDefensesActive",
+            "name": "Deathless Defenses"
+          },
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.WEa82qfqrZLANxIX",
+              "values": {
+                "reach": "5 + 5 * floor(@initiator / 5)",
+                "cmd": "max(0, @initiation) + @classLevel"
+              }
+            }
+          ]
+        },
+        "azucPg1M0eE4XyQV": {
+          "needs": {
+            "tag": "deathlessDefensesActive",
+            "name": "Deathless Defenses"
+          },
+          "replaces": [
+            "Compendium.merritt-pow-library.class-features.Item.YZESUSuVrjhoodeI"
+          ]
+        }
+      }
+    }
+  }
+}

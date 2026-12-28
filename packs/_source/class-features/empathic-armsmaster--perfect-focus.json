@@ -1,0 +1,102 @@
+{
+  "_id": "KGLbk3zaLGqfVP53",
+  "_key": "!items!KGLbk3zaLGqfVP53",
+  "name": "Perfect Focus",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "oyU2WgfDQXl2ACED",
+  "sort": 812000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 8th level, the empathic armsmaster seamlessly blends his magic into combat, never flinching. As a swift action, he may abandon a stance he is in to assume the stance of perfect focus. While in this stance, he automatically succeeds on all concentration checks, and may concentrate on a spell as a swift action rather than a standard action.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Empathic Armsmaster"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Adepts of the Inward Eye",
+        "pages": "5-8",
+        "publisher": "Total Party Kill Games"
+      }
+    ],
+    "actions": {
+      "WYcDe9QrHq7BtCCK": {
+        "_id": "WYcDe9QrHq7BtCCK",
+        "name": "Enter the Stance",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "Q2K75G1h9Zg7SPuQ": {
+        "_id": "Q2K75G1h9Zg7SPuQ",
+        "name": "Leave the Stance",
+        "sort": 100000,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "DbYtbWx8": {
+        "_id": "DbYtbWx8",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "perfectFocus"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Empathic_Armsmaster",
+      "use": {
+        "WYcDe9QrHq7BtCCK": {
+          "stance": true,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.z4YuEjq6bDHuwgw2",
+              "level": "@classLevel",
+              "values": {
+                "initiation": "@initiation",
+                "initiator": "@initiator"
+              }
+            }
+          ]
+        },
+        "Q2K75G1h9Zg7SPuQ": {
+          "replaces": [
+            "Compendium.merritt-pow-library.class-features.Item.z4YuEjq6bDHuwgw2"
+          ]
+        }
+      }
+    }
+  }
+}

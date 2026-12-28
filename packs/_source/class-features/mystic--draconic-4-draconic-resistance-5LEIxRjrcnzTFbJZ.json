@@ -1,0 +1,77 @@
+{
+  "_id": "5LEIxRjrcnzTFbJZ",
+  "_key": "!items!5LEIxRjrcnzTFbJZ",
+  "name": "Draconic Resistances",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5098000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 4th level, you gain resistance 5 against your energy type and a +1 natural armor bonus to AC.</p>\n<p>At 8th level, your energy resistance increases to 10 and your natural armor bonus increases to +2.</p>\n<p>At 16th level, your natural armor bonus increases to +4.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "changes": {
+      "u2get03L": {
+        "_id": "u2get03L",
+        "formula": "1 + gte(@class.unlevel, 8) + 2 * gte(@class.unlevel, 16)",
+        "target": "nac",
+        "type": "untyped"
+      }
+    },
+    "eres": [
+      {
+        "formula": "ifelse(gte(@class.unlevel, 8), 10, 5)",
+        "types": [
+          "%energy%"
+        ]
+      }
+    ],
+    "tags": [
+      "4th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.Y5fVUe8MNMtHpL43",
+          "Compendium.merritt-pow-library.class-features.Item.P7gGNA3bUuuyI97s",
+          "Compendium.merritt-pow-library.class-features.Item.3ZzJOSCaBmkjicgO",
+          "Compendium.merritt-pow-library.class-features.Item.LCyV8fh03F9yDLfg",
+          "Compendium.merritt-pow-library.class-features.Item.9vFXXITOFQ7VlOyY",
+          "Compendium.merritt-pow-library.class-features.Item.N8ks8PrgIn5PEZAS",
+          "Compendium.merritt-pow-library.class-features.Item.BrOil2jCIwXOiALp",
+          "Compendium.merritt-pow-library.class-features.Item.DDzw7jwvZ6FTPzI9",
+          "Compendium.merritt-pow-library.class-features.Item.8RVyECAPflftEIJG",
+          "Compendium.merritt-pow-library.class-features.Item.PN0Dli6HBMCpOpwi"
+        ],
+        "not": []
+      }
+    }
+  }
+}

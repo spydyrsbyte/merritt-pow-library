@@ -1,0 +1,70 @@
+{
+  "_id": "TxROgr1O4mqXhs92",
+  "_key": "!items!TxROgr1O4mqXhs92",
+  "name": "Loyalty",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "exwi5929zyx8dTbg",
+  "sort": 6009000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "JUdxu3nNIL8mZ7wd": {
+        "_id": "JUdxu3nNIL8mZ7wd",
+        "name": "Loyalty",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "1"
+        }
+      }
+    },
+    "tag": "loyalty",
+    "description": {
+      "value": "<p>The bushi's strong sense of loyalty to friends and allies allows him to instinctively know when they are in danger. As a standard action, the bushi can mark an ally, allowing him to know the relative position and general condition of the marked allies as if they were under the effects of both a deathwatch'and a status spell. This mark lasts for a number of hours equal to the bushi's initiator level, and functions as long as both the bushi and the target are on the same plane. The bushi can activate this ability a number of times per day equal to his bushi initiation modifier (minimum 1).</p>"
+    },
+    "tags": [
+      "Bushido"
+    ],
+    "uses": {
+      "per": "day",
+      "value": 3,
+      "maxFormula": "max(1, @initiation)"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

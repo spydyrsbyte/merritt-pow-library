@@ -1,0 +1,139 @@
+{
+  "_id": "nMP6MauSOPzTydib",
+  "_key": "!items!nMP6MauSOPzTydib",
+  "name": "Solar Wind Nova",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "O59Ch05sdgm30CsX",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "solar-wind",
+    "level": 9,
+    "prerequisite": 4,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Solar Wind (Strike)</p>\n<p><strong>Level</strong> 9</p>\n<p><strong>Prerequisites</strong> Four Solar Wind maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Close (25-ft. + 5-ft. / 2 levels)</p>\n<p><strong>Target</strong> All targets within area of effect</p>\n<p><strong>Area</strong> 20-ft. burst effect on targeted area or creature</p>\n<p><strong>Duration</strong> Instant</p>\n<p><strong>Saving Throw</strong> Reflex partial</p>\n<hr>\n<p>The true champion and master of the Solar Wind may unleash this devastating attack against all of his foes by unleashing his attack towards the sky where it splits apart into a deadly rain of phantom weapons and brilliant sunlight. The initiator picks a target creature or area as if he were using a grenade like weapon and a 20-ft. burst of burning phantom ammunition crashes down on this area, inflicting 10d6 points of damage and 10d6 points of fire damage. The targets in the area of effect may make a Reflex save (DC 19 + initiation modifier) to reduce the damage by half. On a failed save, the targets are knocked prone from the force of the attack. This maneuver creates its own ammunition.</p>",
+      "summary": "Fire a phantom volley of burning arrows into a 20-ft. burst hitting all targets within its area, inflicting 10d6 damage and 10d6 fire damage and may leave targets knocked prone."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "102",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "8nqgQ53LyecrfGOn": {
+        "_id": "8nqgQ53LyecrfGOn",
+        "name": "Initiate",
+        "activation": {
+          "type": "standard",
+          "cost": 1,
+          "unchained": {
+            "type": "action",
+            "cost": 2
+          }
+        },
+        "actionType": "other",
+        "damage": {
+          "parts": [
+            {
+              "formula": "10d6",
+              "types": [
+                "untyped"
+              ]
+            }
+          ]
+        },
+        "areaTemplate": {
+          "type": "circle",
+          "size": "20"
+        },
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "All targets within area of effect"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "save": {
+          "type": "ref",
+          "dc": "@initiator.dc",
+          "description": "half and negates prone"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "XXT4Kuv3": {
+        "name": "Prone",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Prone (Solar Wind Nova)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "conditions": [
+              "prone"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "zvDUDeOl": {
+        "text": "and @Damage[10d6;types=fire]{10d6 fire damage}",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Solar_Wind_Nova"
+    }
+  }
+}

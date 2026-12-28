@@ -1,0 +1,76 @@
+{
+  "_id": "stJvpAhmYPSNggxG",
+  "_key": "!items!stJvpAhmYPSNggxG",
+  "name": "Savage Drive",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "QG3cbad7TCgy4C7Q",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "black-seraph",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Black Seraph (Strike)</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> One Black Seraph maneuver</p>\n<p><strong>Initiation Action</strong> 1 full round action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>Ever hungry for carnage, the demonic disciple demands action and satisfaction through battle. Pressing forward with ruthless efficiency, the disciple inflicts more damage than his foes, thus outlasting them. The disciple makes a charge attack whichdoes not provoke attacks of opportunity, and this inflicts an additional 4d6 points of damage. When making a charge attack with this strike, he does not suffer the standard -2 Armor Class penalty.</p>",
+      "summary": "Charging attack, deals an additional 4d6 damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "51",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "4d6",
+      "damageTypes": [],
+      "activation": "full",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Savage_Drive",
+      "attackOptions": {
+        "LgLTczvl": {
+          "any": true,
+          "label": "Charge",
+          "attack": "2",
+          "checked": true,
+          "note": "no attacks of opportunity and no armor class penalty"
+        }
+      }
+    }
+  }
+}

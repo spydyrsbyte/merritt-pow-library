@@ -1,0 +1,77 @@
+{
+  "_id": "wsJdDTYf8z4SuqHW",
+  "_key": "!items!wsJdDTYf8z4SuqHW",
+  "name": "Consumption Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "QG3cbad7TCgy4C7Q",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "black-seraph",
+    "level": 7,
+    "prerequisite": 2,
+    "descriptors": [
+      "Evil"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Black Seraph (Strike) [Evil]</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Two Black Seraph maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>By channeling dark energies from the lower planes, the disciple of the Black Seraph may utilize this vampiric power through his attack, restoring health and strength to him at the cost of his foe's vitality. This strike deals an additional 10d6 points of profane damage, and the disciple gains a number of temporary hit points equal to the damage dealt by this strike. These hit points persist for up to one minute or until they are lost.</p>",
+      "summary": "Make an attack, deals an additional +10d6 points of damage, gain this damage as temporary hit points."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "54-55",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "10d6",
+      "damageTypes": [
+        "profane"
+      ],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "nxlgEIZT": {
+        "text": "You gain temporary hit points equal to the damage dealt, for 1 minute",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Consumption_Strike"
+    }
+  }
+}

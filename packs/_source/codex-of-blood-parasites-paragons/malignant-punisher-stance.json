@@ -1,0 +1,104 @@
+{
+  "_id": "56nt6efUGMoZKi1o",
+  "_key": "!items!56nt6efUGMoZKi1o",
+  "name": "Malignant Punisher Stance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "flzdq0gmvWrIf8Jl",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "leaden-hyena",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Leaden Hyena (Stance)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>You brace yourself to evade oncoming attacks and to injure those who fail to hit you. While in this stance, you gain a +1 dodge bonus to AC, which increases by +1 at 5th level and every 4 levels thereafter. In addition, when a creature misses you with a melee attack, they take damage equal to half your initiator level (minimum 1).</p>",
+      "summary": "Gain +1 dodge bonus to AC plus 1 per four levels, creatures who miss you take damage equal to half your initiator level."
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "68",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "eCzGRQD7Dmcppj8u": {
+        "_id": "eCzGRQD7Dmcppj8u",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "changes": {
+      "T1IrH2Js": {
+        "_id": "T1IrH2Js",
+        "formula": "(1 + max(0, 1 + floor((@initiator.level - 5) / 4)))",
+        "target": "ac",
+        "type": "dodge"
+      }
+    },
+    "notes": {
+      "p7DM7b85": {
+        "text": "A creature that misses you in melee takes @Damage[max(1,floor(@initiator.level/2))]{damage}.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Malignant_Punisher_Stance"
+    }
+  }
+}

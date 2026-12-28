@@ -1,0 +1,106 @@
+{
+  "_id": "RwLmbhuQzpmj0hBB",
+  "_key": "!items!RwLmbhuQzpmj0hBB",
+  "name": "Spoils of War",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "dpmL6rIAEca3V1xs",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "radiant-dawn",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Radiant Dawn (Stance)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal (see text)</p>\n<p><strong>Target</strong> You (see text)</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>Might makes right. While you maintain this stance, allies within close range (25 feet + 5 feet per 2 initiator levels) heal 3 hit points whenever they hit with an attack. At 5th level, this healing increases to your initiation modifier plus 3. At 10th level, this healing increases to be equal to twice your initiation modifier plus 3. This eﬀect can only trigger once per round per ally.</p>\n<p><strong>Essence:</strong> Each point of essence invested into this stance increases the amount of healing done by this stance by 1. At 5th level, each point of essence instead increases healing done by 2. At 10th level, each point of essence instead increases healing done by 3.</p>",
+      "summary": "Heals your allies when they attack your enemies."
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "23",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "nGtEpWDr6wL7DTIO": {
+        "_id": "nGtEpWDr6wL7DTIO",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You (see text)"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "jaIzKjQj": {
+        "name": "Heal an ally who hit",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "3+gte(@initiator, 5)*@initiation+gte(@initiator, 10)*@initiation",
+        "temporary": "",
+        "buff": {}
+      }
+    },
+    "notes": {
+      "jno1EGxj": {
+        "text": "Essence: +[[1+gte(@initiator.level,5)+gte(@initiator.level,10)]] healing per point.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Spoils_of_War"
+    }
+  }
+}

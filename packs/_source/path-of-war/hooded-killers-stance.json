@@ -1,0 +1,117 @@
+{
+  "_id": "WT5jAHEuNB8ba8EB",
+  "_key": "!items!WT5jAHEuNB8ba8EB",
+  "name": "Hooded Killer's Stance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "k5IZFUDCtGhbNcQK",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "steel-serpent",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Steel Serpent (Stance)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Steel Serpent Maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>The disciple adopts the mannerisms and cold blooded nature of the hooded cobra, the lord of serpent kind. While in this stance, the disciple gains an additional +3d6 sneak attack dice (see rogue class feature) and a competence bonus to Intimidate and Stealth checks equal to half of his initiator level. If the disciple possessed the sneak attack class feature previously, the benefits of this stance stack with his class feature.</p>",
+      "summary": "Disciple gains +3d6 sneak attack dice and half the character's initiator level to Intimidate and Stealth checks."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "106",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "JGLDEjeYqA4qWsFj": {
+        "_id": "JGLDEjeYqA4qWsFj",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "changes": {
+      "ztF9DHC5": {
+        "_id": "ztF9DHC5",
+        "formula": "floor(@initiator.level / 2)",
+        "target": "skill.intimidate",
+        "type": "competence"
+      },
+      "bAhatEF7": {
+        "_id": "bAhatEF7",
+        "formula": "floor(@initiator.level / 2)",
+        "target": "skill.stealth",
+        "type": "competence"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Hooded_Killer's_Stance",
+      "attackOptions": {
+        "rzGh6SHn": {
+          "weaponOnly": true,
+          "label": "Sneak attack",
+          "dice": {
+            "count": "3",
+            "size": "6"
+          },
+          "damageTypes": [
+            "precision"
+          ]
+        }
+      }
+    }
+  }
+}

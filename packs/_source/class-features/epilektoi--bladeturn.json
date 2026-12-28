@@ -1,0 +1,53 @@
+{
+  "_id": "iZD9tzDRrWIhtFny",
+  "_key": "!items!iZD9tzDRrWIhtFny",
+  "name": "Bladeturn",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "StYFnC7d359oHJjh",
+  "sort": 3001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "class": "epilektoi",
+    "tags": [
+      "Implacability"
+    ],
+    "description": {
+      "value": "<p><strong>Benefit:</strong> The epilektoi gains DR/- equal to 1/4 their epilektoi level (rounded up).</p>\n<p><strong>Special:</strong> This implacability may be taken an additional time starting at 10th level, increasing the granted DR to 1/2 the epilektoi's level.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "4-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "flags": {
+      "dictionary": {
+        "times": 1
+      }
+    },
+    "dr": [
+      {
+        "formula": "max(ceil(@class.unlevel / 4), floor(@class.unlevel / 2) * min(1, @item.dFlags.times - 1))",
+        "types": []
+      }
+    ],
+    "tag": "bladeturn"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Epilektoi_Implacability"
+    }
+  }
+}

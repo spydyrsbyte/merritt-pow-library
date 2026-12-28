@@ -1,0 +1,45 @@
+{
+  "_id": "NxQ6EfQo2GLs9hmO",
+  "_key": "!items!NxQ6EfQo2GLs9hmO",
+  "name": "Monastic Weapon Training",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "F74dANMyfMAOHfjW",
+  "sort": 6022000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "description": {
+      "value": "<p>The stalker gains the Improved Unarmed Strike feat and gains proficiency with all weapons that are considered monk weapons.</p>"
+    },
+    "tag": "monasticWeaponTraining",
+    "tags": [
+      "Stalker Art"
+    ],
+    "links": {
+      "supplements": [
+        {
+          "uuid": "Compendium.pf1.feats.Item.2aTFNMs3pW6nUBlr",
+          "level": 1,
+          "name": "Improved Unarmed Strike"
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

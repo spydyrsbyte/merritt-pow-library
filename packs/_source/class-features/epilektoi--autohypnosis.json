@@ -1,0 +1,23 @@
+{
+  "_id": "A2gwejNSjuzlz5Hz",
+  "_key": "!items!A2gwejNSjuzlz5Hz",
+  "name": "Autohypnosis",
+  "type": "skill",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "StYFnC7d359oHJjh",
+  "sort": 4001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "identifier": "autohypnosis",
+    "ability": "wis",
+    "rt": true,
+    "custom": true,
+    "sets": [
+      "adventure"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

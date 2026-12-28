@@ -1,0 +1,120 @@
+{
+  "_id": "GbQcnmlQEPZNq9XG",
+  "_key": "!items!GbQcnmlQEPZNq9XG",
+  "name": "Finger of God",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "MqX9J6X0ARzAkfTU",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "fools-errand",
+    "level": 7,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Fool's Errand (Boost)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Two Fool's Errand maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature (see text)</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>Every sword on the battlefield is your weapon, even if your foes happen to be holding them for safekeeping. Choose one creature within your reach and make a Climb check with a DC equal to their CMD. If you succeed, you may throw the target up to 5 feet per initiator level you possess in any direction (including up). The target falls prone (taking falling damage, if applicable) in the last unoccupied space in that direction, and you may move to any other unoccupied space adjacent to where they landed. Neither your target's movement nor your movement during this strike provokes attacks of opportunity.</p>\n<p>If you have a free hand and there is a weapon within your reach at any point during this maneuver's movement (treat your movement as a straight line to your new space), you may pick that weapon up. If that weapon is wielded or worn by a creature, you must succeed at a disarm attempt to grab the weapon. This disarm attempt does not provoke an attack of opportunity, and you use a Climb check in place of your combat maneuver check. This ability does not give you any special ability to wield or carry the weapon in question if you normally couldn't (such as if it's improperly-sized for you or too heavy to lift).</p>\n<p>After you move during this boost, you can make a melee attack against the creature you threw (potentially using the weapon you grabbed during the movement).</p>",
+      "summary": "Make a Climb check to knock the target prone; if successful you may throw them up to 5 feet per initiator level and attack them. You move with them, lock them afterwards, and can attempt to steal a weapon during your movement."
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Fool's Errand",
+        "pages": "10-11",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "FUPaS045QwTgoHnS": {
+        "_id": "FUPaS045QwTgoHnS",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "melee"
+        },
+        "target": {
+          "value": "One creature (see text)"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "climb",
+      "bonus": ""
+    },
+    "effects": {
+      "AjrNsYqK": {
+        "name": "Prone",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Prone (Finger of God)",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "conditions": [
+              "prone"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "QAyPWUqf": {
+        "text": "Thrown up to [[5*@initiator.level]] ft.; afterwards make a melee attack against the creature.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Finger_of_God"
+    }
+  }
+}

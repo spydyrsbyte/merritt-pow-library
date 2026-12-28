@@ -1,0 +1,90 @@
+{
+  "_id": "10AmwFlBWetGyZzG",
+  "_key": "!items!10AmwFlBWetGyZzG",
+  "name": "Embrace the Elements",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "LQ3e0BGYAyYJO70w",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "elemental-flux",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Elemental Flux (Stance)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>By filling yourself with the fundamentals of an element, you are capable of altering how your body defends itself in the realm of martial combat. While you maintain this stance, you gain one of the following effects, based on your active element:</p>\n<ul><li><strong>Air:</strong> You gain a +2 dodge bonus to your AC and the benefit of the Deflect Arrows feat, even if you do not meet the normal prerequisites. This dodge bonus increases by +1 for every six initiator levels you possess.</li><li><strong>Earth:</strong> You gain a +2 natural armor bonus on AC and a +4 resistance bonus on CMD to resist bull rush, grapple, and trip attempts. These bonuses increase by +1 for every six initiator levels you possess.</li><li><strong>Fire:</strong> You gain a +4 bonus on initiative checks and you gain the benefits of the endure elements spell. The bonus on initiative checks increases by +1 for every six initiator levels you possess.</li><li><strong>Water:</strong> You gain a +2 bonus on Reflex saving throws and a +4 competence bonus on Acrobatics checks. These bonuses increase by +1 for every six initiator levels you possess.</li></ul>",
+      "summary": "You gain variable defensive effects based on your active element."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "114-115",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "jceQGAGWCsJ0eHoW": {
+        "_id": "jceQGAGWCsJ0eHoW",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Embrace_the_Elements"
+    }
+  }
+}

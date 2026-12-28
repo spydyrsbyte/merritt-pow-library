@@ -1,0 +1,44 @@
+{
+  "_id": "n6Fc57EKLMUlMXyY",
+  "_key": "!items!n6Fc57EKLMUlMXyY",
+  "name": "Guardian of the Faith (profane)",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "RoWyA6lRaJ8NpQKR",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "ug6AhXHz": {
+        "_id": "ug6AhXHz",
+        "formula": "4",
+        "target": "ac",
+        "type": "profane"
+      },
+      "SNehbnxg": {
+        "_id": "SNehbnxg",
+        "formula": "4",
+        "target": "cmd",
+        "type": "profane"
+      },
+      "wIDUwNpL": {
+        "_id": "wIDUwNpL",
+        "formula": "4",
+        "target": "allSavingThrows",
+        "type": "profane"
+      }
+    },
+    "tag": "guardianOfTheFaithProfaneBuff",
+    "description": {
+      "value": "<p>Protected by a battle templar.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

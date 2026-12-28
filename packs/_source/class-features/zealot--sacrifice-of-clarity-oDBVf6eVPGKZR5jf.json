@@ -1,0 +1,81 @@
+{
+  "_id": "oDBVf6eVPGKZR5jf",
+  "_key": "!items!oDBVf6eVPGKZR5jf",
+  "name": "Sacrifice of Clarity",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "z4eLKBTafVyh2Pyd",
+  "sort": 6020000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "ofwILOMZvkR7Ng8o": {
+        "_id": "ofwILOMZvkR7Ng8o",
+        "name": "Sacrifice of Clarity",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "YwEoMrVS": {
+        "_id": "YwEoMrVS",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "description": {
+      "value": "<p>As a swift action, the zealot may take strain damage up to his Charisma modifier. When he does, he regains an expended maneuver for every point of strain damage he received. If the strain system is not in use, the zealot may take a number of points of Wisdom, Intelligence, or Charisma damage instead, regaining a maneuver for every point of ability damage he takes.</p>"
+    },
+    "tag": "sacrificeOfClarity",
+    "tags": [
+      "Conviction"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "ofwILOMZvkR7Ng8o": {
+          "amount": {
+            "max": "@initiation",
+            "label": "strain"
+          },
+          "recover": "@amount",
+          "note": "Take that much strain, or ability damage to Intelligence, Wisdom or Charisma."
+        }
+      }
+    }
+  }
+}

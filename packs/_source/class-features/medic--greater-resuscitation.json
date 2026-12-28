@@ -1,0 +1,66 @@
+{
+  "_id": "Hc3uKLP7Tpi58UPz",
+  "_key": "!items!Hc3uKLP7Tpi58UPz",
+  "name": "Greater Resuscitation",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 1712000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "sp",
+    "description": {
+      "value": "<p>At 17th level, the medic's skill at treating wounds is so great she can perform truly spectacular feats of medicine. Once per month, she can use <em>true resurrection</em> as a spell-like ability, with a caster level equal to her medic initiator level.</p>\n<p>@UUID[Compendium.pf1.spells.Item.mxqi375ya2rka7cp]{True Resurrection}</p>"
+    },
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Medic",
+        "pages": "2-7",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "uses": {
+      "per": "charges",
+      "value": 1,
+      "maxFormula": "1"
+    },
+    "actions": {
+      "9SwS1A7mFc7pXNpB": {
+        "_id": "9SwS1A7mFc7pXNpB",
+        "name": "True Resurrection",
+        "sort": 0,
+        "activation": {
+          "type": "minute",
+          "cost": 10
+        },
+        "range": {
+          "units": "touch"
+        },
+        "target": {
+          "value": "dead creature touched"
+        },
+        "notes": {
+          "effect": [
+            "Caster level [[@initiator]]",
+            "Usable once per month."
+          ]
+        }
+      }
+    },
+    "tag": "greaterResuscitation"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Medic"
+    }
+  }
+}

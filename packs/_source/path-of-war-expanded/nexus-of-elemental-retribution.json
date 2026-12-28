@@ -1,0 +1,112 @@
+{
+  "_id": "AFUGHywrrWZkom8L",
+  "_key": "!items!AFUGHywrrWZkom8L",
+  "name": "Nexus of Elemental Retribution",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "LQ3e0BGYAyYJO70w",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "elemental-flux",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Elemental Flux (Stance)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Elemental Flux maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal (see text)</p>\n<p><strong>Target</strong> You (see text)</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>You can absorb and redirect the flow of elemental power, syphoning away energies that would harm you and making them your own. While you maintain this stance, you gain energy resistance 30 to acid, cold, electricity, and fire. Any time your resistance reduces damage of one of those types, it is stored in a pool of up to twice your initiator level. As a swift action, you can unleash your stored energy, creating a 20-foot burst centered on you that deals damage of your active element's associated energy equal to the amount stored, then reducing the pool to 0. You do not take damage from this burst. Creatures caught within the area can make a Reflex save (DC 16 + your initiation modifier) to take half damage.</p>",
+      "summary": "You gain resistance 30 to acid, cold, electricity and fire. Some of the damage you absorb is stored and can be unleashed as a burst around you."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "120",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "u87VHdHGDPtQjCYB": {
+        "_id": "u87VHdHGDPtQjCYB",
+        "name": "Unleash stored energy",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "damage": {
+          "parts": [
+            {
+              "formula": "0",
+              "types": [
+                "activeElement"
+              ]
+            }
+          ]
+        },
+        "areaTemplate": {
+          "type": "circle",
+          "size": "20",
+          "origin": {
+            "self": true
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You (see text)"
+        },
+        "duration": {
+          "units": "spec"
+        },
+        "save": {
+          "type": "ref",
+          "dc": "16+@initiator.mod",
+          "description": "half"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Nexus_of_Elemental_Retribution"
+    }
+  }
+}

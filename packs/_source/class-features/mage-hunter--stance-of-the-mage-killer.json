@@ -1,0 +1,135 @@
+{
+  "_id": "HjjB6qTJ81HfJ45T",
+  "_key": "!items!HjjB6qTJ81HfJ45T",
+  "name": "Stance of the Mage Killer",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "sIksUoPKsmq6r5br",
+  "sort": 508000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>Upon reaching 5th level, the mage hunter gains a potent stance based upon the instructions within the <em>Grimoire Serpentis Ferra</em>. This is a 5th level stance of no particular discipline. To enter this stance, the mage hunter abandons a martial stance he is currently using as a swift action. The benefits of this ability end if the mage hunter assumes a martial stance until or unless the mage hunter abandons his stance as a swift action. Once within this stance, the mage hunter may cast one mage hunter spell as a swift action per round as part of a martial strike. Also while in this stance, if the mage hunter successfully makes a saving throw against an effect that has a reduced or partial effect on a successful saving throw (such as half damage on a <em>fireball</em>), the mage hunter instead is unaffected by the effect.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Mage Hunter"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "146-149",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "CQ3lc1k44jMVoK1g": {
+        "_id": "CQ3lc1k44jMVoK1g",
+        "name": "Enter the Stance",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "ovPEWUy5lEuCy5Ni": {
+        "_id": "ovPEWUy5lEuCy5Ni",
+        "name": "Leave the Stance",
+        "sort": 100000,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "BA9USc372PpLmucQ": {
+        "_id": "BA9USc372PpLmucQ",
+        "name": "Cast a Mage Hunter Spell",
+        "sort": 200000,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "unlimited"
+        },
+        "target": {
+          "value": ""
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "1",
+            "per": "round"
+          }
+        }
+      }
+    },
+    "scriptCalls": {
+      "00HeXs03": {
+        "_id": "00HeXs03",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "stanceOfTheMageKiller"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Mage_Hunter",
+      "use": {
+        "CQ3lc1k44jMVoK1g": {
+          "stance": true,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.XBgb0raai2drDv2K",
+              "level": "@classLevel",
+              "values": {
+                "initiation": "@initiation",
+                "initiator": "@initiator"
+              }
+            }
+          ]
+        },
+        "ovPEWUy5lEuCy5Ni": {
+          "replaces": [
+            "Compendium.merritt-pow-library.class-features.Item.XBgb0raai2drDv2K"
+          ]
+        },
+        "BA9USc372PpLmucQ": {
+          "needs": {
+            "tag": "mageKiller",
+            "name": "Stance of the Mage Killer"
+          }
+        }
+      }
+    }
+  }
+}

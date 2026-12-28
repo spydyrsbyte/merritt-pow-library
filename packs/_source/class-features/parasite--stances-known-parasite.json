@@ -1,0 +1,36 @@
+{
+  "_id": "3HmSvF1rjpbJTPHG",
+  "_key": "!items!3HmSvF1rjpbJTPHG",
+  "name": "Stances Known (Parasite)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "rvhJENF9fQMsvqM9",
+  "sort": 102000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>A parasite begins their career with knowledge of one stance from any discipline open to him. At 2nd, 5th, 9th, 11th, 15th, and 18th levels, they can select an additional stance to learn. Unlike maneuvers, stances are not expended and the parasite does not have to ready them. All the stances they know are available to them at all times, and they can change the stance they are currently maintaining as a swift action. A stance is an extraordinary ability unless otherwise stated in the stance or discipline description.</p>\n<p>Unlike with maneuvers, a parasite cannot learn a new stance at higher levels in place of one they already know.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Parasite"
+    }
+  }
+}

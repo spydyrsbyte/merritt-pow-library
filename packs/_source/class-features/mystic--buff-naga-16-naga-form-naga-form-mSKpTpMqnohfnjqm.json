@@ -1,0 +1,63 @@
+{
+  "_id": "mSKpTpMqnohfnjqm",
+  "_key": "!items!mSKpTpMqnohfnjqm",
+  "name": "Naga Form",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5160000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p>The form of a naga, as <em>naga shape III</em>.</p>"
+    },
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "wq0kQAmD": {
+        "_id": "wq0kQAmD",
+        "formula": "1",
+        "target": "size",
+        "type": "untyped"
+      },
+      "YaODW761": {
+        "_id": "YaODW761",
+        "formula": "4",
+        "target": "str",
+        "type": "size"
+      },
+      "tzzyNRfu": {
+        "_id": "tzzyNRfu",
+        "formula": "4",
+        "target": "dex",
+        "type": "size"
+      },
+      "bfE2FSLZ": {
+        "_id": "bfE2FSLZ",
+        "formula": "4",
+        "target": "con",
+        "type": "size"
+      },
+      "kHkAJZRB": {
+        "_id": "kHkAJZRB",
+        "formula": "6",
+        "target": "nac",
+        "type": "untyped"
+      },
+      "6hEVd16V": {
+        "_id": "6hEVd16V",
+        "formula": "max(60, @traits.senses.dv.total)",
+        "target": "sensedv",
+        "type": "untyped",
+        "operator": "set",
+        "priority": -1
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

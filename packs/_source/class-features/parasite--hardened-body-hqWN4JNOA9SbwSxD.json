@@ -1,0 +1,45 @@
+{
+  "_id": "hqWN4JNOA9SbwSxD",
+  "_key": "!items!hqWN4JNOA9SbwSxD",
+  "name": "Hardened Body",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "X96OD09ELoWLiaVp",
+  "sort": 6093000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "changes": {
+      "MH9O5icg": {
+        "_id": "MH9O5icg",
+        "formula": "max(0, @abilities.cha.mod)",
+        "target": "nac",
+        "type": "base"
+      }
+    },
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The parasite gains a natural armor bonus equal to their Charisma modifier. This does not stack with other natural armor bonuses. If a parasite takes this mutation a second time, they add this natural armor bonus to their touch AC.</p>"
+    },
+    "tag": "hardenedBody",
+    "tags": [
+      "Mutation"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

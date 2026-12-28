@@ -1,0 +1,120 @@
+{
+  "_id": "a6dihkQA80Bpfz9o",
+  "_key": "!items!a6dihkQA80Bpfz9o",
+  "name": "To the Skies",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "MqX9J6X0ARzAkfTU",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "fools-errand",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Fool's Errand (Boost)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Fool's Errand maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Melee reach</p>\n<p><strong>Target</strong> Creatures you're locking</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>With a mighty effort, you entrust those in your grip to the sky. When you initiate this boost, you launch each creature you're locking upwards up to 5 feet for each rank you have in the Climb skill. They are no longer locked by you, and fall to the ground (landing prone) unless they have some method of remaining in the air, such as by hovering with a fly speed. You may follow one of the launched creatures into the air and immediately attack that creature using any of your remaining actions for your turn (such as by initiating a strike). If you successfully hit with an attack, they fall and take falling damage afterwards, regardless of whether or not they have a fly speed. You also fall unless you have a way of remaining in the air, though you take no falling damage when using this ability. Neither yours nor your targets' movement during this boost provokes attacks of opportunity.</p>",
+      "summary": "Throw each creature you have locked upwards; you can follow one into the air to slam them back down with a strike or other attack."
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Fool's Errand",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "Zk1yCM0Ogk7MAsvn": {
+        "_id": "Zk1yCM0Ogk7MAsvn",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "melee"
+        },
+        "target": {
+          "value": "Creatures you're locking"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "4Pt9FmXg": {
+        "name": "Prone",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Prone (To the Skies)",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "conditions": [
+              "prone"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "xJEBGgtQ": {
+        "text": "Launched up to [[5*@skills.climb.rank]] ft.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/To_the_Skies"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "_id": "dNzJ4xbteJcjsfvC",
+  "_key": "!items!dNzJ4xbteJcjsfvC",
+  "name": "Ranged Defensive Focus",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "1IufaR5uXip3ujCr",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "fZIGQhFB8dDDarwq": {
+        "_id": "fZIGQhFB8dDDarwq",
+        "name": "Ranged Defensive Focus",
+        "sort": 0,
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "range": {
+          "units": "ft",
+          "value": "15"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "tag": "rangedDefensiveFocus",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The hawkguard is a deadly opponent as he focuses on protecting his allies and himself while planning his next moves. This functions as the normal warder defensive focus, except for the following changes. When recovering warder maneuvers as a full-round action, the hawkguard threatens an area within 15 feet of herself, except for adjacent squares. This area increases by 5 feet for every five initiator levels the hawkguard possesses. The bowman threatens this space only if he's wielding a ranged weapon, and may make attacks of opportunity with ranged weapons as long as Ranged Defensive Focus is active.</p><p><em>This modifies and changes the warder's defensive focus class feature.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

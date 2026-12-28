@@ -1,0 +1,100 @@
+{
+  "_id": "30N8ux8Px5UpVodo",
+  "_key": "!items!30N8ux8Px5UpVodo",
+  "name": "Blade of the Silver Sea",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "KWjzt4OBa1xazN1X",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "mithral-current",
+    "level": 7,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Mithral Current (Strike)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Two Mithral Current maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>Your blade ripples and shimmers with a bright silver light as it strikes home and rends the flesh of your enemy. Make a melee attack. If it hits, it deals weapon damage as normal plus an additional 8d6 points of damage. If you drew your weapon as part of this strike, your attack is treated as silver for the purposes of vulnerability, automatically overcomes damage reduction, and suppresses any fast healing or regeneration the target has for a number of rounds equal to your initiation modifier. This strike cannot suppress regeneration that is not overcome by any type of damage, such as that possessed by a tarrasque. This maneuver is a supernatural ability.</p>",
+      "summary": "Your melee attack deals +8d6 damage. If you drew your weapon as part of this strike, you overcome damage reduction and suppress the target’s regeneration and fast healing."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "134",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "8d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "YixxCNP6": {
+        "name": "Weapon drawn: no regeneration",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Weapon drawn: no regeneration",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiation",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Fast healing and regeneration are suppressed.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Blade_of_the_Silver_Sea",
+      "attackOptions": {
+        "sbyljB6N": {
+          "any": true,
+          "label": "Weapon drawn as part of this",
+          "note": "counts as silver and overcomes damage reduction"
+        }
+      }
+    }
+  }
+}

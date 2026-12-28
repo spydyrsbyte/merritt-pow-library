@@ -1,0 +1,92 @@
+{
+  "_id": "dInHoxGEAcT6kquA",
+  "_key": "!items!dInHoxGEAcT6kquA",
+  "name": "Iron Dust",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "kWPKj6e88jo0cqTB",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "broken-blade",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Broken Blade (Boost)</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> One Broken Blade maneuver</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One martial strike</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>Knowing the disadvantage of fighting without proper steel in hand, the disciple of the Broken Blade must take advantage of his surroundings and openings in his foe's defenses as he sees them. As part of a martial strike, he may make a free dirty trick attempt as part of this boost with a +2 competence bonus without provoking attacks of opportunity. The initiator may choose when the effects of this boost are applied (before, during, or after) when using this in conjunction with an attack or a martial strike.</p>",
+      "summary": "Make a free dirty trick attempt as part of a martial strike with a +2 bonus without provoking attacks of opportunity."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "58-59",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "NDk5FAhYIx5RFFrK": {
+        "_id": "NDk5FAhYIx5RFFrK",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "mcman",
+        "maneuverType": "dirtyTrick",
+        "attackBonus": "2",
+        "range": {
+          "units": "melee"
+        },
+        "target": {
+          "value": "One martial strike"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Iron_Dust"
+    }
+  }
+}

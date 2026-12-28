@@ -1,0 +1,45 @@
+{
+  "_id": "OaXTl62y2pJ9VMLv",
+  "_key": "!items!OaXTl62y2pJ9VMLv",
+  "name": "Energy Resistance (Electricity)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "X96OD09ELoWLiaVp",
+  "sort": 6070000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "eres": [
+      {
+        "formula": "@class.unlevel",
+        "types": [
+          "electric"
+        ]
+      }
+    ],
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>Choose one energy type. The parasite gains energy resistance against that type of damage equal to their level. This mutation can be selected multiple times, each time selecting a new type of energy to resist.</p>"
+    },
+    "tag": "energyResistanceElectricity",
+    "tags": [
+      "Mutation"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

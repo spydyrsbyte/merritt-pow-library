@@ -1,0 +1,36 @@
+{
+  "_id": "xrQOEi951waAq0tf",
+  "_key": "!items!xrQOEi951waAq0tf",
+  "name": "Sous Chef",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FXUBousSM7NHrdJF",
+  "sort": 6028000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "description": {
+      "value": "<p><strong>Prerequisite(s):</strong> Must be able to bind Chef's Armory.</p><p>Your unseen servants from House of Servants assist you when cooking akashic foods, you gain a competence bonus equal to half your veilweaving level rounded down to all rolls made when using Akashic Cooking.</p>"
+    },
+    "tag": "sousChef",
+    "tags": [
+      "Heraldry"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

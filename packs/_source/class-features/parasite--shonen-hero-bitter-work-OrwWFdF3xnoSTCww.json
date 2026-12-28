@@ -1,0 +1,33 @@
+{
+  "_id": "OrwWFdF3xnoSTCww",
+  "_key": "!items!OrwWFdF3xnoSTCww",
+  "name": "Bitter Work",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "y5dCm2juA2ykXQgG",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "tag": "bitterWork",
+    "description": {
+      "value": "<p>At 1st level, the shonen hero gains either the unarmed strike class feature, as a monk of their parasite level, or proficiency with any single weapon of their choice.</p><p>Additionally, they may freely trade one of their disciplines for any other discipline, gaining its associated skill as a class skill if they do.</p><p><em>This replaces the shonen hero's weapon proficiencies and alters maneuvers, but does not cause the shonen hero archetype to be incompatible with other archetypes that alter the maneuvers class feature.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

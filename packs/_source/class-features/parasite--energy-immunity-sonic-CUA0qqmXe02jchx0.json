@@ -1,0 +1,55 @@
+{
+  "_id": "CUA0qqmXe02jchx0",
+  "_key": "!items!CUA0qqmXe02jchx0",
+  "name": "Energy Immunity (Sonic)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "X96OD09ELoWLiaVp",
+  "sort": 6077000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "contextNotes": {
+      "EGix6Wdx83QUXNQE": {
+        "target": "fort",
+        "text": "Immune to sonic damage."
+      }
+    },
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>Choose one energy type that the parasite has selected the Energy Resistance mutation for already. The parasite gains immunity against that damage type. The parasite must be at least 12th level to select this mutation, and it can be selected multiple times (selecting a new energy type each time).</p>"
+    },
+    "tag": "energyImmunitySonic",
+    "tags": [
+      "Mutation"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 12,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.class-features.Item.0OMAJZ7yn7ONIl0i"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

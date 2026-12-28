@@ -1,0 +1,72 @@
+{
+  "_id": "sAAKBIlx4lUX5CTW",
+  "_key": "!items!sAAKBIlx4lUX5CTW",
+  "name": "Instant Enlightenment",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 611000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>Starting at 6th level, a mystic is capable of drawing deep on her training to channel the untapped energies within her, granting her an infinitesimal moment of perfect clarity. Once per day as a free action, the mystic may expend one granted maneuver and instantly replace it with another maneuver she knows. This maneuver is added to her currently granted maneuvers and readied for use, replacing the previous maneuver. At 10th level and every four levels thereafter, the mystic can use this ability one additional time per day.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "9-15",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "instantEnlightenment",
+    "uses": {
+      "per": "day",
+      "value": 1,
+      "maxFormula": "max(1, 1 + floor((@class.unlevel - 6) / 4))"
+    },
+    "actions": {
+      "WpyAPmPflMfo6zrx": {
+        "_id": "WpyAPmPflMfo6zrx",
+        "sort": 0,
+        "name": "Instant Enlightenment",
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    },
+    "scriptCalls": {
+      "ERNdoWsZ": {
+        "_id": "ERNdoWsZ",
+        "name": "Exchange a maneuver",
+        "value": "const { chooseManeuvers } = game.modules.get(\"merritt-pow\").api;\nconst text = (key, data = {}) => game.i18n.format(`MERRITT_POW.Mystic.${key}`, data);\nconst stop = (message) => {\n  ui.notifications.warn(message);\n  shared.reject = true;\n};\nconst initiator = item.$meta.initiator;\nif (!initiator) return stop(text(\"NoInitiator\"));\nconst usable = initiator.system.usableManeuvers;\nconst taken = new Set(usable.map((maneuver) => maneuver.id));\nconst known = [...new Set(Object.values(initiator._source.system.maneuvers.known).flat())].map((id) => actor.items.get(id)).filter((maneuver) => maneuver && !taken.has(maneuver.id));\nconst { readied, expended, granted } = initiator._source.system.maneuvers;\nconst exchangeable = usable.filter((maneuver) => readied.includes(maneuver.id));\nif (!exchangeable.length || !known.length) return stop(text(\"NoChoice\"));\nconst pick = await chooseManeuvers({\n  title: item.name,\n  confirm: \"MERRITT_POW.Mystic.Choose\",\n  choices: [\n    { name: \"lost\", label: \"MERRITT_POW.Mystic.Expend\", items: exchangeable },\n    { name: \"gained\", label: \"MERRITT_POW.Mystic.Replacement\", items: known }\n  ]\n});\nif (!pick) {\n  shared.reject = true;\n  return;\n}\nconst alreadyReadied = readied.includes(pick.gained);\nconst exchange = (list) => [...new Set(list.map((id) => (id === pick.lost ? pick.gained : id)))];\nawait initiator.update({\n  \"system.maneuvers.readied\": alreadyReadied ? readied : exchange(readied),\n  \"system.maneuvers.expended\": [...new Set([...expended.filter((id) => id !== pick.gained), ...(alreadyReadied ? [pick.lost] : [])])],\n  \"system.maneuvers.granted.initial\": exchange(granted.initial),\n  \"system.maneuvers.granted.current\": alreadyReadied && granted.current.length ? [...new Set([...granted.current, pick.gained])] : exchange(granted.current)\n});\nconst nameOf = (id) => foundry.utils.escapeHTML(actor.items.get(id)?.name ?? \"\");\n(shared.templateData.footnotes ??= []).push({ text: text(\"Replaced\", { lost: nameOf(pick.lost), gained: nameOf(pick.gained) }) });",
+        "category": "use"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Mystic"
+    }
+  }
+}

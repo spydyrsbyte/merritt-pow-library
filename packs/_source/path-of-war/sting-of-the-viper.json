@@ -1,0 +1,73 @@
+{
+  "_id": "20PLBhvC5BTdjnlA",
+  "_key": "!items!20PLBhvC5BTdjnlA",
+  "name": "Sting of the Viper",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "k5IZFUDCtGhbNcQK",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "steel-serpent",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Steel Serpent (Strike)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Steel Serpent Maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack or ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant, 3 rounds</p>\n<p><strong>Saving Throw</strong> Fortitude partial</p>\n<hr>\n<p>The disciple reaches out and strikes at his opponents will and force of being, crushing his foe's chakras with his ki. The disciple makes an attack against a target which if successful inflicts an additional 8d6 points of damage and 1d6 points of Charisma damage (Fortitude save DC equal to 16 + initiation modifier to halve this Charisma damage). After a failed save, for the following two rounds, the corrupted ki energies inflict an additional 2d6 points of damage and 2 additional points of Charisma damage. This is a supernatural ability.</p>",
+      "summary": "Attack that inflicts an additional 8d6 points of damage and 1d6 points of Charisma damage, with an additional 2 points of Charisma damage the following two rounds."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "107",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "8d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "fort",
+        "dc": "",
+        "description": "half Charisma damage"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "lN6xDqOG": {
+        "text": "[[1d6]] Charisma damage; after a failed save, on each of the next two rounds @Damage[2d6]{2d6 damage} and [[2]] Charisma damage.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Sting_of_the_Viper"
+    }
+  }
+}

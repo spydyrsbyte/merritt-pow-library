@@ -1,0 +1,48 @@
+{
+  "_id": "wRvu9oBB3akkft8r",
+  "_key": "!items!wRvu9oBB3akkft8r",
+  "name": "Deadly Strike",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "iN560S1AlZZdkRi0",
+  "sort": 6007000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "deadlyStrike",
+    "description": {
+      "value": "<p>The privateer gains the deadly strike class feature (see the stalker class feature) as a stalker of his level –4 (minimum 1d6 damage). The privateer uses his privateer initiation modifier instead of his Wisdom modifier to determine the duration of his deadly strikes. If the privateer already has the deadly strike class feature, this ploy instead increases the damage of his deadly strikes by 1d6.</p>"
+    },
+    "tags": [
+      "Stalker Art"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.archetypes.Item.xPmYqaTFGsxgn6iW"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

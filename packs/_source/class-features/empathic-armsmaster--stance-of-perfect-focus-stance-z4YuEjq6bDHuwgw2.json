@@ -1,0 +1,34 @@
+{
+  "_id": "z4YuEjq6bDHuwgw2",
+  "_key": "!items!z4YuEjq6bDHuwgw2",
+  "name": "Stance of Perfect Focus",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "oyU2WgfDQXl2ACED",
+  "sort": 6011000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "perm"
+    },
+    "contextNotes": {
+      "NsdS8ZeKMlOjygNq": {
+        "target": "concentration",
+        "text": "Automatic success."
+      }
+    },
+    "tag": "perfectFocus",
+    "description": {
+      "value": "<p>Concentration checks succeed by themselves, and concentrating on a spell is a swift action.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "signatureStance": true
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "_id": "IhgVIPPtAHzleEqY",
+  "_key": "!items!IhgVIPPtAHzleEqY",
+  "name": "Courage",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "zBnDmp8aCFMHDlqH",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "MU7TotMRhqQaXbAj": {
+        "_id": "MU7TotMRhqQaXbAj",
+        "name": "Courage",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "ft",
+          "value": "60"
+        },
+        "target": {
+          "value": "ally"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "tag": "courage",
+    "description": {
+      "value": "<p>The bushi becomes immune to nonmagical fear effects. In addition, he gains a +4 bonus on saves against fear effects, and can grant this bonus to his allies within 60 feet for a number of rounds equal to his bushi initiation modifier as a swift action.</p>"
+    },
+    "tags": [
+      "Stalker Art"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.archetypes.Item.RB89oiNWsoNjzX2x"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

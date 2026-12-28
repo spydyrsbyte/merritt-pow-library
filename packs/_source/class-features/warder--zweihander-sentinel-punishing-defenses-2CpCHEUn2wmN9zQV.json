@@ -1,0 +1,34 @@
+{
+  "_id": "2CpCHEUn2wmN9zQV",
+  "_key": "!items!2CpCHEUn2wmN9zQV",
+  "name": "Punishing Defenses",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "0JnwnTnOeNCcQssA",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "punishingDefenses",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 12th level, the warder has gained a great deal of skill in using offense as his best defense. When making an attack of opportunity or when making an attack against a foe as part of a counter, he inflicts an additional 2d6 points of damage. This damage is not multiplied if the character scores a successful critical hit.</p><p><em>This ability replaces the aegis class feature's range increase at 12th level.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

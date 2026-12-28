@@ -1,0 +1,150 @@
+{
+  "_id": "8AkanokHAXfYwK6z",
+  "_key": "!items!8AkanokHAXfYwK6z",
+  "name": "Maneuvers (Bushi)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "exwi5929zyx8dTbg",
+  "sort": 6013000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "iqTTGArzVj8TglYp": {
+        "_id": "iqTTGArzVj8TglYp",
+        "name": "Choose",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "zUjKB0ZVIGzDGCva": {
+        "_id": "zUjKB0ZVIGzDGCva",
+        "name": "Sheathe and Recover",
+        "sort": 100000,
+        "activation": {
+          "type": "move"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "QP44qIY6yBhpVO42": {
+        "_id": "QP44qIY6yBhpVO42",
+        "name": "Recover Maneuvers (Defensive Focus)",
+        "sort": 100000,
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "scriptCalls": {
+      "tgvTADHA": {
+        "_id": "tgvTADHA",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      },
+      "Iln8Cg2Q": {
+        "_id": "Iln8Cg2Q",
+        "name": "Choose",
+        "value": "if (action.name !== \"Choose\") return;\nshared.reject = true;\ngame.modules.get(\"merritt-pow\").api.openChoices(item);",
+        "category": "use"
+      },
+      "RqLLX2jg": {
+        "_id": "RqLLX2jg",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "maneuvers",
+    "showInCombat": true,
+    "description": {
+      "value": "<p>A bushi trades one of his available disciplines for the Mithral Current discipline, and gains Perform as a class skill. He otherwise learns, readies, and initiates maneuvers as a standard member of his base class.</p><p><em>This ability alters maneuvers.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "disciplines": {
+        "choice": [
+          {
+            "count": 1,
+            "options": [],
+            "alignment": "",
+            "trade": true
+          }
+        ],
+        "list": []
+      },
+      "use": {
+        "zUjKB0ZVIGzDGCva": {
+          "recover": 1,
+          "note": "Once per round. Not a maneuver initiated this round."
+        },
+        "QP44qIY6yBhpVO42": {
+          "recover": "max(2, @initiation)",
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.WEa82qfqrZLANxIX",
+              "values": {
+                "reach": "5 + 5 * floor(@initiator / 5)",
+                "cmd": "max(0, @initiation) + @classLevel"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

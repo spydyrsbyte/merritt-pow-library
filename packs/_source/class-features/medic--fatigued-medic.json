@@ -1,0 +1,29 @@
+{
+  "_id": "3s7Zpxtbsakx8K2X",
+  "_key": "!items!3s7Zpxtbsakx8K2X",
+  "name": "Fatigued (Medic)",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 4036000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "tag": "medicFatigue",
+    "description": {
+      "value": "<p>Fatigued by a medic's treatment.</p>"
+    },
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "conditions": [
+      "fatigued"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

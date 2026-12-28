@@ -1,0 +1,34 @@
+{
+  "_id": "bHefZB7kn4QicJhe",
+  "_key": "!items!bHefZB7kn4QicJhe",
+  "name": "Fast Healing (Medic)",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 4033000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "tag": "medicFastHealing",
+    "description": {
+      "value": "<p>Fast healing [[@item.level]].</p>"
+    },
+    "duration": {
+      "units": "round",
+      "value": "10",
+      "end": "initiative"
+    },
+    "scriptCalls": {
+      "1M9uXBEt": {
+        "_id": "1M9uXBEt",
+        "name": "Fast healing",
+        "value": "const { value, max } = actor.system.attributes.hp;\nif (value < max && item.system.level > 0) await actor.applyDamage(-item.system.level);",
+        "category": "merritt-qol-turn-start"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,128 @@
+{
+  "_id": "QMCAF4AzJWwD3arH",
+  "_key": "!items!QMCAF4AzJWwD3arH",
+  "name": "Unbreakable Talons",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "CxgX2S63C5iu5kxU",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "thrashing-dragon",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Thrashing Dragon (Boost)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> 2 Thrashing Dragon maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> One turn</p>\n<hr>\n<p>Using his superior skill and speed, the disciple knows where and how to strike for maximum effectiveness. By striking at the right angle, the disciple's blades set off discordant harmonies within the target for increased destructive potential. When two-weapon fighting with bladed weapons or with natural attacks that inflict slashing damage, the disciple's attacks with those weapons inflict an additional 4d6 points of damage for the round and strike as if they were adamantine weapons for the purposes of overcoming damage reduction or sundering items.</p>",
+      "summary": "When two-weapon fighting with light weapons, the disciple’s attacks strike as adamantine and inflict an additional 4d6 points of damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "114-115",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "3sz24RMpiVqh8C4x": {
+        "_id": "3sz24RMpiVqh8C4x",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "value": "1",
+          "units": "turn"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "cMdwpdrS": {
+        "name": "Unbreakable Talons, this turn",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Unbreakable Talons",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "turn",
+              "end": "turnEnd"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "B6odphxX": {
+                  "weaponOnly": true,
+                  "always": true,
+                  "dice": {
+                    "count": "4",
+                    "size": "6"
+                  },
+                  "note": "strikes as adamantine",
+                  "label": "Unbreakable Talons"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Unbreakable_Talons"
+    }
+  }
+}

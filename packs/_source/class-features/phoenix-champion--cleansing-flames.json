@@ -1,0 +1,76 @@
+{
+  "_id": "sCzQv5KE2k0puEz2",
+  "_key": "!items!sCzQv5KE2k0puEz2",
+  "name": "Cleansing Flames",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Ymv08isuZBR2bZpU",
+  "sort": 907000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 9th level, a phoenix champion gains access to the revitalizing fires of his namesake legend. Whenever the phoenix initiates a maneuver that requires a ranged attack, one ally within 60 feet of him can attempt another saving throw against an ongoing condition affecting them. The DC for this saving throw is the same as the original effect that caused the condition, and a successful save ends the condition. This ability cannot be used to end conditions that allowed no saving throw.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Phoenix Champion"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "69-71",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "FFWbmasK6OxNOffj": {
+        "_id": "FFWbmasK6OxNOffj",
+        "name": "Cleansing Flames",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "ft",
+          "value": "60"
+        },
+        "target": {
+          "value": "one ally"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "eC8ehbnx": {
+        "_id": "eC8ehbnx",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "cleansingFlames"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Phoenix_Champion",
+      "use": {
+        "FFWbmasK6OxNOffj": {
+          "to": "target",
+          "feet": 60,
+          "note": "The ally makes a new save against one ongoing condition, at the DC of its source."
+        }
+      }
+    }
+  }
+}

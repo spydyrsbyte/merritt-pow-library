@@ -1,0 +1,51 @@
+{
+  "_id": "TbivfsG446FdOs1s",
+  "_key": "!items!TbivfsG446FdOs1s",
+  "name": "Wall Crawler",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "X96OD09ELoWLiaVp",
+  "sort": 6067000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "changes": {
+      "1PSPGTSs": {
+        "_id": "1PSPGTSs",
+        "formula": "@movement.land.base",
+        "target": "climbSpeed",
+        "type": "base"
+      }
+    },
+    "contextNotes": {
+      "SRFpEOaC8rJMAvUC": {
+        "target": "skill.climb",
+        "text": "No Climb checks needed; Dexterity bonus to AC is kept while climbing."
+      }
+    },
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The parasite gains a climb speed equal to their base land speed and may use it to traverse both horizontal and vertical surfaces without having to make Climb checks. The parasite retains their Dexterity bonus to Armor Class (if any) while climbing, and opponents get no special bonus to their attacks against him.</p>"
+    },
+    "tag": "wallCrawler",
+    "tags": [
+      "Mutation"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,111 @@
+{
+  "_id": "jFoREHozBCpsW1da",
+  "_key": "!items!jFoREHozBCpsW1da",
+  "name": "Aura Sense",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "X96OD09ELoWLiaVp",
+  "sort": 6048000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "actions": {
+      "bwWQuxlgVfp0EvlB": {
+        "_id": "bwWQuxlgVfp0EvlB",
+        "name": "Detect Chaos",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "ft",
+          "value": "60"
+        },
+        "target": {
+          "value": "cone"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "dSBchG5LihCqQiTw": {
+        "_id": "dSBchG5LihCqQiTw",
+        "name": "Detect Evil",
+        "sort": 100000,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "ft",
+          "value": "60"
+        },
+        "target": {
+          "value": "cone"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "guXJ1g8ghBxZdeHO": {
+        "_id": "guXJ1g8ghBxZdeHO",
+        "name": "Detect Good",
+        "sort": 200000,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "ft",
+          "value": "60"
+        },
+        "target": {
+          "value": "cone"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "Dq27rdM7ffm6etz0": {
+        "_id": "Dq27rdM7ffm6etz0",
+        "name": "Detect Law",
+        "sort": 300000,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "ft",
+          "value": "60"
+        },
+        "target": {
+          "value": "cone"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At will, a parasite can use detect chaos, detect evil, detect good, and detect law. They can only use one of these at any given time.</p>"
+    },
+    "tag": "auraSense",
+    "tags": [
+      "Mutation"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

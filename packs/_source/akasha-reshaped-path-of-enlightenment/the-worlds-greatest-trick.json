@@ -1,0 +1,179 @@
+{
+  "_id": "AE8XZADOIMj3besu",
+  "_key": "!items!AE8XZADOIMj3besu",
+  "name": "The World's Greatest Trick",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "OZ69GPcKdT6rnoDF",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "roaring-mouse",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [
+      "Trick"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Roaring Mouse (Strike) [Trick]</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> 3 Roaring Mouse maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>This is it, it doesn't get any better than this. Make an attack. If it hits, you deal damage as normal plus 7d6 additional damage and they are Tricked for a number of rounds equal to your initiation modifier. Additionally, make an Escape Artist check against the foe's CMD. If successful, the foe is subject to every condition that you could inflict by the dirty trick maneuver (normally limited to blinded, dazzled, deafened, entangled, shaken, or sickened; though other abilities may add other conditions), using the result of your Escape Artist check as your CMB roll when determining the duration and other effects of the dirty tricks, plus an additional effect of your choice.</p>\n<ul><li>The target makes an attack against a creature of your choice. They must be able to attack the creature without moving. This attack deals damage as normal plus an additional 4d6 damage.</li><li>The target deals damage to themself as if they attacked with a weapon they are wielding plus an additional 2d6 damage and they are knocked prone.</li></ul>\n<p>These effects occur before the target is subject to the dirty trick conditions.</p>\n<p><em>Exploit:</em> The target must make a Will save (DC 18 + initiation modifier) or be confused as long as the dirty tricks conditions would last. A successful save reduces this confusion to one round. Upon using this exploit, the foe is immune to this exploit for seven rounds.</p>",
+      "summary": "Deal 7d6 additional damage, trick struck foe, Escape Artist to subject them to every dirty trick condition and force them to attack a creature of your choice."
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "29",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "7d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "Exploit: reduces confused to 1 round"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "prifEWC5": {
+        "name": "Tricked",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Tricked",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiation",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Tricked.</p>"
+            }
+          },
+          "flags": {}
+        }
+      },
+      "bATEyEem": {
+        "name": "Blinded and Dazzled and Deafened and Entangled and Shaken and Sickened, 1d4 rounds",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Blinded and Dazzled and Deafened and Entangled and Shaken and Sickened (The World's Greatest Trick)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1d4",
+              "end": "initiative"
+            },
+            "conditions": [
+              "blind",
+              "dazzled",
+              "deaf",
+              "entangled",
+              "shaken",
+              "sickened"
+            ]
+          },
+          "flags": {}
+        }
+      },
+      "jU5NqRH3": {
+        "name": "Prone",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Prone (The World's Greatest Trick)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "conditions": [
+              "prone"
+            ]
+          },
+          "flags": {}
+        }
+      },
+      "FuRDwlBo": {
+        "name": "Confused, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Confused (The World's Greatest Trick)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "confused"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "DQSVBEf7": {
+        "text": "@Skill[esc] against the CMD: every dirty trick condition and one more effect",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/The_World's_Greatest_Trick"
+    }
+  }
+}

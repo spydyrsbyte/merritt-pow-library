@@ -1,0 +1,58 @@
+{
+  "_id": "5AHLQXJsdQ6EJTQg",
+  "_key": "!items!5AHLQXJsdQ6EJTQg",
+  "name": "Developed Immunity",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 4004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "tag": "developedImmunity",
+    "tags": [
+      "Medic's Expertise"
+    ],
+    "description": {
+      "value": "<p>The medic becomes immune to all poisons and nonmagical diseases. The medic must be at least 8th level to select this ability.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Medic",
+        "pages": "5-6",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "ci": [
+      "poison"
+    ],
+    "contextNotes": {
+      "q9fPb8gLz7EWnTuY": {
+        "target": "fort",
+        "text": "Immune to nonmagical diseases."
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "expertise": "developedImmunity"
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 8,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

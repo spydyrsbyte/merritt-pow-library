@@ -1,0 +1,40 @@
+{
+  "_id": "xBOFWqbqqWt8wQFE",
+  "_key": "!items!xBOFWqbqqWt8wQFE",
+  "name": "Cura Te Ipsum",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 4037000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "tag": "medicCura",
+    "description": {
+      "value": "<p>Insight bonus on Reflex and Will saves until the start of the medic's next turn.</p>"
+    },
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "turnStart"
+    },
+    "changes": {
+      "PlATidf3": {
+        "_id": "PlATidf3",
+        "formula": "@item.level",
+        "target": "ref",
+        "type": "insight"
+      },
+      "9lokPSST": {
+        "_id": "9lokPSST",
+        "formula": "@item.level",
+        "target": "will",
+        "type": "insight"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

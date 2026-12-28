@@ -1,0 +1,39 @@
+{
+  "_id": "Td1HcvDo5BaCLUnm",
+  "_key": "!items!Td1HcvDo5BaCLUnm",
+  "name": "Ethereal Rider",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "MEZHTWXrH4fmao98",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "etherealRider",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>Starting at 5th level, when moving through battle or charging down a road, the omen rider and their spectral steed inspire ghostly legends of riders made of smoke and darkness. When the omen rider is mounted on their spectral steed, the omen rider and her mount gain a +2 dodge bonus to their AC and on Reflex saves. In any round where the spectral steed moves at least 20 feet, both the omen rider and her mount gain a 20% miss chance against attacks. Ghost touch weapons and effects that can affect incorporeal creatures normally ignore this miss chance.</p><p>Starting at 10th level, the determination and tireless endurance of the spectral mount resonates and becomes shared to inhuman levels between the omen rider and itself. The omen rider's spectral steed can take the run action without limit, and does not need to make Constitution checks to keep running. In addition, when the omen rider and her steed move at a rull run for at least ten minutes, both of them become immune to fatigue and exhaustion until they stop running, at which point, the mount is immediately dismissed.</p><p><em>This ability replaces elusive shadow.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

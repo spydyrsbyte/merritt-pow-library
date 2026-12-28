@@ -1,0 +1,67 @@
+{
+  "_id": "OwFcMz7L2A2ImfFa",
+  "_key": "!items!OwFcMz7L2A2ImfFa",
+  "name": "Finishing Kick",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "kWPKj6e88jo0cqTB",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "broken-blade",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Broken Blade (Boost)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Broken Blade maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> One full melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>Amidst the flurry of punches, kicks, and elbows that are the hallmarks of the Broken Blade discipline, the disciple who has put his foe through the ropes of learning what it is to underestimate the warrior without weapons may deliver this powerful kick to reduce his foe to a bleeding heap. At the end of a full attack action, the initiator may use this boost to deliver one final extra unarmed attack as he delivers a powerful kick at his full base attack bonus and inflicting an additional 6d6 points of damage.</p>",
+      "summary": "The character may make an additional unarmed attack at his full base attack bonus at the end of a full attack action and the attack inflicts an additional 6d6 points of damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "60-61",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "6d6",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Finishing_Kick"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "eHQYVtwccn6DLNQq",
+  "_key": "!items!eHQYVtwccn6DLNQq",
+  "name": "Pacifying Aura",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "0QoyAFa4DkfkzCm7",
+  "sort": 6029000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "bSiCDlxg": {
+        "_id": "bSiCDlxg",
+        "formula": "-2",
+        "target": "attack",
+        "type": "untyped"
+      }
+    },
+    "tag": "pacifyingAuraBuff",
+    "description": {
+      "value": "<p>-2 penalty on attack rolls near the zealot.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

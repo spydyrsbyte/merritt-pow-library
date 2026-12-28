@@ -1,0 +1,40 @@
+{
+  "_id": "M0008iVsqBtD9LQt",
+  "_key": "!items!M0008iVsqBtD9LQt",
+  "name": "Attuned Counterpoint",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "I2ttZGIrZyECDNp7",
+  "sort": 6009000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "contextNotes": {
+      "E3mJDootMtkpiTgb": {
+        "target": "damage",
+        "text": "Attuned Counterpoint: During their turn, they gain an insight bonus to damage rolls equal to twice their surge intensity whenever their delayed damage pool has points in it."
+      }
+    },
+    "tag": "attunedCounterpoint",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 5th level, a bastion reaches a new level of devotion to their passions, returning a measure of the pain inflicted by their foes that is flavored by their attunement. During their turn, they gain an insight bonus to damage rolls equal to twice their surge intensity whenever their delayed damage pool has points in it. This bonus damage is the same type the bastion is granted energy resistance to by their current emotional attunement.</p><p>Whenever the bastion initiates a maneuver that deals damage, they may expend their psionic focus as part of its initiation action to change half the damage the maneuver deals (rounded down, minimum 1) to their emotional attunement's associated energy type.</p><p>For example, if a bastion whose emotional attunement is currently Anger initiated the Cursed Fate Veiled Moon strike, they could expend their psionic focus to change half the attack's damage (including the strike's bonus damage) from the weapon's normal damage type to sonic damage.</p><p>Starting at 10th level, for every 5 points in their delayed damage pool (5, 10, 15, 20, etc) they gain an additional +1 improvement to this bonus damage. Additionally, they add half of this improvement to damage as a bonus to their attack rolls (rounded down, minimum 0). The maximum attack bonus this ability can provide is equal to the bastion's surge intensity.</p><p><em>This ability alters Patient Counterpoint.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

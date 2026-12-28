@@ -1,0 +1,33 @@
+{
+  "_id": "U0OobzVGlKYMSOap",
+  "_key": "!items!U0OobzVGlKYMSOap",
+  "name": "Determination",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "y5dCm2juA2ykXQgG",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "tag": "determination",
+    "description": {
+      "value": "<p>At 11th level, the cost of the shonen hero's resolve abilities are halved. They need only spend a single point of animus to equal a daily use of resolve.</p><p><em>This ability replaces dual siphon.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,106 @@
+{
+  "_id": "0bvKEQYKS3mHHnHO",
+  "_key": "!items!0bvKEQYKS3mHHnHO",
+  "name": "Push the Advantage",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "dpmL6rIAEca3V1xs",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "radiant-dawn",
+    "level": 7,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Radiant Dawn (Counter)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Two Radiant Dawn maneuvers</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Close (25 ft. + 5 ft./2 levels)</p>\n<p><strong>Target</strong> One ally</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>With the enemy defeated, you spurn an ally towards further glory. You may initiate this counter when you or an ally defeats an enemy. That ally may immediately take a standard action, and you may also heal yourself and allies within close range (25 feet + 5 feet per 2 initiator levels) for a total number of hit points equal to seven times your initiation modifier, divided as you choose between you and your allies.</p>\n<p><strong>Essence:</strong> Each point of essence invested into this counter increases the total amount of healing done by 9 hit points, and while essence is invested into this counter, the target gains the option to move up to 5 feet per point of essence invested after this maneuver is initiated, provoking attacks of opportunity as normal. This healing is split up between targets normally</p>",
+      "summary": "An ally gains a standard action and heals after defeating a foe."
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "29",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "FDAPq1VCKF8LJKv7": {
+        "_id": "FDAPq1VCKF8LJKv7",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "One ally"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "qlYqicup": {
+        "name": "Heal",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "7*@initiation",
+        "temporary": "",
+        "buff": {}
+      }
+    },
+    "notes": {
+      "E6Y5u2SH": {
+        "text": "Essence: +9 healing per point.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Push_the_Advantage"
+    }
+  }
+}

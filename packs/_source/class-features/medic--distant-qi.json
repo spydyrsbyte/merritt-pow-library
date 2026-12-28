@@ -1,0 +1,40 @@
+{
+  "_id": "aCDA61VTBPfPcyBC",
+  "_key": "!items!aCDA61VTBPfPcyBC",
+  "name": "Distant Qi",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 4023000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "tag": "distantQi",
+    "tags": [
+      "Medic's Expertise"
+    ],
+    "description": {
+      "value": "<p>As part of using your prana mudra you may spend animus to increase your ability to affect the internal energies of another without needing to touch them. For each point of animus spent your reach increases by 5ft for the purpose of determining whether you are adjacent to an ally to heal them. This increase in reach applies to all targets healed as part of using the full-round version of Prana Mudra .</p>"
+    },
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "expertise": "distantQi"
+    }
+  }
+}

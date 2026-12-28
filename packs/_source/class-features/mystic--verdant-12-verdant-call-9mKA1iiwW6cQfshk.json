@@ -1,0 +1,68 @@
+{
+  "_id": "9mKA1iiwW6cQfshk",
+  "_key": "!items!9mKA1iiwW6cQfshk",
+  "name": "Verdant Call",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5026000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "sp",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 12th level, when entering a bloodrage, as a swift action you can animate nearby plants to aid you in combat, functioning as @UUID[Compendium.pf1.spells.nxbk7s19aqjsrpba]{Wilderness Soldiers}, using your Charisma modifier instead of your Wisdom modifier. This effect lasts for as long as you continue bloodraging, regardless of the spell’s normal duration.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "actions": {
+      "I3opwFWEF26kScrM": {
+        "_id": "I3opwFWEF26kScrM",
+        "sort": 0,
+        "name": "Animate Plants",
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "medium"
+        },
+        "target": {
+          "value": "plants"
+        }
+      }
+    },
+    "tags": [
+      "12th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.atxECsyE73ji6VRy"
+        ],
+        "not": []
+      }
+    }
+  }
+}

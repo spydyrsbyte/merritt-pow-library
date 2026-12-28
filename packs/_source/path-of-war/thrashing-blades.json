@@ -1,0 +1,104 @@
+{
+  "_id": "SR7xSAHiA3lcJ7vB",
+  "_key": "!items!SR7xSAHiA3lcJ7vB",
+  "name": "Thrashing Blades",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "CxgX2S63C5iu5kxU",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "thrashing-dragon",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Thrashing Dragon (Strike)</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> 3 Thrashing Dragon maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>With the speed and ferocity of a rampaging dragon, the disciple rends his foe to ribbons with his furious onslaught as he turns the quickening principles of fighting many opponents to fight only one. The initiator may make a full attack action at his foe, each attack at full attack bonus (with no reduction from iterative attacks), with both wielded weapons and any natural attacks or unarmed strikes the initiator possesses. Each of these attacks inflicts an additional 2d6 points of damage due to the sheer ferocity of the attack. The price for this ferocity is that the initiator must leave himself open to some attack; until his next turn the initiator suffers a -4 penalty to his AC and to Reflex saves.</p>",
+      "summary": "Make a full round attack as a standard action, each attack (including any unarmed or natural secondary attacks) is at full attack bonus plus an additional 2d6 points of damage, suffer -4 penalty to AC and to Reflex saves."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "115",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "2d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": true,
+      "sameBonus": true,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "7zFmXyl0": {
+        "name": "Thrashing Blades, until the start of your turn",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Thrashing Blades",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "turnStart"
+            },
+            "changes": {
+              "BG0ccTP1": {
+                "_id": "BG0ccTP1",
+                "formula": "-4",
+                "target": "ac",
+                "type": "untyped"
+              },
+              "67WJCqGK": {
+                "_id": "67WJCqGK",
+                "formula": "-4",
+                "target": "ref",
+                "type": "untyped"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Thrashing_Blades"
+    }
+  }
+}

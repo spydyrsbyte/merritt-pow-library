@@ -1,0 +1,136 @@
+{
+  "_id": "FC6ZF6ZfAzO8BxOR",
+  "_key": "!items!FC6ZF6ZfAzO8BxOR",
+  "name": "Stalker Arts",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U9qxHGiBL6aGnHAq",
+  "sort": 105000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>As a stalker gains experience, he learns a number of arts that aid him and confound his foes. Starting at 1st level, a stalker gains one art; he gains an additional art at 3rd level and new arts every four class levels attained after 3rd level. A stalker cannot select an individual art more than once (unless noted).</p>\n<p>Stalker Art</p>"
+    },
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Stalker"
+    },
+    "merritt-qol": {
+      "picks": [
+        {
+          "id": "JmKY8CYsAKnGF3mr",
+          "level": 1,
+          "name": "Stalker Art",
+          "filters": {
+            "tag": [
+              "Stalker Art"
+            ],
+            "class": [
+              "Stalker"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "k4PqGCPYkeXoVBBC",
+          "level": 3,
+          "name": "Stalker Art",
+          "filters": {
+            "tag": [
+              "Stalker Art"
+            ],
+            "class": [
+              "Stalker"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "FgGH7Dlq9Lf356gx",
+          "level": 7,
+          "name": "Stalker Art",
+          "filters": {
+            "tag": [
+              "Stalker Art"
+            ],
+            "class": [
+              "Stalker"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "s6ACWgjcFDhrK7Y5",
+          "level": 11,
+          "name": "Stalker Art",
+          "filters": {
+            "tag": [
+              "Stalker Art"
+            ],
+            "class": [
+              "Stalker"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "OhHBApR6sKsLtBsv",
+          "level": 15,
+          "name": "Stalker Art",
+          "filters": {
+            "tag": [
+              "Stalker Art"
+            ],
+            "class": [
+              "Stalker"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        },
+        {
+          "id": "mEPimRgF3zQjHxhA",
+          "level": 19,
+          "name": "Stalker Art",
+          "filters": {
+            "tag": [
+              "Stalker Art"
+            ],
+            "class": [
+              "Stalker"
+            ],
+            "pack": [
+              "merritt-pow.class-features"
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

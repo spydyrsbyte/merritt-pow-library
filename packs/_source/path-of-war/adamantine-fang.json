@@ -1,0 +1,103 @@
+{
+  "_id": "CzJWGBxAIYLcoGyV",
+  "_key": "!items!CzJWGBxAIYLcoGyV",
+  "name": "Adamantine Fang",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "k5IZFUDCtGhbNcQK",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "steel-serpent",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Steel Serpent (Strike)</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Steel Serpent Maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant, 3 rounds</p>\n<p><strong>Saving Throw</strong> Fortitude partial</p>\n<hr>\n<p>When initiating this maneuver, the disciple congeals the totality of his <em>ki</em> along his weapon which glitters almost like a diamond just before he strikes. The disciple makes an attack against an opponent which if successful deals an additional 12d6 points of damage and bypasses all damage reduction the target may possess. The awesome force of the disciple's ki is so strong that it has the potential to paralyze the opponent on a failed Will save (DC 18 + initiation modifier) for one round. Additionally, if the disciple is using poison or a prana maneuver with this strike, increase the saving throw DC by +4. This is a supernatural ability.</p>",
+      "summary": "Powerful attack which ignores DR and deals an additional 12d6 damage, potential to paralyze an opponent. and increases poison virulence."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "108",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "12d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "negates paralyzed"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "46bYaXNH": {
+        "name": "Paralyzed, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Paralyzed (Adamantine Fang)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "paralyzed"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "eyJBoovq": {
+        "text": "Ignores damage reduction.",
+        "type": "footer"
+      },
+      "emFAQ8Ea": {
+        "text": "+4 to the save DC of a poison or prana delivered with this strike.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Adamantine_Fang"
+    }
+  }
+}

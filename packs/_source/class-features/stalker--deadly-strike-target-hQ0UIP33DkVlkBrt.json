@@ -1,0 +1,26 @@
+{
+  "_id": "hQ0UIP33DkVlkBrt",
+  "_key": "!items!hQ0UIP33DkVlkBrt",
+  "name": "Deadly Strike",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U9qxHGiBL6aGnHAq",
+  "sort": 6033000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "tag": "deadlyStrikeTarget",
+    "description": {
+      "value": "<p>The stalker who struck a critical hit deals deadly strike damage to this creature.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

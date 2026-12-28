@@ -1,0 +1,73 @@
+{
+  "_id": "OPQs6CWLSPGKzR05",
+  "_key": "!items!OPQs6CWLSPGKzR05",
+  "name": "Ricochet Shell",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "NYv2Jy0frkHmyirj",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "iron-tortoise",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Iron Tortoise (Strike)</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> 1 Iron Tortoise Maneuver</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Ranged attack</p>\n<p><strong>Target</strong> Up to four creatures within 10 ft. of each other</p>\n<hr>\n<p>By hurling his shield at his foes with the speed and force of a giant-tossed boulder, the disciple of the Iron Tortoise bounces his shield between a few targets with rapid speed and punishing force. The initiator makes a ranged attack, hurling his shield with a range increment of 20 ft.. If successful, this attack inflicts damage as a shield bash and inflicts an additional 3d6 points of damage and may bounce to another valid target using the same attack roll within 10 ft. of the target. This second target suffers damage as a shield bash plus an additional 2d6 points of damage for the second target, an additional 1d6 points of damage for the third target, and normal shield bash damage for the fourth and final target. At the end of the attack, the shield returns to the initiator who may catch it as a free action and resume its use that round.</p>",
+      "summary": "Throw shield at target, bouncing it between up to four targets within 10 ft. of each other, inflicting an additional 3d6 points of damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "72",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "ranged",
+      "attackBonus": "",
+      "damage": "3d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "zhQA4grE": {
+        "text": "Further targets on the same roll: @Damage[2d6]{+2d6}, @Damage[1d6]{+1d6}, then normal damage.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Ricochet_Shell"
+    }
+  }
+}

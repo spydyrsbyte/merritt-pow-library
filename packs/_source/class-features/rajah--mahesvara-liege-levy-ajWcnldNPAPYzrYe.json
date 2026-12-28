@@ -1,0 +1,33 @@
+{
+  "_id": "ajWcnldNPAPYzrYe",
+  "_key": "!items!ajWcnldNPAPYzrYe",
+  "name": "Liege Levy",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "KD1zXhaRzf4BGSqX",
+  "sort": 6007000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "liegeLevy",
+    "description": {
+      "value": "<p>At 8th level the mahesvara gains the Dual Hemisphere feat as a bonus feat. The mahesvara may choose to treat the burn cost to summon the item forms on their Servants as part of the base cost for the cost reduction allowed by their Call Upon Legends ability, adding that cost (including the reduction from the Dual Hemisphere feat) to the champion cost before reducing it by half. When they do they may treat their servants and any item forms summoned on them as veils for the purpose of adorning them with akashic treasures, treating them as if the essence invested in them +1/2 their essence burn cost was the amount of essence invested in the veil the treasure was adorning.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

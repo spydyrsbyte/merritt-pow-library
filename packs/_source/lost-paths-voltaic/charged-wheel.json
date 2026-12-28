@@ -1,0 +1,89 @@
+{
+  "_id": "IRNU4zr0Ek50GhEd",
+  "_key": "!items!IRNU4zr0Ek50GhEd",
+  "name": "Charged Wheel",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "wbzsktBCZItAZ9aH",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "spark-of-battle",
+    "level": 5,
+    "prerequisite": 0,
+    "descriptors": [
+      "Electricity"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Spark of Battle (Strike) [Electricity]</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee</p>\n<p><strong>Target</strong> Each creature within melee reach</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>The initiator makes one melee attack at their highest base attack bonus against each opponent within reach. They must make a separate attack roll against each opponent. The initiator gains a +2 bonus on the attack roll against opponents who are primarily armored in, or made of, metal. Each opponent hit by this attack takes normal damage plus an additional 5d6 electricity damage. This is a supernatural maneuver.</p>\n<p><strong>Special: </strong>If the initiator has the Spark of Inspiration feat, they may spend an additional stamina point when activating this maneuver to increase the bonus to attack against opponents wearing or made of metal by an additional +2.</p>",
+      "summary": "You make a single attack against each opponent within your melee reach, dealing additional electrical damage."
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "13-14",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "5d6",
+      "damageTypes": [
+        "electric"
+      ],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Charged_Wheel",
+      "attackOptions": {
+        "XXO0E3da": {
+          "any": true,
+          "label": "Further opponents in reach",
+          "amount": "8",
+          "attacks": "@amount"
+        },
+        "eOJvY7nA": {
+          "any": true,
+          "label": "Targets of metal",
+          "attack": "2"
+        },
+        "bCWvxJTm": {
+          "any": true,
+          "label": "Stamina, targets of metal",
+          "attack": "2"
+        }
+      }
+    }
+  }
+}

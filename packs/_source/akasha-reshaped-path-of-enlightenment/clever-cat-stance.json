@@ -1,0 +1,147 @@
+{
+  "_id": "qgB4q8hVczjmRkdE",
+  "_key": "!items!qgB4q8hVczjmRkdE",
+  "name": "Clever Cat Stance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "OZ69GPcKdT6rnoDF",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "roaring-mouse",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Roaring Mouse (Stance)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> 2 Roaring Mouse maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal (see text)</p>\n<p><strong>Target</strong> You (see text)</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>Your movements set your foes on edge, distracting them and preventing them from using their abilities to the fullest. As long as you maintain this stance, you and all allies within Close range (25 feet + 5 feet per 2 initiator levels) gain a bonus equal to your initiation modifier to AC, skill checks, and on saving throws against attacks and effects from Tricked enemies. Alternatively, you can enter a reversed version of this stance. If you do so, your tricked foes within range suffer a penalty equal to your initiation modifier on AC, skill checks, and saving throws. If you exploit a foe while they are affected by this stance, the penalty does not end until the exploit is complete. You may reverse or revert this stance's effects with a swift action, as if taking a different stance. If you do so, the previous effect immediately ends.</p>",
+      "summary": "Grant allies defensive abilities or impose defensive penalties on tricked foes."
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "27-28",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "nL0YGZaKLvNFzl3L": {
+        "_id": "nL0YGZaKLvNFzl3L",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You (see text)"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "HcLkB6de": {
+        "name": "Reversed stance: Tricked foe",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Reversed stance: Tricked foe",
+          "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "changes": {
+              "Ti2IipbM": {
+                "_id": "Ti2IipbM",
+                "formula": "-@initiation",
+                "target": "ac",
+                "type": "untyped"
+              },
+              "llOXzAs9": {
+                "_id": "llOXzAs9",
+                "formula": "-@initiation",
+                "target": "skills",
+                "type": "untyped"
+              },
+              "zgYlKaAJ": {
+                "_id": "zgYlKaAJ",
+                "formula": "-@initiation",
+                "target": "allSavingThrows",
+                "type": "untyped"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    },
+    "contextNotes": {
+      "2UDepiGY": {
+        "target": "ac",
+        "text": "+[[@initiator.mod]] against Tricked enemies"
+      },
+      "2aWkWYPE": {
+        "target": "allSavingThrows",
+        "text": "+[[@initiator.mod]] against Tricked enemies"
+      },
+      "uz6VQIBF": {
+        "target": "skills",
+        "text": "+[[@initiator.mod]] against Tricked enemies"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Clever_Cat_Stance"
+    }
+  }
+}

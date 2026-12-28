@@ -1,0 +1,62 @@
+{
+  "_id": "aUcq5Oen4vwzaS5u",
+  "_key": "!items!aUcq5Oen4vwzaS5u",
+  "name": "Terror",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "BmkGRdHSPeavY5Uh",
+  "sort": 6009000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "NHskOrTMBpU0uXQr": {
+        "target": "skill.intimidate",
+        "text": "Allies in the Terror formation gain a +4 bonus on Intimidate checks to demoralize opponents."
+      }
+    },
+    "tag": "terror",
+    "description": {
+      "value": "<p>Allies in the Terror formation gain a +4 bonus on Intimidate checks to demoralize opponents. At 7th level, allies in the formation gain the benefits of the Dazzling Display feat, except that they may use it with any weapon they wield, not just ones with which they have Weapon Focus. At 15th level, whenever an ally in the formation successfully demoralizes an opponent, that opponent takes an additional –2 penalty on attack rolls, saving throws, skill checks, and ability checks for as long as it is shaken.</p><p>Range: 10 feet.</p>"
+    },
+    "tags": [
+      "Formation"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 5,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

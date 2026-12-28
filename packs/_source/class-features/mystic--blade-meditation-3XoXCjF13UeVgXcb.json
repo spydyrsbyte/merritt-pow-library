@@ -1,0 +1,32 @@
+{
+  "_id": "3XoXCjF13UeVgXcb",
+  "_key": "!items!3XoXCjF13UeVgXcb",
+  "name": "Blade Meditation",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 4008000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "tag": "bladeMeditationActive",
+    "description": {
+      "value": "<p>Until the start of the mystic's next turn, creatures that target the mystic with melee attacks take 1d6 points of damage of the active element's energy type, plus 1d6 for every two points of animus remaining in the pool.</p>"
+    },
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "turnStart"
+    },
+    "contextNotes": {
+      "qCAHv4SNlz8iYpm5": {
+        "target": "ac",
+        "text": "Creatures making melee attacks against you take the damage of Engulf Attacker (Blade Meditation)."
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

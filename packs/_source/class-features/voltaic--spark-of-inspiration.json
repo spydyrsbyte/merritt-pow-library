@@ -1,0 +1,45 @@
+{
+  "_id": "GCymb6vD56nvacIv",
+  "_key": "!items!GCymb6vD56nvacIv",
+  "name": "Spark of Inspiration",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "aVhWdL31PvHeZAtR",
+  "sort": 101000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>A voltaic gains Spark of Inspiration as a bonus feat at 1st level. A character cannot take levels in the voltaic class if they do not meet the prerequisites for Spark of Inspiration.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Voltaic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "4-6",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "changes": {
+      "7oHUkkWI": {
+        "_id": "7oHUkkWI",
+        "formula": "1",
+        "target": "bonusFeats",
+        "type": "untyped"
+      }
+    },
+    "tag": "sparkOfInspiration"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Voltaic"
+    }
+  }
+}

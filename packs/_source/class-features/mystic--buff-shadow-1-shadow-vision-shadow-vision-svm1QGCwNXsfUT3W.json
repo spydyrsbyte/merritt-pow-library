@@ -1,0 +1,31 @@
+{
+  "_id": "svm1QGCwNXsfUT3W",
+  "_key": "!items!svm1QGCwNXsfUT3W",
+  "name": "Shadow Vision",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5182000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p>Darkvision 30 feet for a creature that has low-light vision without the bloodrage.</p>"
+    },
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "xdcxSY6x": {
+        "_id": "xdcxSY6x",
+        "formula": "30 * lt(@item.level, 10)",
+        "target": "sensedv",
+        "type": "untyped"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

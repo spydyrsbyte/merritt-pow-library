@@ -1,0 +1,151 @@
+{
+  "_id": "JT4zmKUzwgrbNA3g",
+  "_key": "!items!JT4zmKUzwgrbNA3g",
+  "name": "Silver Crane's Leap",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "iwE1L75BbfIrvEjm",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "silver-crane",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [
+      "Good"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Silver Crane (Counter) [Good]</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> One Silver Crane Maneuver</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal or 30-ft</p>\n<p><strong>Target</strong> You or ally</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>By invoking the power of his celestial patron, the Silver Crane disciple may overcome the fell powers and curses of his enemies and return to full fighting ability. As an immediate action, the initiator may grant himself or an ally within 30-ft of his position the ability to re-roll a failed saving throw with a +4 sacred bonus.</p>",
+      "summary": "Initiator or ally within 30-ft may re-roll a save with +4 sacred bonus."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "92",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "7j1GCa7BEOMXSDIt": {
+        "_id": "7j1GCa7BEOMXSDIt",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You or ally"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "zyqtoQXk": {
+        "name": "Reroll with +4",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Reroll with +4",
+          "img": "icons/skills/melee/shield-block-gray-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "turn",
+              "end": "turnEnd"
+            },
+            "changes": {
+              "hvSoTzO5": {
+                "_id": "hvSoTzO5",
+                "formula": "4",
+                "target": "allSavingThrows",
+                "type": "sacred"
+              }
+            }
+          },
+          "flags": {}
+        }
+      },
+      "b09eBkaG": {
+        "name": "Reroll with +4 (you)",
+        "to": "self",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Reroll with +4 (you)",
+          "img": "icons/skills/melee/shield-block-gray-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "turn",
+              "end": "turnEnd"
+            },
+            "changes": {
+              "PPkBVpjn": {
+                "_id": "PPkBVpjn",
+                "formula": "4",
+                "target": "allSavingThrows",
+                "type": "sacred"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Silver_Crane's_Leap"
+    }
+  }
+}

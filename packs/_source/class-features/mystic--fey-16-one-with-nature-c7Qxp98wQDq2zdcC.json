@@ -1,0 +1,69 @@
+{
+  "_id": "c7Qxp98wQDq2zdcC",
+  "_key": "!items!c7Qxp98wQDq2zdcC",
+  "name": "One with Nature",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5122000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 16th level, creatures of the animal or plant types don’t attack you unless compelled to do so by magic or you attack them first. Three times per day, you can transport yourself from one tree to another tree, as @UUID[Compendium.pf1.spells.6x6epf4g5wgzl1gh]{Tree Stride} with half the transport range. Moving from one tree to another in this manner is a move action. You gain these abilities even while not bloodraging.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "uses": {
+      "per": "day",
+      "value": 3,
+      "maxFormula": "3"
+    },
+    "actions": {
+      "J1TBRabNR4wMSgDx": {
+        "_id": "J1TBRabNR4wMSgDx",
+        "sort": 0,
+        "name": "Tree Stride",
+        "activation": {
+          "type": "move"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    },
+    "tags": [
+      "16th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.C5ZM8813T0OFvUCd"
+        ],
+        "not": []
+      }
+    }
+  }
+}

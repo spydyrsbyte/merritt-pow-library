@@ -1,0 +1,247 @@
+{
+  "_id": "IWqhL3lvDlkRzvRi",
+  "_key": "!items!IWqhL3lvDlkRzvRi",
+  "name": "Zephyr Flux",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "LQ3e0BGYAyYJO70w",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "elemental-flux",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [
+      "Teleportation"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Elemental Flux (Strike) [Teleportation]</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Elemental Flux maneuvers</p>\n<p><strong>Initiation Action</strong> 1 full-round action</p>\n<p><strong>Range</strong> 120 ft.</p>\n<p><strong>Target</strong> One primary target, plus additional secondary targets equal to your initiation modifier</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>Upon reaching supreme levels of understanding in this discipline, you may transmute your entire being into elemental energy and travel in the blink of an eye across the battlefield, leaving a wake of devastation behind you. When you initiate this strike, select a primary target and a number of secondary targets within 30 feet of the primary target equal to your initiation modifier. A creature cannot be both a primary target and a secondary target. Your path across the battlefield deals 14d6 points of damage to the primary target and 7d6 points of damage to secondary targets. All damage is of your active element's associated energy type.</p>\n<p>This strike also has one of the following effects, based on your active element:</p>\n<ul><li><strong>Air:</strong> Any target who fails its save is dazed by the electrical jolt for one round.</li><li><strong>Earth:</strong> Any target who fails its save is deafened from the seismic vibrations for 1d3 rounds.</li><li><strong>Fire:</strong> Any target who fails its save is engulfed in cinders and smoke, becoming blinded for 1d3 rounds.</li><li><strong>Water:</strong> Any target who fails its save is nauseated for 1d3 rounds from the bone-chilling cold.</li></ul>\n<p>All targets can make a Reflex save (DC 18 + your initiation modifier) to take half damage and negate the added effect. After this strike concludes, you can move to any space within 10 feet of a secondary target of this strike without provoking attacks of opportunity. As a supernatural ability, this strike is not subject to spell resistance.</p>\n<p><strong>Animus augmentation:</strong> You may spend points of animus up (up to your maximum for augmenting Elemental Flux maneuvers) to increase the initial damage of this strike by 2d6 (1d6 to secondary targets) per point of animus spent and increase the save DC of this strike by +1 per point of animus spent.</p>",
+      "summary": "You transform into energy, teleporting across the battlefield and dealing damage to creatures you touch."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "121-122",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "full",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "@animusCap",
+      "damage": "(2*@animus)d6",
+      "dc": "@animus"
+    },
+    "actions": {
+      "f9MuZK3FTfR4CPDC": {
+        "_id": "f9MuZK3FTfR4CPDC",
+        "name": "Primary target",
+        "activation": {
+          "type": "full",
+          "cost": 1,
+          "unchained": {
+            "type": "action",
+            "cost": 3
+          }
+        },
+        "actionType": "other",
+        "damage": {
+          "parts": [
+            {
+              "formula": "14d6",
+              "types": [
+                "activeElement"
+              ]
+            }
+          ]
+        },
+        "range": {
+          "units": "ft",
+          "value": "120"
+        },
+        "target": {
+          "value": "One primary target, plus additional secondary targets equal to your initiation modifier"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "save": {
+          "type": "ref",
+          "dc": "@initiator.dc",
+          "description": "half and negates the added effect"
+        }
+      },
+      "N0gmc5SvSHAVyzfM": {
+        "_id": "N0gmc5SvSHAVyzfM",
+        "name": "Secondary targets",
+        "activation": {
+          "type": "full",
+          "cost": 1,
+          "unchained": {
+            "type": "action",
+            "cost": 3
+          }
+        },
+        "actionType": "other",
+        "damage": {
+          "parts": [
+            {
+              "formula": "7d6",
+              "types": [
+                "activeElement"
+              ]
+            }
+          ]
+        },
+        "range": {
+          "units": "ft",
+          "value": "120"
+        },
+        "target": {
+          "value": "One primary target, plus additional secondary targets equal to your initiation modifier"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "save": {
+          "type": "ref",
+          "dc": "@initiator.dc",
+          "description": "half and negates the added effect"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "2ZegwI3B": {
+        "name": "Dazed, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Dazed (Zephyr Flux)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "dazed"
+            ]
+          },
+          "flags": {}
+        }
+      },
+      "qR6SqY44": {
+        "name": "Deafened, 1d3 rounds",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Deafened (Zephyr Flux)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1d3",
+              "end": "initiative"
+            },
+            "conditions": [
+              "deaf"
+            ]
+          },
+          "flags": {}
+        }
+      },
+      "M2nHbqQN": {
+        "name": "Blinded, 1d3 rounds",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Blinded (Zephyr Flux)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1d3",
+              "end": "initiative"
+            },
+            "conditions": [
+              "blind"
+            ]
+          },
+          "flags": {}
+        }
+      },
+      "1G1AUK47": {
+        "name": "Nauseated, 1d3 rounds",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Nauseated (Zephyr Flux)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1d3",
+              "end": "initiative"
+            },
+            "conditions": [
+              "nauseated"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Zephyr_Flux"
+    }
+  }
+}

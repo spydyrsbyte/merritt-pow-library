@@ -1,0 +1,83 @@
+{
+  "_id": "y8n53AtYPk5n5BFz",
+  "_key": "!items!y8n53AtYPk5n5BFz",
+  "name": "Collective",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "0QoyAFa4DkfkzCm7",
+  "sort": 104000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>A zealot learns to use psionic power to connect willing minds through an internal network that strengthens their psychic bonds. As a standard action, a zealot can join any number of willing targets into his collective (up to his limit, see below). The zealot must have line of sight to each target, each target must have a Wisdom score of at least 1, and all targets must be within medium range (100 feet + 10 feet per zealot level). The collective can contain up to his zealot initiation modifier or half his zealot level (minimum 1), whichever is higher, plus the intensity of his zeal. The zealot is always considered a member of his own collective, and does not count against the maximum number of creatures in the collective.</p>\n<p>The zealot can choose to remove a member as a free action on his turn, and any member can voluntarily leave the collective as a free action on their turn. Any member whose Wisdom drops to zero or who moves out of range of the collective is automatically removed. If a member enters a null psionics field, the connection to the collective is suppressed until the member leaves the field. A member who leaves the collective for any reason immediately loses any and all benefits they may have gained from being a member. A zealot is aware of the status of his collective and can, roughly, sense the presence of each member, although beyond telling if such a creature is still a member, this has no mechanical benefit until higher levels (see telepathy).</p>\n<p>A zealot can initiate certain maneuvers through his collective. If a zealot maneuver specifies one or more willing targets (or is harmless) and has a range greater than personal, he can initiate this maneuver on a member of his collective regardless of the range of the actual maneuver. All other non-range restrictions still apply.</p>\n<p>If he is capable of manifesting powers, casting spells, or initiating maneuvers from a different class (as is the case for a multiclass zealot), any compatible spell, power, or maneuver with a range greater than touch can also be used through the collective. He may manifest any power with the Network descriptor this way, regardless of their actual ranges or targets.</p>\n<p>If a member of the collective dies, the member is removed from the collective and the zealot must make a Fortitude save (DC 15) or lose 1 power point for every Hit Die of the fallen member or be sickened for an equal number of rounds.</p>\n<p>At 15th level, a zealot's collective range is limitless on the same plane as the zealot.</p>\n<p>At 19th level, a zealot's range reaches even across other planes and dimensions.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "FDWYacIFHh2Iu8h6": {
+        "_id": "FDWYacIFHh2Iu8h6",
+        "name": "Join the Collective",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "unlimited"
+        },
+        "target": {
+          "value": "willing creatures"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "4zWLpF2h": {
+        "_id": "4zWLpF2h",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "collective"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Zealot",
+      "use": {
+        "FDWYacIFHh2Iu8h6": {
+          "to": "targets",
+          "max": 99,
+          "limit": "max(@initiation, max(1, floor(@classLevel / 2))) + 1 + floor(@classLevel / 5)",
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.JZBOJps8H39CBUjA"
+            }
+          ],
+          "note": "Range [[ifelse(gte(@class.unlevel, 15), 0, 100 + 10 * @class.unlevel)]] feet (0: unlimited on the same plane)."
+        }
+      }
+    }
+  }
+}

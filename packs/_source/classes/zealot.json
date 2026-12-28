@@ -1,0 +1,304 @@
+{
+  "_id": "5X7XZSomTOYarcCY",
+  "_key": "!items!5X7XZSomTOYarcCY",
+  "name": "Zealot",
+  "type": "class",
+  "img": "icons/skills/melee/weapons-crossed-swords-black-gray.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "base",
+    "tag": "zealot",
+    "hd": 10,
+    "bab": "high",
+    "skillsPerLevel": 4,
+    "savingThrows": {
+      "fort": {
+        "value": "high"
+      },
+      "ref": {
+        "value": "low"
+      },
+      "will": {
+        "value": "high"
+      }
+    },
+    "classSkills": [
+      "bluff",
+      "craft",
+      "diplomacy",
+      "heal",
+      "intimidate",
+      "knowledge.history",
+      "knowledge.nobility",
+      "knowledge.religion",
+      "perception",
+      "profession",
+      "senseMotive"
+    ],
+    "wealth": "5d6 * 10",
+    "description": {
+      "value": "<p>A warhawk politician grimly but eloquently calls for the destruction of a hated enemy. A loyal guard lays down his life for his homeland without hesitation. A cultist is driven to greater and greater ecstasies of blood to satisfy the wicked whispers that fill his mind day and night. All believe that if they sacrifice enough for their dreams, even the impossible can be realized. These dreams are enough to shape those around them—and, if realized—the world.</p>\n<p><strong>Adventures:</strong> Zealots live in pursuit of a passion or cause. Each zealot has a purpose they intimately understand, from protecting their country, to spreading their religion, to hunting down every last one of the assassins who murdered their master.</p>\n<p><strong>Characteristics:</strong> Zealots typically have intense personalities—despite their commitment to one cause, if one fire cools, another will ignite. This fervency is what draws in their allies and sets them apart: What some might believe on an intellectual level in a vague, apathetic way, the zealot embraces and knows like a lover.</p>\n<p><strong>Alignment:</strong> Any. Zealots have a strict devotion to an ideal that they follow with reckless abandon. While zealots often allow the ends to justify the means, they also put the needs of something greater than themselves beyond their own needs. These conflicting motivations create zealots of every conceivable stripe. Though zealots do not change alignment more frequently than other classes, a zealot who changes alignments fights for his new ideals with the same intensity as the one he left behind.</p>\n<p><strong>Religion:</strong> Many zealots are religious, but their personal beliefs often clash with established dogma. Zealots often live at the extremes of a given religion—its most brutal enforcers, its most devout preachers, its first followers, its greatest defenders, and its most despised heretics. This purity of drive leads zealots to frequently found their own religions, philosophies, and cults.</p>\n<p><strong>Background:</strong> Zealots are found most frequently in times of uncertainty and places of conflict, though whether this is because these situations are ideal for creating zealots, zealots are drawn to these areas, or zealots create these situations is uncertain.</p>\n<p><strong>Races:</strong> Zealots are most commonly found in humans and other shorter-lived races, because zealots often live short and burn bright. Sadly, there may be just as many dwarven patriots as goblin fanatics, but the dwarves who follow less impassioned lives will typically live much longer ones. Half-breeds like half-orcs, half-giants, and tieflings are common zealots, as they are often born in areas of conflict and are forced into allying with one side of their heritage or another. Dromites and other highly-organized races can produce excellent zealots, as their culture helps instill them with a unique sense of purpose.</p>\n<p><strong>Other Classes:</strong> Zealots often mesh best with others who will fight for their cause, regardless of their allies' motivations, a pragmatic stalker who can be counted on to perform a task for a few coins might be a more trusted ally to a zealot than a pious cleric who raises moral arguments against the zealot's methods. Zealots sometimes clash with sorcerers, paladins, and others with strong personalities (a natural consequence of too many leaders and not enough followers), but thoughtful classes like inquisitors, oracles, and rangers can channel the zealot's ardor against the proper targets. Zealots do not inherently get along well, and there are often zealots on all sides of a conflict.</p>\n<p>Leader. A zealot inspires the hearts and minds of those he fights alongside through pure passion, bringing his allies to heights they never thought possible. With proper feat and maneuver choices, zealots can also become masters of battlefield control.</p>\n<p><strong>Abilities:</strong> A zealot relies most heavily on his Charisma, which is his initiation modifier and grants bonus power points to fuel its class features. A high Constitution score aids him in soaking up damage for his allies, and investing in a decent Strength score is necessary for reliably striking foes and attempting combat maneuvers.</p>\n<p><strong>Starting Age:</strong> Self-taught.</p>\n<p><strong>Starting Wealth:</strong> 5d6 × 10 gp (average 175 gp). In addition, each character begins play with an outfit worth 10 gp or less.</p>\n<p><strong>Hit Die:</strong> d10.</p>\n<p><strong>Class Skills:</strong> Autohypnosis (Wis), Bluff (Cha), Craft (Int), Diplomacy (Cha), Heal (Wis), Intimidate (Cha), Knowledge (history) (Int), Knowledge (martial) (Int), Knowledge (nobility) (Int), Knowledge (psionics) (Int), Knowledge (religion) (Int), Perception (Wis), Profession (Wis), Sense Motive (Wis)</p>\n<p><strong>Skill Ranks per Level:</strong> 4 + Int modifier.</p>\n<p>All of the following are class features of the zealot.</p><h3>Weapon and Armor Proficiency</h3><p>A zealot is proficient with all simple and martial weapons and with all armor (heavy, light, and medium) and shields (except tower shields).</p>"
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "links": {
+      "supplements": [
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.TtolmpyEnFINRsSM"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.9HY2RmM2B3RZ86Dc"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.ZVyHzjGAhGSnREck"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.kp7c24iDsMADC6fC"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.y8n53AtYPk5n5BFz"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.m576XK3HwSH4HWVH"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.Z1BE8A1tnKkNUkFc"
+        },
+        {
+          "level": 2,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.v7dVFnVgXlsv9XWc"
+        },
+        {
+          "level": 2,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.b15FsD09ddXM8pQE"
+        },
+        {
+          "level": 2,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.jDLTo05fDtwpYEt9"
+        },
+        {
+          "level": 3,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.n02CiMjTBbGFfrgy"
+        },
+        {
+          "level": 3,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.Agrk9dod5GR2wY3p"
+        },
+        {
+          "level": 4,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.hFjDq1iXRQYrf1LN"
+        },
+        {
+          "level": 4,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.dYnDLTpLbynoMzUs"
+        },
+        {
+          "level": 5,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.ZiEu2oCpE6vEXxha"
+        },
+        {
+          "level": 9,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.ooLoEDChbIFzqyQl"
+        },
+        {
+          "level": 13,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.inquA1qZZHv8RzQj"
+        },
+        {
+          "level": 16,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.CsUkMwFgmwYhoSPE"
+        },
+        {
+          "uuid": "Compendium.pf1.feats.Item.O0e0UCim27GPKFuW",
+          "level": 5
+        }
+      ]
+    },
+    "weaponProf": [
+      "simple",
+      "martial"
+    ],
+    "armorProf": [
+      "lgt",
+      "med",
+      "hvy",
+      "shl"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Zealot",
+      "sourcebook": "merritt-pow.path-of-war-expanded",
+      "initiator": {
+        "level": {
+          "delta": {
+            "1": {
+              "maneuvers": {
+                "known": 5,
+                "readied": 3,
+                "stances": 1
+              }
+            },
+            "2": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 1
+              }
+            },
+            "3": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "4": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "5": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 1
+              }
+            },
+            "6": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "7": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "8": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 0
+              }
+            },
+            "9": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 1
+              }
+            },
+            "10": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "11": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 1
+              }
+            },
+            "12": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "13": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "14": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 0
+              }
+            },
+            "15": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 1
+              }
+            },
+            "16": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "17": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 0
+              }
+            },
+            "18": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 1
+              }
+            },
+            "19": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "20": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 0
+              }
+            }
+          }
+        },
+        "modifier": "cha",
+        "access": "readied"
+      }
+    }
+  }
+}

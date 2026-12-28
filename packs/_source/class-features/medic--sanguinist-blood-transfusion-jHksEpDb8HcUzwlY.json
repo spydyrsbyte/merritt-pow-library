@@ -1,0 +1,34 @@
+{
+  "_id": "jHksEpDb8HcUzwlY",
+  "_key": "!items!jHksEpDb8HcUzwlY",
+  "name": "Blood Transfusion",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "VyVzkJmLbC61gBcX",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ],
+    "tag": "bloodTransfusion",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>Starting at 1st level, the sanguinist gains the ability to drain the lifeblood of a creature, store that vitality and transfer it elsewhere. Whenever the sanguinist deals lethal damage with an unarmed strike or natural attack, she deals additional damage equal to her initiation modifier. This additional damage represents lifeblood or some other form of vitality stolen from the target of her attack, which is then stored in the sanguinist's blood reserve as an equivalent number of hit points in order to fuel her ability to heal. In addition, any unarmed strike or natural attack modified by her blood transfusion ability is treated as a magic weapon. If the target's current hit points are less than the sanguinist's initiation modifier, she cannot transfer that additional damage to her blood reserve as healing.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

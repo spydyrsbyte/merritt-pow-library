@@ -1,0 +1,90 @@
+{
+  "_id": "nd0i3V8s9pIsEkhC",
+  "_key": "!items!nd0i3V8s9pIsEkhC",
+  "name": "Plagiarism",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "5NmXHJgPMtFpEE5C",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "shattered-mirror",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Shattered Mirror (Counter)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Shattered Mirror maneuvers</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> See text</p>\n<hr>\n<p>You copy an opponent's technique, stripping it from them in the process. You can initiate this counter in response to being targeted with a power, psi-like ability, spell, spell-like ability, or supernatural ability. The creature targeting you becomes unable to use that ability for a number of rounds equal to your initiation modifier (although the ability they targeted you with still occurs and is resolved as normal) and you gain the ability to use that ability for a number of rounds equal to your initiation modifier. If the ability is a spell, you can use it once as a spell-like ability. If the ability is a psionic power, you can manifest it once as a psi-like ability. Otherwise, you can use the ability as often as is detailed in the ability description. Calculate the save DCs for the ability based on your initiation modifier and treat your initiator level as your caster level, manifester level, or hit dice, as appropriate for the ability.</p>",
+      "summary": "You temporarily steal an ability used against you."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "152-153",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "jZPFabcjrqOFILXn": {
+        "_id": "jZPFabcjrqOFILXn",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "seeText"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Plagiarism"
+    }
+  }
+}

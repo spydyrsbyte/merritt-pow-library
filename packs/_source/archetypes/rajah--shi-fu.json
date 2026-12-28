@@ -1,0 +1,218 @@
+{
+  "_id": "IwjDo2vb0N44IHWh",
+  "_key": "!items!IwjDo2vb0N44IHWh",
+  "name": "Shi Fu",
+  "type": "merritt-qol.archetype",
+  "img": "icons/sundries/books/book-worn-brown-grey.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": {
+      "value": "<p>There are some people that are born to lead men to earn personal glory. These people are not Shi Fu. Born to be role models and living goals for aspiring martial artists, the Shi Fu are monastic teachers who use both essence and ki to empower their students.</p><p>Class Skills: A Shi Fu adds Acrobatics, Escape Artist and Stealth to their list of class skills, and removes Appraise, Ride and Spellcraft.</p><p>This modifies the rajah’s class skills.</p><p>Saves: A Shi Fu uses the saving throw progression of a Guru of the same level.</p><p>This modifies the rajah’s saving throws.</p><p>Proficiencies: Shi Fu are proficient with simple weapons and all weapons from the “monk” fighter weapon group, but are not proficient with any kind of armor or shield. When wearing armor, using a shield, or carrying a medium or heavy load, a Shi Fu loses the AC bonus, fast movement and flurry of blows abilities granted by their monastic training ability.</p><p>This modifies the rajah’s weapon and armor proficiencies.</p><p>Monastic Training: A Shi Fu gains the AC bonus, flurry of blows, unarmed strike, unarmed damage, fast movement, ki pool and ki strike class features of an unchained monk of their level.</p><p>This replaces the rajah’s maneuvers, maneuvers readied, and stances known class features.</p><p>Veilweaving: The Shi Fu’s veilweaving modifier is Wisdom. This modifies the rajah’s veilweaving.</p><p>Martial Arts Practitioner: Whenever one of the Shi Fu's class features refers to their initiation modifier, the Shi Fu uses their Wisdom modifier instead.</p><p>Shi Fu's Instruction: Whenever the Shi Fu uses their royal mandate ability, they gain a special benefit rather than being able to swap a readied maneuver. They may still reallocate their essence as part of this ability. This enhanced mandate requires a full-round action.</p><ul><li>Attack: The affected ally gains the benefit of the aid another action, even if the Shi Fu is not within melee range.</li><li>Bolster: If the Shi Fu is at least 2nd level and bolsters an ally's Reflex save, the affected ally is treated as having evasion. If the Shi Fu is at least 13th level and bolsters an ally’s Fortitude or Will saves, if the affected ally makes a successful saving throw against an attack or effect that normally deals half damage on a successful Fortitude or Will save, they instead take no damage.</li><li>Move: The affected ally adds the Shi Fu's Wisdom modifier as a dodge bonus to their AC against attack of opportunity provoked by this movement.</li></ul><p>This ability modifies the rajah’s royal mandate class feature, but not for the purposes of archetype compatibility.</p><p>Pupillage: A Shi Fu can use any of their special martial art attacks (flurry of blows, stunning fist, unarmed strike with improved unarmed damage, ki power, ki strike or style strike) through their entitled allies within Close (25 feet plus 5 feet per two rajah levels) range of them. The Shi Fu uses special rules when attacking and utilizing their special abilities through their allies, as listed below.</p><p>When performing an attack action or a combat maneuver as a standard action, the Shi Fu may use an entitled ally’s space and reach as if it were their own for this attack, but uses their unarmed strikes. The Shi Fu still suffers any penalties for attacking a creature they cannot see.</p><p>Attacks and combat maneuvers made using this ability are treated in all ways as if the Shi Fu had made the attack or maneuver (for the purposes of attack bonus, weapon used, feats, the effects of boosts or spells, and the like). Unarmed attacks made through allies that don’t have the Improved Unarmed Strike feat with this ability do not provoke attacks of opportunity.</p><p>If an ability allows an attack or combat maneuver and isn’t performed as an attack action, the Shi Fu can choose to make it through their ally with the rules noted above. If the Shi Fu grapples a creature using their pupillage feature, the grapple automatically ends if the ally you made the grapple through moves out of reach of the grappled creature. The Shi Fu suffers the normal penalties for grappling a creature, and must use their actions to maintain a grapple as normal.</p><p>When using an ability that has additional effects on the Shi Fu (such as allowing movement, teleporting them, or granting bonuses), the pupil is the one who gains such effects. For example, if the Shi Fu uses the Flying Kick style strike, the pupil may move up to the Shi Fu's fast movement bonus, and then make an unarmed attack through the entitled pupil.</p><p>Finally, the Shi Fu treats their base attack bonus from rajah levels as equal to their class level for attacks, combat maneuvers, and martial art attacks made through their pupillage class feature. They also gain a bonus to damage rolls on attacks made using this feature equal to the number of title veils they have shaped onto other creatures.</p><p>This modifies the rajah’s vassalage class feature.</p><p>Shi Fu Crossroads: The Shi Fu uses their class level in place of their base attack bonus from rajah levels for the purposes of meeting the prerequisites of feats and combat talents. At 1st level, the Shi Fu chooses one of the following benefits. Once the choice is made, it cannot later be changed.</p><ul><li>Palm of Sovereign Sky: When making an attack, maneuver, or martial art attack through their pupillage ability the Shi Fu may use their Wisdom modifier in place of their Strength or Dexterity modifier. In addition, when making non-pupillage attacks they can use their Wisdom modifier in place of their Strength or Dexterity modifier for the roll. If they do, they do not add their Strength modifier (or any ability score substituted for it) to the damage roll, though other abilities that add damage above and beyond the normal modifiers still function normally.</li><li>Fist of Emperor Sun: Once per round, when the Shi Fu hits a creature with an attack or succeeds on a combat maneuver using their pupillage ability, they can create a 30-foot line or 15-foot cone of energy through the target. Opponents within the affected area must succeed at a Reflex save or take 1d6+1 points of damage per odd-numbered class level. The DC of this save is equal to 10 + 1/2 the Shi Fu's class level + their Wisdom modifier. This damage is bludgeoning damage, or any other type of damage used in the attack (slashing when using Tiger Style, fire when using Efreet Style etc.). The target of the initial attack or combat maneuver does not take this damage, even if they are within the affected area. At 8th level and again at 15th level, the area of this line and cone increases by 10 and 5 feet respectively.</li><li>Strike of Empress Moon: Once per round as a free action when one of the Shi Fu's entitled allies is targeted by an attack, the Shi Fu may make an attack of opportunity against that target before the attack is rolled. If the Shi Fu takes a point of essence burn as part of using this ability, it does not count against their once per round use of this ability and does not require a use of one of their attacks of opportunity. This attack is made through the entitled ally, and is treated as if it was made using the Shi Fu's pupillage ability and is subject to its limits. A target must be within the pupil’s reach. If the Shi Fu hits with this attack, in addition to the attack's normal effects, the target must roll twice when making the provoking attack, taking the lower result. If this result is a critical threat, they must roll twice and take the lowest result on the confirmation roll as well.</li></ul><p>This replaces the rajah’s crossroads class feature.</p><p>Loyal Pupil (Ex): At 2nd level, the Shi Fu gains their first fulltime student. Treat this student as a cohort (see the Leadership feat) that starts as a 1st level commoner. When they reach 3rd level, their pupil becomes a 1st level warrior. When they reach level 4th, their pupil becomes a 1st level brawler, guru or unchained monk. Each level thereafter, the Shi Fu’s cohort gains one level in the class chosen at 4th level, and is always three levels lower than you. Alternatively, the Shi Fu can designate another party member as their pupil. If they do so, they have to shape a title veil every day on the chosen member, but both they and their pupil gain an extra point of essence</p><p>and an extra point of ki.</p><p>This replaces the rajah’s house of servants class feature.</p><p>Monastic Heraldry: The Shi Fu cannot learn any of the heraldries that require having an Unseen Servant. However, in addition to the remaining rajah’s heraldry options, the Shi Fu can opt to learn one of the following heraldries, exclusive to this archetype:</p><p>Bonus Feat (Ex): The Shi Fu gains a bonus feat. They can choose from the list available to the unchained monk, an akashic feat or a ki feat.</p><p>Dim Mak (Ex): The Shi Fu gains the Stunning Fist class feature of an Unchained Monk. Optionally, the Shi Fu can learn another similar ability that could be gained by a monk instead of Stunning Fist (e.g. Death’s Fist, Elemental Strike or Punishing Kick, gaining the same benefits as a monk).</p><p>Fists of Akashic Fury (Su): When shaping their veils for the day, the Shi Fu can draw on martial arts knowledge stored within the Akashic Records to temporarily learn a Style Strike. They can choose any Style Strike from those available to the unchained monk, using their rajah level as their unchained monk level. The Shi Fu must be at least 5th level to choose this heraldry.</p><p>The Akashic Connection (Su): When shaping veils for the day, the Shi Fu can draw upon martial arts knowledge stored within the Akashic Records and to temporarily learn a ki power. They can choose any ki power from those available to the Unchained Monk, using their rajah level as their unchained monk level. The Shi Fu must be at least 5th level to choose this heraldry and can take it multiple times.</p><p>Style Veil (Su): The Shi Fu gains the Style Veil ability of the gōngfujia guru philosophy, but can only shape them on those affected by their pupillage class feature as if the style veil had the title descriptor. They can still benefit from the style veil themself by shaping the The Demiurge veil. A Shi Fu needs to be at least 7th level to choose this heraldry. When the Shi Fu reaches 13th class level, they gain the Style Veil Mastery ability.</p><p>This modifies the rajah’s Heraldry class feature.</p><p>Skilled Instructor (Ex): A Shi Fu is a teacher of more than just martial arts. At 4th level, as an immediate action the Shi Fu can take one point of essence burn to use the “aid another” action in any skill they have ranks or that can be used untrained.</p><p>At 8th level, twice per day as an immediate action, after seeing the result of a skill check they aided via this ability, they may choose to change the result of that die roll to “11”.</p><p>At 12th level, the Shi Fu increases the Aid Another bonus they grant to skills to be equal to their Wisdom modifier, if greater than +2.</p><p>At 16th level, once per day as an immediate action, after seeing the result of a skill check they aided with this ability, they may choose to change the result of that die roll to ‘15’.</p><p>This replaces the rajah’s warrior of the court class feature.</p><p>Shihan: At 10th level, the Shi Fu becomes an exemplar in both body and spirit, becoming immune to fear effects and gaining a number of additional points of essence equal to the normal essence capacity of their veils(i.e. essence capacity due to hit dice and the improved essence capacity class feature). The Shi Fu also gains the ability to invest essence into an entitled ally. An invested ally gains an insight bonus to all saving throws equal to the essence invested. The Shi Fu gains this bonus as well if they are within Close range of the invested ally. The Shi Fu can invest multiple entitled allies using this ability, though they must invest essence in each ally individually. Additionally, the Shi Fu gains the full Leadership feat. If the Leadership feat is not being used , they instead gain a bonus heraldry of their choice.</p><p>This replaces the rajah’s regality class feature.</p>"
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "class": "rajah",
+    "classSource": {
+      "uuid": "Compendium.merritt-pow-library.classes.Item.XRxYpO4bFAkl8txA",
+      "name": "Rajah"
+    },
+    "classSkills": [
+      "acrobatics",
+      "escapeArtist",
+      "stealth"
+    ],
+    "weaponProf": [
+      "Monk Weapons"
+    ],
+    "features": [
+      {
+        "id": "WswpJ6y2nfuTAYpj",
+        "level": 1,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.Gw99UbqCd1ALW82r",
+          "name": "Maneuvers (Rajah)",
+          "level": 1
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.mPsrf1ImybeEriaN",
+          "name": "Monastic Training"
+        }
+      },
+      {
+        "id": "xHYhqF0RM1SY07G2",
+        "level": 1,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.MsTM4CSjatXY6hI4",
+          "name": "Maneuvers Readied (Rajah)",
+          "level": 1
+        },
+        "gained": {
+          "uuid": "",
+          "name": ""
+        }
+      },
+      {
+        "id": "5U8ZIMPZclHPr6BZ",
+        "level": 1,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.TpSblWIWZWS0Q0mi",
+          "name": "Stances Known (Rajah)",
+          "level": 1
+        },
+        "gained": {
+          "uuid": "",
+          "name": ""
+        }
+      },
+      {
+        "id": "CvM65tmp5COrbcdi",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.uItF56ul3mvRyDQI",
+          "name": "Veilweaving"
+        }
+      },
+      {
+        "id": "SU8Hu0HglPj4DYwE",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.aoRP4Buqr3UnixJ0",
+          "name": "Martial Arts Practitioner"
+        }
+      },
+      {
+        "id": "Iw8KDhLb4RZWqPkk",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.bKcMHHpPud0dkUVX",
+          "name": "Shi Fu's Instruction"
+        }
+      },
+      {
+        "id": "VBC8dBGlL7uUpXCK",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.ih6eVYuiWaLwQlTD",
+          "name": "Pupillage"
+        }
+      },
+      {
+        "id": "OzZGF24Ss2xbLFJD",
+        "level": 1,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.d3BDFGVrdfyxwGev",
+          "name": "The Crossroads",
+          "level": 1
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.moutA4QROvX2C3bZ",
+          "name": "Shi Fu Crossroads"
+        }
+      },
+      {
+        "id": "qGsLJLscgkbqcm5l",
+        "level": 2,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.TGTfWAT1DT633lUl",
+          "name": "House of Servants",
+          "level": 2
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.8Z8BRPGiGn1wSzhg",
+          "name": "Loyal Pupil"
+        }
+      },
+      {
+        "id": "eEFO72E5jfsl8Xxc",
+        "level": 4,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.RllWtCiivaCaIhYh",
+          "name": "Warrior of the Court",
+          "level": 4
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.nVlROBxKCYMt3mZR",
+          "name": "Skilled Instructor"
+        }
+      },
+      {
+        "id": "zdFoChEiyB7VllFq",
+        "level": 10,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.PxUzckoLKSFSWJ2e",
+          "name": "Regality",
+          "level": 10
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.x5F0Es6imGkaccQA",
+          "name": "Shihan"
+        }
+      }
+    ],
+    "statistics": {
+      "savingThrows": {
+        "fort": {
+          "value": "high"
+        },
+        "ref": {
+          "value": "high"
+        },
+        "will": {
+          "value": "high"
+        }
+      },
+      "removed": {
+        "classSkills": [
+          "appraise",
+          "ride",
+          "spellcraft"
+        ],
+        "weaponProf": [
+          "martial"
+        ],
+        "armorProf": [
+          "lgt",
+          "shl"
+        ]
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "sourcebook": "merritt-pow.divergent-paths-rajah",
+      "initiator": {
+        "lost": true
+      }
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "_id": "61Mam12oMVmUJvED",
+  "_key": "!items!61Mam12oMVmUJvED",
+  "name": "Battle Prowess",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U0EWqhojOpVLboqG",
+  "sort": 509000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The warlord is a skilled combatant, mixing traditional fighting skills with the skill of his martial discipline training. Choose a discipline, and when the warlord is in a martial stance from this chosen discipline, the character gets the listed bonus (+1 at 5th level, +2 at 12th level, +3 at 19th level) as a competence bonus to attack and damage rolls, CMB rolls, and to his CMD. He may select another discipline at 12th level, and third discipline at 19th level.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "k6acR1qxbVtCiwnC": {
+        "target": "cmb",
+        "text": "+[[1 + gte(@class.unlevel, 12) + gte(@class.unlevel, 19)]] competence bonus in a stance of a chosen discipline."
+      },
+      "G1eHSF9ew2YrYELz": {
+        "target": "cmd",
+        "text": "+[[1 + gte(@class.unlevel, 12) + gte(@class.unlevel, 19)]] competence bonus in a stance of a chosen discipline."
+      }
+    },
+    "scriptCalls": {
+      "DlF3YiO3": {
+        "_id": "DlF3YiO3",
+        "name": "Attack bonus",
+        "value": "const level = item.$meta.class?.system.level ?? 0;\nconst chosen = Object.values(item.$meta.choices.battleProwess ?? {}).slice(0, 1 + (level >= 12) + (level >= 19)).filter(Boolean);\nconst bonus = 1 + (level >= 12) + (level >= 19);\nconst stance = actor.items.get(item.$meta.initiator?.system.maneuvers.activeStance);\nif (!stance || !chosen.includes(stance.system.discipline)) return;\nchanges.push(new pf1.models.components.MetaChange({ formula: String(bonus), operator: \"add\", target: \"~attackCore\", type: \"competence\", value: bonus, flavor: item.name }));",
+        "category": "merritt-qol-attack"
+      },
+      "CQoLy2NJ": {
+        "_id": "CQoLy2NJ",
+        "name": "Damage bonus",
+        "value": "const level = item.$meta.class?.system.level ?? 0;\nconst chosen = Object.values(item.$meta.choices.battleProwess ?? {}).slice(0, 1 + (level >= 12) + (level >= 19)).filter(Boolean);\nconst bonus = 1 + (level >= 12) + (level >= 19);\nconst stance = actor.items.get(item.$meta.initiator?.system.maneuvers.activeStance);\nif (!stance || !chosen.includes(stance.system.discipline)) return;\nchanges.push(new pf1.models.components.MetaChange({ formula: String(bonus), operator: \"add\", target: \"damage\", type: \"competence\", value: bonus, flavor: item.name }));",
+        "category": "merritt-qol-damage"
+      },
+      "8JLb9wmY": {
+        "_id": "8JLb9wmY",
+        "name": "Choose",
+        "value": "if (action.name !== \"Choose\") return;\nshared.reject = true;\ngame.modules.get(\"merritt-pow\").api.openChoices(item);",
+        "category": "use"
+      }
+    },
+    "tag": "battleProwess",
+    "actions": {
+      "KTxMl0ArH9cjuu2w": {
+        "_id": "KTxMl0ArH9cjuu2w",
+        "name": "Choose",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Warlord",
+      "classChoices": {
+        "fields": [
+          {
+            "key": "battleProwess",
+            "kind": "availableDisciplines",
+            "label": "Battle Prowess",
+            "levels": [
+              5,
+              12,
+              19
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

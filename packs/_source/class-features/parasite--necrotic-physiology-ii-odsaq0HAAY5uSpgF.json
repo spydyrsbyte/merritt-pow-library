@@ -1,0 +1,55 @@
+{
+  "_id": "odsaq0HAAY5uSpgF",
+  "_key": "!items!odsaq0HAAY5uSpgF",
+  "name": "Necrotic Physiology II",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "X96OD09ELoWLiaVp",
+  "sort": 6098000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "contextNotes": {
+      "RJYHlFHFMIE3mOWu": {
+        "target": "fort",
+        "text": "Immune to death effects and energy drain."
+      }
+    },
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The parasite is healed by negative energy as if they were undead. If they take this mutation a second time, the parasite becomes immune to death effects and energy drain. Upon selecting this mutation they may trade access to one martial discipline for Unquiet Grave instead. The parasite must be at least 8th level before selecting this mutation a second time.</p>"
+    },
+    "tag": "necroticPhysiologyIi",
+    "tags": [
+      "Mutation"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 8,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.class-features.Item.6sgbAgBatpTOD1WM"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "_id": "t73fBzJPKvrjvWFi",
+  "_key": "!items!t73fBzJPKvrjvWFi",
+  "name": "Outrider's Gambit",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "O517YkK93RRxjKa2",
+  "sort": 6024000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "zFlzWzUL52ML8P2K": {
+        "_id": "zFlzWzUL52ML8P2K",
+        "name": "Begin the Gambit",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "uqQHFXzFMpy1Qh62": {
+        "_id": "uqQHFXzFMpy1Qh62",
+        "name": "Success",
+        "sort": 100000,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "eo0qWxRMPDDuhY6A": {
+        "_id": "eo0qWxRMPDDuhY6A",
+        "name": "Failure (Rake)",
+        "sort": 200000,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "oiOwEHEz": {
+        "_id": "oiOwEHEz",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "showInCombat": true,
+    "description": {
+      "value": "<p><em>Risk:</em> The warlord makes a ranged attack while riding a mount that has moved at least 10 feet this turn before his attack.</p><p><em>Reward:</em> The warlord's other allies each gain a morale bonus on their next attack roll during this encounter against the opponent the warlord hit equal to the warlord's initiation modifier.</p>"
+    },
+    "tag": "outridersGambit",
+    "tags": [
+      "Gambit"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "zFlzWzUL52ML8P2K": {
+          "combat": true,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.sPLfUhgV07SJZ0sE",
+              "level": "max(0, floor(@initiation / 2))"
+            }
+          ]
+        },
+        "uqQHFXzFMpy1Qh62": {
+          "recover": "max(2, @initiation)",
+          "to": "allies",
+          "feet": 60,
+          "notSelf": true,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.vijZp5lfNgKsXHmY",
+              "level": "max(1, @initiation)"
+            }
+          ],
+          "note": "Only against the opponent you hit. A maneuver initiated as part of the gambit cannot be recovered."
+        },
+        "eo0qWxRMPDDuhY6A": {
+          "recover": 1,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.nAUMMV6KqLFs1hXV"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

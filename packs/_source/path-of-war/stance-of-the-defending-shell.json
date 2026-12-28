@@ -1,0 +1,98 @@
+{
+  "_id": "CFAphqEUWXbhsfjO",
+  "_key": "!items!CFAphqEUWXbhsfjO",
+  "name": "Stance of the Defending Shell",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "NYv2Jy0frkHmyirj",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "iron-tortoise",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Iron Tortoise (Stance)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>An Iron Tortoise disciple learns a valuable stance that forms the core of their discipline, that being the nature of the unbreakable wall. By focusing one's attention to defense with their shield, their martial skill improves their defense. The initiator gains an additional +1 bonus to his shield AC while in this stance, and this bonus increases by +1 for every 4 initiator levels he possesses after 1st level (+2 at 5th, +3 at 9th, +4 at 13th, and to a maximum of +5 at 17th level).</p>",
+      "summary": "Gain a bonus to shield AC based on initiator level (+1 AC/4 IL)"
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "70",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "DodVZmOSyuTSHZp4": {
+        "_id": "DodVZmOSyuTSHZp4",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "changes": {
+      "GdKuvufu": {
+        "_id": "GdKuvufu",
+        "formula": "min(5,1+floor((@initiator.level-1)/4))",
+        "target": "sac",
+        "type": "base"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Stance_of_the_Defending_Shell"
+    }
+  }
+}

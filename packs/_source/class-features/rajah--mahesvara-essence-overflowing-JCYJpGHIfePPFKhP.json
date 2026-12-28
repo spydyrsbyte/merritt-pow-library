@@ -1,0 +1,33 @@
+{
+  "_id": "JCYJpGHIfePPFKhP",
+  "_key": "!items!JCYJpGHIfePPFKhP",
+  "name": "Essence Overflowing",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "KD1zXhaRzf4BGSqX",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "essenceOverflowing",
+    "description": {
+      "value": "<p>The Mahesvara sacrifices their pure martial potential, but in return the power of their spirit is nigh unmatched. They gain a bonus point of essence at 1st level, with another bonus point of essence at 5th level and every five levels thereafter (for a maximum of 25 essence at level 20).</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "iIbFGeOh04sekBJk",
+  "_key": "!items!iIbFGeOh04sekBJk",
+  "name": "Branded Vassal",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "P0eHkmSKPiO0qTwE",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "brandedVassal",
+    "description": {
+      "value": "<p>For the purpose of their rajah class features, the daayan treats creatures branded by their veils with the [brand] descriptor within Close range (25 feet + 5 feet per 2 rajah levels) of them as their entitled allies. If they have the ability to attack creatures through an entitled ally, they can also attack the creature branded by the [brand] veil itself. The daayan gains no additional benefits or penalties when doing so. If the daayan gains the ability to increase the range of the brands, it does not increase the range at which they can treat them as their entitled allies.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

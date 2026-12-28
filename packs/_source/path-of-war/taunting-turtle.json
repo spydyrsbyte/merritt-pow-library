@@ -1,0 +1,96 @@
+{
+  "_id": "fBxy1yYq7TJUdpIl",
+  "_key": "!items!fBxy1yYq7TJUdpIl",
+  "name": "Taunting Turtle",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "NYv2Jy0frkHmyirj",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "iron-tortoise",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Iron Tortoise (Boost)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> 30 ft.</p>\n<p><strong>Target</strong> One creature of Intelligence 2 or higher.</p>\n<p><strong>Saving Throw</strong> Will negates</p>\n<hr>\n<p>The initiator singles out an enemy on the field of battlefield and through words, postures, or gestures insults and infuriates the foe to attack him on its next available action with whatever means it possesses. The target makes a Will save (DC 12 + initiation modifier) or it must attack the initiator on its next action in some form or fashion. This maneuver only effects creatures with an Intelligence score of 2 or higher.</p>",
+      "summary": "Point out a single enemy and take an aggressive posture forcing the enemy to attack you on a failed Will save."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "71",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "ZH18ZA2UELoXb1Uw": {
+        "_id": "ZH18ZA2UELoXb1Uw",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "save",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "One creature of Intelligence 2 or higher."
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "save": {
+          "type": "will",
+          "dc": "@initiator.dc",
+          "description": "negates"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Taunting_Turtle"
+    }
+  }
+}

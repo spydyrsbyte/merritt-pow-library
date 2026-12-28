@@ -1,0 +1,114 @@
+{
+  "_id": "SmVJJNAB8DnmtGSW",
+  "_key": "!items!SmVJJNAB8DnmtGSW",
+  "name": "Hypercognitive Focus",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "uKZ4B2u7gVOYTfUl",
+  "sort": 609000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 6th level, an awakened blade's mind is able to anticipate his needs and subconsciously works to further his effectiveness. Whenever the character recovers one or more maneuvers, he may regain psionic focus as a free action as part of his maneuver recovery. He may only do this one time in a given round. Alternately, the character may expend his psionic focus when manifesting a psionic power and recover an expended maneuver.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Awakened Blade"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "137-139",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "WC0yoWTUfoDZ1dHY": {
+        "_id": "WC0yoWTUfoDZ1dHY",
+        "name": "Regain Focus on Recovery",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "1",
+            "per": "round"
+          }
+        }
+      },
+      "rq5quKs9aTzDSsT2": {
+        "_id": "rq5quKs9aTzDSsT2",
+        "name": "Recover a Maneuver",
+        "sort": 100000,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "b67in794": {
+        "_id": "b67in794",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "hypercognitiveFocus",
+    "showInCombat": true
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Awakened_Blade",
+      "use": {
+        "WC0yoWTUfoDZ1dHY": {
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.UuYjIYwtAMjQb0fJ"
+            }
+          ]
+        },
+        "rq5quKs9aTzDSsT2": {
+          "needs": {
+            "tag": "psionicFocus",
+            "name": "Psionic Focus"
+          },
+          "ends": "psionicFocus",
+          "recover": 1,
+          "recoverOnly": true
+        }
+      }
+    }
+  }
+}

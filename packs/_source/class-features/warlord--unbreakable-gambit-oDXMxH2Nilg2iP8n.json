@@ -1,0 +1,141 @@
+{
+  "_id": "oDXMxH2Nilg2iP8n",
+  "_key": "!items!oDXMxH2Nilg2iP8n",
+  "name": "Unbreakable Gambit",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "O517YkK93RRxjKa2",
+  "sort": 6029000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "JRB0rBFWXCmTfEXK": {
+        "_id": "JRB0rBFWXCmTfEXK",
+        "name": "Begin the Gambit",
+        "sort": 0,
+        "activation": {
+          "type": "immediate"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "twf6yOgU25gJDcdl": {
+        "_id": "twf6yOgU25gJDcdl",
+        "name": "Success",
+        "sort": 100000,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "WpDXh5YykevYGsGu": {
+        "_id": "WpDXh5YykevYGsGu",
+        "name": "Failure (Rake)",
+        "sort": 200000,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "Q6m1ZyQT": {
+        "_id": "Q6m1ZyQT",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "showInCombat": true,
+    "description": {
+      "value": "<p><em>Risk:</em> The warlord makes a Fortitude or Will save against a non-harmless extraordinary ability, maneuver, power, spell, or spell-like or supernatural ability. Unlike other gambits, unbreakable gambit can be activated as an immediate action.</p><p><em>Reward:</em> The warlord regains a number of hit points equal to three times his warlord initiation modifier.</p>"
+    },
+    "tag": "unbreakableGambit",
+    "tags": [
+      "Gambit"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "JRB0rBFWXCmTfEXK": {
+          "combat": true,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.sPLfUhgV07SJZ0sE",
+              "level": "max(0, floor(@initiation / 2))"
+            }
+          ]
+        },
+        "twf6yOgU25gJDcdl": {
+          "recover": "max(2, @initiation)",
+          "healing": "3 * max(1, @initiation)",
+          "note": "A maneuver initiated as part of the gambit cannot be recovered."
+        },
+        "WpDXh5YykevYGsGu": {
+          "recover": 1,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.nAUMMV6KqLFs1hXV"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

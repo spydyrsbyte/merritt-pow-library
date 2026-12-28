@@ -1,0 +1,33 @@
+{
+  "_id": "wkDbkJ6MHLfxXo99",
+  "_key": "!items!wkDbkJ6MHLfxXo99",
+  "name": "Treeage",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "BJXni4pEhwOIY2dq",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ],
+    "tag": "treeage",
+    "description": {
+      "value": "<p>At first level, the botanfist may perform treeage. Treeage is identical to triage except that instead of healing adjacent allies, the botanfist inflicts [sprout 1] on them. Allies do not suffer any penalties, damage, or other ill effects from the botanfist's sprouts. At the beginning of each ally's turn they heal a number of hit points equal to their current sprout stacks inflicted by the botanfist. The sprout stacks inflicted on allies increases to 2 at 7th level and 3 at 14th level. Medic expertises may be applied to treeage as though it were triage.</p><p><em>This ability alters triage but otherwise counts as triage.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

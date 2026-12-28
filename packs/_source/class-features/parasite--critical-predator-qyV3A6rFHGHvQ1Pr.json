@@ -1,0 +1,56 @@
+{
+  "_id": "qyV3A6rFHGHvQ1Pr",
+  "_key": "!items!qyV3A6rFHGHvQ1Pr",
+  "name": "Critical Predator",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "X96OD09ELoWLiaVp",
+  "sort": 6051000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>If an attack against a creature is successful, the parasite may spend 3 points of animus to make the strike an automatic critical threat against a single target (that must still be confirmed as normal). The parasite may treat their class level as their base attack bonus for the purposes of qualifying for critical feats. If the parasite possesses fighter levels, they may add their parasite level to their fighter level to qualify for critical feats. The parasite must be at least 9th level to select this mutation.</p>"
+    },
+    "tag": "criticalPredator",
+    "tags": [
+      "Mutation"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "attackOptions": {
+        "predator": {
+          "label": "Critical Predator (3 animus)",
+          "animus": 3,
+          "note": "a hit is an automatic critical threat against one target"
+        }
+      }
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 9,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

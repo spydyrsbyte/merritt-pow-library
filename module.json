@@ -1,0 +1,630 @@
+{
+  "id": "merritt-pow-library",
+  "title": "Merritt POW Library",
+  "description": "<p>Path of War classes, archetypes, class features and maneuvers for Merritt POW.</p>",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "pf1",
+        "type": "system"
+      }
+    ],
+    "requires": [
+      {
+        "id": "merritt-pow",
+        "type": "module"
+      }
+    ]
+  },
+  "flags": {},
+  "packs": [
+    {
+      "name": "path-of-war",
+      "label": "Path of War",
+      "path": "packs/path-of-war",
+      "system": "pf1",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "merritt-pow": {
+          "disciplines": [
+            {
+              "id": "black-seraph",
+              "name": "Black Seraph",
+              "weaponGroups": [
+                "axes",
+                "flails",
+                "polearms"
+              ],
+              "skill": "intimidate",
+              "description": "<p>The secrets of the Black Seraph discipline are taught by possessing fiends and demonic tutors to their pawns as a way of enticing fools who desire power into learning their secrets or the occasional few with wills strong enough to tear those secrets from their infernal prisoners. Not ones to blanch at the thought of fighting dirty, Black Seraph disciples are quite content to injure their foes in any way that they can to ensure their victory. This discipline focuses on powerful, straightforward two-handed strikes and vicious counters as well as intimidation, pain-infliction, and dirty fighting.</p>\n<p>The Black Seraph discipline's associated skill is Intimidate, and its associated weapon groups are axes, flails, and pole arms.</p>\n<p>The discipline of Black Seraph is a supernatural discipline and all abilities within are considered supernatural abilities and follow the rules and restrictions of such. Many abilities in this discipline carry the [evil] descriptor, but not all of them.</p>"
+            },
+            {
+              "id": "broken-blade",
+              "name": "Broken Blade",
+              "weaponGroups": [
+                "close",
+                "monk",
+                "natural"
+              ],
+              "skill": "acrobatics",
+              "description": "<p>Legend has it the first practitioner of the Broken Blade style was a powerful swordsman who in the middle of a life-or-death duel with an old enemy found his sword broken by his opponent and had to toss it aside. Disheartened by his lack of weapons, he quickly realized that his years of training, exercise, and conditioning had made his body a weapon all on its own. Using only his fists and his nerve, this long-forgotten swordsman became the first to develop this discipline’s techniques, and he passed his experience on to others. Disciples of the Broken Blade teach these methods in monasteries, to cloistered warrior-monks who learn to operate without the use of traditional weapons of combat. Others learn from parents or individual mentors, haphazard or otherwise, and scrap their way through as it suits them.</p>\n<p>The Broken Blade’s associated skill is Acrobatics, and its associated weapon groups are close, monk, and natural.</p>"
+            },
+            {
+              "id": "golden-lion",
+              "name": "Golden Lion",
+              "weaponGroups": [
+                "bladesHeavy",
+                "hammers",
+                "polearms"
+              ],
+              "skill": "diplomacy",
+              "description": "<p>The discipline of Golden Lion is a practice passed between war leaders, chieftains, generals, and militia leaders over the generations, meant to bring a group of warriors together into one cohesive unit. Golden Lion is a discipline that only greatly benefits a warrior who believes strongly in teamwork. The larger the group, the more who can benefit from the skilled leadership of a dedicated commander. Golden Lion benefits its practitioners indirectly, by aiding their allies instead. Because of this association with team work and working in groups with many differing people, the associated skill for this discipline is Diplomacy, and its associated weapon groups are heavy blades, hammers, and pole arms.</p>"
+            },
+            {
+              "id": "iron-tortoise",
+              "name": "Iron Tortoise",
+              "weaponGroups": [
+                "axes",
+                "bladesHeavy",
+                "close"
+              ],
+              "skill": "bluff",
+              "description": "<p>The discipline known as Iron Tortoise rose up from the need to protect one’s self and allies from harm during wartime. Phalanx fighters knew that their shield protected them as much as their brother, and that a sturdy shield wall could repel almost any harm. Iron Tortoise disciples learn that their discipline requires their defensive stances to be perfect; they must not be budged from their spot unless they choose to move from them. Iron Tortoise requires its practitioners be proficient with a shield, and many of its maneuvers can only be used with a shield or shield-like device.</p>\n<p>The Iron Tortoise discipline’s associated skill is Bluff, and its associated weapon groups are axes, heavy blades, and close weapons.</p>\n<p>Maneuvers from Iron Tortoise require use of a shield in one hand. <em>Animated </em>shields are not allowed as they do not allow the full range of motions required to use these maneuvers. Tower shields may be used, but cannot be used to perform shield bash maneuvers unless the initiator has the ability to perform shield bashes with tower shields</p>"
+            },
+            {
+              "id": "primal-fury",
+              "name": "Primal Fury",
+              "weaponGroups": [
+                "axes",
+                "bladesHeavy",
+                "hammers"
+              ],
+              "skill": "survival",
+              "description": "<p>The way of the Primal Fury is a simple method of undeniable ferocity coupled with unstoppable aggression in the face of the enemy. By focusing the cold rage within a warrior’s heart and combining that power with calculated skill and intellect, the Primal Fury practitioner is a force of remorseless warfare that is capable of truly devastating shows of force. Learned by those emulating the hunt and attack methods of great cats, such as pumas, lions, leopards, and tigers, the early practitioners of this discipline spread throughout the world, teaching it nearly everywhere. Many even regard this discipline as the oldest of all disciplines. The disciples of the Primal Fury have a few unifying principles, however, and that is firstly survival. All disciples of the Primal Fury are survivors of hardships in battle, trading blows stoically and fighting on with indomitable will to live to fight again. This drive to victory makes many of them very taciturn, but others simply shrug off the specter of death and focus more on the moment.</p>\n<p>The associated skill for the Primal Fury discipline is Survival, and its associated weapon groups are axes, heavy blades, and hammers.</p>"
+            },
+            {
+              "id": "scarlet-throne",
+              "name": "Scarlet Throne",
+              "weaponGroups": [
+                "bladesHeavy",
+                "bladesLight",
+                "spears"
+              ],
+              "skill": "senseMotive",
+              "description": "<p>The discipline of Scarlet Throne arose in the battling aristocracies of the world, where its nobles initially only practiced dueling styles that were of little use. When war came, these nobles found their abilities were sorely under-prepared for the rigors of true combat. Combining their roots in the dueling arts dueling and subsequent training by masters of practical combat and leadership, the Scarlet Throne style was born. Regal and unflinching, a practitioner of Scarlet Throne owns any field of battle he walks upon, for it is his court and there he rules, painting his chambers red with the blood of his enemies.</p>\n<p>The associated skill for this discipline is Sense Motive, and its associated weapon groups are heavy blades, light blades, and spears.</p>\n<p>All Scarlet Throne maneuvers and stances require that the initiator not be using any kind of shield in their off-hand (including animated shields) while initiating a maneuver or while using a martial stance of this discipline. The initiator may use bucklers or rings of force shield or an effect that grants a shield bonus to his AC, just not a physical shield larger than a buckler. He must either have his off-hand empty, or be wielding a weapon two-handed to use this discipline.</p>"
+            },
+            {
+              "id": "silver-crane",
+              "name": "Silver Crane",
+              "weaponGroups": [
+                "bows",
+                "hammers",
+                "spears"
+              ],
+              "skill": "perception",
+              "description": "<p>Disciples of the Silver Crane are men and women for whom the power of the celestial and divine flow into the arts of their blade. The Silver Crane is a goodly discipline that is inspired by the teachings of good aligned outsiders. It focuses on strong strikes designed to combat evil, celestial insights, and combat-predictions to defeat foes and enable the initiator and his allies to endure the hardships of battle against the forces of evil. Upon learning the art of Silver Crane, the disciple becomes in tune with the flows of the celestial realm, gaining heavenly insights into combat as if the angels themselves were granting insight to the warrior in battle.</p>\n<p>The Silver Crane discipline’s associated skill is Perception, and its associated weapon groups are bows, hammers, and spears.</p>\n<p>A character may also choose to strike incorporeal foes with strikes made from this discipline as if they were made manifest, including fiends and other entities who currently possess a creature. To strike a possessing creature, the body they inhabit must be also struck, but all damage from the attack is inflicted upon the possessing fiend without harming the host.</p>\n<p>The discipline of Silver Crane is to be considered a supernatural discipline and all abilities within are considered supernatural abilities and follow the rules and restrictions of such. All abilities in this discipline carry the [Good] descriptor.</p>\n<p><strong>Special Note: </strong>The discipline of Silver Crane is to be considered a supernatural discipline and all abilities within are considered supernatural abilities and follow the rules and restrictions of such. All abilities in this discipline carry the [Good] descriptor.</p>\n<p>{| class=\"article-table\" |<strong>Sacred Damage</strong></p>\n<p>Sacred damage comes from attacks that are heavily infused with the power of sheer Good and carry this holy power over as a form of harmful energy to evil-aligned beings. Sacred damage deals full damage to incorporeal targets, and deals damage as if the weapon were good-aligned. As it is not a weapon damage type, it automatically bypasses all damage reduction.</p>\n<p>|} <em>(Editor's Note: Previously, sacred damage dealt an extra 50% damage to evil-aligned targets. This has since been changed in errata to function as shown in the above box. Some maneuvers and feats may work differently after this change.)</em></p>"
+            },
+            {
+              "id": "solar-wind",
+              "name": "Solar Wind",
+              "weaponGroups": [
+                "bows",
+                "crossbows",
+                "firearms",
+                "thrown"
+              ],
+              "skill": "perception",
+              "description": "<p>The disciples of the Solar Wind learn their arts on the windy plains where they train to deliver deadly force and precision in any environment. Throwing weapons and archery are their tools, and they rarely miss. Hallmark maneuvers include ricochet maneuvers, deadly precision strikes, supernaturally forceful maneuvers that may fire through opponents in a deadly line, showers of phantom weapons that inflict true damage, and ranged attack counters which shoot enemy missiles from the sky.</p>\n<p>Solar Wind’s associated skill is Perception and its weapon groups are bows, crossbows, firearms, and thrown.</p>\n<p><strong>The Elements and Solar Wind: </strong>The traditionalists of the Solar Wind discipline teach their students the fie is the natural power of the sun, and while this art was developed in sunny mesas and rolling plateaus bathed in winds, there are other environments where the discipline was adapted. From the frozen fjords and frigid taigas comes the icy Glacial Frost variant (cold). From the tropical forests of the world comes the corrosive Virulent Spray variant (acid). Finally, hailing from stormy peaks of wave-tossed islands comes the electrical variant Oncoming Storm (electrical) variant. When a character possesses the Solar Wind discipline, they can decide which variant (if any) is used, changing the standard elemental damage type associated with Solar Wind to that of the variant chosen. This choice is made when the character gains access to the discipline—other variants can be learned whenever the character gains a level in a new class that possesses the Solar Wind martial discipline or through the Variable Wind feat.</p>"
+            },
+            {
+              "id": "steel-serpent",
+              "name": "Steel Serpent",
+              "weaponGroups": [
+                "bladesLight",
+                "close",
+                "monk"
+              ],
+              "skill": "heal",
+              "description": "<p>Practice of the Steel Serpent discipline dates back to ancient times, hailing from those whose work was only practiced in the dark of night, in hidden cabals dedicated to the art of killing. Steel Serpent disciples practice the art of the silent kill, using stealth, trickery, and poison in addition to martial combat skill and knowledge of anatomy. Masters of this discipline are marvels of deadly precision, their very touch capable of killing the strongest of men through the manipulation of their <em>ki</em> used as a deadly weapon. This <em>ki</em> manipulation causes the disciple’s very energies to become a supernatural poison in and off itself. Swiftness and deadly precision are hallmarks of this discipline, and those that use it are known for making use of more exotic weapons. Knowledge of anatomy (of both targets and the self) is also incredibly important, as well as the knowledge of <em>ki</em> manipulation and how to effect the energies of the body.</p>\n<p>The associated skill for this discipline is Heal, and its associated weapon groups are light blades, close weapons, and monk weapons.</p>\n<p>;Style Feats:</p>\n<ul><li>Steel Serpent Style<ul><li>Steel Serpent Fangs<ul><li>Steel Serpent Venom</li></ul></li></ul></li></ul>\n<p>;Combo Feats:</p>\n<ul><li>Lethal Reptile's Maw (Brutal Crocodile)</li><li>Machine Surgeon (Mangled Gear)</li><li>Silver Fang Initiate (Mithral Current)</li><li>Stalking Snake Star Sign (Sagitta Stellaris)</li></ul>\n<p>The discipline of Steel Serpent has many maneuvers that would be considered supernatural abilities, and are marked as such. These abilities follow the same rules as supernatural abilities.</p>"
+            },
+            {
+              "id": "thrashing-dragon",
+              "name": "Thrashing Dragon",
+              "weaponGroups": [
+                "bladesLight",
+                "close",
+                "double"
+              ],
+              "skill": "acrobatics",
+              "description": "<p>The discipline known as Thrashing Dragon has a long standing tradition amongst both ascetics and daredevils alike, as its movements and style fit both the dedication and tenacity of more disciplined fighters, as well as the erratic and improvisational style of free spirited warriors. Practitioners of the style are often lithe and nimble, graceful and quick, as the style demands speed and the ability to correct one’s movements fluidly. Thrashing Dragon is a demanding style that requires both agility and athletic ability. Its disciples are primarily two-weapon fighters, skilled with weapons that are used for quick slashes and stabs. It is an acrobatic style, using the disciple’s natural speed and grace to avoid blows as opposed to blocking them with their smaller weapons. Thrashing Dragon’s associated skill is Acrobatics, and its associated weapon groups are close weapons, light blades, and double weapons.</p>\n<p>;Style Feats:</p>\n<ul><li>Thrashing Dragon Style<ul><li>Thrashing Dragon Pounce<ul><li>Thrashing Dragon Whirlwind</li></ul></li></ul></li></ul>\n<p>;Combo Feats:</p>\n<ul><li>Binary Star Swirl (Sagitta Stellaris)</li></ul>\n<p>Many Thrashing Dragon maneuvers require that its practitioner be wielding two weapons (one in each hand or one weapon and unarmed strike), wielding a double weapon, using natural weapons, or be unarmed to utilize them.</p>"
+            },
+            {
+              "id": "veiled-moon",
+              "name": "Veiled Moon",
+              "weaponGroups": [
+                "bladesLight",
+                "double",
+                "spears"
+              ],
+              "skill": "stealth",
+              "description": "<p>As the stillness of the moon reflected upon a still pond, the spiritualist discipline of Veiled Moon is seen as a strange and esoteric art, whose mysteries are difficult to grasp, and even harder to practice! The practitioners of this discipline are said to be ‘half-in, half-out’ due to the fact that they seem to be living in two worlds; in fact, this is not far from the truth. Veiled Moon disciples have grasped connections to the Astral and Ethereal planes in their mind through intense meditation and a spiritual devotion to learning the ways of spirits and the natural world, and blended them seamlessly into a martial art so supernatural that it borders on the magical. A potent, yet passive, discipline, its esoteric abilities are often misunderstood. Maneuvers include short distance astral teleportation, ethereal abilities to become incorporeal or use incorporeal touch attacks to strike foes easily, force damage strikes, and the ability to cause foes to become incorporeal themselves.</p>\n<p>The key skill for Veiled Moon is Stealth, and its associated weapon groups are light blades, double weapons, and spears.</p>\n<p>;Style Feats:</p>\n<ul><li>Veiled Moon Style<ul><li>Veiled Moon Shunt<ul><li>Veiled Moon Warp</li></ul></li></ul></li></ul>\n<p>;Combo Feats:</p>\n<ul><li>Charting the Waxing Moon (Sagitta Stellaris)</li><li>Mirror of the Moon (Shattered Mirror)</li></ul>\n<p><strong>Special Note: </strong>The discipline of Veiled Moon and all of its maneuvers and stances are considered to be supernatural abilities and thus do not function in situations where supernatural abilities will fail. If the character is on an a plane that does not touch the Ethereal, then Veiled Moon maneuvers that specify that they use the Ethereal Plane do not function; all others function normally due to all planes connecting to the Astral Plane. Teleportation maneuvers require that the destination must be within line of sight to the initiator, and are usable with the Dimensional Agility line of feats. Also, maneuvers with the [Teleportation] tag only apply to the initiator himself, his gear and equipment, and up to 25 pounds of carried objects. Lastly, maneuvers with the [Mind-affecting] tag are considered enchantment effects for the purposes of saving throws and immunities.</p>\n<p>Maneuvers and stances that cause the initiator to become incorporeal also cause the initiator’s equipment, and up to 25 pounds of carried items, to become incorporeal</p>"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "path-of-war-expanded",
+      "label": "Path of War Expanded",
+      "path": "packs/path-of-war-expanded",
+      "system": "pf1",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "merritt-pow": {
+          "disciplines": [
+            {
+              "id": "cursed-razor",
+              "name": "Cursed Razor",
+              "weaponGroups": [
+                "bladesHeavy",
+                "bladesLight",
+                "spears"
+              ],
+              "skill": "spellcraft",
+              "description": "<p>The discipline known now as Cursed Razor has dark origins indeed, spawned forth from the bodyguards of an ancient demonic cult. Tapping into the power of their own malevolence, these warrior-warlocks struck their opponents down with dark curses channeled through their weapons and developed techniques to project maleficent auras that sapped away at the bodies and minds of their enemies. Since then Cursed Razor has spread far beyond the now-dead cult, which taught other students before its demise, left books of its secrets lying around, or else simply inspired others with demonstrations of its entropic power. Though the techniques of Cursed Razor stem from the inborn malice found in any sapient mind, its powers are not necessarily evil—pragmatic, certainly, and utterly lacking in any sense of fair play, but not evil. Knights and champions in the mortal realm seeking the weapons to combat evil turn to Cursed Razor to gain an edge on their fiendish foes, or as a way of acknowledging the terrible truth of evil’s place in the multiverse while at the same time casting their defiance in its teeth.</p>\n<p>Maneuvers from the Cursed Razor discipline are imbued and enhanced with magical energies; as such, they are supernatural abilities.</p>\n<p>Cursed Razor's associated skill is Spellcraft, and its associated weapon groups are heavy blades, light blades, and spears.</p>\n<p>Curse martial ability</p>"
+            },
+            {
+              "id": "elemental-flux",
+              "name": "Elemental Flux",
+              "weaponGroups": [
+                "bladesLight",
+                "monk",
+                "thrown"
+              ],
+              "skill": "spellcraft",
+              "description": "<p>Equal parts martial discipline and magical art form, the discipline of Elemental Flux is a martial art that is said to have roots in the bloodlines of genies and their mortal descendants. By tapping their magical natures, they were able to pioneer a style of fighting that channeled their innate magic into a cohesive fighting style. Those descended from these original genie battle masters passed their talents down through the generations, and the discipline proliferated from there. In the current day, practitioners of Elemental Flux blend arcane elemental energies with martial strikes to create a dizzying array of quasi-arcane, magic-infused attacks that spell devastation and ruin to enemies.</p>\n<p>Elemental Flux’s associated skill is Spellcraft, and its associated weapon groups are light blades, monk, and thrown.</p>\n<p>Maneuvers from this discipline are universally supernatural in nature, drawing as they do on the initiator’s ability to manipulate the elements. As such, they are supernatural abilities. In addition, many maneuvers within the Elemental Flux discipline may be augmented and improved by spending one or more points of animus (see the mystic base class or the Tap Animus feat for more details) when initiating the maneuver. Unless otherwise noted, you can only augment an individual maneuver once. Unlike a mystic’s normal animus augmentations, the number of animus points spent on Elemental Flux augmentations is not limited by your mystic level. Instead, you can spend a maximum amount of animus augmenting a maneuver equal to one point plus one additional point of animus for every seven initiator levels you possess. If you have the ability to augment your maneuvers in other ways, such as from a class feature or other ability, this cannot be combined with the augments of Elemental Flux maneuvers; you must choose which augmentation type to use when initiating the maneuver.</p>\n<p><strong>Active Elements</strong>: Many Elemental Flux maneuvers deal damage of the initiator’s active element’s associated energy type. The four available active elements (and their associated energy type) are air (electricity), earth (acid), fire (fire), and water (cold). A character that knows at least one Elemental Flux maneuver chooses his active element when he readies his maneuvers, and can change it by focusing as a standard action. A character can only have one active element at a time. An Elemental Flux maneuver that deals energy damage gains that damage type as a descriptor. If a character is psionic, they can change their active energy type whenever they change their active element, and vice versa. A psionic character’s active energy type need not match their active element.</p>"
+            },
+            {
+              "id": "eternal-guardian",
+              "name": "Eternal Guardian",
+              "weaponGroups": [
+                "bladesHeavy",
+                "hammers",
+                "polearms"
+              ],
+              "skill": "intimidate",
+              "description": "<p>The exact origins of the discipline of the Eternal Guardian are difficult to determine due to the style’s incredible age. One legend claims it was created by the god who first separated the planes, dividing the mortal from the immortal, while another story insists that it was founded by a single warrior who swore to defend his city from an entire invading army. These stories reflect the core of the discipline: A total devotion to a promise—usually either an oath to an ally that they will survive, no matter the cost to the disciple, or a curse on a foe that they will never escape. Today, the discipline of the Eternal Guardian has spread far and wide: It is used by bodyguards in the palaces of kings, sentinels of occult orders, and humble night watchmen making their rounds. The discipline of the Eternal Guardian and all of its maneuvers and stances are considered to be supernatural abilities and thus do not function in situations where supernatural abilities will fail. Eternal Guardian’s associated skill is Intimidate, and its associated weapon groups are hammers, heavy blades, and polearms.</p>\n<p>Curse martial ability</p>"
+            },
+            {
+              "id": "mithral-current",
+              "name": "Mithral Current",
+              "weaponGroups": [
+                "bladesHeavy",
+                "bladesLight",
+                "polearms"
+              ],
+              "skill": "perform",
+              "description": "<p>Like the flashing rapids, thundering waterfalls and deep, silent depths of the ocean, disciples of Mithral Current embody the many forms and ever changing nature of water. The art of Mithral Current’s bladework began as a set of scattered abilities found across several different island nations. Through frequent cultural exchange, trade and war these techniques spread and mixed forming a unique style that blended the culture and history of many peoples. The discipline found its use among all walks of life, from noble palaces where the drawing of a blade was an act of social suicide to the slums of portside cities where a hidden blade was the only thing that could keep one safe.</p>\n<p>Mithral Current’s associated skill is Perform (dance), and its associated weapon groups are light blades, heavy blades, and polearms.</p>\n<p><strong>The Fine Art of Iaijutsu: </strong>Disciples of the Mithral Current discipline are swift-striking warriors, and many of their maneuvers gain an added benefit if the disciple “draws their weapon as part of the attack.” For purposes of game mechanics, this means that the disciple has their weapon sheathed before initiating the maneuver, has the Quick Draw feat or a base attack bonus of +1 (allowing them to draw their weapon as part of a move action) and is initiating the maneuver using the weapon that is sheathed, drawing that weapon as a free action prior to initiating the maneuver (this can be done even if it isn’t their turn). As long as all three conditions are met, the Mithral Current disciple meets the requirements for these bonus effects to activate when initiating these maneuvers. A weapon is considered sheathed if it is in a non-threatening position, such as a monk putting their hands at their sides or in their pockets, a spear wielder pointing the tip of their spear into the ground, a soulknife with an unformed mind blade, or even a samurai keeping their katana in its sheath. The terminology of sheathing the weapon is only intended to serve as a shorthand for any number of ways a warrior can present themselves as non-threatening with their weapon.</p>"
+            },
+            {
+              "id": "piercing-thunder",
+              "name": "Piercing Thunder",
+              "weaponGroups": [
+                "polearms",
+                "spears"
+              ],
+              "skill": "acrobatics",
+              "description": "<p>The Piercing Thunder discipline finds its traditions rooted in one of the oldest weapons known to intelligent beings: the spear. Be this spear fought in melee, tossed to hunt, or used as part of a charge, the spear, and later the polearm, has been a standard in military practice. Those who follow Piercing Thunder’s teachings know that these mighty hafted weapons are equally at home in the hands of a warrior on the battlefield as they are in those of a poor peasant militiaman—the spear knows no rank, only skill. Piercing Thunder shows superiority through the overwhelming force granted by reach and mobility. Piercing Thunder’s associated skill is Acrobatics, and its associated weapon groups are polearms and spears.</p>"
+            },
+            {
+              "id": "riven-hourglass",
+              "name": "Riven Hourglass",
+              "weaponGroups": [
+                "bladesLight",
+                "flails",
+                "hammers"
+              ],
+              "skill": "",
+              "description": "<p>Time exists. No one can deny this fact that time inexorably marches forward and brings all things to crumbling ruin, to death, and to dissolution. For others, time brings great things, as when things mature they grow and change, become more beautiful or potent. At the end of all things, the sand in the hourglass always falls and time passes. Some souls rejected this notion, and learned through skill with a blade to cleave the hourglass in twain and alter the passage of time to their benefit. Thus, the Riven Hourglass discipline was born. Students of this discipline believe that within each being there is an Hourglass in their soul, and within this hourglass resides the sands that flow endlessly towards the end of a creature’s time in the world. By manipulating their own Hourglass and that of others, the practitioners of this art show that through will, determination, and the use of the sands of time within all beings that battle can be won before it has even begun. Riven Hourglass disciples are capable of seeing minute flows in the endlessly flowing sands of time and are capable of making decisions in the moments when they need to be made. Riven Hourglass’ associated skill is Autohypnosis, and its associated weapon groups are flails, hammers, and light blades.</p>"
+            },
+            {
+              "id": "shattered-mirror",
+              "name": "Shattered Mirror",
+              "weaponGroups": [
+                "bladesHeavy",
+                "bladesLight",
+                "close"
+              ],
+              "skill": "craft",
+              "description": "<p>The strange and, in some ways, disquieting discipline known as Shattered Mirror is ancient and misunderstood. Many conflicting tales of its origins and practice exist, crediting its invention to a variety sources. Perhaps the most well-known story of its origin places blame for it at the feet of a <em>mirror of opposition </em>triggered by a great warrior caught in the midst of a magical conflict. The mirror’s powerful magics were pulled and warped by the flying spells and magical taint and the being it coughed forth came out wrong, unable to return to its home. Deprived of its homeland and its true and proper nature, it traveled the lands seeking power over reflections in an effort to return. The product of its failure, says the legend, is Shattered Mirror, which is still practiced to this day by those who seek power over reflections both true and deceptive.</p>\n<p>Shattered Mirror’s associated skills are Craft (glassmaking), Craft (painting), Craft (sculpture), and Craft (sketching), and its associated weapon groups as heavy blades, light blades, and close weapons. Some maneuvers from this discipline require the initiator to make a Craft check; these checks must use one of the Craft skills associated with Shattered Mirror.</p>"
+            },
+            {
+              "id": "sleeping-goddess",
+              "name": "Sleeping Goddess",
+              "weaponGroups": [
+                "bladesHeavy",
+                "flails",
+                "monk",
+                "spears"
+              ],
+              "skill": "",
+              "description": "<p>Though some put their trust in a well-crafted sword or a solid shield, the greatest warriors know that a tempered mind and devotion to one’s ideals are the sharpest weapon and the toughest armor. A Sleeping Goddess adept strikes his deathblow not at the heart of his foe, but at the ideals and principles the foe devotes himself to, undermining his conceptual basis of reality. Through their mastery of psionics and overpowering force of belief, disciples of this discipline assert their presence on the world, transcending the shackles of reality and making their surroundings their own. A master of the discipline becomes unto a god; he rends minds asunder as easily as bodies and shakes the foundations of others’ beliefs merely by sharing his own. Sleeping Goddess’ associated skill is Autohypnosis, and its associated weapon groups are flails, heavy blades, monk, and spears. In addition, any weapon created by the form mind blade class feature or equivalent ability (such as a deadly fist’s empowered strikes, a psychic armory’s panoply of blades, or a soulbolt’s mind bolt) or by a Sleeping Goddess maneuver is treated as a discipline weapon.</p>\n<p>Maneuvers from the Sleeping Goddess discipline actively draw on the initiator’s psionics talents. As such, they are supernatural abilities. In addition, some Sleeping Goddess maneuvers can be augmented by spending power points, similarly to a psionic power. You can spend a maximum number of power points augmenting a maneuver equal to one plus one additional power point for every four initiator levels you possess (up to a maximum of 6 at 20th level). If you have the ability to augment your maneuvers in other ways, such as from a class feature or other ability, this cannot be combined with the augments of Sleeping Goddess maneuvers; you must choose which augmentation type to use when initiating the maneuver.</p>\n<p><strong>Sleeping Goddess and Power Points:</strong> The Sleeping Goddess discipline unlocks the power of the mind, allowing its adepts to tap into their psionic talent. You gain power points equal to the highest level Sleeping Goddess maneuver you know (including stances), plus one additional power point for each Sleeping Goddess maneuver known beyond the first (including stances). If you already have a power point pool, you add those points to it. If you do not have a power point pool, you gain one as well as the psionic subtype. You do not gain bonus power points for a high initiation modifier (though you do gain bonus power points for having a high key ability score if you have levels in a manifester class, as normal).</p>"
+            },
+            {
+              "id": "tempest-gale",
+              "name": "Tempest Gale",
+              "weaponGroups": [
+                "bows",
+                "crossbows",
+                "firearms",
+                "thrown"
+              ],
+              "skill": "sleightOfHand",
+              "description": "<p>Like the whipping winds of a great storm front, the arrows, slings, bullets and thrown weapons of a Tempest Gale disciple reach out across the battlefield to find their target without error. Developed from the skills of masterful archers who used trick shots and careful aim to bring down their foes, Tempest Gale is a discipline that specializes in targeted shots that can disable or destroy any foe.</p>\n<p>Tempest Gale’s associated skill is Sleight of Hand, and its associated weapon groups are bows, crossbows, firearms, and thrown.</p>"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "codex-of-blood-parasites-paragons",
+      "label": "Codex of Blood: Parasites & Paragons",
+      "path": "packs/codex-of-blood-parasites-paragons",
+      "system": "pf1",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "merritt-pow": {
+          "disciplines": [
+            {
+              "id": "brutal-crocodile",
+              "name": "Brutal Crocodile",
+              "weaponGroups": [
+                "close",
+                "flails",
+                "natural"
+              ],
+              "skill": "climb",
+              "description": "<p>In the wild, no creature will ever submit to you if they have a choice of continuing to fight. As a result, the best way to defeat a beast is to prevent it from striking back while one methodically crushes the life out if it. Learning from the beasts he hunted and drawing upon the myriad skills it took him to survive in the wilderness, the original master of the Brutal Crocodile developed a style of fighting built upon invalidating the resistance attempts of his opponents. Disciples of the Brutal Crocodile learn to use their hands like the maw of their namesake, holding fast to their foes with incredible force until they are no longer capable of standing against them.</p>\n<p>The associated skill for Brutal Crocodile is Climb. The associated weapon groups are Natural, Flails, and Close weapons.</p>"
+            },
+            {
+              "id": "leaden-hyena",
+              "name": "Leaden Hyena",
+              "weaponGroups": [
+                "bladesLight",
+                "hammers",
+                "spears"
+              ],
+              "skill": "bluff",
+              "description": "<p>Morale and discipline are what define a fighting force, moreso than strength or skill-at-arms. If the foe’s will to persevere can be broken, then even the most powerful opponents can be reduced to withered, complacent submissives. The first practitioners of the Leaden Hyena discipline realized this fact in the youth of their society, and this knowledge enabled them to shatter the order of all who crossed then and thus attain victory against far mightier foes. Disciples learned to turn their enemies against themselves, bringing down their ranks from within. Learning from their example, the style of the Leaden Hyena has developed among enforcers, sentinels, tricksters, and cads everywhere as a way to distort their foes’ grip on victory.</p>\n<p>The discipline skill of Leaden Hyena is Bluff. The associated weapon groups for Leaden Hyena are Spears, Hammers, and Light Blades.</p>"
+            },
+            {
+              "id": "mangled-gear",
+              "name": "Mangled Gear",
+              "weaponGroups": [
+                "bladesLight",
+                "firearms",
+                "hammers"
+              ],
+              "skill": "disableDevice",
+              "description": "<p>From arcane artificers whose study goes beyond magical technique to the junkyard scrappers who cobble together an armory from mechanical refuse, understanding of equipment and machinery is a valued asset to any in the face of conflict. Whether to bring out the best in their own tools or force out the worst in their foes’, disciples of the Mangled Gear interact heavily with equipment in combat, frequently earning the mantles of “battle tinker” or “steelscrapper”. Nicknames aside, many a force benefits greatly from the aid of a Mangled Gear discipline, whose mechanical alterations both magical and technological can make an incredible difference in the face of a well-armed enemy.</p>\n<p>The associated skill for Mangled Gear is Disable Device. The associated weapon groups are Firearms, Light Blades, and Hammers.</p>"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "apocryphal-disciplines-intoxicating-petal",
+      "label": "Apocryphal Disciplines — Intoxicating Petal",
+      "path": "packs/apocryphal-disciplines-intoxicating-petal",
+      "system": "pf1",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "merritt-pow": {
+          "disciplines": [
+            {
+              "id": "intoxicating-petal",
+              "name": "Intoxicating Petal",
+              "weaponGroups": [
+                "bows",
+                "flails",
+                "hammers",
+                "thrown"
+              ],
+              "skill": "knowledge.nature",
+              "description": "<p><strong>Accessing the Discipline:</strong> An advanced discipline, Intoxicating Petal builds on the lessons imparted by related schools of combat. So long as an initiator has access to a discipline that shares at least two associated weapons with Intoxicating Petal, they may trade one of their disciplines for access to this one. If they do, they gain Knowledge (nature) as a class skill.</p>\n<p><strong>Sprout:</strong> Intoxicating Petal maneuvers interact with and inflict the sprout condition; causing supernatural plantlife to sprout and grow upon the targets of their maneuvers. Maneuvers that use this condition are marked with the [sprout] tag. The exact nature of the plantlife that grows is determined by the initiator, most commonly determined when they first gain this discipline. Examples include flowers, vines, roots, leaves, or fungus.</p>\n<p>Sprout martial ability</p>\n<p><strong>Special:</strong> Maneuvers from this discipline are universally supernatural in nature, due to how they manipulate plant constructs and vital energy.</p>"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "divergent-paths-fools-errand",
+      "label": "Divergent Paths: Fool's Errand",
+      "path": "packs/divergent-paths-fools-errand",
+      "system": "pf1",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "merritt-pow": {
+          "disciplines": [
+            {
+              "id": "fools-errand",
+              "name": "Fool's Errand",
+              "weaponGroups": [
+                "axes",
+                "bladesHeavy",
+                "bladesLight",
+                "bows",
+                "close",
+                "crossbows",
+                "double",
+                "firearms",
+                "flails",
+                "hammers",
+                "monk",
+                "natural",
+                "polearms",
+                "spears",
+                "thrown",
+                "tribal"
+              ],
+              "skill": "climb",
+              "description": "<p>In the annals of history, as the story goes, a lone warrior appeared from nowhere and laid down a challenge: stop him. He tore a bloody path across the martial arts world, and eventually stood alone, undefeated and surrounded by the broken bodies of his victims. Afterwards, the warrior offered to teach his skills to those who dared to learn. The seemingly-impossible demands and trials his teachings entailed were off-putting to many, and those who managed to succeed became mediocre martial artists at best. It was not until he was hunted down by the son of one he had slain that the truth was revealed. The warrior was not a martial artist but a mage, and had triumphed in his battles through heavy use of obfuscated magic and hidden items. When called out on this falsehood, the mage laughed it off, claiming that his way was the epitome of martial skill—that to train the body instead of the mind was, and always would be, a “fool’s errand.”</p>\n<p>Naturally, some took this as a challenge. A group of master martial artists took his “teachings” and repurposed them, finding meaning in the mage’s lies. Rather than rewriting his training manuals, they decided to take them at face value, channeling their spite to achieve the dangerous, stupid, and seemingly-impossible. After they eventually succeeded, the result was an eclectic mix of pilfered techniques and improbable metaphors that nonetheless resembled a functional style of martial arts. The group of masters later compiled their newfound knowledge into new teachings, and christening the discipline the Fool’s Errand, after its inventor’s contemptuous remark.</p>\n<p>Fool’s Errand’s associated skill is Climb, and all weapons are associated weapons of the discipline.</p>\n<p>;Style Feats:</p>\n<ul><li>Fool's Errand Style<ul><li>Fool's Errand Scholar<ul><li>Fool's Errand Sensei</li></ul></li></ul></li></ul>\n<p>;Combo Feats:</p>\n<ul><li>Bestial Takedown (Brutal Crocodile)</li><li>Fists of the Northern Stars (Sagitta Stellaris)</li><li>Quicksilver Grip (Mithral Current)</li><li>Vortex Rush (Elemental Flux)</li></ul>\n<p><strong>Special Rules:</strong> The Fool's Errand discipline has several special rules regarding its access and use.</p>"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "divergent-paths-rajah",
+      "label": "Divergent Paths: Rajah",
+      "path": "packs/divergent-paths-rajah",
+      "system": "pf1",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "merritt-pow": {
+          "disciplines": [
+            {
+              "id": "radiant-dawn",
+              "name": "Radiant Dawn",
+              "weaponGroups": [
+                "bows",
+                "flails",
+                "hammers",
+                "polearms"
+              ],
+              "skill": "diplomacy",
+              "description": "<p>Brought forth by the desire to rule, and shaped on the battlefield through ages of conflict, Radiant Dawn is a discipline that is steeped in blood and akasha. In ages where conflict and war are common, those with this discipline watch over the battlefield like the sun in the sky, directing allies to seize victory, while hindering enemy’s powerful abilities to shift the tide of battle into their favor. In ages where conflict has been distant, Radiant Dawn has existed as an akashic meditative exercise amongst rulers and nobility. Regardless of what form it takes, practitioners of the Radiant Dawn strive to be like the sun itself: Above all.</p>\n<p>Knowledge of Radiant Dawn maneuvers grants essence equal to the number of maneuvers and stances known, to a maximum of the highest level Radiant Dawn or maneuver stance they know. Maneuvers from the Radiant Dawn discipline are imbued and enhanced with akashic energies; as such, they are supernatural abilities.</p>\n<p>Radiant Dawn’s associated skill is Diplomacy, and its associated weapon groups are bows, flails, hammers, polearms, and the Sun’s Gleam ability.</p>\n<p><strong>Essence: </strong>Every creature has a finite amount of essence in their being, referred to as an essence pool. While essence is not typically expended when maneuvers or other akashic effects are activated, a given creature can only devote a certain amount of essence to any particular maneuver. This is done by investing the essence into the chosen receptacle, which could be a Radiant Dawn maneuver, akashic feat, or other ability. Investing essence or changing where essence is invested is a swift action.</p>\n<p>Essence invested into a maneuver is temporarily bound when that maneuver is expended, and cannot be recovered or reassigned to another receptacle until that maneuver is recovered.</p>\n<p><strong><em>Essence Capacity: </em></strong>However large your essence pool is, you can only invest a certain amount of essence into any one Veil, feat, class feature, magic item, or other Akashic receptacle. Your character level determines this Essence capacity as shown below, though some feats, class features, magic items, or other abilities or effects may modify your base capacity:</p>\n<p>{|class=\"wikitable\" cellpadding=\"5\" cellspacing=\"0\" align=\"right\" border=\"1\" width=\"20%\" ! Character level ! Essence |- | 1st-5th | 1 |- | 6th-11th | 2 |- | 12th-17th | 3 |- | 18th-20th | 4 |}</p>\n<p><strong>Sun’s Gleam (Su):</strong> A Radiant Dawn disciple can choose to fire a ray of light as a ranged touch attack at a target within close range (25 feet + 5 feet per 2 initiator levels) in place of making a ranged weapon attack as part of initiating a strike from a maneuver the initiator could invest essence into. This does not require a free hand. The initiator can choose to use their Strength modifier in place of their Dexterity modifier when firing a ray in this fashion. The ray of light deals force damage equal to 1d6 plus the initiator’s initiation modifier on a hit, plus any effects of the strike (such as additional damage or conditions). The disciple may choose to deal nonlethal damage with this attack at no penalty. As Sun’s Gleam can only be used as substitutes for attacks granted by maneuvers, an initiator cannot channel uses of it through weapons with the conductive weapon special property, or similar abilities.</p>\n<p><strong>Access to the Discipline:</strong> Akasha is a somewhat simplistic form of magic, generated by mixing life energy, called essence, with the small amounts of raw magic that suffuse all things and shaping them into rough physical forms. Radiant Dawn disciples follows much the same path as akashic veilweaver; but where veilweavers imbue their life energy with raw magic to give them physical form, Radiant Dawn replaces that arcane power with martial forms and prowess. Once the basics are learned, essence can easily be shifted around within the body for each form and attack with ease. As such, any character of any class can access the Radiant Dawn discipline by trading one of their available disciplines for it. If they do, they gain Diplomacy as a class skill.</p>\n<p><strong>Special Note:</strong> Maneuvers from this discipline are imbued and enhanced with akashic energies. As such, they are supernatural abilities. Radiant Dawn maneuvers become essence receptacles as the initiator readies them, allowing them to invest essence much like in a veil or akashic feat. Essence invested into a maneuver is temporarily bound when that maneuver is expended, and cannot be recovered or reassigned to another receptacle until that maneuver is recovered.</p>"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "legendary-classes-sagitta-stellaris",
+      "label": "Legendary Classes: Sagitta Stellaris",
+      "path": "packs/legendary-classes-sagitta-stellaris",
+      "system": "pf1",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "merritt-pow": {
+          "disciplines": [
+            {
+              "id": "sagitta-stellaris",
+              "name": "Sagitta Stellaris",
+              "weaponGroups": [
+                "bows",
+                "crossbows",
+                "firearms",
+                "thrown"
+              ],
+              "skill": "knowledge.geography",
+              "description": "<p>Back in the time before history, when warriors shaped the land and rulers shone like the sun, the attentions of priests and scholars were focused on more distant pursuits. The night sky, the stars, the way the paths of every constellation governed the fate of man and housed the wills of the divine - after a myriad dusks of meditation, astronomy and study alike, the ancient sages would discover the first sparks of what would evolve into the Sagitta Stellaris discipline. Just as there is purpose to the path of every comet, they sought to imbue that will into their arrows, weaving fate into steel to have every projectile fly true. It wasn’t just about where the arrow landed: each curve was an omen, and every path an orbit. To an archer of Sagitta Stellaris, each battlefield is a microcosm of another part of the night sky.</p>\n<p>All Sagitta Stellaris stances and maneuvers have origins in divine magic, and are considered supernatural abilities. Sagitta Stellaris’ associated skill is Knowledge (geography), and the discipline’s associated weapon groups are bows, crossbows, firearms, and thrown.</p>\n<p>;Style Feats:</p>\n<ul><li>Sagitta Stellaris Style<ul><li>Sagitta Stellaris Shift<ul><li>Sagitta Stellaris Spotlight</li></ul></li></ul></li></ul>\n<p>;Combo Feats:</p>\n<ul><li>Binary Star Swirl (Thrashing Dragon)</li><li>Charting the Waxing Moon (Veiled Moon)</li><li>Fists of the Northern Stars (Fool's Errand)</li><li>Stalking Snake Star Sign (Steel Serpent)</li></ul>"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "akasha-reshaped-moon-and-tides",
+      "label": "Akasha Reshaped: Moon and Tides",
+      "path": "packs/akasha-reshaped-moon-and-tides",
+      "system": "pf1",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "merritt-pow": {
+          "disciplines": [
+            {
+              "id": "surging-shark",
+              "name": "Surging Shark",
+              "weaponGroups": [
+                "natural",
+                "spears",
+                "thrown"
+              ],
+              "skill": "swim",
+              "description": "<p>The sea holds many mysteries for those who live above the water. Many wonders lie beneath the waves, both beautiful and horrifying. But what seems to surprise the surface-dwellers the most is that those aquatic beings have their own styles of fighting, specifically suited to their liquid environment. The most famous of these styles is Surging Shark. Originally developed by the merfolk, this style has spread far, even being adapted and taught by surface dwellers.</p>\n<p>Though it is just as powerful on land as other martial disciplines, Surging Shark shows its true power when used by a native of the ocean’s depths in their element. Utilizing the water in ways most air-breathing creatures cannot fathom, this discipline can turn what should be an even match into a one-sided beat down. Many tales of expert surface warriors defeated by aquatic novices have spread, and the wise give this unique discipline the respect it deserves on its home turf.</p>"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "akasha-reshaped-path-of-enlightenment",
+      "label": "Akasha Reshaped: Path of Enlightenment",
+      "path": "packs/akasha-reshaped-path-of-enlightenment",
+      "system": "pf1",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "merritt-pow": {
+          "disciplines": [
+            {
+              "id": "roaring-mouse",
+              "name": "Roaring Mouse",
+              "weaponGroups": [
+                "bladesLight",
+                "close",
+                "flails",
+                "hammers",
+                "natural"
+              ],
+              "skill": "escapeArtist",
+              "description": "<p>A century-long war between ratfolk and catfolk came to an end when the assassin sent to kill the ratfolk king spared his life and befriended him instead. In the era of peace that followed, the two races worked together to create a fighting style that combined the trickery of the catfolk with the swarming strength of the ratfolk. Thus was born the Roaring Mouse, a discipline with a unique focus on teamwork.</p>"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "lords-of-the-night",
+      "label": "Lords of the Night",
+      "path": "packs/lords-of-the-night",
+      "system": "pf1",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "merritt-pow": {
+          "disciplines": [
+            {
+              "id": "unquiet-grave",
+              "name": "Unquiet Grave",
+              "weaponGroups": [
+                "axes",
+                "natural",
+                "polearms"
+              ],
+              "skill": "knowledge.religion",
+              "description": "<p>Practitioners of Unquiet Grave utilize the power of negative energy, enhancing their attacks with entropic power. Thought to have originated from ancient vampiric warlords, this necromantic discipline is used to scourge living opponents and infuse its practitioners with the powers of undeath. Though somewhat rare, Unquiet Grave remains popular amongst undead warriors, as well as assassins who specialize in living victims.</p>\n<p>Maneuvers of the Unquiet Grave discipline are infused with negative energy and the power of undeath. As such, they are supernatural abilities. Additionally, a creature that knows 1 or more Unquiet Grave strikes may expend one of those strikes as a standard action to touch a creature that is healed by negative energy and infuse it with negative energy; the touch heals the creature for 1d8 hit points per level of the expended strike. As usual, a strike must be readied before it may be expended.</p>\n<p>Many maneuvers of the Unquiet Grave discipline have additional, or different, effects if the creature that initiates them is undead. These effects are marked “Grave Call” in the maneuvers’ descriptions. If an Unquiet Grave maneuver is initiated by a non-undead creature that is healed by negative energy, an undead creature that is healed by positive energy, or a creature with the Graveblood subtype, then they may choose whether or not to utilize its grave call each time they initiate that maneuver. Additionally, some maneuvers of the Unquiet Grave discipline grant temporary hit points. These temporary hit points stack with themselves and with temporary hit points gained through other maneuvers of this discipline, up to a maximum equal to 1/2 the initiator’s normal maximum hit points, and last for up to 1 hour.</p>\n<p><strong>Associated Classes: </strong>Harbingers, mystics, stalkers, and warlords may exchange access to one of their martial disciplines for access to the Unquiet Grave discipline. They gain Knowledge (religion) as a class skill if they didn’t already have it.</p>"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "lost-paths-voltaic",
+      "label": "Lost Paths: Voltaic",
+      "path": "packs/lost-paths-voltaic",
+      "system": "pf1",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "merritt-pow": {
+          "disciplines": [
+            {
+              "id": "spark-of-battle",
+              "name": "Spark of Battle",
+              "weaponGroups": [
+                "bladesHeavy",
+                "bladesLight",
+                "close"
+              ],
+              "skill": "acrobatics",
+              "description": "<p>The spark of battle arises naturally in warriors of all stripes, the stress of battle pushing them to new heights of combat prowess. Warriors rarely learn techniques from this discipline through training, instead relying on their skill to lead them towards unlocking powerful maneuvers when the heat of combat is fiercest. The Spark of Battle discipline includes both extraordinary and supernatural combat options. The Spark of Battle’s associated skill is Acrobatics, and its associated weapon groups are heavy blades, light blades, and close weapons.</p>\n<p><strong>Note:</strong> Many Spark of Battle maneuvers have additional effects if the initiator has the Spark of Inspiration feat. Since this feat prevents characters from taking levels in normal initiator classes or taking the Martial Training feat, that means that Spark of Battle maneuvers give the most benefit to characters utilizing the Sparking subsystem.</p>"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "classes",
+      "label": "Path of War Classes",
+      "path": "packs/classes",
+      "system": "pf1",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "class-features",
+      "label": "Path of War Class Features",
+      "path": "packs/class-features",
+      "system": "pf1",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "archetypes",
+      "label": "Path of War Archetypes",
+      "path": "packs/archetypes",
+      "system": "pf1",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Path of War",
+      "sorting": "m",
+      "packs": [
+        "path-of-war",
+        "path-of-war-expanded",
+        "codex-of-blood-parasites-paragons",
+        "apocryphal-disciplines-intoxicating-petal",
+        "divergent-paths-fools-errand",
+        "divergent-paths-rajah",
+        "legendary-classes-sagitta-stellaris",
+        "akasha-reshaped-moon-and-tides",
+        "akasha-reshaped-path-of-enlightenment",
+        "lords-of-the-night",
+        "lost-paths-voltaic",
+        "classes",
+        "class-features",
+        "archetypes"
+      ]
+    }
+  ]
+}

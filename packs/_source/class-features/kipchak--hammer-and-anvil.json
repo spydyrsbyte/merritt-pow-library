@@ -1,0 +1,110 @@
+{
+  "_id": "d9cD5pa9TRqIPZXV",
+  "_key": "!items!d9cD5pa9TRqIPZXV",
+  "name": "Hammer and Anvil",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "VQr0PZe01RNKsgvJ",
+  "sort": 305000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>Starting at 3rd level, as a swift action, the kipchak may enter a special martial stance, known as dance of the reforged. This is a 5th level stance of the Cracked Vessel and Radiant Dawn disciplines that can only be learned via kipchak levels. When they enter this stance, the kipchak may choose an [enhanced] (weapon) veil they are currently wielding. They may grant this weapon the Greater Transformative quality for as long as they are in this stance. Whenever they initiate a counter, they may use this property to change their weapon. While in this stance, the kipchak gains the following benefits:</p>\n<ul><li>A bonus to damage rolls equal to half their kipchak level.</li><li>Whenever the kipchak reallocates their essence with any kind of action except for immediate or free, they may move up to 10 ft without provoking attacks of opportunity and may ignore difficult terrain when doing so.</li><li>Whenever the kipchak uses their Clashing Essence or Flow of Battle feats during an encounter, they gain one temporary point of essence that may only be invested in or burned for maneuvers and [enhanced] veils. They may immediately invest this essence point in an appropriate receptacle. This temporary essence lasts for one minute or until burned.</li></ul>\n<p>Regardless of what stance they are in, the kipchak also adds +1 to the DC of their maneuvers when they initiate a maneuver by attacking with an [enhanced] (weapon) veil, and add +1 to the DC of their [enhanced] (weapon) veils when in a martial stance.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Kipchak"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Apocryphal Disciplines — Intoxicating Petal",
+        "pages": "15-17",
+        "publisher": "Studio M—"
+      }
+    ],
+    "actions": {
+      "urjsVrSEr3nEkZTD": {
+        "_id": "urjsVrSEr3nEkZTD",
+        "name": "Enter the Stance",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "onlTgNDkHYwV0owD": {
+        "_id": "onlTgNDkHYwV0owD",
+        "name": "Leave the Stance",
+        "sort": 100000,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "Qx1rGcK8": {
+        "_id": "Qx1rGcK8",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "hammerAndAnvil"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Kipchak",
+      "use": {
+        "urjsVrSEr3nEkZTD": {
+          "stance": true,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.HkwocN6tn9rnDDvJ",
+              "level": "@classLevel",
+              "values": {
+                "initiation": "@initiation",
+                "initiator": "@initiator"
+              }
+            }
+          ]
+        },
+        "onlTgNDkHYwV0owD": {
+          "replaces": [
+            "Compendium.merritt-pow-library.class-features.Item.HkwocN6tn9rnDDvJ"
+          ]
+        }
+      },
+      "attackOptions": {
+        "veil": {
+          "label": "Enhanced weapon veil",
+          "any": true,
+          "maneuver": true,
+          "dc": "1 + gte(@classLevel, 10)",
+          "note": "maneuver save DC +[[1 + gte(@classLevel, 10)]]"
+        }
+      }
+    }
+  }
+}

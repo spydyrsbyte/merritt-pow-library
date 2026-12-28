@@ -1,0 +1,146 @@
+{
+  "_id": "CPCw8thFiAWONBxE",
+  "_key": "!items!CPCw8thFiAWONBxE",
+  "name": "Thornbearer",
+  "type": "merritt-qol.archetype",
+  "img": "icons/sundries/books/book-worn-brown-grey.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": {
+      "value": "<p>The most beautiful roses are those fed with blood. That is how they obtain that deep red color. And that blood comes from the thorns of the rose. The thornbearer serves this purpose as well. Hands reach out to strike their wards, and are rebuffed by barbs. Their blood grants strength, and the cycle begins anew.</p><p>Servant of the Green: A thornbearer must worship a nature deity. They must trade out one of their disciplines with Intoxicating Petal. The thornbearer cannot trade out Intoxicating Petal.</p><p>Aura of Thorns (Su): At 1st level, the thornbearer gains an aura that protects their allies through divine retribution. This aura extends out to Close range (25 ft + 5 ft/2 thornbearer levels). Allies within the aura are encircled by thorny vines that obviously originate from the thornbearer. Enemies who damage allies within the aura receive a portion of the damage returned to them.</p><p>The first time each round that an enemy damages an ally, that enemy takes force damage equal to the thornbearer's level or their initiation modifier, whichever is higher.</p><p>This ability replaces the 2nd level implacability.</p><p>Flagellation of Vines: At first level, whenever the thornbearer recovers maneuvers because they had no maneuvers remaining to be granted, their aura of thorns grows in intensity. Until the beginning of their next turn, when an enemy triggers their aura of thorns, the thornbearer takes half of the damage in place of that ally.</p><p>The thornbearer's battle prayer grants reduced damage reduction. Their DR/– is equal to the bonus to saving throws granted by their battle prayer.</p><p>This ability alters battle prayer.</p><p>Garden of Blood: At 3rd level, the thornbearer gains Discipline Focus (Intoxicating Petal) as a bonus feat. If they already had it, they gain another Combat feat for which they meet the prerequisites.</p><p>In addition, whenever an enemy takes damage from their aura of thorns, the thornbearer may tear any number of sprouts from them, up to a maximum equal to the highest level Intoxicating Petal maneuver they know.</p><p>This ability replaces aligned disciplines.</p><p>Bloodmeal: Starting at 5th level, whenever the thornbearer tears off sprouts, they may heal hit point damage equal to half the damage dealt by the sprouts to either themself or an ally in their aura of thorns. This healing cannot bring a creature beyond 50% of their maximum hit points.</p><p>This ability replaces patient counterpoint.</p><p>Bramble Heart: At 9th level, whenever the thornbearer uses their battle prayer, they may choose to overgrow their aura of thorns. While overgrown, every attack that is made against an ally with the aura triggers the thorns damage.</p><p>This ability replaces aligned defense.</p><h4>Archetype List</h4>"
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "class": "epilektoi",
+    "classSource": {
+      "uuid": "Compendium.merritt-pow-library.classes.Item.gQACMLmHpeRScuiH",
+      "name": "Epilektoi"
+    },
+    "classSkills": [
+      "knowledge.nature"
+    ],
+    "features": [
+      {
+        "id": "7Bd9YZiiALwZZAlz",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.6DgRRyNtSuSwNoD7",
+          "name": "Servant of the Green"
+        }
+      },
+      {
+        "id": "BD1jBM6nQOWWfXka",
+        "level": 1,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.RM8DRDl8RGVvqGJd",
+          "name": "Implacability",
+          "level": 2
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.TDwI65SBGrzJXkcb",
+          "name": "Aura of Thorns"
+        }
+      },
+      {
+        "id": "5w4Q863KHQs1vDWp",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.EZq0cUstgh5WfxT4",
+          "name": "Flagellation of Vines"
+        }
+      },
+      {
+        "id": "sAXb8cASzfcF7i8H",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.GEMpn27RtQu5S4Ys",
+          "name": "Maneuvers (Thornbearer)"
+        }
+      },
+      {
+        "id": "1QUHY3AVrHJj5F1z",
+        "level": 3,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.KHClSCiMy4L9B5dR",
+          "name": "Aligned Disciplines",
+          "level": 3
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.TxwiHCLAAV8RacrD",
+          "name": "Garden of Blood"
+        }
+      },
+      {
+        "id": "9CHj1sgNMArCqCuo",
+        "level": 5,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.I9ltBubJ6a9YOx34",
+          "name": "Patient Counterpoint",
+          "level": 5
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.HglcwrCCighrr4Ew",
+          "name": "Bloodmeal"
+        }
+      },
+      {
+        "id": "6oClgGJSiOiIJYHQ",
+        "level": 9,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.4dH88xBhgFUinITv",
+          "name": "Aligned Defense",
+          "level": 9
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.GIRFesfbT9PPyJMg",
+          "name": "Bramble Heart"
+        }
+      }
+    ],
+    "statistics": {
+      "removed": {
+        "classSkills": [],
+        "weaponProf": [],
+        "armorProf": []
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "sourcebook": "merritt-pow.akasha-reshaped-path-of-enlightenment",
+      "initiator": {
+        "disciplines": {
+          "added": [
+            "intoxicating-petal"
+          ],
+          "removed": []
+        }
+      }
+    }
+  }
+}

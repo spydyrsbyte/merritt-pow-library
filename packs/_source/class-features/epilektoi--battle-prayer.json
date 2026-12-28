@@ -1,0 +1,78 @@
+{
+  "_id": "qr0ZB8eDjEcL7Kq9",
+  "_key": "!items!qr0ZB8eDjEcL7Kq9",
+  "name": "Battle Prayer",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "StYFnC7d359oHJjh",
+  "sort": 104000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>When an epilektoi requires more strength, or is left with few options, they may take a moment to pray, bolstering themself through faith. As a full-round action, an epilektoi may grant themself all of their remaining withheld maneuvers, then immediately expend them in a show of divine force. As there are no remaining maneuvers to be granted, a new set of maneuvers is granted to the epilektoi at the end of their turn, as normal.</p>\n<p>In addition, until the start of their next turn, the epilektoi gain DR/- equal to the number of points in their delayed damage pool and a +1 bonus to saving throws for each 5 points in the pool.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "showInCombat": true,
+    "actions": {
+      "9dfRoV7g25v6lsUk": {
+        "_id": "9dfRoV7g25v6lsUk",
+        "name": "Battle Prayer",
+        "sort": 0,
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    },
+    "scriptCalls": {
+      "mo2Lja9C": {
+        "_id": "mo2Lja9C",
+        "name": "Expend withheld maneuvers",
+        "value": "const initiator = item.$meta.initiator;\nif (!initiator?.system.usesGranted || !initiator.system.inEncounter) {\n  ui.notifications.warn(\"MERRITT_POW.BattlePrayer.NoEncounter\", { localize: true });\n  shared.reject = true;\n  return;\n}\nconst { readied, expended, granted } = initiator.toObject().system.maneuvers;\nconst withheld = readied.filter((id) => !granted.current.includes(id));\nawait initiator.update({\n  \"system.maneuvers.granted.current\": [...granted.current, ...withheld],\n  \"system.maneuvers.expended\": [...new Set([...expended, ...withheld])]\n});\nawait actor.itemTypes.buff.find((buff) => buff.system.tag === \"battlePrayerBlessing\")?.setActive(true);",
+        "category": "use"
+      }
+    },
+    "links": {
+      "supplements": [
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.TYlHpDoWsquFzBCA"
+        }
+      ]
+    },
+    "tag": "battlePrayer"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Epilektoi"
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "_id": "GFFhEctTCgqZ5ipb",
+  "_key": "!items!GFFhEctTCgqZ5ipb",
+  "name": "Rumors of War",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FAwVhvMnE2conGzA",
+  "sort": 1715000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The harbinger sweeps through her enemies, spreading pain and woe wherever she steps. Starting at 17th level, a harbinger may move up to her speed and initiate a single strike at any point in the movement as a full-round action.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "PItrA1d3DIp9P0U0": {
+        "_id": "PItrA1d3DIp9P0U0",
+        "name": "Rumors of War",
+        "sort": 0,
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    },
+    "scriptCalls": {
+      "jCiNPTLJ": {
+        "_id": "jCiNPTLJ",
+        "name": "Initiate a strike",
+        "value": "const { chooseManeuvers, isStandardStrike } = game.modules.get(\"merritt-pow\").api;\nconst anyAction = item.system.tag === \"rumorsOfWar\";\nconst strikes = (item.$meta.initiator?.system.usableManeuvers ?? []).filter((maneuver) => maneuver.system.subType === \"strike\" && (anyAction || isStandardStrike(maneuver)));\nif (!strikes.length) {\n  ui.notifications.warn(\"MERRITT_POW.Harbinger.NoStrikes\", { localize: true });\n  shared.reject = true;\n  return;\n}\nconst chosen = await chooseManeuvers({\n  title: item.name,\n  confirm: \"MERRITT_POW.Harbinger.Initiate\",\n  choices: [{ name: \"strike\", label: \"MERRITT_POW.Harbinger.Strike\", items: strikes }]\n});\nconst used = chosen ? await actor.items.get(chosen.strike).use() : null;\nif (!used || used.error) shared.reject = true;",
+        "category": "use"
+      }
+    },
+    "tag": "rumorsOfWar"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Harbinger"
+    }
+  }
+}

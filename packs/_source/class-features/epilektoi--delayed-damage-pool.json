@@ -1,0 +1,85 @@
+{
+  "_id": "ZtH0trjiwNQnLhuS",
+  "_key": "!items!ZtH0trjiwNQnLhuS",
+  "name": "Delayed Damage Pool",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "StYFnC7d359oHJjh",
+  "sort": 105000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 1st level, an epilektoi gains the divine patience of a warrior saint, fortifying their body against attacks. They gain a delayed damage pool. When an encounter begins, the pool starts at 0. The maximum number of points the pool can hold is equal to 1/4 the epilektoi's maximum hit points (rounded up). Whenever the epilektoi takes damage, a portion of this damage is added to the pool instead of being subtracted from their hit points, and delayed until the end of their next turn. Delaying damage does not require an action, and happens automatically.</p>\n<p>When the epilektoi delays damage, they deduct that damage from the amount they would have taken after applying any damage reduction, resistances, or other defenses they may have, then it is dealt to them at the end of their next turn. The delayed damage cannot be reduced or resisted in any way, as it is already considered to have been “dealt.” Should the epilektoi gain temporary hit points before taking their delayed damage, they can deduct it from these temporary hit points just as they could from normal hit points.</p>\n<p>For example, an epilektoi with a maximum hit point total of 40 could delay up to 10 points of damage each round. If they took 8 points of damage from a single attack, all 8 points of damage would be added to their delayed damage pool, and they would be unharmed for the time being. If they then took an additional 11 points of damage, only 2 points of damage would be deducted and added to the pool, and they would take the remaining 9 points of damage normally. Then, at the end of their next turn, they would take the 10 points of delayed damage, and their pool's total would return to 0.</p>\n<p>Healing in excess of the epilektoi's maximum hit points can be applied to their delayed damage pool, effectively allowing them to heal away damage before it occurs.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "tag": "delayedDamagePool",
+    "uses": {
+      "per": "charges",
+      "value": 0,
+      "maxFormula": "ceil(@attributes.hp.max / 4)"
+    },
+    "scriptCalls": {
+      "clFFKdOs": {
+        "_id": "clFFKdOs",
+        "name": "Delay damage",
+        "value": "const [, options] = args;\nif (options.merrittPowDelayed || options.asNonlethal || options.asWounds) return;\nif (!game.combats.some((combat) => combat.started && combat.combatants.some((combatant) => combatant.actor === actor))) return;\nconst amount = Math.floor((options.value ?? 0) * (options.ratio ?? 1));\nconst reduction = options.reduction ?? 0;\nconst stored = item.system.uses.value ?? 0;\nconst { due = 0, effects = [] } = item.getFlag(\"merritt-pow\", \"delayed\") ?? {};\nif (amount > 0) {\n  const taken = Math.max(0, amount - reduction);\n  const delayed = Math.min(taken, Math.max(0, item.system.maxCharges - stored));\n  if (!delayed) return;\n  options.reduction = reduction + delayed;\n  return item.update({ \"system.uses.value\": stored + delayed });\n}\nif (amount < 0) {\n  const healing = Math.max(0, -amount - reduction);\n  const { value, max } = actor.system.attributes.hp;\n  const effectLevels = effects.reduce((sum, effect) => sum + effect.level, 0);\n  const healed = Math.min(Math.max(0, healing - Math.max(0, max - value)), stored - effectLevels);\n  if (healed <= 0) return;\n  return item.update({ \"system.uses.value\": stored - healed, \"flags.merritt-pow.delayed\": { due: Math.max(0, due - healed), effects } });\n}",
+        "category": "merritt-qol-custom",
+        "priority": -10
+      },
+      "nloI8LQ6": {
+        "_id": "nloI8LQ6",
+        "name": "Empty the pool",
+        "value": "return item.update({ \"system.uses.value\": 0, \"flags.merritt-pow.delayed\": { due: 0, effects: [] } });",
+        "category": "merritt-qol-combat-start"
+      },
+      "D7ZzNJs9": {
+        "_id": "D7ZzNJs9",
+        "name": "Mark delayed damage due",
+        "value": "const { effects = [] } = item.getFlag(\"merritt-pow\", \"delayed\") ?? {};\nconst effectLevels = effects.reduce((sum, effect) => sum + effect.level, 0);\nreturn item.update({\n  \"flags.merritt-pow.delayed\": {\n    due: Math.max(0, (item.system.uses.value ?? 0) - effectLevels),\n    effects: effects.map((effect) => ({ ...effect, due: true }))\n  }\n});",
+        "category": "merritt-qol-turn-start",
+        "priority": -10
+      },
+      "9scVxzC3": {
+        "_id": "9scVxzC3",
+        "name": "Take delayed damage",
+        "value": "const everything = hook === \"deleteCombat\";\nconst stored = item.system.uses.value ?? 0;\nconst { due = 0, effects = [] } = item.getFlag(\"merritt-pow\", \"delayed\") ?? {};\nconst total = (list) => list.reduce((sum, effect) => sum + effect.level, 0);\nconst held = Math.max(0, stored - total(effects));\nconst damage = everything ? held : Math.min(due, held);\nconst released = effects.filter((effect) => everything || effect.due);\nconst kept = effects.filter((effect) => !released.includes(effect));\nawait item.update({\n  \"system.uses.value\": Math.max(0, stored - damage - total(released)),\n  \"flags.merritt-pow.delayed\": { due: 0, effects: kept }\n});\nif (damage) await actor.applyDamage(damage, { merrittPowDelayed: true });\nif (released.length) {\n  const names = released.map((effect) => `<li>${foundry.utils.escapeHTML(effect.name)} (${effect.level})</li>`).join(\"\");\n  await ChatMessage.create({ speaker: ChatMessage.getSpeaker({ actor }), content: `<p>Delayed effects take hold:</p><ul>${names}</ul>` });\n}",
+        "category": "merritt-qol-turn-end"
+      },
+      "m2a0k34K": {
+        "_id": "m2a0k34K",
+        "name": "Take remaining delayed damage",
+        "value": "const everything = hook === \"deleteCombat\";\nconst stored = item.system.uses.value ?? 0;\nconst { due = 0, effects = [] } = item.getFlag(\"merritt-pow\", \"delayed\") ?? {};\nconst total = (list) => list.reduce((sum, effect) => sum + effect.level, 0);\nconst held = Math.max(0, stored - total(effects));\nconst damage = everything ? held : Math.min(due, held);\nconst released = effects.filter((effect) => everything || effect.due);\nconst kept = effects.filter((effect) => !released.includes(effect));\nawait item.update({\n  \"system.uses.value\": Math.max(0, stored - damage - total(released)),\n  \"flags.merritt-pow.delayed\": { due: 0, effects: kept }\n});\nif (damage) await actor.applyDamage(damage, { merrittPowDelayed: true });\nif (released.length) {\n  const names = released.map((effect) => `<li>${foundry.utils.escapeHTML(effect.name)} (${effect.level})</li>`).join(\"\");\n  await ChatMessage.create({ speaker: ChatMessage.getSpeaker({ actor }), content: `<p>Delayed effects take hold:</p><ul>${names}</ul>` });\n}",
+        "category": "merritt-qol-combat-end"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Epilektoi"
+    },
+    "merritt-qol": {
+      "scriptHooks": {
+        "clFFKdOs": {
+          "hook": "pf1.damage.configure",
+          "runOn": "user"
+        }
+      }
+    }
+  }
+}

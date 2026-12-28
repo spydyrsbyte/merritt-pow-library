@@ -1,0 +1,53 @@
+{
+  "_id": "qu8pVSG6P2df2one",
+  "_key": "!items!qu8pVSG6P2df2one",
+  "name": "Improved Fiend's Grip",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "vlsGQG3d5AWFNYOA",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "4Dc2yxkrkyXFqh3H": {
+        "_id": "4Dc2yxkrkyXFqh3H",
+        "name": "Improved Fiend's Grip",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "touch"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "tag": "improvedFiendsGrip",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>Starting at 5th level, the fiendbound marauder's fiend's grip can strike incorporeal creatures as if it possessed the ghost touch weapon special ability. In addition, the fiend's grip can be manifested as a free action, rather than a move action. At 11th level, the fiendbound marauder's fiend's grip's critical multiplier increases to x3.</p><p><em>This ability replaces extended defense at 5th and 11th levels.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

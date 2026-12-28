@@ -1,0 +1,38 @@
+{
+  "_id": "QmsUfNkVpYdGw9eW",
+  "_key": "!items!QmsUfNkVpYdGw9eW",
+  "name": "Rising Phoenix Dance (allies)",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Ymv08isuZBR2bZpU",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "perm"
+    },
+    "contextNotes": {
+      "B9WFFszA5G10TH6B": {
+        "target": "attack",
+        "text": "+[[floor(@item.level / 3)]] on attack and damage rolls against evil creatures."
+      },
+      "mIZJL1eFlNokSXrF": {
+        "target": "ac",
+        "text": "+2 deflection against evil creatures."
+      },
+      "M8wWyTgOIIQkrcgK": {
+        "target": "allSavingThrows",
+        "text": "+2 resistance against evil creatures."
+      }
+    },
+    "tag": "risingPhoenixDanceAlliesBuff",
+    "description": {
+      "value": "<p>The benefits of protection from evil, and a bonus against evil creatures.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

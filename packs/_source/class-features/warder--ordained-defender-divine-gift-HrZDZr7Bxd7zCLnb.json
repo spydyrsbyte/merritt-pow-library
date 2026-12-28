@@ -1,0 +1,39 @@
+{
+  "_id": "HrZDZr7Bxd7zCLnb",
+  "_key": "!items!HrZDZr7Bxd7zCLnb",
+  "name": "Divine Gift",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "UPwSFfcbhuafI579",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "divineGift",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 3rd level, an ordained defender receives supernatural empowerment from her deity in the form of a divine gift. She receives her choice of one inquisitor inquisition or warpriest blessing. She must be of the correct alignment to choose an alignment-based blessing. For determining the abilities gained from an inquisition, the ordained defender's effective inqusitor level is equal to her ordained defender level –2.</p><p>If the ordained defender chooses a blessing, the blessing grants a minor power at 3rd level and a major power at 13th level. An ordained defender can call upon the power of her blessings a number of times per day, in any combination, equal to 3 + 1/2 her ordained defender level (rounded down). Each time she uses a blessing, it counts against her daily limit. The save DC (if any) for these blessings is 10 + 1/2 the ordained defender's class level + the ordained defender's initiation modifier.</p><p>If an ordained defender also has levels in a class that grants cleric domains, the blessings chosen must match the domains selected by that class. With the GM's permission, an ordained defender can change her former blessings or domains to make them conform.</p><p><em>This ability replaces the bonus feats gained at 3rd and 13th levels.</em></p>"
+    },
+    "uses": {
+      "per": "day",
+      "value": 3,
+      "maxFormula": "3 + floor(@class.unlevel / 2)"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

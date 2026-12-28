@@ -1,0 +1,81 @@
+{
+  "_id": "5HXVTYLSrHkRFHo4",
+  "_key": "!items!5HXVTYLSrHkRFHo4",
+  "name": "Elemental Form (Water)",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5113000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p>The form of a Huge water elemental.</p>"
+    },
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "v832wE2n": {
+        "_id": "v832wE2n",
+        "formula": "2",
+        "target": "size",
+        "type": "untyped"
+      },
+      "zlpnJJeO": {
+        "_id": "zlpnJJeO",
+        "formula": "4",
+        "target": "str",
+        "type": "size"
+      },
+      "B4kc8bQ1": {
+        "_id": "B4kc8bQ1",
+        "formula": "-2",
+        "target": "dex",
+        "type": "size"
+      },
+      "J6oJxyFB": {
+        "_id": "J6oJxyFB",
+        "formula": "8",
+        "target": "con",
+        "type": "size"
+      },
+      "dEOhMvin": {
+        "_id": "dEOhMvin",
+        "formula": "6",
+        "target": "nac",
+        "type": "untyped"
+      },
+      "ql8nB00f": {
+        "_id": "ql8nB00f",
+        "formula": "120",
+        "target": "swimSpeed",
+        "type": "base"
+      },
+      "1IDl03lq": {
+        "_id": "1IDl03lq",
+        "formula": "max(60, @traits.senses.dv.total)",
+        "target": "sensedv",
+        "type": "untyped",
+        "operator": "set",
+        "priority": -1
+      }
+    },
+    "contextNotes": {
+      "DXM3SkBhWZGlzNYo": {
+        "target": "ac",
+        "text": "Immune to bleed, critical hits and sneak attacks."
+      }
+    },
+    "dr": [
+      {
+        "formula": "5",
+        "types": []
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

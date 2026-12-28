@@ -1,0 +1,33 @@
+{
+  "_id": "mPsrf1ImybeEriaN",
+  "_key": "!items!mPsrf1ImybeEriaN",
+  "name": "Monastic Training",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "IM0bC0f0wr19RIwJ",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "monasticTraining",
+    "description": {
+      "value": "<p>A Shi Fu gains the AC bonus, flurry of blows, unarmed strike, unarmed damage, fast movement, ki pool and ki strike class features of an unchained monk of their level.</p><p><em>This replaces the rajah’s maneuvers, maneuvers readied, and stances known class features.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

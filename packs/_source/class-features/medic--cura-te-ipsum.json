@@ -1,0 +1,57 @@
+{
+  "_id": "6ayjDryWdqvExvgK",
+  "_key": "!items!6ayjDryWdqvExvgK",
+  "name": "Cura Te Ipsum",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 307000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>Starting at 3th level, the medic's martial training enhances her ability to defend herself while she ensures the health and safety of her allies. Whenever the medic initiates a strike maneuver she gains a +1 insight bonus on Reflex and Will saves until the start of her next turn. This bonus increases by +1 at 7th level and again at every four levels thereafter.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Medic",
+        "pages": "2-7",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "scriptCalls": {
+      "KACJphL1": {
+        "_id": "KACJphL1",
+        "name": "Bonus on saves after a strike",
+        "value": "const [maneuver] = args;\nif (maneuver.system.subType !== \"strike\") return;\nconst level = item.$meta.class?.system.level ?? 0;\nawait game.modules.get(\"merritt-pow\").api.placeBuff({ source: item, target: actor, buff: item.getFlag(\"merritt-pow\", \"buffs\").saves, level: 1 + Math.floor((level - 3) / 4) });",
+        "category": "merritt-qol-custom"
+      }
+    },
+    "tag": "curaTeIpsum"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Medic",
+      "buffs": {
+        "saves": "Compendium.merritt-pow-library.class-features.Item.xBOFWqbqqWt8wQFE"
+      }
+    },
+    "merritt-qol": {
+      "scriptHooks": {
+        "KACJphL1": {
+          "hook": "merritt-pow.maneuverInitiated",
+          "runOn": "user"
+        }
+      }
+    }
+  }
+}

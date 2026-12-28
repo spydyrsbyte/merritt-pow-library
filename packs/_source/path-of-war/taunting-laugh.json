@@ -1,0 +1,118 @@
+{
+  "_id": "UNgdEbyvCchM4LHB",
+  "_key": "!items!UNgdEbyvCchM4LHB",
+  "name": "Taunting Laugh",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "QG3cbad7TCgy4C7Q",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "black-seraph",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Black Seraph (Boost)</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> One Black Seraph maneuver</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> 30-ft</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> One round</p>\n<hr>\n<p>With an intimidating growl and mighty laugh at his pitiful opponents, the Black Seraph disciple causes his foe's resolve to weaken and his anger to stoke, allowing him to make the tragic mistake of giving the disciple the upper hand. As a swift action, the disciple makes a demoralization attempt against a foe, and if successful, in addition to demoralizing the foe, the target is struck flat-footed until the end of the disciple's next turn.</p>",
+      "summary": "Make an Intimidate check to give your opponent pause, causing your foe to become demoralized and flat-footed."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "51",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "YruCeqDOZ5rBj0EP": {
+        "_id": "YruCeqDOZ5rBj0EP",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "One creature"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "intimidate",
+      "bonus": ""
+    },
+    "effects": {
+      "BfIWwKkz": {
+        "name": "Flat-footed, until the end of your next turn",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Flat-footed, until the end of your next turn",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "turnEnd"
+            },
+            "conditions": [
+              "flatFooted"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Taunting_Laugh"
+    }
+  }
+}

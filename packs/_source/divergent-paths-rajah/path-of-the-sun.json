@@ -1,0 +1,138 @@
+{
+  "_id": "FUntBaBoCWzrr5il",
+  "_key": "!items!FUntBaBoCWzrr5il",
+  "name": "Path of the Sun",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "dpmL6rIAEca3V1xs",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "radiant-dawn",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Radiant Dawn (Strike)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Radiant Dawn maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Close range foot line</p>\n<p><strong>Target</strong> One or more creatures</p>\n<p><strong>Duration</strong> Instantaneous; see text</p>\n<hr>\n<p>Coalesce the power of the sun into a powerful beam that washes over enemies and allies alike, leaving behind thousands of motes of light. Allies of the initiator may traverse these motes as if they were light themselves. When you initiate this maneuver, you create a close range (25 feet + 5 feet per 2 levels) foot line of light. Enemies caught within this line take damage equal to your initiator level plus your initiation modifier, and must make a Reﬂex save (DC 16 + initiation modifier) or be Blinded for rounds equal to your half your initiation modifier.</p>\n<p>This line persists as a field of golden motes for rounds equal to your initiation modifier. Enemies who enter the line or start their turn within the area take damage and must make a save as if they were struck by this maneuver. Allies do not provoke attack of opportunities when entering or moving through these squares, and can enter or move through these squares as free actions on their turn.</p>\n<p>Treat creatures within these squares as being exposed to direct sunlight.</p>\n<p><strong>Essence:</strong> Each point invested increases the DC and duration of this maneuver by 1.</p>",
+      "summary": "Fire off a beam of sunlight, then allow allies to traverse the area instantly."
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "28",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "xPnX6vygT1K71ldC": {
+        "_id": "xPnX6vygT1K71ldC",
+        "name": "Initiate",
+        "activation": {
+          "type": "standard",
+          "cost": 1,
+          "unchained": {
+            "type": "action",
+            "cost": 2
+          }
+        },
+        "actionType": "other",
+        "damage": {
+          "parts": [
+            {
+              "formula": "@initiator.level+@initiator.mod",
+              "types": [
+                "untyped"
+              ]
+            }
+          ]
+        },
+        "areaTemplate": {
+          "type": "line",
+          "size": "25+5*floor(@initiator.level/2)",
+          "origin": {
+            "self": true
+          }
+        },
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "One or more creatures"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "save": {
+          "type": "ref",
+          "dc": "@initiator.dc",
+          "description": "negates blinded"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "PGERfIzs": {
+        "name": "Blinded, rounds",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Blinded (Path of the Sun)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "max(1,floor(@initiation/2))",
+              "end": "initiative"
+            },
+            "conditions": [
+              "blind"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Path_of_the_Sun"
+    }
+  }
+}

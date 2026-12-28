@@ -1,0 +1,257 @@
+{
+  "_id": "EGWQy6z2lR8JTXJ1",
+  "_key": "!items!EGWQy6z2lR8JTXJ1",
+  "name": "Hawkguard",
+  "type": "merritt-qol.archetype",
+  "img": "icons/sundries/books/book-worn-brown-grey.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": {
+      "value": "<p>Not all warders are comfortable with a sword and shield, but take their role as a defender no less seriously. While not as robust in the realm of melee combat, the hawkguard takes his skills to a preternatural extreme, being able to defend as well as a stout shield with a bow and quiver, a trusty crossbow, or a bandolier of throwing weapons.</p><p>Weapon and Armor Proficiencies: The hawkguard is proficient with all simple and martial weapons, and he is proficient with light and medium armor, and with bucklers.</p><p>This replaces the warder's normal starting weapon and armor proficiencies.</p><p>Archer Training (Ex): With the exhaustive training that hawkguards undergo, the hawkguard becomes a skilled ranged combatant who specializes in the use of a branch of ranged weaponry. She may select one ranged weapon to be her favored. When wielding this weapon, she does not suffer a penalty to hit for wearing a buckler and retains her shield bonus to AC even when using that arm to attack with her chosen weapon. The hawkguard also gains Point-Blank Shot as a bonus feat.</p><p>Disciplines: The hawkguard gains access to Solar Wind, losing access to Primal Fury. Survival is no longer a class skill; Perception is now a class skill.</p><p>Ranged Defensive Focus (Ex): The hawkguard is a deadly opponent as he focuses on protecting his allies and himself while planning his next moves. This functions as the normal warder defensive focus, except for the following changes. When recovering warder maneuvers as a full-round action, the hawkguard threatens an area within 15 feet of herself, except for adjacent squares. This area increases by 5 feet for every five initiator levels the hawkguard possesses. The bowman threatens this space only if he's wielding a ranged weapon, and may make attacks of opportunity with ranged weapons as long as Ranged Defensive Focus is active.</p><p>This modifies and changes the warder's defensive focus class feature.</p><p>Close Combat Archery (Ex): At 3rd level, the hawkguard no longer provokes attacks of opportunity when firing or reloading his favored weapon while threatened in melee combat. When using his ranged defensive focus ability, he may now attack foes in adjacent spaces to himself.</p><p>This replaces the improved defensive focus class feature.</p><p>Defending the Sky (Ex): Upon reaching 5th level, the hawkguard becomes increasingly adept at protecting his allies from harm. Once per day he is capable of extending the use of his counters to react to multiple attacks. Any counter that the hawkguard possesses that has a duration of instant instead has a duration of 1 round. He may then use this counter against any attack targeting an allied creature that it could normally be used to repel. Every three levels beyond this (8th, 11th, 14th, and 17th levels) he may use this ability an additional time per day.</p><p>This ability replaces the extended defense class feature.</p><p>Evasive Reflexes (Ex): At 7th level the hawkguard gains evasion (as the rogue class feature, except it functions in medium and heavy armor in addition to light). As an immediate action, he may lose the benefits of the evasion ability for one round and grant it to an ally for one round.</p><p>This replaces the adaptive tactics class feature.</p>"
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "class": "warder",
+    "classSource": {
+      "uuid": "Compendium.merritt-pow-library.classes.Item.TxBFkq6F2wtdtYH7",
+      "name": "Warder"
+    },
+    "classSkills": [
+      "perception"
+    ],
+    "weaponProf": [
+      "martial"
+    ],
+    "features": [
+      {
+        "id": "MT6wtaHbAKio34jI",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.Py64hlcFPeNYDxnX",
+          "name": "Archer Training"
+        }
+      },
+      {
+        "id": "MwTyD8TrqB0PF4Zm",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.pf1.feats.Item.8rsFtye3PwM6CKli",
+          "name": "Point-Blank Shot"
+        }
+      },
+      {
+        "id": "vkUQLVvYDSqOQTTB",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.LaCz3aQfORtC2xBl",
+          "name": "Disciplines"
+        }
+      },
+      {
+        "id": "GXvsqjl05C9A0SX2",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.dNzJ4xbteJcjsfvC",
+          "name": "Ranged Defensive Focus"
+        }
+      },
+      {
+        "id": "GwpGYqHcxrb7uvDN",
+        "level": 1,
+        "lost": {
+          "uuid": "Compendium.pf1.feats.Item.h9nHYLxXvIXBTmup",
+          "name": "Combat Reflexes",
+          "level": 1
+        },
+        "gained": {
+          "uuid": "",
+          "name": ""
+        }
+      },
+      {
+        "id": "mEYI3V6N7w9wrnTM",
+        "level": 3,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.4srj9s3HXvidlRAR",
+          "name": "Defensive Focus",
+          "level": 1
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.NbCDzxFtjl23ut9A",
+          "name": "Close Combat Archery"
+        }
+      },
+      {
+        "id": "3IKA2XwbEAzGzLu2",
+        "level": 5,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.wn5LcruGn1Gsq3Pu",
+          "name": "Extended Defense",
+          "level": 5
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.Tvvr3DfKh73gbAcN",
+          "name": "Defending the Sky"
+        }
+      },
+      {
+        "id": "an5kB6EJoE8paIGT",
+        "level": 7,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.hSDknnMEg6QbOWZf",
+          "name": "Adaptive Tactics",
+          "level": 7
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.b5tv7U2nfo4jfiWf",
+          "name": "Evasive Reflexes"
+        }
+      }
+    ],
+    "statistics": {
+      "removed": {
+        "classSkills": [
+          "survival"
+        ],
+        "weaponProf": [
+          "Ankus",
+          "Armor Spikes",
+          "Bardiche",
+          "Battle Axe",
+          "Bec de Corbin",
+          "Bill",
+          "Blade Boot",
+          "Boarding Axe",
+          "Butterfly Sword",
+          "Cat-o'-Nine-Tails",
+          "Combat Scabbard",
+          "Cutlass",
+          "Dagger",
+          "Dogslicer",
+          "Double Chicken Saber",
+          "Dueling Dagger",
+          "Earth Breaker",
+          "Falchion",
+          "Gandasa",
+          "Gladius",
+          "Glaive",
+          "Glaive-Guisarme",
+          "Greataxe",
+          "Greatclub",
+          "Greatsword",
+          "Guisarme",
+          "Halberd",
+          "Handaxe",
+          "Heavy Flail",
+          "Heavy Pick",
+          "Hooked Lance",
+          "Horsechopper",
+          "Iron Brush",
+          "Jutte",
+          "Kerambit",
+          "Kukri",
+          "Lance",
+          "Light Flail",
+          "Light Hammer",
+          "Light Pick",
+          "Lizard King War Trident",
+          "Longsword",
+          "Lucerne Hammer",
+          "Lungchuan Tamo",
+          "Machete",
+          "Manople",
+          "Mattock",
+          "Monk's Spade",
+          "Naginata",
+          "Nine-Ring Broadsword",
+          "Nodachi",
+          "Ogre Hook",
+          "Pickaxe",
+          "Planson",
+          "Punching Dagger",
+          "Ranseur",
+          "Rapier",
+          "Ratfolk Tailblade",
+          "Rhomphaia",
+          "Sansetsukon",
+          "Sap",
+          "Sarissa",
+          "Scimitar",
+          "Scizore",
+          "Scythe",
+          "Sea-Knife",
+          "Shang Gou",
+          "Sharpened Combat Scabbard",
+          "Shield Spikes (Heavy)",
+          "Shield Spikes (Light)",
+          "Shortsword",
+          "Sibat",
+          "Starknife",
+          "Sword Cane",
+          "Syringe Spear",
+          "Tailblade",
+          "Tepoztopilli",
+          "Terbutje",
+          "Throwing Axe",
+          "Tiger Fork",
+          "Tonfa",
+          "Tri-Point Double-Edged Sword",
+          "Trident",
+          "War Razor",
+          "Warhammer",
+          "Wushu Dart"
+        ],
+        "armorProf": [
+          "hvy",
+          "shl",
+          "twr"
+        ]
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "sourcebook": "merritt-pow.path-of-war",
+      "initiator": {
+        "disciplines": {
+          "added": [
+            "solar-wind"
+          ],
+          "removed": [
+            "primal-fury"
+          ]
+        }
+      }
+    }
+  }
+}

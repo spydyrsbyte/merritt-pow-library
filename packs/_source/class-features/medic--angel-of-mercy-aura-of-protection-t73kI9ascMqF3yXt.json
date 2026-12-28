@@ -1,0 +1,34 @@
+{
+  "_id": "t73kI9ascMqF3yXt",
+  "_key": "!items!t73kI9ascMqF3yXt",
+  "name": "Aura of Protection",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "dy2UN6kbfHSrgUqK",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ],
+    "tag": "auraOfProtection",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>Starting at 6th level, allies within 20 feet of an angel of mercy gain the benefits of a protection from evil spell (the caster level for this effect is equal to the medic's initiator level) for as long as they remain within 20 feet of the angel of mercy.</p><p><em>This ability replaces the medic's expertise gained at 6th level.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

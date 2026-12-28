@@ -1,0 +1,69 @@
+{
+  "_id": "AJS1zpua4nZzFigl",
+  "_key": "!items!AJS1zpua4nZzFigl",
+  "name": "Elemental Movement",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5108000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 8th level, you gain a special movement type or bonus based on your chosen element, as indicated on the following table:</p>\n<table>\n<tbody>\n<tr>\n<td><b>Element</b></td>\n<td><b>Energy Type</b></td>\n<td><b>Elemental Movement</b></td>\n</tr>\n<tr>\n<td>Air</td>\n<td>Electricity</td>\n<td>Fly 60 feet (good)</td>\n</tr>\n<tr>\n<td>Earth</td>\n<td>Acid</td>\n<td>Burrow 30 feet</td>\n</tr>\n<tr>\n<td>Fire</td>\n<td>Fire</td>\n<td>+30 feet base land speed</td>\n</tr>\n<tr>\n<td>Water</td>\n<td>Cold</td>\n<td>Swim 60 feet</td>\n</tr>\n</tbody>\n</table>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "changes": {
+      "jMBxLAGi": {
+        "_id": "jMBxLAGi",
+        "formula": "%speed%",
+        "target": "%movement%",
+        "type": "%movementType%"
+      }
+    },
+    "contextNotes": {
+      "ykmJDvEafXXT2G27": {
+        "target": "%movement%",
+        "text": "%movementNote%"
+      }
+    },
+    "tags": [
+      "8th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.5iWXewCHuCVOr7qJ",
+          "Compendium.merritt-pow-library.class-features.Item.G4n2XRjA53vLOwqO",
+          "Compendium.merritt-pow-library.class-features.Item.mVb7qvMFyeyhpcU6",
+          "Compendium.merritt-pow-library.class-features.Item.w977cIogAIIA3QjH"
+        ],
+        "not": []
+      }
+    }
+  }
+}

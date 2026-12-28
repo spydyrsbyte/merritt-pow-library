@@ -1,0 +1,53 @@
+{
+  "_id": "3eDtaUTsneCa8BZ6",
+  "_key": "!items!3eDtaUTsneCa8BZ6",
+  "name": "Shield of Blades",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "MH3Rb7qyaD5nD7tg",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "LzMuoBWNAGi4UlBc": {
+        "_id": "LzMuoBWNAGi4UlBc",
+        "name": "Shield of Blades",
+        "sort": 0,
+        "activation": {
+          "type": "immediate"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "tag": "shieldOfBlades",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 6th level, when fighting unarmed or with a weapon from the light blades, double weapon or close weapon weapon group in each hand, the dervish defender improves her shield bonus to AC by an amount equal to her aegis bonus. As an immediate action, the dervish defender may lose her shield bonus to armor class until the beginning of her next turn and grant an adjacent creature an equivalent shield bonus to armor class until the beginning of the dervish defender's next turn.</p><p><em>This replaces the clad in steel class feature.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

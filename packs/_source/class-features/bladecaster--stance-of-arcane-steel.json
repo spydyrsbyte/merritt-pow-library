@@ -1,0 +1,107 @@
+{
+  "_id": "ecFmQzibfAvQ8JpT",
+  "_key": "!items!ecFmQzibfAvQ8JpT",
+  "name": "Stance of Arcane Steel",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FqozexpMaXYlMZUD",
+  "sort": 104000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>Beginning at 1st level, the bladecaster learns how to channel his arcane energies to assist his physical abilities in the theater of war. As a swift action, the bladecaster may forgo the use of any stance he is in to assume the stance of arcane steel. This stance is equivalent to a 3rd level stance of no particular discipline. The bladecaster gains the ability to burn his arcane energy to empower his martial abilities. As a free action, the bladecaster may sacrifice uncast spells or spell slots to grant himself one of the following bonuses for one round. At 5th level, these bonuses persist for two rounds, and these bonuses persist for three rounds at 9th level.</p>\n<p>:<em>Arcane Edge:</em> The bladecaster gains an insight bonus on attack rolls equal to the spell's level.</p>\n<p>:<em>Eldritch Smite:</em> The bladecaster adds 1d6 points of extra damage per level of the spell. If the weapon possesses an enhancement that inflicts elemental damage (such as flaming) or if the spell possesses an elemental type (such as wall of fire possessing the [Fire] type), then this bonus damage may use that energy type; otherwise it is force damage.</p>\n<p>:<em>Defensive Field:</em> The bladecaster gains a bonus to AC equal to the spell's level.</p>\n<p>:<em>Grace of the Arcane:</em> The bladecaster gains an insight bonus on Fortitude and Reflex saving throws equal to the spell's level.</p>\n<p>:<em>Energy Shield:</em> The bladecaster gains resistance to acid, cold, electricity, fire, or sonic equal to 5 × the spell's level.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Bladecaster"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "141-144",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "MJHwuGKE5LDUJXsO": {
+        "_id": "MJHwuGKE5LDUJXsO",
+        "name": "Enter the Stance",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "XCxy0u5NtaBHvArx": {
+        "_id": "XCxy0u5NtaBHvArx",
+        "name": "Leave the Stance",
+        "sort": 100000,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "8HR8c8vN": {
+        "_id": "8HR8c8vN",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "stanceOfArcaneSteel"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Bladecaster",
+      "use": {
+        "MJHwuGKE5LDUJXsO": {
+          "stance": true,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.o8PNVwILw0Gsrqbo",
+              "level": "@classLevel",
+              "values": {
+                "initiation": "@initiation",
+                "initiator": "@initiator"
+              }
+            }
+          ]
+        },
+        "XCxy0u5NtaBHvArx": {
+          "replaces": [
+            "Compendium.merritt-pow-library.class-features.Item.o8PNVwILw0Gsrqbo"
+          ]
+        }
+      }
+    }
+  }
+}

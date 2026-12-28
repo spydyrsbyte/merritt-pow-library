@@ -1,0 +1,49 @@
+{
+  "_id": "xRMmXuPBX3MO1Dvh",
+  "_key": "!items!xRMmXuPBX3MO1Dvh",
+  "name": "Bonus Feat",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "IM0bC0f0wr19RIwJ",
+  "sort": 6011000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "bonusFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The Shi Fu gains a bonus feat. They can choose from the list available to the unchained monk, an akashic feat or a ki feat.</p>"
+    },
+    "tags": [
+      "Heraldry"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.archetypes.Item.IwjDo2vb0N44IHWh"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "_id": "idFsg588EKlXPd24",
+  "_key": "!items!idFsg588EKlXPd24",
+  "name": "Storm of Iron Fists Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "kWPKj6e88jo0cqTB",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "broken-blade",
+    "level": 9,
+    "prerequisite": 4,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Broken Blade (Strike)</p>\n<p><strong>Level</strong> 9</p>\n<p><strong>Prerequisites</strong> Four Broken Blade maneuvers</p>\n<p><strong>Initiation Action</strong> 1 full round action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<p><strong>Saving Throw</strong> Fortitude partial</p>\n<hr>\n<p>The true master of the Broken Blade unleashes a storm of adamantine-hard strikes that rip through the defenses of his unfortunate target and resound as thunder from the force of the blows. Those witnessing this strike implemented rarely forget it, and those that feel it rarely survive it. The initiator makes a full attack and each strike inflicts an additional 4d6 points of damage that ignores damage reduction. After the attacks are made, the target must make a Fortitude save (DC is 19 + initiation modifier). Each successful hit increases Fortitude save by +1 per attack to resist this strike; failure on the Fortitude save indicates that the target is reduced to -1 hit points.</p>",
+      "summary": "The character makes a full attack and each strike inflicts an additional 4d6 points of damage that ignores damage reduction. Each successful hit increases Fortitude save DC to resist being reduced to -1 hit points."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "63",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "4d6",
+      "damageTypes": [],
+      "activation": "full",
+      "attacks": "",
+      "fullAttack": true,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "fort",
+        "dc": "",
+        "description": "+1 per hit; failure reduces the target to -1 hit points"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "DcsQsJtH": {
+        "text": "Ignores damage reduction.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Storm_of_Iron_Fists_Strike"
+    }
+  }
+}

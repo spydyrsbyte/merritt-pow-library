@@ -1,0 +1,41 @@
+{
+  "_id": "ubeHtRoABJxuNfcC",
+  "_key": "!items!ubeHtRoABJxuNfcC",
+  "name": "Tainted Entity",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "z4eLKBTafVyh2Pyd",
+  "sort": 6022000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "description": {
+      "value": "<p>The zealot's mind and body are alien, transformed by psionic power from their original state. He chooses . When he would be affected by an ability, the zealot may treat himself as either that type or his own type for the purpose of the ability's effects.</p>"
+    },
+    "tag": "taintedEntity",
+    "tags": [
+      "Conviction"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

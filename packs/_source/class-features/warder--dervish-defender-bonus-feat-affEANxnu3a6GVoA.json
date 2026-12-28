@@ -1,0 +1,33 @@
+{
+  "_id": "affEANxnu3a6GVoA",
+  "_key": "!items!affEANxnu3a6GVoA",
+  "name": "Bonus Feat",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "MH3Rb7qyaD5nD7tg",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "bonusFeat",
+    "description": {
+      "value": "<p>The dervish defender gains Two-Weapon Fighting as a bonus feat at 1st level.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

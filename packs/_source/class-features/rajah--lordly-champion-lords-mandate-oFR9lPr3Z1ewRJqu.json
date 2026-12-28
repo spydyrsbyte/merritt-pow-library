@@ -1,0 +1,53 @@
+{
+  "_id": "oFR9lPr3Z1ewRJqu",
+  "_key": "!items!oFR9lPr3Z1ewRJqu",
+  "name": "Lord's Mandate",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "b74cIioRg7BnXSrY",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "z0jdxvFg6iev1ZBF": {
+        "_id": "z0jdxvFg6iev1ZBF",
+        "name": "Lord's Mandate",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "tag": "lordsMandate",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 1st level, the lordly champion can command one of their vassals with a mandate, allowing them to act at the lordly champion's command. As a standard action, the lordly champion can issue one of the following commands to one of their vassals within Close range of them. The vassal can take the chosen command as a free action, even if it isn't their turn. If they choose to, the lordly champion regains their martial focus.</p><ul><li>Aid: The vassal can use the aid another action on another creature, or the lordly champion can use aid another to assist their vassal.</li><li>Attack: The vassal makes a melee or ranged weapon attack.</li><li>Bolster: The vassal gains a +4 dodge bonus to their AC until the beginning of their next turn. This counts as the total defense action for the purposes of feats or abilities that would modify it, but it doesn't restrict the vassal from taking attacks of opportunity.</li><li>Move: The vassal moves up to their speed, provoking attacks of opportunity as normal.</li></ul><p><em>This replaces the rajah's royal mandate class feature.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

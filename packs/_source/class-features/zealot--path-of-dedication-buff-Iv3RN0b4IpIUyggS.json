@@ -1,0 +1,25 @@
+{
+  "_id": "Iv3RN0b4IpIUyggS",
+  "_key": "!items!Iv3RN0b4IpIUyggS",
+  "name": "Path of Dedication",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "0QoyAFa4DkfkzCm7",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "turn",
+      "end": "turnEnd"
+    },
+    "tag": "pathOfDedicationBuff",
+    "description": {
+      "value": "<p>One move action to move, taken immediately.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,96 @@
+{
+  "_id": "L43subOgVzK23Uu1",
+  "_key": "!items!L43subOgVzK23Uu1",
+  "name": "Micromassive Black Hole",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "YDJlZSE7HncZnmpV",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "sagitta-stellaris",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sagitta Stellaris (Boost)</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> One Sagitta Stellaris maneuver</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Medium (100 ft. + 10 ft./level)</p>\n<p><strong>Area</strong> Up to a 20-ft. burst</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>You will gravity to condense for a moment, pulling all mass towards it. When you initiate this boost, choose a point within medium range (100 ft. + 10 ft./level). Make a single Knowledge (geography) check against the Combat Maneuver Defense of each creature within 20 feet of that point. Creatures you beat the CMD of are immediately pulled as close to that point as possible, in the order you choose, as are all unattended objects in range. If this would pull a creature into an inherently dangerous space, they get a +6 bonus to their CMD. You may choose to affect a smaller radius when you use this boost; if the radius is 10 feet or less, you gain a +4 bonus to your Knowledge (geography) check. If creatures released from this boost's pull would fall, they do not take fall damage for the first 20 feet fallen.</p>",
+      "summary": "Pull in everything within 20 ft. of a point of your choice."
+    },
+    "sources": [
+      {
+        "title": "Legendary Classes: Sagitta Stellaris",
+        "pages": "9",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "mfllbLIBbhKduPdB": {
+        "_id": "mfllbLIBbhKduPdB",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "medium"
+        },
+        "target": {
+          "value": "Up to a 20-ft. burst"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "knowledge.geography",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "sbWPJ48j": {
+        "text": "A radius of 10 ft. or less grants +4 on the check.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Micromassive_Black_Hole"
+    }
+  }
+}

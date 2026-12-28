@@ -1,0 +1,26 @@
+{
+  "_id": "bXNICnKUzUheEcOE",
+  "_key": "!items!bXNICnKUzUheEcOE",
+  "name": "Claimed",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FAwVhvMnE2conGzA",
+  "sort": 4000000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "tag": "claimed",
+    "description": {
+      "value": "<p>Claimed by a harbinger, who knows this creature's position. Using the Withdraw action to leave a square the harbinger threatens provokes attacks of opportunity from the harbinger.</p>\n<p>If the harbinger has Dark Murmur, the harbinger's movement does not provoke attacks of opportunity from this creature.</p>"
+    },
+    "duration": {
+      "value": "1",
+      "units": "round",
+      "end": "initiative"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

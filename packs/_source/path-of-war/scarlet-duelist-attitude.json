@@ -1,0 +1,110 @@
+{
+  "_id": "BgwZ6R5n2gVbVycC",
+  "_key": "!items!BgwZ6R5n2gVbVycC",
+  "name": "Scarlet Duelist Attitude",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "Kagt8jFaGOAhhcA4",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "scarlet-throne",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Scarlet Throne (Stance)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Scarlet Throne maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>The force of will that a disciple of Scarlet Throne possesses is enough to protect him and guide his steps through battle, and his battle focus allows him to anticipate danger before it happens. By adopting this stance, the disciple may add +5 insight bonus to his Armor Class, CMD, and to his Initiative score.</p>",
+      "summary": "Add +5 insight modifier to AC and Initiative."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "87",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "plGEnnmCL8Z7PIBd": {
+        "_id": "plGEnnmCL8Z7PIBd",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "changes": {
+      "m50XNv1X": {
+        "_id": "m50XNv1X",
+        "formula": "5",
+        "target": "ac",
+        "type": "insight"
+      },
+      "5UziXobs": {
+        "_id": "5UziXobs",
+        "formula": "5",
+        "target": "cmd",
+        "type": "insight"
+      },
+      "cs6SkUsy": {
+        "_id": "cs6SkUsy",
+        "formula": "5",
+        "target": "init",
+        "type": "insight"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Scarlet_Duelist_Attitude"
+    }
+  }
+}

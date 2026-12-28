@@ -1,0 +1,67 @@
+{
+  "_id": "xtcRKLjJyJ6unOUp",
+  "_key": "!items!xtcRKLjJyJ6unOUp",
+  "name": "Leaping Thunder Crash",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "JAiZLBB2NhQyIKqf",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "piercing-thunder",
+    "level": 7,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Piercing Thunder (Strike)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Two Piercing Thunder maneuvers</p>\n<p><strong>Initiation Action</strong> 1 full-round action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>With a tremendous leap into the air, you come crashing down upon your enemy with the force of the gods themselves. Make a melee attack, using an Acrobatics check in place of your attack roll. Any bonuses and penalties that would be applied to a normal attack roll, such as weapon enhancements, spell effects, or the penalties for fighting with two weapons, are applied to the skill check as well. If your attack hits, it deals weapon damage as normal plus an additional 35 points of damage, and the target must succeed at a Fortitude save (DC 17 + your initiation modifier) or drop any held items, as though they had been disarmed.</p>",
+      "summary": "Use an Acrobatics check in place of your attack roll, dealing +35 damage if you hit and possibly disarming the target."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "141",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "35",
+      "damageTypes": [],
+      "activation": "full",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "acrobatics",
+      "save": {
+        "type": "fort",
+        "dc": "",
+        "description": "negates dropping held items"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Leaping_Thunder_Crash"
+    }
+  }
+}

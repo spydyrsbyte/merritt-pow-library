@@ -1,0 +1,78 @@
+{
+  "_id": "HzxuGCEaQ10pNPLx",
+  "_key": "!items!HzxuGCEaQ10pNPLx",
+  "name": "Unbreakable Fortress",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "nstySrj5J6Qd9QHH",
+  "sort": 6041000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The zealot is a bastion of defense, every blow he strikes not only harms his enemies, but it also protects his allies. At 8th level, the zealot gains the ability to augment his counters in one or more of the following ways:</p><ul><li>The zealot can spend power points to grant each member of his collective damage reduction/– equal to the level of the maneuver initiated for one round per power point spent.</li><li>If the zealot spends 1 power point per level of the maneuver, he can initiate the counter as a free action instead of an immediate action, even if it isn't his turn. The zealot may use this augment only once per round, and he cannot augment a counter of higher than 6th level with this ability.</li></ul>"
+    },
+    "tag": "unbreakableFortress",
+    "tags": [
+      "Mission"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "attackOptions": {
+        "reduction": {
+          "label": "Unbreakable Fortress: damage reduction (rounds)",
+          "any": true,
+          "maneuver": "counter",
+          "own": true,
+          "amount": "1 + floor(@initiator / 4)",
+          "spend": {
+            "tag": "powerPoints"
+          },
+          "bearerBuffs": {
+            "tag": "collectiveMember",
+            "buffs": [
+              {
+                "uuid": "Compendium.merritt-pow-library.class-features.Item.RBeovsbDdY5Y4ziz",
+                "level": "@maneuverLevel",
+                "duration": "@amount"
+              }
+            ]
+          }
+        },
+        "free": {
+          "label": "Unbreakable Fortress: free action",
+          "any": true,
+          "maneuver": "counter",
+          "own": true,
+          "spend": {
+            "tag": "powerPoints",
+            "cost": "@maneuverLevel"
+          },
+          "note": "free action, once per round, up to 6th level"
+        }
+      }
+    }
+  }
+}

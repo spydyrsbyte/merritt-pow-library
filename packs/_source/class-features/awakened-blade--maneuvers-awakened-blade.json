@@ -1,0 +1,81 @@
+{
+  "_id": "YHoXMBpapHySiBu7",
+  "_key": "!items!YHoXMBpapHySiBu7",
+  "name": "Maneuvers (Awakened Blade)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "uKZ4B2u7gVOYTfUl",
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>An awakened blade adds either Riven Hourglass or Sleeping Goddess to his list of available disciplines. If he does not have that discipline's associated skill as a class skill, he gains it as a class skill.</p>\n<p>At every even-number level, an awakened blade gains new maneuvers known from any discipline he previously has access to (either from a martial disciple class or from the Martial Training feat). He must meet a maneuver's prerequisites to learn it. The character adds his full awakened blade levels to his initiator level to determine his total initiator level and his highest-level maneuvers known.</p>\n<p>At 3rd, 6th, and 9th levels, he gains additional maneuvers readied per day.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Awakened Blade"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "137-139",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "yCS7IrjgPFzDb9sz": {
+        "_id": "yCS7IrjgPFzDb9sz",
+        "name": "Choose",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    },
+    "scriptCalls": {
+      "GvDHOiFo": {
+        "_id": "GvDHOiFo",
+        "name": "Choose",
+        "value": "if (action.name !== \"Choose\") return;\nshared.reject = true;\ngame.modules.get(\"merritt-pow\").api.openChoices(item);",
+        "category": "use"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Awakened_Blade",
+      "disciplines": {
+        "list": [],
+        "choice": [
+          {
+            "count": 1,
+            "options": [
+              "riven-hourglass",
+              "sleeping-goddess"
+            ],
+            "alignment": ""
+          }
+        ]
+      }
+    }
+  }
+}

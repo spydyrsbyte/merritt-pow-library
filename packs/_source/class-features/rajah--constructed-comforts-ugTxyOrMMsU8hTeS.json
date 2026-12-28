@@ -1,0 +1,56 @@
+{
+  "_id": "ugTxyOrMMsU8hTeS",
+  "_key": "!items!ugTxyOrMMsU8hTeS",
+  "name": "Constructed Comforts",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FXUBousSM7NHrdJF",
+  "sort": 6014000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "DtDrdfloFVG9iAfI": {
+        "_id": "DtDrdfloFVG9iAfI",
+        "name": "Produce a Palanquin (servants)",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>As a standard action, your unseen servants may produce a weightless palanquin for four creatures of your size. Moving this palanquin requires at least two creatures of sufficient strength to move it, but has room for at least six to carry the palanquin. With a minute of setup, this palanquin can become a tent to hold the same number of people. At 7th level, this palanquin can become a <em>secure shelter </em>as per the spell after a minute of setup, and at 13th, can become a portal to a <em>mage's magnificent mansion </em>as per the spell after a minute of setup<em>. </em>It takes a minute to tear down the palanquin back into its mobile form, and while functioning as a tent, <em>secure shelter, </em>or a <em>mage's magnificent mansion</em>, the palanquin cannot be moved. The rajah's unseen servants may only have one palanquin created this way at a time. The palanquin has a hardness of 5 and 1 hit point.</p>"
+    },
+    "tag": "constructedComforts",
+    "tags": [
+      "Heraldry"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

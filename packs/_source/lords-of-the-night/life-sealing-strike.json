@@ -1,0 +1,97 @@
+{
+  "_id": "cJRj1sg8RfkJ0vLl",
+  "_key": "!items!cJRj1sg8RfkJ0vLl",
+  "name": "Life-Sealing Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "eVTOhEgrbvD6VYpE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "unquiet-grave",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [
+      "Curse"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Unquiet Grave (Strike) [Curse]</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> 1 Unquiet Grave maneuver</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> Creature struck</p>\n<p><strong>Duration</strong> Instantaneous and special; see text</p>\n<hr>\n<p>You afflict your victim with an entropic curse, sealing their life force away from succor. Make a melee attack. If it hits, it deals weapon damage as normal, plus an additional 2d8 points of negative energy damage, and your victim must succeed at a Will save or become Cursed and unable to heal hit point damage (by any means) for a number of rounds equal to your initiation modifier.</p>",
+      "summary": "Make a melee attack, deal an additional 2d8 negative energy damage and your victim cannot benefit from healing."
+    },
+    "sources": [
+      {
+        "title": "Lords of the Night",
+        "pages": "43",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "2d8",
+      "damageTypes": [
+        "negative"
+      ],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "negates"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "KuGh0hoO": {
+        "name": "Cursed, cannot heal",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Cursed, cannot heal",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiation",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Cannot heal hit point damage.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Life-Sealing_Strike"
+    }
+  }
+}

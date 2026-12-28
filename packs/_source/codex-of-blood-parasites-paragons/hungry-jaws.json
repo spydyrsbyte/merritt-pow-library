@@ -1,0 +1,100 @@
+{
+  "_id": "YZ2Dgp8NjE91wrsw",
+  "_key": "!items!YZ2Dgp8NjE91wrsw",
+  "name": "Hungry Jaws",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "SaRA8kMa0cUEmcoG",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "brutal-crocodile",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Brutal Crocodile (Stance)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>Your bare hands lash out, snagging the target in your clutches. Any attacks you make with discipline weapons gain the Grab property (see Pathfinder Bestiary page 301). In addition, you gain the constrict ability, dealing 1d6 + your strength modifier points of bludgeoning damage every round that you maintain a grapple. If you already possess the constrict ability from another source or are already dealing damage as part of maintaining a grapple, you instead deal 1d6 additional damage when using such abilities.</p>",
+      "summary": "Discipline weapon attacks gain the Grab ability, 1d6 damage every time you maintain grapple."
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "59-60",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "free",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "JX61tezHgDsqGsES": {
+        "_id": "JX61tezHgDsqGsES",
+        "name": "Constrict",
+        "activation": {
+          "type": "free",
+          "cost": 1,
+          "unchained": {
+            "type": "free",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d6+@abilities.str.mod",
+              "types": [
+                "bludgeoning"
+              ]
+            }
+          ]
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Hungry_Jaws"
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "_id": "mqCdNXURUjEnMQQD",
+  "_key": "!items!mqCdNXURUjEnMQQD",
+  "name": "Tactical Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "1EVrH0JljGO6tpWJ",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "golden-lion",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Golden Lion (Strike)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack 10-ft.</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>Any commander knows that in battle, footwork is key. By utilizing this theory, the Golden Lion disciple helps his comrades to understand this. The disciple makes a melee attack against a foe if successful, any ally he designates within 10-ft. of his position may make an immediate free 10-ft. movement without provoking attacks of opportunity.</p>",
+      "summary": "Make an attack, grant nearby ally the ability to move up to 10 ft."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "64",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "m23HAb86": {
+        "text": "One ally within 10 ft. may move 10 ft. without provoking.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Tactical_Strike"
+    }
+  }
+}

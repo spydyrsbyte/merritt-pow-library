@@ -1,0 +1,43 @@
+{
+  "_id": "eYJElwjgXLYqcMrE",
+  "_key": "!items!eYJElwjgXLYqcMrE",
+  "name": "Invigorating Touch",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 4009000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "tag": "invigoratingTouch",
+    "tags": [
+      "Medic's Expertise"
+    ],
+    "description": {
+      "value": "<p>Instead of healing the normal amount of hit points, the target of the medic's triage ability gains fast healing equal to the medic's initiation modifier for 1 minute.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Medic",
+        "pages": "5-6",
+        "publisher": "Dreamscarred Press"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "expertise": "invigoratingTouch",
+      "triageOption": {
+        "scope": "target"
+      }
+    }
+  }
+}

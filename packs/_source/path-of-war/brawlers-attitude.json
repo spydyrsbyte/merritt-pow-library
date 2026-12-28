@@ -1,0 +1,139 @@
+{
+  "_id": "SZlAmBtsY0mFnfIT",
+  "_key": "!items!SZlAmBtsY0mFnfIT",
+  "name": "Brawler's Attitude",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "kWPKj6e88jo0cqTB",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "broken-blade",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Broken Blade (Boost)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>By using the skill of the empty-handed warriors that came before him, the disciple focuses his will to using his body in less conventional ways in combat. When initiating this boost, the initiator gains a +4 competence bonus to his next CMB check when using his unarmed strike or discipline weapon to perform the following combat maneuvers: dirty trick, disarm, grapple, or trip.</p>",
+      "summary": "Gain a +4 bonus on CMB checks to perform an unarmed trip, dirty trick, disarm, or grapple attempt."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "56",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "PSKvP4Y2NRD2Eb52": {
+        "_id": "PSKvP4Y2NRD2Eb52",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "Ih09YPpu": {
+        "name": "Brawler's Attitude, 1 round",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Brawler's Attitude",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "changes": {
+              "EhuLk3jt": {
+                "_id": "EhuLk3jt",
+                "formula": "4",
+                "target": "cmb.dirtyTrick",
+                "type": "competence"
+              },
+              "bCAC74xK": {
+                "_id": "bCAC74xK",
+                "formula": "4",
+                "target": "cmb.disarm",
+                "type": "competence"
+              },
+              "qGAWUu0L": {
+                "_id": "qGAWUu0L",
+                "formula": "4",
+                "target": "cmb.grapple",
+                "type": "competence"
+              },
+              "kckwZjGG": {
+                "_id": "kckwZjGG",
+                "formula": "4",
+                "target": "cmb.trip",
+                "type": "competence"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Brawler's_Attitude"
+    }
+  }
+}

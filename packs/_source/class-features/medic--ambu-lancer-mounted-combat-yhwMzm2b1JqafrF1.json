@@ -1,0 +1,34 @@
+{
+  "_id": "yhwMzm2b1JqafrF1",
+  "_key": "!items!yhwMzm2b1JqafrF1",
+  "name": "Mounted Combat",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "B1NZPkixknzdJGcp",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ],
+    "tag": "mountedCombat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 1st level, an ambu-lancer gains Mounted Combat as a bonus feat, even if she does not meet the prerequisites.</p><p><em>This ability replaces one of the medic's expertises gained at 1st level.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

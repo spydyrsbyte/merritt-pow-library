@@ -1,0 +1,67 @@
+{
+  "_id": "6lwzttV6Qc3P9VHi",
+  "_key": "!items!6lwzttV6Qc3P9VHi",
+  "name": "Claws of the Beast",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5192000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p>Two claws that deal 1d4 points of damage.</p>"
+    },
+    "duration": {
+      "units": "perm"
+    },
+    "actions": {
+      "OjNmNBqib2FFHJCR": {
+        "_id": "OjNmNBqib2FFHJCR",
+        "sort": 0,
+        "name": "Claws",
+        "activation": {
+          "type": "attack"
+        },
+        "range": {
+          "units": "melee"
+        },
+        "target": {
+          "value": ""
+        },
+        "actionType": "mwak",
+        "ability": {
+          "attack": "str",
+          "damage": "str",
+          "critMult": 2
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 4, @size)",
+              "types": [
+                "slashing"
+              ]
+            }
+          ]
+        },
+        "extraAttacks": {
+          "type": "custom",
+          "manual": [
+            {
+              "formula": "0",
+              "name": "Claws 2"
+            }
+          ]
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

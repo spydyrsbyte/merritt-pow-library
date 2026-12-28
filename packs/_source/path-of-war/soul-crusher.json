@@ -1,0 +1,75 @@
+{
+  "_id": "jz6qCT5xDMGA12Kl",
+  "_key": "!items!jz6qCT5xDMGA12Kl",
+  "name": "Soul Crusher",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "QG3cbad7TCgy4C7Q",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "black-seraph",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [
+      "Evil"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Black Seraph (Strike) [Evil]</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Black Seraph maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>With a mighty swing or the barest tap, the rage and hatred within the Black Seraph infects his foe and destroys his resolve and very will to live. The initiator makes a melee attack against a target creature, and if successful the attack inflicts an additional 3d4 points of Charisma damage as the essence of the target's self is devoured by the disciple's hatred for his existence.</p>",
+      "summary": "Strike which attacks the opponent's will to live, inflicting +3d4 Charisma damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "55",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "bg1FHQnM": {
+        "text": "[[3d4]] Charisma damage",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Soul_Crusher"
+    }
+  }
+}

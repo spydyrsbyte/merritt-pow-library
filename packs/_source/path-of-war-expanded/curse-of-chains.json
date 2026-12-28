@@ -1,0 +1,98 @@
+{
+  "_id": "VDucLyP5G2BdJFYD",
+  "_key": "!items!VDucLyP5G2BdJFYD",
+  "name": "Curse of Chains",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "d19tJnpWcrM9RzC3",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "cursed-razor",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [
+      "Curse"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Cursed Razor (Strike) [Curse]</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Cursed Razor maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>Phantom chains trail in the wake of your strike and spread through your enemies like wildfire. Make a melee attack. If it hits, it deals weapon damage as normal, and the target must succeed at a Will save (DC 16 + your initiation modifier) or become Cursed and paralyzed for a number of rounds equal to your initiation modifier.</p>\n<p>While the target is paralyzed by this strike, opponent that ends its turn adjacent must succeed at a Will save (DC 16 + your initiation modifier) or also become cursed and paralyzed for a number of rounds equal to your initiation modifier. Only the initial target spreads its curse in this manner.</p>\n<p>This strike can paralyze creatures normally immune to paralysis, though such creatures gain a +6 competence bonus on their saving throws.</p>",
+      "summary": "Your melee attack causes the target to become cursed and paralyzed unless it succeeds at a Will save; other opponents near them must also save or become cursed and paralyzed."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "112",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "negates"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "LdSZVNBC": {
+        "name": "Cursed and paralyzed",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Cursed and paralyzed",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiation",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Cursed.</p>"
+            },
+            "conditions": [
+              "paralyzed"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Curse_of_Chains"
+    }
+  }
+}

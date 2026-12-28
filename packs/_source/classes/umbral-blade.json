@@ -1,0 +1,190 @@
+{
+  "_id": "U7UuOZEEkH5o0V1W",
+  "_key": "!items!U7UuOZEEkH5o0V1W",
+  "name": "Umbral Blade",
+  "type": "class",
+  "img": "icons/skills/melee/weapons-crossed-swords-black-gray.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "prestige",
+    "tag": "umbralBlade",
+    "hd": 10,
+    "bab": "high",
+    "skillsPerLevel": 4,
+    "savingThrows": {
+      "fort": {
+        "value": "low"
+      },
+      "ref": {
+        "value": "high"
+      },
+      "will": {
+        "value": "low"
+      }
+    },
+    "classSkills": [
+      "acrobatics",
+      "intimidate",
+      "knowledge.local",
+      "knowledge.planes",
+      "perception",
+      "spellcraft",
+      "stealth"
+    ],
+    "description": {
+      "value": "<p>The discipline of Veiled Moon is one steeped in mystery and legend, and much of its origins are hearsay at best. Some never experience the darker parts of the discipline, and those who have touched upon them often wish they had not. For every moon has a dark side, the legend says, and in that darkness there is something that is waiting for those who are daring enough to tread upon that perilous path. By entering the shadow of the Veiled Moon, the so-called Umbral Blades find that this darkness possesses power at a price, and by making a deal with it, that power can be bought. By the pact and the darkness made manifest in their weapons and in their very flesh, the umbral blade is a force that few dare to harness.</p>\n<p>Most umbral blades are stalkers or the occasional warder who has delved too deeply into forgotten secrets. Some ninjas and rogues with the Martial Training feat round out the nature of this path, but are considerably rarer.</p>\n<p><strong>Hit Die:</strong> d10</p>\n<p><strong>Requirements:</strong></p>\n<ul><li><strong>Alignment:</strong> Any non-good</li><li><strong>Base Attack Bonus:</strong> +4</li><li><strong>Skills:</strong> Knowledge (planes) 6 ranks, Stealth 6 ranks</li><li><strong>Feats:</strong> Discipline Focus (Veiled Moon)</li><li><strong>Maneuvers:</strong> Must be capable of initiating 3rd level maneuvers of the Veiled Moon discipline.</li></ul>\n<p><strong>Class Skills:</strong> The umbral blade's class skills (and the key ability for each skill) are Acrobatics (Dex), Intimidate (Cha), Knowledge (local) (Int), Knowledge (the planes) (Int), Perception (Wis), Spellcraft (Int), and Stealth (Dex)</p>\n<p><strong>Skill Points per Level:</strong> 4 + Intelligence modifier</p>\n<p>All of the following are class features of the umbral blade.</p><h3>Weapon and Armor Proficiency</h3><p>The umbral blade gains no new weapon or armor proficiencies.</p>"
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "149-151",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "links": {
+      "supplements": [
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.shzJbBj9Djty85qP"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.iENpDJHAHRcLNNeb"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.U6PaJkVNGbVBNhR7"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.y1e52wgZOVDF7pOS"
+        },
+        {
+          "level": 2,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.o5i3fZ8RcYmGYy1n"
+        },
+        {
+          "level": 3,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.uFcvqmBqZrZ9J8H4"
+        },
+        {
+          "level": 4,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.LfoCZOtuO24hZHKi"
+        },
+        {
+          "level": 5,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.imA5kqS1lMUqRbCE"
+        },
+        {
+          "level": 8,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.qryvVDbc2WQyTYWd"
+        },
+        {
+          "level": 10,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.OHi3WHoyqGeYM5Ta"
+        },
+        {
+          "uuid": "Compendium.pf1.feats.Item.vWiTqHC4Y3Xn1Pme",
+          "level": 1
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Umbral_Blade",
+      "sourcebook": "merritt-pow.path-of-war",
+      "initiator": {
+        "level": {
+          "delta": {
+            "1": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "2": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "3": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 1
+              }
+            },
+            "4": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "5": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 1
+              }
+            },
+            "6": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 0
+              }
+            },
+            "7": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "8": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "9": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 1
+              }
+            },
+            "10": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "_id": "IOuXvdOv99X1t60B",
+  "_key": "!items!IOuXvdOv99X1t60B",
+  "name": "Caster's Scourge",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5066000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 12th level, you gain a number of extra attacks of opportunity equal to your Dexterity modifier (minimum 1). You can use these attacks of opportunity only against spellcasters in your threatened area who cast or attempt to cast defensively. The @UUID[Compendium.pf1.feats.yE3hVOvBq9rx6TAw]{Spellbreaker} feat, the caster’s bane bloodrage power (see below), or some similar effect is still required to make attacks of opportunity against spellcasters who are casting defensively. You have this ability constantly, even while not bloodraging.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "contextNotes": {
+      "wu4zbHcNh5fLFj8n": {
+        "target": "melee",
+        "text": "[[max(1, @abilities.dex.mod)]] extra attacks of opportunity per round against spellcasters."
+      }
+    },
+    "tags": [
+      "12th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.Fv0QwwtogUqse9GM"
+        ],
+        "not": []
+      }
+    }
+  }
+}

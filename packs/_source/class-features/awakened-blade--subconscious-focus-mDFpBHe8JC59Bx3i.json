@@ -1,0 +1,24 @@
+{
+  "_id": "mDFpBHe8JC59Bx3i",
+  "_key": "!items!mDFpBHe8JC59Bx3i",
+  "name": "Subconscious Focus",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "uKZ4B2u7gVOYTfUl",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "perm"
+    },
+    "tag": "subconsciousFocus",
+    "description": {
+      "value": "<p>A second focus from Deep Focus, held until it is moved to the main focus.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

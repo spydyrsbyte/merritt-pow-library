@@ -1,0 +1,114 @@
+{
+  "_id": "8iJEwElBPqNnclf2",
+  "_key": "!items!8iJEwElBPqNnclf2",
+  "name": "Pit Fighter's Stance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "kWPKj6e88jo0cqTB",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "broken-blade",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Broken Blade (Stance)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Broken Blade maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>Some disciples have had to use their skills in less than reputable areas, or their teachers have deigned it worthy to learn how to use every opening to your best advantage. Some who practice Broken Blade find those who master this particular area of the art to be of questionable honor, but none can doubt its effectiveness. While in this stance, the initiator may make one dirty trick attempt per round as a swift action without provoking attacks of opportunity, and he gains a +2 bonus to his CMD to resist dirty tricks and feint attempts. The initiator also inflicts an additional 2d6 points of damage whenever the target would be denied their Dexterity modifier to their AC.</p>",
+      "summary": "While in this stance, the character may make one dirty trick attempt per round as a swift action without provoking attacks of opportunity, and he gains a +2 bonus to his CMD to resist dirty tricks and feint attempts."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "61",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "jTQXSR10ukxsZEGz": {
+        "_id": "jTQXSR10ukxsZEGz",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "changes": {
+      "VtiY4wWe": {
+        "_id": "VtiY4wWe",
+        "formula": "2",
+        "target": "cmd.dirtyTrick",
+        "type": "untyped"
+      },
+      "W1F2dim6": {
+        "_id": "W1F2dim6",
+        "formula": "2",
+        "target": "cmd.feint",
+        "type": "untyped"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Pit_Fighter's_Stance",
+      "attackOptions": {
+        "fm2qgsAw": {
+          "weaponOnly": true,
+          "label": "Target denied Dexterity",
+          "dice": {
+            "count": "2",
+            "size": "6"
+          }
+        }
+      }
+    }
+  }
+}

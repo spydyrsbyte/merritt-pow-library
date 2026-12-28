@@ -1,0 +1,132 @@
+{
+  "_id": "x0Y2Aa8A1vFvNWsF",
+  "_key": "!items!x0Y2Aa8A1vFvNWsF",
+  "name": "Celestial Hurricane Stance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "YDJlZSE7HncZnmpV",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "sagitta-stellaris",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sagitta Stellaris (Stance)</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> One Sagitta Stellaris maneuver</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>The stars in the night sky number thousands and thousands; a scale that your hail of arrows can only hope to emulate. While you maintain this stance, whenever you make a ranged attack, you also automatically fire two small astral missiles. These astral missiles have a range equal to the maximum range of the triggering attack, and hit their target unerringly for 1d4 force damage each, but cannot be aimed at the triggering attack's target. Otherwise, these missiles may all share the same target. In addition, your attacks create an aura of dangerous motes of energy that orbit around you: once per turn when an enemy moves within 5 feet of you or makes a melee attack against you, you may immediately make them take 2d6 force damage. The aura is disabled for 1 round if you make any melee attacks of your own, as they disrupt the patterns of energy.</p>\n<p>At initiator level 11th, and again at 17th, you may fire one additional missile with each attack, and the force damage against nearby enemies increases by 2d6. Strikes with the [Rain] descriptor made as a full-round action create double the amount of missiles on their first attack (further attacks create the normal number).</p>\n<p>In addition, you increase the range of all your [Trails] by 20 feet.</p>",
+      "summary": "Fire force missiles with every attack to make a barrage rain down on foes."
+    },
+    "sources": [
+      {
+        "title": "Legendary Classes: Sagitta Stellaris",
+        "pages": "7",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "free",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "5H5LQpGzmczIP0nH": {
+        "_id": "5H5LQpGzmczIP0nH",
+        "name": "Motes of energy",
+        "activation": {
+          "type": "free",
+          "cost": 1,
+          "unchained": {
+            "type": "free",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(2+2*gte(@initiator.level, 11)+2*gte(@initiator.level, 17))d6",
+              "types": [
+                "force"
+              ]
+            }
+          ]
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      },
+      "H8ra8Nv8uPESrFJd": {
+        "_id": "H8ra8Nv8uPESrFJd",
+        "name": "Astral missile",
+        "activation": {
+          "type": "free",
+          "cost": 1,
+          "unchained": {
+            "type": "free",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d4",
+              "types": [
+                "force"
+              ]
+            }
+          ]
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Celestial_Hurricane_Stance"
+    }
+  }
+}

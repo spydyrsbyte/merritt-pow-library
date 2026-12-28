@@ -1,0 +1,42 @@
+{
+  "_id": "4pszfv4HHPNG0RKI",
+  "_key": "!items!4pszfv4HHPNG0RKI",
+  "name": "Arcane Endurance",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "sIksUoPKsmq6r5br",
+  "sort": 407000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 4th level, a mage hunter knows how to extend the duration of spells that he casts on himself or his allies. The duration of any of his mage hunter spells is doubled, as if affected by the Extend Spell feat (but without any adjustments to the spell’s effective level or casting time). Spells that do not have a target entry are unaffected by this power, even if the mage hunter is the only one affected.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Mage Hunter"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "146-149",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Mage_Hunter"
+    }
+  }
+}

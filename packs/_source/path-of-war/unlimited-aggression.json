@@ -1,0 +1,104 @@
+{
+  "_id": "1GwE8WDOXJ5oMWL6",
+  "_key": "!items!1GwE8WDOXJ5oMWL6",
+  "name": "Unlimited Aggression",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "NYv2Jy0frkHmyirj",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "iron-tortoise",
+    "level": 7,
+    "prerequisite": 2,
+    "descriptors": [
+      "Mind-affecting"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Iron Tortoise (Boost) [Mind-affecting]</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> 2 Iron Tortoise Maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> All enemies within 60 ft. with an Intelligence score of 3 or higher</p>\n<p><strong>Saving Throw</strong> Will negates</p>\n<hr>\n<p>By assuming an aggressive posture and taunting his foes, the Iron Tortoise challenges all foes to face him if they dare. All enemies within 60 ft. must make a Will save (DC 17 + initiation modifier) to resist attacking the Iron Tortoise master on their next available action. Victims who fail this saving throw are free to choose how they will attack the Iron Tortoise disciple, but they must attack him.</p>",
+      "summary": "By assuming an aggressive posture, force all enemies within 60 ft. to attack you if they fail a Will save."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "75",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "yXc8XWmNZS674e0V": {
+        "_id": "yXc8XWmNZS674e0V",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "save",
+        "areaTemplate": {
+          "type": "circle",
+          "size": "60",
+          "origin": {
+            "self": true
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "All enemies within 60 ft. with an Intelligence score of 3 or higher"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "save": {
+          "type": "will",
+          "dc": "@initiator.dc",
+          "description": "negates"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Unlimited_Aggression"
+    }
+  }
+}

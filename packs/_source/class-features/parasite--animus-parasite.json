@@ -1,0 +1,96 @@
+{
+  "_id": "wylHu9PVhaj0PEYH",
+  "_key": "!items!wylHu9PVhaj0PEYH",
+  "name": "Animus (Parasite)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "rvhJENF9fQMsvqM9",
+  "sort": 103000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>A parasite's power shifts and twists with the flow of battle. This power, called animus, waxes and wanes with a parasite's use of their maneuvers in battle. Outside combat, a parasite has no animus to spend, but can spend time outside of combat to replicate animus-based abilities in a process that requires 1 minute per point of animus that would have been spent.</p>\n<p>When a parasite enters combat, they gain an animus pool equal to 1 + their parasite initiation modifier (minimum 1) at the start of their first turn, and adds one point of animus to their animus pool at the start of each of their turns thereafter. Their animus pool persists for one minute after the last enemy combatant is defeated or the encounter otherwise ends. At the end of any round in which the parasite uses siphon on a target, they add an additional point of animus to their pool. Certain abilities, such as some class features, maneuvers, and feats, require the parasite to expend points of animus to use.</p>\n<p>The primal power of animus can be used in several ways—the foremost of which is the augmentation of maneuvers. A parasite can spend points of animus to augment their maneuvers in the following ways, depending on their class level. If the parasite has the ability to augment their maneuvers in other ways, such as from another class feature or the maneuver itself, this cannot be combined with the augments granted by their animus class feature; they must choose which augmentation type to use when initiating the maneuver.</p>\n<p>Starting at 1st level, a parasite can spend a single point of animus to augment a maneuver as part of that maneuver's initiation action to apply one of the following effects to it (if applicable):</p>\n<ul><li><em>Enhance Maneuver: </em>For each point of animus spent, the parasite adds a cumulative +2 insight bonus to all d20 rolls made (including attack rolls, combat maneuver checks, and skill checks) when initiating that maneuver (maximum of three animus may be spent on this augmentation); if the maneuver allows the user to make multiple attacks, then this bonus only applies to the first attack.</li><li><em>Increase DC: </em>For each point of animus spent, the save DC of that maneuver increases by 1.</li></ul>\n<p>When the parasite reaches 4th level, they can spend up to two points of animus on maneuver augmentation, rather than one, and they gain access to the following additional augmentations:</p>\n<ul><li><em>Animus Endurance</em>: When initiating a counter, the parasite can gain temporary hit points equal to their class level that last for 1 round. This augmentation costs two points of animus.</li><li><em>Animus Surge: </em>The parasite adds 1d4 damage per two class levels to damage rolls made during that maneuver. This augment costs two points of animus, and can only be applied once to a given maneuver.</li></ul>\n<p>When the parasite reaches 9th level, they can spend up to three points of animus on maneuver augmentation, and gains access to the following additional augmentation:</p>\n<ul><li><em>Life Drain: </em>The parasite heals damage equal to half the amount of damage dealt with the maneuver. This augment costs three points of animus, and can only be applied once to a given maneuver</li><li><em>Purify Form: </em>The parasite may make a saving throw against any ongoing effect which is currently affecting them that they failed a saving throw against, using the effect's original save DC. On a success, the effect on the parasite immediately ends. This augmentation costs one point of animus, an can be applied multiple times to the same maneuver.</li></ul>\n<p>At 13th level, a parasite can spend up to four points of animus on maneuver augmentation, and at 19th level, they can spend up to five points of animus per augmentation.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "tag": "parasiteAnimus"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Parasite",
+      "attackOptions": {
+        "enhance": {
+          "maneuver": true,
+          "own": true,
+          "augment": "1 + gte(@classLevel, 4) + gte(@classLevel, 9) + gte(@classLevel, 13) + gte(@classLevel, 19)",
+          "animus": 1,
+          "label": "Enhance Maneuver (1 animus each)",
+          "amount": "min(3, @animusPoints, 1 + gte(@classLevel, 4) + gte(@classLevel, 9) + gte(@classLevel, 13) + gte(@classLevel, 19))",
+          "attack": "2 * @amount",
+          "type": "insight",
+          "first": true,
+          "note": "+[[2 * @amount]] on the first d20 roll of each kind"
+        },
+        "dc": {
+          "maneuver": true,
+          "own": true,
+          "any": true,
+          "augment": "1 + gte(@classLevel, 4) + gte(@classLevel, 9) + gte(@classLevel, 13) + gte(@classLevel, 19)",
+          "animus": 1,
+          "label": "Increase DC (1 animus each)",
+          "amount": "min(@animusPoints, 1 + gte(@classLevel, 4) + gte(@classLevel, 9) + gte(@classLevel, 13) + gte(@classLevel, 19))",
+          "dc": "@amount",
+          "note": "save DC +@amount"
+        },
+        "surge": {
+          "maneuver": true,
+          "own": true,
+          "augment": "1 + gte(@classLevel, 4) + gte(@classLevel, 9) + gte(@classLevel, 13) + gte(@classLevel, 19)",
+          "animus": 2,
+          "label": "Animus Surge (2 animus)",
+          "level": 4,
+          "dice": {
+            "count": "floor(@classLevel / 2)",
+            "size": "4"
+          },
+          "note": "+[[floor(@classLevel / 2)]]d4 damage"
+        },
+        "drain": {
+          "maneuver": true,
+          "own": true,
+          "augment": "1 + gte(@classLevel, 4) + gte(@classLevel, 9) + gte(@classLevel, 13) + gte(@classLevel, 19)",
+          "animus": 3,
+          "label": "Life Drain (3 animus)",
+          "level": 9,
+          "note": "heal half the damage dealt with the maneuver"
+        },
+        "purify": {
+          "maneuver": true,
+          "own": true,
+          "any": true,
+          "augment": "1 + gte(@classLevel, 4) + gte(@classLevel, 9) + gte(@classLevel, 13) + gte(@classLevel, 19)",
+          "animus": 1,
+          "label": "Purify Form (1 animus each)",
+          "level": 9,
+          "amount": "min(@animusPoints, 1 + gte(@classLevel, 4) + gte(@classLevel, 9) + gte(@classLevel, 13) + gte(@classLevel, 19))",
+          "note": "@amount new saving throw(s) against ongoing effects, at the effects' original DC"
+        }
+      }
+    }
+  }
+}

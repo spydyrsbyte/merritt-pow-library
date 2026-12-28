@@ -1,0 +1,117 @@
+{
+  "_id": "SdRTLi06c6q9U2JO",
+  "_key": "!items!SdRTLi06c6q9U2JO",
+  "name": "Undermine",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "OZ69GPcKdT6rnoDF",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "roaring-mouse",
+    "level": 7,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Roaring Mouse (Boost)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> 3 Roaring Mouse maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> 1 round</p>\n<hr>\n<p>Invulnerable is just another kind of vulnerable. Make an Escape Artist check against a target's CMD. If successful, you suppress all damage reduction, energy resistance, and energy immunity for 1 round. This is a supernatural maneuver.</p>\n<p><em>Exploit:</em> The creature becomes Vulnerable to damage which would pierce its damage reduction or be reduced or negated by its energy resistance/immunity. Alternatively, you can suppress other kinds of immunities, such as immunity to mind-affecting effects or poison. The creature may make a Will save (DC 17 + initiation modifier) to negate this exploit. If they succeed, the Tricked condition is not removed as normal for an exploit, but instead halved.</p>",
+      "summary": "Escape Artist to suppress a foe's defensive abilities."
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "28-29",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "PmuCLAE0HsOOCTvs": {
+        "_id": "PmuCLAE0HsOOCTvs",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "melee"
+        },
+        "target": {
+          "value": "One creature"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "escapeArtist",
+      "bonus": ""
+    },
+    "effects": {
+      "0ElU34cf": {
+        "name": "Resistances suppressed",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Resistances suppressed",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Damage reduction, energy resistance and energy immunity are suppressed.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Undermine"
+    }
+  }
+}

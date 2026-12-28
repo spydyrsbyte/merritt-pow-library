@@ -1,0 +1,51 @@
+{
+  "_id": "u1VtlKg4GMcxc2rT",
+  "_key": "!items!u1VtlKg4GMcxc2rT",
+  "name": "Armiger's Recovery",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "RxdDO0s67G2kHPu4",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "scriptCalls": {
+      "WaeY7if1": {
+        "_id": "WaeY7if1",
+        "name": "Recover when a marked creature drops",
+        "value": "const [, { source }] = args;\nconst initiator = item.$meta.initiator;\nif (source.actor !== actor || ![\"armigersMark\", \"grandChallenge\"].includes(source.system.tag) || !initiator?.system.maneuvers.expended.length) return;\nawait initiator.system.recover(1);",
+        "category": "merritt-qol-custom"
+      }
+    },
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 16th level, the armiger's mark improves to allow her to recover an expended maneuver whenever she reduces a marked opponent's hit points to 0 or less (this can only trigger once per marked opponent).</p>"
+    },
+    "tag": "armigersRecovery"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "scriptHooks": {
+        "WaeY7if1": {
+          "hook": "merritt-pow.placedBuffDropped",
+          "runOn": "user"
+        }
+      }
+    }
+  }
+}

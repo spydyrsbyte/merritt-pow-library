@@ -1,0 +1,33 @@
+{
+  "_id": "jMpqOfDHXAYvtax5",
+  "_key": "!items!jMpqOfDHXAYvtax5",
+  "name": "Domain",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "05R8EDIqOFxgdOdw",
+  "sort": 6012000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "domain",
+    "description": {
+      "value": "<p>Like a cleric's deity, a judge's deity influences his alignment, what magic he can perform, and his values. Although not as tied to the tenets of the deity as a cleric, a judge must still hold such guidelines in high regard, despite that fact he can go against them if it serves the greater good of the faith. A judge can select one Domain from among those belonging to his deity. He can select an alignment domain only if his alignment matches that domain. With the GM's approval, a judge can be devoted to an ideal instead of a deity, selecting one domain to represent his personal inclination and abilities. The restriction on alignment domains still applies. Judges also have access to Inquisitions, which are similar to Domains but do not include Domain spells. If he so chooses, he may use an inquisition instead of a domain.</p><p>Each domain grants a number of domain powers, depending on the level of the judge. A judge does not gain the bonus spells listed for each domain, nor does he gain bonus spell slots. The judge uses his level as his effective cleric level when determining the power and effect of his domain powers. If the judge has access to domains as a cleric or inquisitor, at least one of his domain selections must be the same domain selected as a judge; if he has an inquisition instead of a domain, he may choose two domains as normal. Levels of cleric and judge stack for the purpose of determining domain powers and abilities, but not for bonus spells or for inquisitions unless the inquisition is taken in the place of a domain for the non martial disciple class.</p><p><em>This replaces the stalker art gained at 3rd level.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

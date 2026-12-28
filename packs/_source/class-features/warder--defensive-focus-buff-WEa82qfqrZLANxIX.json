@@ -1,0 +1,44 @@
+{
+  "_id": "WEa82qfqrZLANxIX",
+  "_key": "!items!WEa82qfqrZLANxIX",
+  "name": "Defensive Focus",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "RxdDO0s67G2kHPu4",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "turnStart"
+    },
+    "changes": {
+      "A1nwlUQd": {
+        "_id": "A1nwlUQd",
+        "formula": "@item.dFlags.reach",
+        "target": "reach",
+        "type": "untyped"
+      }
+    },
+    "contextNotes": {
+      "kP6MWf614U0VvTlW": {
+        "target": "cmd",
+        "text": "+[[@item.dFlags.cmd]] against Acrobatics to move through the threatened area."
+      },
+      "Ba30F6dwYYqKkbgE": {
+        "target": "melee",
+        "text": "Move as part of an attack of opportunity, up to your speed in total before your next turn. From 10th level this movement does not provoke, and the threatened area is difficult terrain for opponents."
+      }
+    },
+    "tag": "defensiveFocusActive",
+    "description": {
+      "value": "<p>The threatened area grows by 5 feet, plus 5 feet for every five initiator levels. The warder can move as part of attacks of opportunity, up to the warder's speed in total.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

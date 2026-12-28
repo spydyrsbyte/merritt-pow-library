@@ -1,0 +1,75 @@
+{
+  "_id": "WvcAq0BNLz7UZnF3",
+  "_key": "!items!WvcAq0BNLz7UZnF3",
+  "name": "Final Blow",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "Kagt8jFaGOAhhcA4",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "scarlet-throne",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Scarlet Throne (Strike)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Scarlet Throne maneuver</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>Mercy has a place on the battlefield, a disciple of Scarlet Throne understands, as does the benefit of an honorable and swift death. By showing his enemy a merciful, swift death in battle, the disciple may continue to his next victory while letting both keep their honor. The disciple makes a melee attack against an injured foe, and if the attack is successful and the foe is under 25% of his maximum hit points, the attack is treated as a coup de grace that is performed as part of that attack action instead of the full round action usually required. This does not provoke attacks of opportunity. The attack does damage as a critical hit, and the foe must make a Fortitude save with a DC equal to 10 + the damage inflicted or die. If the foe is above 25% of his maximum hit points, then this maneuver has no effect and normal damage is rolled. Disciples with this maneuver readied have a keen sense of their enemy’s condition, and may make a Sense Motive check as a free action (DC 20) to gauge if their opponent is eligible to be finished by this maneuver.</p>",
+      "summary": "Make a melee attack; if foe is below 25% of maximum hit points, target is slain."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "87",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "fort",
+        "dc": "10",
+        "description": "or dies; add the damage inflicted to the DC"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Final_Blow",
+      "attackOptions": {
+        "nACh9OGf": {
+          "any": true,
+          "label": "Target below 25% of its hit points",
+          "multiplier": "@critMult",
+          "checked": true
+        }
+      }
+    }
+  }
+}

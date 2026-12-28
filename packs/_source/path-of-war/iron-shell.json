@@ -1,0 +1,73 @@
+{
+  "_id": "CmnpXtoQtauhRxRA",
+  "_key": "!items!CmnpXtoQtauhRxRA",
+  "name": "Iron Shell",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "NYv2Jy0frkHmyirj",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "iron-tortoise",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Iron Tortoise (Counter)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<hr>\n<p>A shield is used for defense primarily, a basic martial truth. It turns aside harm, and the shield of a disciple of the Iron Tortoise can do the same thing in ways that others cannot. The initiator makes an opposed attack roll as if making a shield bash attempt at his full base attack bonus plus his shield bonus to AC against his enemy's attack roll to deflect a single enemy's melee or missile attack (that is not a spell or power).</p>",
+      "summary": "Deflect an enemy melee or missile attack with shield with an opposed attack roll plus shield bonus to AC."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "69",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "@ac.shield.total",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "CKeG1Bbs": {
+        "text": "Opposed attack roll: this attack deals no damage.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Iron_Shell"
+    }
+  }
+}

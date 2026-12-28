@@ -1,0 +1,37 @@
+{
+  "_id": "4k4ue6iq8UEyI7D7",
+  "_key": "!items!4k4ue6iq8UEyI7D7",
+  "name": "Mystic Advancement",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "oyU2WgfDQXl2ACED",
+  "sort": 104000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>If the empathic armsmaster possesses any of the following class features, he adds his empathic armsmaster level to the class that grants the class feature for the purpose of determining its effects: psychic discipline, mental focus, hypnotic stare, spirit, spirit powers, animus, Warder Armiger's Mark, Harbinger Dark Claim, ki pool, Zealot Mission, and Warlord Warleader.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Empathic Armsmaster"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Adepts of the Inward Eye",
+        "pages": "5-8",
+        "publisher": "Total Party Kill Games"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Empathic_Armsmaster"
+    }
+  }
+}

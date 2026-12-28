@@ -1,0 +1,34 @@
+{
+  "_id": "KZSZy0x70lTR1djs",
+  "_key": "!items!KZSZy0x70lTR1djs",
+  "name": "Aided (Attack)",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U0EWqhojOpVLboqG",
+  "sort": 6058000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "turnStart"
+    },
+    "changes": {
+      "vLUizWSG": {
+        "_id": "vLUizWSG",
+        "formula": "2",
+        "target": "attack",
+        "type": "untyped"
+      }
+    },
+    "tag": "aidedAttackBuff",
+    "description": {
+      "value": "<p>+2 from the warlord's aid another.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

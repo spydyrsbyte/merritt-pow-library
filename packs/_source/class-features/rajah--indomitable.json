@@ -1,0 +1,44 @@
+{
+  "_id": "C2I7Pj8mHhl7OYjh",
+  "_key": "!items!C2I7Pj8mHhl7OYjh",
+  "name": "Indomitable",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Zyiy3QcxumEX7dNr",
+  "sort": 611000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 6th level, a rajah's mind is an iron fortress. Whenever she makes a Will save against a mind-affecting effect, she may roll two d20s and take the higher result (even if she isn't aware of the effect in question).</p>"
+    },
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "cZ9rLrDRbLIa16vL": {
+        "target": "will",
+        "text": "Roll twice and take the higher result against mind-affecting effects."
+      }
+    },
+    "tag": "indomitable"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Rajah"
+    }
+  }
+}

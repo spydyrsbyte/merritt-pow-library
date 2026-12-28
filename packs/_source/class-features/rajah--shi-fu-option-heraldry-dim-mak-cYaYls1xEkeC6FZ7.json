@@ -1,0 +1,49 @@
+{
+  "_id": "cYaYls1xEkeC6FZ7",
+  "_key": "!items!cYaYls1xEkeC6FZ7",
+  "name": "Dim Mak",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "IM0bC0f0wr19RIwJ",
+  "sort": 6012000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "dimMak",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The Shi Fu gains the Stunning Fist class feature of an Unchained Monk. Optionally, the Shi Fu can learn another similar ability that could be gained by a monk instead of Stunning Fist (e.g. Death’s Fist, Elemental Strike or Punishing Kick, gaining the same benefits as a monk).</p>"
+    },
+    "tags": [
+      "Heraldry"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.archetypes.Item.IwjDo2vb0N44IHWh"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

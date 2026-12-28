@@ -1,0 +1,90 @@
+{
+  "_id": "o8YJTBiHi2QqKz8Q",
+  "_key": "!items!o8YJTBiHi2QqKz8Q",
+  "name": "Scatter",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "OZ69GPcKdT6rnoDF",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "roaring-mouse",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Roaring Mouse (Boost)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> 2 Roaring Mouse maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Close (25 ft. + 5ft./2 levels)</p>\n<p><strong>Target</strong> Allies within range</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>With a wink and a nod, your allies activate a secret formation. When you initiate this boost, allies within range may move up to their speed as a free action, even if it isn't their turn. Afer this movement is complete, if an ally affected by this boost is maintaining a Roaring Mouse stance, they may make an attack or initiate a strike with an initiation action of 1 standard action, so long as the attack or strike targets a creature with the Tricked condition. A creature cannot benefit from the effects of this boost more than once per round, regardless of the source.</p>",
+      "summary": "Allies move up to their speed. Roaring Mouse allies may attack tricked foes."
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "28",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "aUB5cRsWXsV66TZC": {
+        "_id": "aUB5cRsWXsV66TZC",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "Allies within range"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Scatter"
+    }
+  }
+}

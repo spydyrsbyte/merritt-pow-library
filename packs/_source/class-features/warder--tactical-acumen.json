@@ -1,0 +1,52 @@
+{
+  "_id": "jNSYUOdPs8wMjCvR",
+  "_key": "!items!jNSYUOdPs8wMjCvR",
+  "name": "Tactical Acumen",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "RxdDO0s67G2kHPu4",
+  "sort": 407000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 4th level, the combat training that the warder has received hones her reflexes. Through her knowledge of tactics, training manuals, and lessons in the histories of war, her wits aid her when her agility may be impaired by her heavy armor. The warder may add her warder initiation modifier to her Reflex saves and to her initiative in place of her Dexterity modifier (using the higher of the two bonuses).</p>"
+    },
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "OA65udJL": {
+        "_id": "OA65udJL",
+        "formula": "max(0, @abilities.int.mod - @abilities.dex.mod)",
+        "target": "ref",
+        "type": "untyped"
+      },
+      "sG0rtlak": {
+        "_id": "sG0rtlak",
+        "formula": "max(0, @abilities.int.mod - @abilities.dex.mod)",
+        "target": "init",
+        "type": "untyped"
+      }
+    },
+    "tag": "tacticalAcumen"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Warder"
+    }
+  }
+}

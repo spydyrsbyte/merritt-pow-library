@@ -1,0 +1,44 @@
+{
+  "_id": "DxG7d8ZhIwzBN1q8",
+  "_key": "!items!DxG7d8ZhIwzBN1q8",
+  "name": "Courtly Skill (Sense Motive)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "cEoaeS15ykH0fPvp",
+  "sort": 6052000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "U6HG4G35": {
+        "_id": "U6HG4G35",
+        "formula": "ifelse(gte(@class.unlevel, 12), 3, 2)",
+        "target": "skill.senseMotive",
+        "type": "untyped"
+      }
+    },
+    "tag": "courtlySkillSenseMotive",
+    "description": {
+      "value": "<p>Bonus on Sense Motive checks from Warrior of the Court.</p>"
+    },
+    "tags": [
+      "Warrior of the Court"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

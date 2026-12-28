@@ -1,0 +1,39 @@
+{
+  "_id": "9VkPofCCBa0BbTx4",
+  "_key": "!items!9VkPofCCBa0BbTx4",
+  "name": "Dark Claim (Rosethorn Princess)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FZGr2gWUuIXg6C8s",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "darkClaim",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The range at which a rosethorn princess may Claim a creature is always 60 feet + 5 feet per harbinger level if it would otherwise be shorter, including with feats such as Grasp of Darkness. The rosethorn princess loses the ability to make attacks of opportunity against a Claimed creature using the withdraw action to leave a square she threatens.</p><p><em>This modifies dark claim.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

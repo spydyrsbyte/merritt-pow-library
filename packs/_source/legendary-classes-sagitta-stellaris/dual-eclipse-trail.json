@@ -1,0 +1,127 @@
+{
+  "_id": "vAvkZwCfSF63yD2s",
+  "_key": "!items!vAvkZwCfSF63yD2s",
+  "name": "Dual Eclipse Trail",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "YDJlZSE7HncZnmpV",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "sagitta-stellaris",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [
+      "Rain",
+      "Trail"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sagitta Stellaris (Strike) [Rain, Trail]</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Sagitta Stellaris maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action, or [Rain]</p>\n<p><strong>Range</strong> Ranged attack, [Trail] 90 ft.</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>Your attack blurs the boundaries of seen and unseen by manipulating both light and shadow. Make a 90-foot-trail ranged attack. If it hits, it deals weapon damage as normal plus an additional 4d6 points of damage, and the creature hit is affected as if they entered the trail. Whenever an ally moves into a space in the trail for the first time, they become invisible (as the spell invisibility) until they take an action that would break the spell or the trail expires. When an enemy enters the trail, they must make a will save (DC 15 + your initiation modifier) or be blinded for 1 round. If an enemy has additional types of sight (blindsight, touchsight, truesight, etc), they make the save with a +3 resistance bonus, but on failure lose all types of sight for the duration.</p>",
+      "summary": "Trail grants allies invisibility or robs enemies of sight."
+    },
+    "sources": [
+      {
+        "title": "Legendary Classes: Sagitta Stellaris",
+        "pages": "11-12",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "strike": {
+      "weapon": "ranged",
+      "attackBonus": "",
+      "damage": "4d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "negates blinded"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "1sC1OAmG": {
+        "name": "Blinded, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Blinded (Dual Eclipse Trail)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "blind"
+            ]
+          },
+          "flags": {}
+        }
+      },
+      "CsN2AVW3": {
+        "name": "Invisible, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Invisible (Dual Eclipse Trail)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "invisible"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "Vhb5bFMC": {
+        "text": "Trail 90 ft.: allies become invisible.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Dual_Eclipse_Trail"
+    }
+  }
+}

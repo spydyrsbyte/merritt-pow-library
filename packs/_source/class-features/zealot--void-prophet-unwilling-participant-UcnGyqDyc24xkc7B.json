@@ -1,0 +1,38 @@
+{
+  "_id": "UcnGyqDyc24xkc7B",
+  "_key": "!items!UcnGyqDyc24xkc7B",
+  "name": "Unwilling Participant",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Ycpy5Uh4mFORBh5V",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "unwillingParticipant",
+    "description": {
+      "value": "<p>At 1st level, a void prophet gains Unwilling Participant as a bonus feat. The save DC to resist being added to the void prophet's collective is equal to 10 + 1/2 the void prophet's initiator level + the void prophet's initiation modifier.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

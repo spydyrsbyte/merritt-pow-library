@@ -1,0 +1,26 @@
+{
+  "_id": "6PcxBjIz7mdpi1dC",
+  "_key": "!items!6PcxBjIz7mdpi1dC",
+  "name": "Echoed Maneuver",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "0QoyAFa4DkfkzCm7",
+  "sort": 6026000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "minute",
+      "value": "1",
+      "end": "initiative"
+    },
+    "tag": "echoedManeuverBuff",
+    "description": {
+      "value": "<p>A maneuver granted by a zealot can be initiated once.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

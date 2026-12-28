@@ -1,0 +1,33 @@
+{
+  "_id": "x5F0Es6imGkaccQA",
+  "_key": "!items!x5F0Es6imGkaccQA",
+  "name": "Shihan",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "IM0bC0f0wr19RIwJ",
+  "sort": 6017000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "shihan",
+    "description": {
+      "value": "<p>At 10th level, the Shi Fu becomes an exemplar in both body and spirit, becoming immune to fear effects and gaining a number of additional points of essence equal to the normal essence capacity of their veils(i.e. essence capacity due to hit dice and the improved essence capacity class feature). The Shi Fu also gains the ability to invest essence into an entitled ally. An invested ally gains an insight bonus to all saving throws equal to the essence invested. The Shi Fu gains this bonus as well if they are within Close range of the invested ally. The Shi Fu can invest multiple entitled allies using this ability, though they must invest essence in each ally individually. Additionally, the Shi Fu gains the full Leadership feat. If the Leadership feat is not being used , they instead gain a bonus heraldry of their choice.</p><p><em>This replaces the rajah’s regality class feature.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

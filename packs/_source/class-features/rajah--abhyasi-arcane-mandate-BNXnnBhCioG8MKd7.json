@@ -1,0 +1,34 @@
+{
+  "_id": "BNXnnBhCioG8MKd7",
+  "_key": "!items!BNXnnBhCioG8MKd7",
+  "name": "Arcane Mandate",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "wdDSsSQFB9vEaCYz",
+  "sort": 6007000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "arcaneMandate",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>When the abhyasi uses their royal mandate ability, instead of swapping a single readied maneuver, the abhyasi suffuses their ally with arcane power, granting them a +1 bonus to weapon damage rolls and treating their weapon attacks as magical until the end of the abhyasi's next turn. This bonus increases by an additional +1 at 3rd level, and every 3 levels thereafter.</p><p><em>This modifies the rajah's royal mandate class feature.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,43 @@
+{
+  "_id": "S0DXH8Vz2mnNXbKE",
+  "_key": "!items!S0DXH8Vz2mnNXbKE",
+  "name": "Alien Form (Aberration)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "X96OD09ELoWLiaVp",
+  "sort": 6046001,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "description": {
+      "value": "<p>The parasite is treated as the aberration type instead of its original type whenever that would be beneficial.</p>"
+    },
+    "tag": "alienFormAberration",
+    "tags": [
+      "Alien Form"
+    ],
+    "contextNotes": {
+      "Xu5yAMXYY6DytB1Q": {
+        "target": "effect",
+        "text": "Treated as the aberration type whenever beneficial (Alien Form)."
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

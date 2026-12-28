@@ -1,0 +1,102 @@
+{
+  "_id": "HEMHnBzGF5YniW3C",
+  "_key": "!items!HEMHnBzGF5YniW3C",
+  "name": "Shield-Breaking Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "mHv9O2b6nkbBb5Fk",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "primal-fury",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Primal Fury (Strike)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Primal Fury maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>By removing the protection of his prey, the disciple of Primal Fury shreds leather and metal equally as a great cat's claws would tear animal hide. The initiator makes an attack against a foe and if successful, inflicts damage as normal to the target and inflicts the broken condition on a target piece or suit armor or shield and imposes a -4 penalty to their armor or shield bonus (not to exceed the total armor or shield bonus) until the item is repaired. If the item is magical, this maneuver is resolved as a normal sunder attempt as a free action as part of the strike (which does not provoke attacks of opportunity) and the initiator gains a +2 bonus to his CMB check for this attempt.</p>",
+      "summary": "Make a melee attack against a target, and in lieu of damage inflict the broken condition on their armor or shield and subtract 4 from their armor or shield bonus to AC (not to exceed the total armor or shield bonus) until it is repaired."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "81",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "WtE21QQn": {
+        "name": "Broken armor or shield",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Broken armor or shield",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "changes": {
+              "2Ok3fEg2": {
+                "_id": "2Ok3fEg2",
+                "formula": "-4",
+                "target": "ac",
+                "type": "untyped"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "nouCDgkA": {
+        "text": "Magic item: free sunder [[1d20+@attributes.cmb.total+2]].",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Shield-Breaking_Strike"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "dNGyTI4wHXx1r2KP",
+  "_key": "!items!dNGyTI4wHXx1r2KP",
+  "name": "Agony's Embrace",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5136000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p>The morale bonus to Strength grows after a critical hit.</p>"
+    },
+    "duration": {
+      "units": "round",
+      "value": "6",
+      "end": "initiative"
+    },
+    "changes": {
+      "gHLPf5SG": {
+        "_id": "gHLPf5SG",
+        "formula": "2 + 2 * gte(@item.level, 16) + 2 * gte(@item.level, 20)",
+        "target": "str",
+        "type": "morale"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

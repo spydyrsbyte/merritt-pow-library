@@ -1,0 +1,57 @@
+{
+  "_id": "s1VBoyiVDEC8p2RL",
+  "_key": "!items!s1VBoyiVDEC8p2RL",
+  "name": "Prana Mudra",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "skwjGjte07kPw7SH",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ],
+    "actions": {
+      "YCLth9OmGR7GckwA": {
+        "_id": "YCLth9OmGR7GckwA",
+        "name": "Prana Mudra",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "1"
+        }
+      }
+    },
+    "uses": {
+      "per": "combat",
+      "value": 3,
+      "maxFormula": "3 + floor((@class.unlevel - 1) / 3)"
+    },
+    "tag": "pranaMudra",
+    "description": {
+      "value": "<p>A dao healer may utilize complex sutra formulas and hand seals to forcibly infuse their power into others to bolster their internal energies. At 1st level, a dao healer gains the ability to perform a prana mudra as a swift action. When she does, she can move up to her speed, so long as she ends her movement adjacent to an ally. The dao healer may roll their qigong dice and add their initiation modifier, healing that ally for a number of hit points equal to twice the total rolled. This increases to three times at 7th level and four times 14th level. In addition, she can apply the effects of one of their known medic's expertises to the affected ally, if applicable. The dao healer can also perform a prana mudra on themself; and need not move when doing so. A dao healer can use this ability three times per encounter at 1st level, plus one additional time per encounter at 4th level and every three levels thereafter.</p><p>Alternatively, the dao healer can take a full round action and two uses of their prana mudra to aid multiple allies at once. If they do so, they can move up to twice her speed; this movement ignores difficult terrain and does not provoke attacks of opportunity. Any ally that the dao healer is adjacent to at any point during this movement is healed for the dao healer's prana mudra amount. In addition, the dao healer can apply the normal number of medic's expertises for a dao healer of her level to each healed ally. Each ally can only benefit from the full-round use of prana mudra's healing once per use of the ability.</p><p><em>This ability replaces, but qualifies as triage, for the purpose of feats and abilities</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

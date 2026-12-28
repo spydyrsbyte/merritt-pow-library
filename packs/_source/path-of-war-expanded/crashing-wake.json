@@ -1,0 +1,75 @@
+{
+  "_id": "lu4R25UJ9JJ4w6ka",
+  "_key": "!items!lu4R25UJ9JJ4w6ka",
+  "name": "Crashing Wake",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "KWjzt4OBa1xazN1X",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "mithral-current",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Mithral Current (Strike)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Mithral Current maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> Adjacent opponents (see text)</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>You rush across the battlefield, striking all foes in your path. When you initiate this maneuver, you can move up to 30 feet as a free action, provoking attacks of opportunity as normal. Make a single attack against each opponent adjacent to you at any point during your movement. If an attack hits, it deals weapon damage as normal, plus an additional 4d6 points of damage.</p>",
+      "summary": "You move up to 30 feet and can attack each opponent adjacent to you at any point in the movement. These attacks deal +4d6 damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "133",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "4d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Crashing_Wake",
+      "attackOptions": {
+        "VrG2BkSu": {
+          "any": true,
+          "label": "Further opponents along the path",
+          "amount": "10",
+          "attacks": "@amount"
+        }
+      }
+    }
+  }
+}

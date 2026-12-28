@@ -1,0 +1,184 @@
+{
+  "_id": "sei5FIof5BMCWstC",
+  "_key": "!items!sei5FIof5BMCWstC",
+  "name": "Variable Flux",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "LQ3e0BGYAyYJO70w",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "elemental-flux",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Elemental Flux (Strike)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee or ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>Filling your weapon with the power of the elements, you lash out with barely-contained eldritch power. Make an attack. If it hits, it deals weapon damage as normal plus one of the following effects, based on your active element:</p>\n<ul><li><strong>Air:</strong> If the target is wearing metal armor, wielding a metal shield, or wielding a weapon mostly composed of metal, you gain a +4 bonus on your attack roll.</li><li><strong>Earth:</strong> If your attack hits, the target must succeed at a Will save or become sickened for one round.</li><li><strong>Fire:</strong> If your attack hits, the target must succeed at a Reflex save or catch on fire for 1d4 rounds.</li><li><strong>Water:</strong> If your attack hits, the target must succeed at a Fortitude save or become fatigued for one round.</li></ul>\n<p>Saving throws against this strike are DC 11 + your initiation modifier.</p>",
+      "summary": "Your attack has an additional effect based on your active element."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "115-116",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "ju84PfDx": {
+        "name": "Sickened, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Sickened (Variable Flux)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "sickened"
+            ]
+          },
+          "flags": {}
+        }
+      },
+      "z45rpSgh": {
+        "name": "Burning, 1d4 rounds",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Burning (Variable Flux)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1d4",
+              "end": "initiative"
+            },
+            "conditions": [
+              "burning"
+            ]
+          },
+          "flags": {}
+        }
+      },
+      "ueBIq0F7": {
+        "name": "Fatigued, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Fatigued (Variable Flux)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "fatigued"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Variable_Flux",
+      "attackOptions": {
+        "olDrBDSp": {
+          "any": true,
+          "label": "Target wears or wields metal",
+          "attack": "4",
+          "element": "air"
+        },
+        "8HxqfmWZ": {
+          "always": true,
+          "any": true,
+          "label": "Earth",
+          "element": "earth",
+          "save": {
+            "type": "will",
+            "dc": "10+1+@initiation",
+            "description": "negates sickened for 1 round"
+          }
+        },
+        "DdVOuUKo": {
+          "always": true,
+          "any": true,
+          "label": "Fire",
+          "element": "fire",
+          "save": {
+            "type": "ref",
+            "dc": "10+1+@initiation",
+            "description": "negates burning for 1d4 rounds"
+          }
+        },
+        "RZZHRJ8D": {
+          "always": true,
+          "any": true,
+          "label": "Water",
+          "element": "water",
+          "save": {
+            "type": "fort",
+            "dc": "10+1+@initiation",
+            "description": "negates fatigued for 1 round"
+          }
+        }
+      }
+    }
+  }
+}

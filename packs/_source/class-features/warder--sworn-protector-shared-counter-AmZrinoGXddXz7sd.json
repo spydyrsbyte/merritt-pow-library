@@ -1,0 +1,53 @@
+{
+  "_id": "AmZrinoGXddXz7sd",
+  "_key": "!items!AmZrinoGXddXz7sd",
+  "name": "Shared Counter",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "51mEQrkGmRxswr26",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "UAbAxXFmkrOpjtTA": {
+        "_id": "UAbAxXFmkrOpjtTA",
+        "name": "Shared Counter",
+        "sort": 0,
+        "activation": {
+          "type": "immediate"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "tag": "sharedCounter",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 3rd level, the warder's ability to protect those around him expands to allow him to use readied counters with a range of personal to protect another as long as he is adjacent to their position. If the counter is unsuccessful, then the protected ally must rely on their own defenses. He may use this with no daily limit, but only as often as he has an immediate action to initiate a counter. Additionally, in the defense of a ward she may use her defensive intercept ability as part of the same immediate action to use a shared counter. This ability functions with the Extended Defense class feature.</p><p><em>This replaces the bonus feat gained at 3rd level.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,56 @@
+{
+  "_id": "IWZjOfBZlJp0j3uf",
+  "_key": "!items!IWZjOfBZlJp0j3uf",
+  "name": "Juggernaut, Greater",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "StYFnC7d359oHJjh",
+  "sort": 3008000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "class": "epilektoi",
+    "tags": [
+      "Implacability"
+    ],
+    "description": {
+      "value": "<p><strong>Prerequisites:</strong> Juggernaut, epilektoi level 14th</p>\n<p><strong>Benefit:</strong> The epilektoi becomes immune to conditions which would prevent them from acting as they wish, including, but not limited to, daze, stun, nausea, stagger, paralysis, charms, compulsions, and confusion (but not the dead condition).</p>"
+    },
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "4-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "ci": [
+      "daze",
+      "stun",
+      "paralyze",
+      "confuse",
+      "nauseated",
+      "staggered"
+    ],
+    "contextNotes": {
+      "i2dAbm2LsuoQ4zOW": {
+        "target": "allSavingThrows",
+        "text": "Immune to charms, compulsions and other conditions which would prevent acting as they wish."
+      }
+    },
+    "tag": "juggernautGreater"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Epilektoi_Implacability"
+    }
+  }
+}

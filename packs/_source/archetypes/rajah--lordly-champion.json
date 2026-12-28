@@ -1,0 +1,222 @@
+{
+  "_id": "jRyANmswpBcSYiUa",
+  "_key": "!items!jRyANmswpBcSYiUa",
+  "name": "Lordly Champion",
+  "type": "merritt-qol.archetype",
+  "img": "icons/sundries/books/book-worn-brown-grey.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": {
+      "value": "<p>These noble heroes and villains channel their martial and magical abilities through their loyal vassals, able to directly guide their allies to victory even from afar</p><p>Hit Die: The lordly champion uses a d8 as their hit die from their rajah levels.</p><p>This modifies the rajah's hit die.</p><p>Base Attack Bonus: The lordly champion's base attack bonus from rajah levels is equal to 3/4 their class level (the same as a rogue of equal level).</p><p>This modifies the rajah's base attack bonus.</p><p>Proficiencies: Lordly champions are proficient with simple weapons, as well as light armor and bucklers. In addition, if this is this character's first level in any class, they may select a martial tradition of their choice.</p><p>This modifies the rajah's armor and weapon proficiencies.</p><p>Casting: A lordly champion may combine spheres and talents to create magical effects. A lordly champion is considered a Mid-Caster. (Note: all casters may select a casting tradition the first time they gain the casting class feature.)</p><p>This replaces the rajah's maneuvers, maneuvers readied, stances known, veilweaving, and empowered titles class features.</p><p>Spell Pool: A lordly champion gains a small reservoir of energy they can call on to create truly wondrous effects, called a spell pool. This pool contains a number of spell points equal to their class level + her casting ability modifier (minimum 1). This pool replenishes once per day after roughly 8 hours of rest.</p><p>Blended Training: A lordly champion gains a combat or magic talent every time they gain a level. Lordly champions use their casting ability modifier as their practitioner modifier.</p><p>Lordly Might: Whenever one of the lordly champion's class features would refer to their initiation modifier, they use their Charisma modifier in its place.</p><p>Lord's Vassals (Su): At 1st level, the lordly champion gains the ability to designate creatures as their vassals, allowing them to channel the powers of both their magic and their might through them. As a full-round action the lordly champion can designate a number of their allies up to their Charisma modifier (minimum 1) within Close range (25 feet + 5 feet per 2 class levels) of them as their vassals. These creatures remain the lordly champions' vassals until the lordly champion uses this ability again, or they choose to revoke a creature's vassalage as a free action (even if it isn't their turn). The lordly champion must be able to perceive their ally to make them a vassal. The lordly champion can always detect the direction and distance of their vassals as long as they are on the same plane as the lordly champion, and the lordly champion can detect whether their vassals are wounded (below maximum hit points, or suffering any nonlethal damage), and if they are in a particularly dangerous or stressful situation (such as combat or a stressful social situation).</p><p>The lordly champion gains the ability to act directly through their vassals. Whenever the lordly champion uses a magic sphere effect, uses a combat sphere effect, uses a combat maneuver as a standard action, or takes an attack action, they can treat themselves as if they were in the space of one of their vassals within Close range of them when determining all of the effects, targets, range, and line of effect of that attack or combat or magic sphere effect. They still use their own senses, and location when determining line of sight and concealment, and use their own statistics and equipment when using this ability. Whenever the lordly champion uses an ability through one of their vassals, they can choose to treat themselves as if they were in that vassal's space instead of their own for the purposes of making and threatening attacks of opportunity as well. Any attack of opportunity made while using this ability is treated as being made using this ability for the purposes of other lordly champion class features. Abilities used through their vassal do not provoke attacks of opportunity.</p><p>If an ability used through a vassal would allow the lordly champion to move, they may instead allow their vassal to move in their place or they may move themselves (their own movement is based on their current location, not their vassals). If their vassal moves using this ability, that movement provokes attacks of opportunity if it would normally for the lordly champion.</p><p>Whenever the lordly champion uses an ability through their vassal the lordly champion appears as a translucent image of themselves floating above and behind their vassal that shares that vassal's space. The image is considered to be in each space of the vassal's space, even if the lordly champion is normally smaller or larger than their vassal. This image persists until the beginning of the lordly champion's next turn, and can be attacked and affected by abilities as if it were the lordly champion themselves. This image shares all of the lordly champion's defenses and gets a deflection bonus to its AC equal to the lordly champion's Charisma modifier. This stacks with other sources of deflection AC. If it is dealt damage the lordly champion suffers half the damage the image would suffer (rounded down minimum 1, after any reduction from damage reduction, resistances, hardness, or other abilities). If the lordly practitioner uses multiple abilities through multiple allies in a single turn, an image appears with each such ally. The lordly practitioner and their images are considered a single creature; an effect that targets multiple creatures can only target one of them, and if the lordly champion and any of their images are affected by the same area of effect ability or effect they are only affected once.</p><p>The exact appearance of this projection differs for each lordly champion, but is immediately recognizable as the lordly champion's current appearance (including any disguises or transformative magic). One lordly champion's image may appear as if forged of gleaming gold, whereas another's may appear to be formed of black smoke, as two examples.</p><p>If one of the lordly champion's class features would function using their vassalage class feature, it instead functions using this class feature instead.</p><p>This replaces the rajah's vassalage class feature.</p><p>Lord's Mandate (Su): At 1st level, the lordly champion can command one of their vassals with a mandate, allowing them to act at the lordly champion's command. As a standard action, the lordly champion can issue one of the following commands to one of their vassals within Close range of them. The vassal can take the chosen command as a free action, even if it isn't their turn. If they choose to, the lordly champion regains their martial focus.</p><ul><li>Aid: The vassal can use the aid another action on another creature, or the lordly champion can use aid another to assist their vassal.</li><li>Attack: The vassal makes a melee or ranged weapon attack.</li><li>Bolster: The vassal gains a +4 dodge bonus to their AC until the beginning of their next turn. This counts as the total defense action for the purposes of feats or abilities that would modify it, but it doesn't restrict the vassal from taking attacks of opportunity.</li><li>Move: The vassal moves up to their speed, provoking attacks of opportunity as normal.</li></ul><p>This replaces the rajah's royal mandate class feature.</p><p>Lord's Crossroads: For a lordly champion, the crown of the moon queen ability instead has the following effects:</p><ul><li>Crown of the Moon Queen: Once per round, whenever one of the lordly champion's vassals within Close range of them is targeted by an attack the lordly champion may expend their martial focus to retaliate against the attacker with a pulse of retributive akasha. The lordly champion can choose to use this ability after the results of the attack are revealed, but before damage is dealt. The attacker must make a Reflex save (DC 10 + 1/2 the lordly champion's level + their Charisma). If they fail, their attack misses and the attacker takes 1d6+1 points of damage per odd-numbered class level. This damage is from a pulse of akashic power that bypasses damage reduction, resistances, and hardness.</li></ul><p>Lord's Presence: At 10th level, the lordly champion's presence and wisdom can be felt by their vassal's at even greater ranges. Each of the lordly champion's class features that affect their vassals within Close range can now affect vassals within Medium range. At 15th level, this improves to Long range. At 20th level, this range becomes unlimited as long as the lordly champion and their vassal are on the same plane.</p><p>Additionally, whenever the lordly champion uses their lord's vassal ability to use a sphere effect or make an attack through one of their vassals, they can choose to perceive through both their own body and that vassal's space until the beginning of their next turn. Doing so can be quite disorienting however, and imposes a -5 penalty on Perception checks. If you choose to use this effect on multiple vassals in a single turn, this penalty worsens by -5 for each beyond the first.</p><p>As a standard action, they can concentrate on their bond to one of their vassals to instead treat themselves as in their vassal's space for determining their own senses. This creates a projection of the lordly champion alongside their vassal, as normal when interacting with a vassal using their lord's vassal class feature. The lordly champion can speak, hear and see as if they were in that vassal's space for as long as they concentrate. They can always choose to spend 1 spell point as a free action to allow this effect to persist for up to 1 minute per class level without concentration. When using this ability they can choose to retain the ability to see and hear through their own body as well, but doing so imposes a -5 penalty on Perception checks. The lordly champion may only use this ability on one vassal at a time. If they use this ability on a second vassal, or choose to share a different vassals perception as part of using their lord's vassal class feature, this effect immediately ends.</p><p>This replaces the rajah's regality class feature.</p><p>Lordly Immortal (Su): At 20th level, the lordly champion's reign becomes immortalized. This functions as the rajah's earthbound immortal class feature, save that they do not treat their veils and class features as if they were invested with additional essence.</p><p>Instead, the lordly champion may have twice the number of active vassals at any time, and may make one of their allies a vassal at any range as long as that vassal is on the same plane as the lordly champion, and the lordly champion has met that creature once before.</p><p>Additionally, any creature who was once one of the lordly champion's vassals but currently isn't can request the lordly champion's aid as a free action, even if it isn't their turn. This alerts the lordly champion to that specific creature's request for aid but provides no additional information, allowing the lordly champion to choose whether they wish to make that creature a vassal. If the lordly champion is sleeping they can choose to wake upon receiving this alert if they wish.</p><p>This modifies the rajah's earthbound immortal class feature.</p><h4>Lordly Champion Heraldries</h4><p>Permanent Vassal (Su)</p><h4>Prerequisites: Lordly Champion archetype</h4><p>The lordly champion may dedicate a willing creature as their permanent vassal. That creature is treated as the lordly champion's vassal at all times and does not count against the lordly champion's limits on the number of vassals they can have at any time. If the lordly champion has the divine mandate class feature, their permanent vassal also gains the benefits of that class feature and does not count against the maximum number of creatures that may be affected by it.</p><p>Special: This heraldry can be selected multiple times, allowing an additional permanent vassal for each time it is selected.</p>"
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "class": "rajah",
+    "classSource": {
+      "uuid": "Compendium.merritt-pow-library.classes.Item.XRxYpO4bFAkl8txA",
+      "name": "Rajah"
+    },
+    "features": [
+      {
+        "id": "kCtOmnKMiHo3QvUY",
+        "level": 1,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.Gw99UbqCd1ALW82r",
+          "name": "Maneuvers (Rajah)",
+          "level": 1
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.61TODy7JM9tRexvQ",
+          "name": "Casting"
+        }
+      },
+      {
+        "id": "rwxM1EuHfB5qsLt2",
+        "level": 1,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.MsTM4CSjatXY6hI4",
+          "name": "Maneuvers Readied (Rajah)",
+          "level": 1
+        },
+        "gained": {
+          "uuid": "",
+          "name": ""
+        }
+      },
+      {
+        "id": "OCFPF2R5sRWNLz7S",
+        "level": 1,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.TpSblWIWZWS0Q0mi",
+          "name": "Stances Known (Rajah)",
+          "level": 1
+        },
+        "gained": {
+          "uuid": "",
+          "name": ""
+        }
+      },
+      {
+        "id": "SRzBYZiiYIp7QHG1",
+        "level": 1,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.kU2BD5VofVriBOfx",
+          "name": "Veilweaving (Rajah)",
+          "level": 1
+        },
+        "gained": {
+          "uuid": "",
+          "name": ""
+        }
+      },
+      {
+        "id": "pjlzOZXbdUQvRpfK",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.rrG8NUWRmijdwoF5",
+          "name": "Spell Pool"
+        }
+      },
+      {
+        "id": "UMHraNsXQpuIxuBi",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.UwnslXn3GXLZCgRR",
+          "name": "Blended Training"
+        }
+      },
+      {
+        "id": "s8RLCIKeRUIMlPAD",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.EkRcqBZafUXwDSNm",
+          "name": "Lordly Might"
+        }
+      },
+      {
+        "id": "6m5BOFzmJjsIiJ6W",
+        "level": 1,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.wCCZsNTEXWyDTO3s",
+          "name": "Vassalage",
+          "level": 1
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.nz5gYGtjbkLrocLD",
+          "name": "Lord's Vassals"
+        }
+      },
+      {
+        "id": "4Dj6LQPgGcndEHhe",
+        "level": 1,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.cWDcY0j5VxKb4xAX",
+          "name": "Royal Mandate",
+          "level": 1
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.oFR9lPr3Z1ewRJqu",
+          "name": "Lord's Mandate"
+        }
+      },
+      {
+        "id": "McoE0PLxvFElIM6s",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.1xWoe2E5L4RFbCFA",
+          "name": "Lord's Crossroads"
+        }
+      },
+      {
+        "id": "vngbuGiNlipPIyeY",
+        "level": 4,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.4sxuheFVVosv38Uo",
+          "name": "Empowered Titles",
+          "level": 4
+        },
+        "gained": {
+          "uuid": "",
+          "name": ""
+        }
+      },
+      {
+        "id": "cgPhOlCVj8sFuaPL",
+        "level": 10,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.PxUzckoLKSFSWJ2e",
+          "name": "Regality",
+          "level": 10
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.aiRUGl6SEyDalBPo",
+          "name": "Lord's Presence"
+        }
+      },
+      {
+        "id": "sKDljKFXWIHVJyfF",
+        "level": 20,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.5bKEvori5XR0clT2",
+          "name": "Lordly Immortal"
+        }
+      }
+    ],
+    "statistics": {
+      "hd": 8,
+      "bab": "med",
+      "removed": {
+        "classSkills": [],
+        "weaponProf": [
+          "martial"
+        ],
+        "armorProf": [
+          "shl"
+        ]
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "sourcebook": "merritt-pow.divergent-paths-rajah",
+      "initiator": {
+        "lost": true
+      }
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "_id": "j1DOONlyJGJbtzRH",
+  "_key": "!items!j1DOONlyJGJbtzRH",
+  "name": "Arcane Shield",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "LQ3e0BGYAyYJO70w",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "elemental-flux",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [
+      "Force"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Elemental Flux (Counter) [Force]</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>You rely on your unique insight into eldritch powers to create a shield of energy that protects you from an attack. You can initiate this counter in response to a melee or ranged attack (including touch or ranged touch spell attacks) being made against you. Make a Spellcraft check, using your opponent's attack roll as the DC. If you succeed, the attack is negated. This is a force effect, and may be used to block incorporeal attacks.</p>\n<p><strong>Animus augmentation:</strong> You may spend one point of animus to have the force shield crumble slowly after the attack rather than vanishing instantly, granting you a +2 shield bonus to your AC until the start of your next turn.</p>",
+      "summary": "You make a Spellcraft check to generate a small shield of force to defend against an attack."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "116",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "1",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "wpyN8wNVUh5WmesX": {
+        "_id": "wpyN8wNVUh5WmesX",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "spellcraft",
+      "bonus": ""
+    },
+    "effects": {
+      "ub6GcPiD": {
+        "name": "One animus: +2 shield",
+        "to": "self",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "One animus: +2 shield",
+          "img": "icons/skills/melee/shield-block-gray-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "turnStart"
+            },
+            "changes": {
+              "MGBQGhvV": {
+                "_id": "MGBQGhvV",
+                "formula": "2",
+                "target": "sac",
+                "type": "base"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Arcane_Shield"
+    }
+  }
+}

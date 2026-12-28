@@ -1,0 +1,69 @@
+{
+  "_id": "Ux4C5HT0Umo1SXAn",
+  "_key": "!items!Ux4C5HT0Umo1SXAn",
+  "name": "Music of the Spheres",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "YDJlZSE7HncZnmpV",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "sagitta-stellaris",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [
+      "Rain"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sagitta Stellaris (Strike) [Rain]</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> One Sagitta Stellaris maneuver</p>\n<p><strong>Initiation Action</strong> 1 standard action, or [Rain]</p>\n<p><strong>Range</strong> Ranged attack</p>\n<p><strong>Target</strong> One creature, and allies in 100 ft.</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>Your attack empowers your allies with cosmic alacrity. Make a ranged attack. If it hits, it deals weapon damage as normal plus an additional 6d6 points of damage, then all allies within 100 feet of the struck target may immediately move any amount of distance, using any mix of their movement modes (such as climbing, jumping or flight) without provoking attacks of opportunity. However, each ally must maintain the same distance to the target at all times during this movement. An ally engaged in melee with the target may treat their original space as still occupied by themselves for the purposes of flanking the target until the end of their next turn. This can allow an ally to flank with themselves.</p>\n<p>Any ally's movement cannot exceed one lap around the target, and they cannot willingly double back on their previous path during it.</p>",
+      "summary": "Allies can freely reposition themselves in orbits around the target struck."
+    },
+    "sources": [
+      {
+        "title": "Legendary Classes: Sagitta Stellaris",
+        "pages": "10",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "strike": {
+      "weapon": "ranged",
+      "attackBonus": "",
+      "damage": "6d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Music_of_the_Spheres"
+    }
+  }
+}

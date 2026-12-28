@@ -1,0 +1,134 @@
+{
+  "_id": "v3QiUJyYPphE9f6e",
+  "_key": "!items!v3QiUJyYPphE9f6e",
+  "name": "Angel of Mercy",
+  "type": "merritt-qol.archetype",
+  "img": "icons/sundries/books/book-worn-brown-grey.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": {
+      "value": "<p>The angel of mercy strides across the battlefield, dispensing both the healing light of the gods and their swift and terrible vengeance.</p><p>Maneuvers: An angel of mercy loses access to the Broken Blade discipline and adds Silver Crane to her list of available disciplines. She otherwise learns, readies, and initiates maneuvers as a standard medic.</p><p>This ability alters maneuvers.</p><p>Angelic Fortitude (Ex): Starting at 1st level, the angel of mercy is blessed with some of the inherent fortitude of the Angels from which she draws her power. She gains resistance to acid 5 and cold 5. At 8th level she also gains resistance to fire 5 and electricity 5.</p><p>This ability replaces one of her medic's expertises gained at 1st level.</p><p>Aura of Protection (Su): Starting at 6th level, allies within 20 feet of an angel of mercy gain the benefits of a protection from evil spell (the caster level for this effect is equal to the medic's initiator level) for as long as they remain within 20 feet of the angel of mercy.</p><p>This ability replaces the medic's expertise gained at 6th level.</p><p>Bolstering Strikes (Su): At 10th level, whenever the angel of mercy initiates a strike that heals damage, all allies within 30 feet gain temporary hit points equal to the medic's initiator level. These temporary hit points do not stack and last for 1 minute or until lost.</p><p>This ability replaces the improved triage gained at 10th level.</p><p>Wings of Mercy (Su): At 12th level, the angel of mercy can grow wings to carry her towards those in need of her aid. Growing or retracting these wings is a free action, and the angel of mercy gains a fly speed equal to her movement speed, with good maneuverability. She can only use these wings to fly for 1 minute per class level, but does not have to use them consecutively. However, she must use them in 1 minute increments.</p><p>This ability replaces the medic's expertise gained at 12th level.</p>"
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Medic",
+        "pages": "2-7",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "class": "medic",
+    "classSource": {
+      "uuid": "Compendium.merritt-pow-library.classes.Item.FCxpQeYaVFzo27NR",
+      "name": "Medic"
+    },
+    "features": [
+      {
+        "id": "fH5bGpkFA9U5LCxF",
+        "level": 1,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.8mVp5XJiYWRFSi2T",
+          "name": "Medic's Expertise",
+          "level": 1,
+          "pick": "06lTbyESlo4DAlcG"
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.wzJ7ZZATeXf7HTQe",
+          "name": "Angelic Fortitude"
+        }
+      },
+      {
+        "id": "P2Fo9Xaf3CBRhBKr",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.DhAged2GbYjXozXg",
+          "name": "Maneuvers (Angel of Mercy)"
+        }
+      },
+      {
+        "id": "6T7aZzZvHh1PWr6y",
+        "level": 5,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.1CRXbkEsHtkHw3a6",
+          "name": "Improved Triage",
+          "level": 5
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.jCe6gs7z78CBKsmm",
+          "name": "Improved Triage (Angel of Mercy)"
+        }
+      },
+      {
+        "id": "CCOdFv86kvcFUIyH",
+        "level": 6,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.8mVp5XJiYWRFSi2T",
+          "name": "Medic's Expertise",
+          "level": 1,
+          "pick": "lCi6uFlgRiZIpNAe"
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.t73kI9ascMqF3yXt",
+          "name": "Aura of Protection"
+        }
+      },
+      {
+        "id": "3tc1koZsouu908mC",
+        "level": 10,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.pnOUJFj8njsyxQiv",
+          "name": "Bolstering Strikes"
+        }
+      },
+      {
+        "id": "p0Hpg9nSTHvB7ACy",
+        "level": 12,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.8mVp5XJiYWRFSi2T",
+          "name": "Medic's Expertise",
+          "level": 1,
+          "pick": "tQalEKeiGYCsEtkF"
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.A3vnkJhy9PcuwI6Q",
+          "name": "Wings of Mercy"
+        }
+      }
+    ],
+    "statistics": {
+      "removed": {
+        "classSkills": [],
+        "weaponProf": [],
+        "armorProf": []
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "initiator": {
+        "disciplines": {
+          "added": [
+            "silver-crane"
+          ],
+          "removed": [
+            "broken-blade"
+          ]
+        }
+      }
+    }
+  }
+}

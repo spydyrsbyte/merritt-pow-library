@@ -1,0 +1,40 @@
+{
+  "_id": "wLT3r4YuiBQb6yqB",
+  "_key": "!items!wLT3r4YuiBQb6yqB",
+  "name": "Greater Qigong",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 4025000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "tag": "greaterQigong",
+    "tags": [
+      "Medic's Expertise"
+    ],
+    "description": {
+      "value": "<p>By increasing the action cost of their prana mudra from a swift action to a move action and spending 2 animus points, you may increase the die size of your qigong die from a d4 to a d6. If you are at least 10th level you may spend 3 animus to increase it from a d4 to a d8. This may be used as part of the Greater Prana Mudra effect gained at 10th level to increase the size of the d4s gained by spending animus, but doing so is incredibly taxing and causes the dao healer to be unable to benefit from this medic expertise again for the remainder of the current combat.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "expertise": "greaterQigong"
+    }
+  }
+}

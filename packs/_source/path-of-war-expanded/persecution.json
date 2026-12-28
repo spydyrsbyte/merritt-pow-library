@@ -1,0 +1,86 @@
+{
+  "_id": "l8PQUKVcHVqghSfg",
+  "_key": "!items!l8PQUKVcHVqghSfg",
+  "name": "Persecution",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "d19tJnpWcrM9RzC3",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "cursed-razor",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Cursed Razor (Strike)</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> One Cursed Razor maneuver</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>This strike amplifies the misfortune already afflicting an enemy, turning their curse into deep wounds. Make a melee attack. If it hits, it deals weapon damage as normal plus an additional 4d6 points of damage, or 8d8 points of damage if the target is Cursed, this strike's additional damage increases to 8d8.</p>",
+      "summary": "Your attack deals +4d6 damage, or +8d8 against a cursed opponent."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "110",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Persecution",
+      "attackOptions": {
+        "vgX8Tc69": {
+          "any": true,
+          "label": "Target not Cursed",
+          "dice": {
+            "count": "4",
+            "size": "6"
+          },
+          "checked": true
+        },
+        "BozRND8v": {
+          "any": true,
+          "label": "Target Cursed",
+          "dice": {
+            "count": "8",
+            "size": "8"
+          }
+        }
+      }
+    }
+  }
+}

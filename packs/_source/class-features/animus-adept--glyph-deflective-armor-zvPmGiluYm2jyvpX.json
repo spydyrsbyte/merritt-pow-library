@@ -1,0 +1,34 @@
+{
+  "_id": "zvPmGiluYm2jyvpX",
+  "_key": "!items!zvPmGiluYm2jyvpX",
+  "name": "Glyph: Deflective Armor",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "7DcpxXI1BsH1NCwk",
+  "sort": 6011000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "changes": {
+      "cjl3b0NX": {
+        "_id": "cjl3b0NX",
+        "formula": "min(5, 2 + floor(@item.level / 6))",
+        "target": "nac",
+        "type": "untyped"
+      }
+    },
+    "tag": "glyphDeflectiveArmor",
+    "description": {
+      "value": "<p>The natural armor bonus increases.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

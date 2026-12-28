@@ -1,0 +1,103 @@
+{
+  "_id": "P1DhRvugjCVidFwa",
+  "_key": "!items!P1DhRvugjCVidFwa",
+  "name": "Breath Bandit",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "Qu0StDAIZmUkOrPW",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "surging-shark",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Surging Shark (Boost)</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> One Surging Shark maneuver</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> 20 feet</p>\n<p><strong>Area</strong> 20 foot diameter burst</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>You draw air from those around you, stealing the vital force for yourself. All foes within the area of this boost must make a Fortitude save (DC 14 + initiation modifier) or they lose and you gain a number of rounds of air equal to twice your initiation modifier. You may distribute these rounds of air to your allies within the area as you see fit. A creature who fails their save against this boost while having no rounds of air left is treated as having failed a Constitution save against drowning or suffocation. Stealing air has no effect on waterbreathing creatures underwater, nor air-breathing creatures above water. This is a supernatural maneuver.</p>\n<p><strong>Call of the Deep:</strong> Instead of stealing rounds of air, you may temporarily steal a water-breathing creature's ability to breathe underwater. They immediately gain a number of rounds of air equal to twice their Constitution modifier. This effect lasts for a number of rounds equal to your initiation modifier. If they run out of air, they begin to drown. If a creature under this effect fails their save against this boost again, you may steal these rounds of air as normal. If you have the ability to use call of the deep effects above water, you may use this to prevent an air-breathing creature from breathing, potentially causing them to suffocate.</p>",
+      "summary": "Steal air from a large group of enemies."
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Moon and Tides",
+        "pages": "8",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "JZ5vkrjo4Lb0U1OZ": {
+        "_id": "JZ5vkrjo4Lb0U1OZ",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "save",
+        "areaTemplate": {
+          "type": "circle",
+          "size": "20",
+          "origin": {
+            "self": true
+          }
+        },
+        "range": {
+          "units": "ft",
+          "value": "20"
+        },
+        "target": {
+          "value": "20 foot diameter burst"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "save": {
+          "type": "fort",
+          "dc": "@initiator.dc",
+          "description": "or loses [[2*@initiator.mod]] rounds of air, which you gain"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Breath_Bandit"
+    }
+  }
+}

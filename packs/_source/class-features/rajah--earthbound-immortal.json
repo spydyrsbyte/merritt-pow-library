@@ -1,0 +1,44 @@
+{
+  "_id": "pTAApbHBBBn913OD",
+  "_key": "!items!pTAApbHBBBn913OD",
+  "name": "Earthbound Immortal",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Zyiy3QcxumEX7dNr",
+  "sort": 2015000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 20th level, the essence that flows through the rajah fills her with immortal power. She no longer takes penalties to her physical ability scores due to aging, and does not die of old age when she normally would. If she is already taking such penalties, they are removed at at this time. When she would die or would be destroyed, her soul instead escapes its mortal limits, becoming for a brief moment a near-infinite source of akasha. During this time, her soul cannot be attacked or targeted by spells or similar effects, and any penalties that she had while she was alive do not carry over. Otherwise, she may continue to move and act normally. After a number of rounds equal to the rajah's initiation modifier have passed, this effect ends, and she passes on as normal for when she is killed or destroyed. Additionally, during this time, each point of essence invested in her receptacles grants twice its usual benefit.</p>\n<p>Every dawn, if she is dead, the rajah may return to life as if provided a <em>true resurrection </em>spell, so long as her body has a clear, unobstructed view of the morning sun.</p>\n<p>Finally, the rajah's veils and class features are always considered to have 1 more point of essence invested into them than they have, even if that would put the amount over her normal maximum.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "TubdvSoT7IPAn0pZ": {
+        "target": "effect",
+        "text": "No physical penalties for aging and no death from old age. On death you act for [[max(1, @abilities.cha.mod)]] more rounds and cannot be attacked or targeted."
+      }
+    },
+    "tag": "earthboundImmortal"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Rajah"
+    }
+  }
+}

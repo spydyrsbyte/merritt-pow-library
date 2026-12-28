@@ -1,0 +1,40 @@
+{
+  "_id": "RrWPsUJfIIYdb2Wv",
+  "_key": "!items!RrWPsUJfIIYdb2Wv",
+  "name": "Battlefield Invocation",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "RoWyA6lRaJ8NpQKR",
+  "sort": 6008000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "changes": {
+      "I0z6ehC2": {
+        "_id": "I0z6ehC2",
+        "formula": "4",
+        "target": "attack",
+        "type": "morale"
+      },
+      "Z8s46tcI": {
+        "_id": "Z8s46tcI",
+        "formula": "4",
+        "target": "damage",
+        "type": "morale"
+      }
+    },
+    "tag": "invocationBuff",
+    "description": {
+      "value": "<p>+4 morale bonus on attack and damage rolls.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

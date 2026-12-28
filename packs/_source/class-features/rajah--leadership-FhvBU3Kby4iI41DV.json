@@ -1,0 +1,56 @@
+{
+  "_id": "FhvBU3Kby4iI41DV",
+  "_key": "!items!FhvBU3Kby4iI41DV",
+  "name": "Leadership",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FXUBousSM7NHrdJF",
+  "sort": 6026000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>You gain Leadership as a bonus feat. When calculating your leadership score, you do not suffer any penalties to your leadership score, except for those arising as a result of you causing the death of a cohort. You must be at least 7th level to select this heraldry.</p>"
+    },
+    "tag": "leadership",
+    "tags": [
+      "Heraldry"
+    ],
+    "links": {
+      "supplements": [
+        {
+          "uuid": "Compendium.pf1.feats.Item.R3a1OV18RwDJftvq",
+          "level": 1,
+          "name": "Leadership"
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 7,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

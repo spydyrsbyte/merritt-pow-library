@@ -1,0 +1,160 @@
+{
+  "_id": "G7m2ftHDZWS4SBky",
+  "_key": "!items!G7m2ftHDZWS4SBky",
+  "name": "Wraithstrike",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "RFhNkREHvhUuppkG",
+  "sort": 6058000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Animus Adept"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "64-67",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "J6EcDEYBEcwSFGJh": {
+        "_id": "J6EcDEYBEcwSFGJh",
+        "name": "Cast",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "actionType": "save",
+        "save": {
+          "type": "will",
+          "dc": "10 + floor(@initiator / 2) + @initiation",
+          "description": "Will negates"
+        },
+        "duration": {
+          "value": "max(1, 1 + @initiation)",
+          "units": "round"
+        }
+      },
+      "orb7T95yMFKlPbni": {
+        "_id": "orb7T95yMFKlPbni",
+        "name": "Cast on a Strike",
+        "sort": 100000,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "1",
+            "per": "round"
+          }
+        },
+        "actionType": "save",
+        "save": {
+          "type": "will",
+          "dc": "10 + floor(@initiator / 2) + @initiation",
+          "description": "Will negates"
+        },
+        "duration": {
+          "value": "max(1, 1 + @initiation)",
+          "units": "round"
+        }
+      }
+    },
+    "scriptCalls": {
+      "iF6VjsNq": {
+        "_id": "iF6VjsNq",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The target must succeed at a Will save or gain 1d3 temporary negative levels until the end of the encounter. Unlike normal negative levels, these disappear after the encounter ends. A creature can only suffer the effects of this glyph once at any given time; if they are affected by another wraithstrike glyph, the negative levels overlap, rather than stacking.</p>"
+    },
+    "tag": "wraithstrike",
+    "tags": [
+      "Martial Glyph"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "J6EcDEYBEcwSFGJh": {
+          "animus": 1,
+          "to": "target",
+          "feet": "25 + 5 * floor(@initiator / 2)",
+          "selfToo": false,
+          "amount": {
+            "max": "3",
+            "label": "negative levels (1d3)"
+          },
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.AidnjOfVJfqn9kQw",
+              "level": "@initiator",
+              "unique": true,
+              "values": {
+                "levels": "@amount"
+              }
+            }
+          ]
+        },
+        "orb7T95yMFKlPbni": {
+          "animus": 1,
+          "to": "target",
+          "feet": "25 + 5 * floor(@initiator / 2)",
+          "selfToo": false,
+          "amount": {
+            "max": "3",
+            "label": "negative levels (1d3)"
+          },
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.AidnjOfVJfqn9kQw",
+              "level": "@initiator",
+              "unique": true,
+              "values": {
+                "levels": "@amount"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 5,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

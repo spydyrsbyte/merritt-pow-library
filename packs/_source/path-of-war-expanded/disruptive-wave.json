@@ -1,0 +1,81 @@
+{
+  "_id": "XqgCTy2XplrjUnKG",
+  "_key": "!items!XqgCTy2XplrjUnKG",
+  "name": "Disruptive Wave",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "KWjzt4OBa1xazN1X",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "mithral-current",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Mithral Current (Counter)</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> One Mithral Current maneuver</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Melee attack (see text)</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>By sensing the ripples in reality caused by powerful magic, you are able to anticipate and strike before a spell takes effect. You can initiate this counter in response to being targeted by a power, psi-like ability, spell, or spell-like ability. Make a charge attack against the originator of the effect, moving up to twice your speed towards them as normal. If it hits, it deals weapon damage as normal, possibly interrupting the effect and increasing the DC of the Concentration check to not lose the effect by +4.</p>",
+      "summary": "You can charge a creature casting a spell or power against you, and increase the DC to maintain concentration on their effect by 4."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "132",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "eCB5JoIz": {
+        "text": "Concentration DC +4.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Disruptive_Wave",
+      "attackOptions": {
+        "nbAtBKb6": {
+          "any": true,
+          "label": "Charge",
+          "attack": "2",
+          "checked": true
+        }
+      }
+    }
+  }
+}

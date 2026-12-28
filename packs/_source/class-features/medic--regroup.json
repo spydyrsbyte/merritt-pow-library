@@ -1,0 +1,54 @@
+{
+  "_id": "ZqfPI08XVf8FgT14",
+  "_key": "!items!ZqfPI08XVf8FgT14",
+  "name": "Regroup",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 4016000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "tag": "regroup",
+    "tags": [
+      "Medic's Expertise"
+    ],
+    "description": {
+      "value": "<p>When the medic uses her triage ability on herself, she can move up to her speed. This movement does not provoke attacks of opportunity. This does not count towards the maximum number of medic's expertises that she can use with her triage ability. The medic must be at least 10th level to select this ability.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Medic",
+        "pages": "5-6",
+        "publisher": "Dreamscarred Press"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "expertise": "regroup",
+      "triageOption": {
+        "scope": "free",
+        "note": "may move up to her speed without provoking attacks of opportunity.",
+        "selfOnly": true
+      }
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 10,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "_id": "AeuuLVqlgK0ZTy6y",
+  "_key": "!items!AeuuLVqlgK0ZTy6y",
+  "name": "Applied Expertise",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 4022000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "tag": "appliedExpertise",
+    "tags": [
+      "Medic's Expertise"
+    ],
+    "description": {
+      "value": "<p>When initiating a maneuver that heals damage, you may spend 2 points of animus to apply a single medic's expertise that can normally be applied to a use of triage to that maneuver's target. You cannot apply a medic expertise that alters or affects your movement allowed as part of using triage unless that maneuver allows you to move as part of its initiation.</p>\n<p>If this Medic's Expertise is taken a second time you may affect more than one target. If the maneuver affects more than one target, you may spend an additional point of animus per target to affect them with the chosen medic's expertise as well.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ],
+    "actions": {
+      "lUCtJ2HnfRFi4c85": {
+        "_id": "lUCtJ2HnfRFi4c85",
+        "name": "Applied Expertise",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "target": {
+          "value": "the target of a healing maneuver"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "td5vsUxY": {
+        "_id": "td5vsUxY",
+        "name": "Triage",
+        "value": "const triage = actor.items.find((other) => other.type === \"feat\" && other.isActive && other.getFlag(\"merritt-pow\", \"triage\"));\nconst script = triage?.scriptCalls.find((entry) => entry.category === \"use\");\nif (!script) {\n  ui.notifications.warn(\"MERRITT_POW.Medic.TriageMissing\", { localize: true });\n  shared.reject = true;\n  return;\n}\nconst run = { item: triage, actor, action, request: item.getFlag(\"merritt-pow\", \"requests\")[action.id], templateData: shared.templateData };\nawait script.execute(run);\nif (run.reject) shared.reject = true;",
+        "category": "use"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "expertise": "appliedExpertise",
+      "requests": {
+        "lUCtJ2HnfRFi4c85": {
+          "animus": true,
+          "still": true
+        }
+      }
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": [
+          1,
+          1
+        ],
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

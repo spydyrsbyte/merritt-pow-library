@@ -1,0 +1,32 @@
+{
+  "_id": "TXKJCHKRbG4dQiDk",
+  "_key": "!items!TXKJCHKRbG4dQiDk",
+  "name": "Glyph: Ghost Armor",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "7DcpxXI1BsH1NCwk",
+  "sort": 6015000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "contextNotes": {
+      "0B2UTE0IhZ1tGcu3": {
+        "target": "ac",
+        "text": "Armor and shield bonuses apply against incorporeal touch attacks."
+      }
+    },
+    "tag": "glyphGhostArmor",
+    "description": {
+      "value": "<p>Armor and shield count as ghost touch.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

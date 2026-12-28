@@ -1,0 +1,76 @@
+{
+  "_id": "9dQO7ssSaduNwAHG",
+  "_key": "!items!9dQO7ssSaduNwAHG",
+  "name": "Pack Pounce",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "1EVrH0JljGO6tpWJ",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "golden-lion",
+    "level": 3,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Golden Lion (Strike)</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>By capitalizing on the opportunities granted by the presence of his allies who are attacking his foe, the lethality of the Golden Lion disciple increases dramatically due to his knowledge of pack tactics. The initiator must be attacking a target that one or more of his allies are also adjacent to, and upon successfully attacking a qualifying target, the initiator receives a +5 circumstance bonus to damage rolls against that target per ally (to a maximum of an additional 15 points of damage for three allies.)</p>",
+      "summary": "Make an attack while adjacent to an ally, gain a +5 damage per ally adjacent to that enemy (Max +15)."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "65",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Pack_Pounce",
+      "attackOptions": {
+        "mJe4YGMB": {
+          "any": true,
+          "label": "Allies adjacent to the target",
+          "amount": "3",
+          "attack": "0",
+          "damage": "5*@amount"
+        }
+      }
+    }
+  }
+}

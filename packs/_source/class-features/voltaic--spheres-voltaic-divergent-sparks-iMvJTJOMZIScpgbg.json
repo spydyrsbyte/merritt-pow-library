@@ -1,0 +1,52 @@
+{
+  "_id": "iMvJTJOMZIScpgbg",
+  "_key": "!items!iMvJTJOMZIScpgbg",
+  "name": "Divergent Sparks",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "VYFwe69zKpA1c0Dh",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Voltaic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "4-6",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "tag": "divergentSparks",
+    "description": {
+      "value": "<p>At 1st level, the spheres voltaic selects between the spark of battle and the spark of wonder, each granting different benefits.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "picks": [
+        {
+          "id": "LwR8hiAh43bIzzEs",
+          "level": 1,
+          "name": "Divergent Spark",
+          "filters": {
+            "tag": [
+              "Divergent Spark"
+            ],
+            "class": [
+              "Voltaic"
+            ],
+            "pack": []
+          }
+        }
+      ]
+    }
+  }
+}

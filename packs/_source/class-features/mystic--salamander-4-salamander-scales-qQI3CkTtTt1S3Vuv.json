@@ -1,0 +1,68 @@
+{
+  "_id": "qQI3CkTtTt1S3Vuv",
+  "_key": "!items!qQI3CkTtTt1S3Vuv",
+  "name": "Salamander's Scales",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5173000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 4th level, you gain fire resistance 5 and a +1 natural armor bonus to AC.</p>\n<p>At 8th level, your fire resistance increases to 10 and your natural armor bonus increases to +2.</p>\n<p>At 16th level, your fire resistance increases to 20 and your natural armor bonus increases to +3.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "changes": {
+      "MvAhAQ4H": {
+        "_id": "MvAhAQ4H",
+        "formula": "1 + gte(@class.unlevel, 8) + gte(@class.unlevel, 16)",
+        "target": "nac",
+        "type": "untyped"
+      }
+    },
+    "eres": [
+      {
+        "formula": "5 + 5 * gte(@class.unlevel, 8) + 10 * gte(@class.unlevel, 16)",
+        "types": [
+          "fire"
+        ]
+      }
+    ],
+    "tags": [
+      "4th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.pJodRwZXRlBMNRAM"
+        ],
+        "not": []
+      }
+    }
+  }
+}

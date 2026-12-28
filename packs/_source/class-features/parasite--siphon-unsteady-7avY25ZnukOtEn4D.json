@@ -1,0 +1,40 @@
+{
+  "_id": "7avY25ZnukOtEn4D",
+  "_key": "!items!7avY25ZnukOtEn4D",
+  "name": "Siphon: Unsteady",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "rvhJENF9fQMsvqM9",
+  "sort": 6015000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "changes": {
+      "1T2jpZy3": {
+        "_id": "1T2jpZy3",
+        "formula": "-@item.level",
+        "target": "cmb",
+        "type": "untyped"
+      },
+      "v9i7pZLZ": {
+        "_id": "v9i7pZLZ",
+        "formula": "-@item.level",
+        "target": "cmd",
+        "type": "untyped"
+      }
+    },
+    "tag": "siphonUnsteady",
+    "description": {
+      "value": "<p>The target takes a penalty to CMB and CMD</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,34 @@
+{
+  "_id": "DKRoY4dSyxiVbXpo",
+  "_key": "!items!DKRoY4dSyxiVbXpo",
+  "name": "Brutal Strikes",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "leAKKl0854ktMsQu",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "brutalStrikes",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>Starting at 1st level, whenever a brutal slayer confirms a critical hit against a creature, he gains a +4 profane bonus to Strength for a number of rounds equal to his brutal slayer initiation modifier. This bonus increases to +6 at 8th level and to +8 at 16th level.</p><p><em>This ability replaces deadly strikes.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

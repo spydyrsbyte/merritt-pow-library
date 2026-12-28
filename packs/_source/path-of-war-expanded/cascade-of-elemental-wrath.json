@@ -1,0 +1,83 @@
+{
+  "_id": "cR9HnyxXPWO0iKMw",
+  "_key": "!items!cR9HnyxXPWO0iKMw",
+  "name": "Cascade of Elemental Wrath",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "LQ3e0BGYAyYJO70w",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "elemental-flux",
+    "level": 7,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Elemental Flux (Strike)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Three Elemental Flux maneuvers</p>\n<p><strong>Initiation Action</strong> 1 full-round action</p>\n<p><strong>Range</strong> Melee or ranged attack</p>\n<p><strong>Target</strong> One or more creatures (see text)</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>Each slash of your blade releases more and more eldritch power, overwhelming your enemies with the power of your strikes. Make a full attack. Each attack deals damage entirely of your active element's associated energy type, and additional damage equal to 1d6 + your initiation modifier. During your full attack, you can change your active element as a free action once after each subsequent attack.</p>\n<p><strong>Animus augmentation:</strong> You may spend two points of animus to make an extra attack during this strike at your highest attack bonus.</p>",
+      "summary": "Make a full attack. Each attack deals additional damage equal to 1d6 + your initiation modifier, and you can change your active element as a free action after each attack."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "121",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "1d6+@initiator.mod",
+      "damageTypes": [
+        "activeElement"
+      ],
+      "activation": "full",
+      "attacks": "",
+      "fullAttack": true,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "zDAQGFDz": {
+        "text": "All damage is of the active element's energy type.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Cascade_of_Elemental_Wrath",
+      "attackOptions": {
+        "kYCyIS5Y": {
+          "any": true,
+          "label": "Extra attack",
+          "attacks": "1",
+          "animus": 2
+        }
+      }
+    }
+  }
+}

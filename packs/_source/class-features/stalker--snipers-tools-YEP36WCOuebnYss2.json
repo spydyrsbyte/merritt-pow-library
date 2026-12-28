@@ -1,0 +1,51 @@
+{
+  "_id": "YEP36WCOuebnYss2",
+  "_key": "!items!YEP36WCOuebnYss2",
+  "name": "Sniper's Tools",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "F74dANMyfMAOHfjW",
+  "sort": 6032000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The stalker chooses a ranged weapon he is proficient with, and gains the benefits of the Point-Blank Shot and Precise Shot feats when using that weapon. At 6th level and every five levels thereafter, the stalker chooses an additional ranged weapon to gain the benefits of this ability with. The stalker can change one of these weapon choices by practicing with a new weapon for ten minutes. This stalker art counts as both Point-Blank Shot and Precise Shot for the purposes of meeting prerequisites.</p>"
+    },
+    "tag": "snipersTools",
+    "tags": [
+      "Stalker Art"
+    ],
+    "links": {
+      "supplements": [
+        {
+          "uuid": "Compendium.pf1.feats.Item.8rsFtye3PwM6CKli",
+          "level": 1,
+          "name": "Point-Blank Shot"
+        },
+        {
+          "uuid": "Compendium.pf1.feats.Item.53urYIbYYpQuoSLd",
+          "level": 1,
+          "name": "Precise Shot"
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

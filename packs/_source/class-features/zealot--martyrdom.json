@@ -1,0 +1,70 @@
+{
+  "_id": "jDLTo05fDtwpYEt9",
+  "_key": "!items!jDLTo05fDtwpYEt9",
+  "name": "Martyrdom",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "0QoyAFa4DkfkzCm7",
+  "sort": 209000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 2nd level, the zealot learns to share the immense pain and suffering his allies must face to fulfill their calling. Once per round, when a willing member of the zealot's collective other than himself takes hit point damage, the zealot can redirect up to 5 points of damage per zealot level to himself as a free action, even if it isn't his turn. Effects other than hit point damage (such as poison, stunning, or ability damage) are not reduced or transferred. Damage the zealot redirects to himself with this ability ignores any form of damage reduction, resistance, immunity or regeneration the zealot may possess. When the zealot activates this ability, he can pay up to 1 power point per zealot level to negate 3 points of the damage redirected to him per power point spent (to a minimum of 1 point of damage taken).</p>\n<p>Starting at 7th level, if one of the zealot's allies takes ability damage, the zealot may choose to take up to 1 point of that ability damage per three zealot levels in place of the ally. When the zealot activates this ability, he can pay up to 1 power point per zealot level to negate 1 point of this ability damage redirected to him per 2 power points spent. In addition, he now negates 4 points of redirected hit point damage per power point spent.</p>\n<p>Starting at 12th level, the zealot can use his martyrdom ability on each creature in his collective once per round, and he now negates 5 points of redirected hit point damage per power point spent.</p>\n<p>Starting at 17th level, the zealot automatically negates the first 10 points of damage redirected each time he uses this ability (to a minimum of 1 point of damage taken), and negates 6 points of redirected hit point damage per power point spent.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "tBv0jNTKsUj605Jx": {
+        "_id": "tBv0jNTKsUj605Jx",
+        "name": "Redirect Damage",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "unlimited"
+        },
+        "target": {
+          "value": "one member of your collective"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "HQd0g273": {
+        "_id": "HQd0g273",
+        "name": "Redirect damage",
+        "value": "const { bearersOf, applyAid, canSpend, spendPool } = game.modules.get(\"merritt-pow\").api;\nconst warn = (key, data = {}) => {\n  ui.notifications.warn(game.i18n.format(`MERRITT_POW.Feature.${key}`, data));\n  shared.reject = true;\n};\nconst level = item.$meta.class?.system.level ?? 0;\nconst members = bearersOf(actor, \"collectiveMember\").filter((member) => member !== actor);\nconst targeted = members.filter((member) => [...game.user.targets].some((target) => target.actor === member));\nif (targeted.length !== 1) return warn(\"Bearer\", { name: \"Collective\" });\nconst { createFormGroup, createNumberInput } = foundry.applications.fields;\nconst field = (name, label, max) => createFormGroup({ label: game.i18n.format(`MERRITT_POW.Feature.${label}`, { max }), input: createNumberInput({ name, value: 0, min: 0, max, step: 1 }) }).outerHTML;\nconst chosen = await foundry.applications.api.DialogV2.prompt({\n  window: { title: item.name },\n  classes: [\"merritt-pow\"],\n  content: field(\"redirected\", \"Redirected\", 5 * level) + field(\"points\", \"PowerPoints\", level),\n  ok: { label: \"MERRITT_POW.Feature.Choose\", callback: (event, button) => ({ redirected: button.form.elements.redirected.valueAsNumber || 0, points: button.form.elements.points.valueAsNumber || 0 }) },\n  rejectClose: false\n});\nif (!chosen || !(chosen.redirected > 0)) {\n  shared.reject = true;\n  return;\n}\nconst redirected = Math.min(chosen.redirected, 5 * level);\nconst points = Math.min(chosen.points, level);\nif (points && !canSpend(actor, { tag: \"powerPoints\", cost: points })) {\n  shared.reject = true;\n  return;\n}\nconst each = 3 + (level >= 7) + (level >= 12) + (level >= 17);\nconst taken = Math.max(1, redirected - points * each - (level >= 17 ? 10 : 0));\nawait applyAid({ source: item, target: targeted[0], aid: { healing: redirected } });\nawait actor.applyDamage(taken);\nif (points) await spendPool(actor, \"powerPoints\", points);\n(shared.templateData.footnotes ??= []).push({ text: game.i18n.format(\"MERRITT_POW.Feature.RedirectedNote\", { redirected, name: targeted[0].name, taken }) });",
+        "category": "use"
+      }
+    },
+    "tag": "martyrdom"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Zealot"
+    }
+  }
+}

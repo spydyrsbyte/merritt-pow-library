@@ -1,0 +1,90 @@
+{
+  "_id": "KHClSCiMy4L9B5dR",
+  "_key": "!items!KHClSCiMy4L9B5dR",
+  "name": "Aligned Disciplines",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "StYFnC7d359oHJjh",
+  "sort": 308000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 3rd level, an epilektoi discovers a link between two of their disciplines, combining them into a single flawless style. They may choose two of their available disciplines which are not linked to opposed alignments (such as Silver Crane and Cursed Razor, or Golden Lion and Primal Fury). From now on, the epilektoi may treat these two disciplines as one. Their associated weapons are combined, their maneuvers count towards each one's prerequisites for the other, feats which grant a bonus to one grant it to the other, etc. When the epilektoi makes a skill check with the associated skill of one aligned discipline, they may make the check with the bonus of the other aligned discipline's skill instead.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "tag": "alignedDisciplines",
+    "scriptCalls": {
+      "XcPDVty2": {
+        "_id": "XcPDVty2",
+        "name": "Treat aligned disciplines as one",
+        "value": "const [initiator, groups] = args;\nif (initiator !== item.$meta.initiator) return;\nconst available = initiator.system.settings.availableDisciplines;\nconst aligned = Object.values(item.$meta.choices.aligned ?? {}).filter((id) => available.includes(id));\nif (aligned.length === 2) groups.push(aligned);",
+        "category": "merritt-qol-custom"
+      },
+      "9D5zfy73": {
+        "_id": "9D5zfy73",
+        "name": "Choose",
+        "value": "if (action.name !== \"Choose\") return;\nshared.reject = true;\ngame.modules.get(\"merritt-pow\").api.openChoices(item);",
+        "category": "use"
+      }
+    },
+    "actions": {
+      "SBAYhtXzj7ShyOws": {
+        "_id": "SBAYhtXzj7ShyOws",
+        "name": "Choose",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Epilektoi",
+      "classChoices": {
+        "fields": [
+          {
+            "key": "aligned",
+            "kind": "availableDisciplines",
+            "label": "Aligned disciplines",
+            "count": 2,
+            "unopposed": true
+          }
+        ]
+      }
+    },
+    "merritt-qol": {
+      "scriptHooks": {
+        "XcPDVty2": {
+          "hook": "merritt-pow.linkDisciplines",
+          "runOn": "user"
+        }
+      }
+    }
+  }
+}

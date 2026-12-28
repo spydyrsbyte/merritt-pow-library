@@ -1,0 +1,33 @@
+{
+  "_id": "cXg8fCZbcXBQ3Jaf",
+  "_key": "!items!cXg8fCZbcXBQ3Jaf",
+  "name": "Reduced Regality",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "TuKmubBE7ZBIpt8B",
+  "sort": 6007000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "reducedRegality",
+    "description": {
+      "value": "<p>The sphere rajah's regality class feature does not increase their essence capacity.</p><p><em>This modifies the rajah's regality ability. A sphere rajah may still take other archetypes that modify or remove their regality ability, replacing this ability if they do so. Those abilities never increase their essence capacity.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

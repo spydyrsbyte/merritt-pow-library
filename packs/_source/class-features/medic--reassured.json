@@ -1,0 +1,34 @@
+{
+  "_id": "YzdBufV8JNwLOZ7s",
+  "_key": "!items!YzdBufV8JNwLOZ7s",
+  "name": "Reassured",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 4030000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "tag": "medicReassured",
+    "description": {
+      "value": "<p>Reassured by a medic: a bonus on Fortitude saves equal to the medic's initiation modifier.</p>"
+    },
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "changes": {
+      "ZUlAIEmm": {
+        "_id": "ZUlAIEmm",
+        "formula": "@item.level",
+        "target": "fort",
+        "type": "untyped"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

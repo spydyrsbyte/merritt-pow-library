@@ -1,0 +1,371 @@
+{
+  "_id": "WRzbS5sGW8tNqtnp",
+  "_key": "!items!WRzbS5sGW8tNqtnp",
+  "name": "Strike of Elemental Devastation",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "LQ3e0BGYAyYJO70w",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "elemental-flux",
+    "level": 9,
+    "prerequisite": 4,
+    "descriptors": [
+      "Air",
+      "Earth",
+      "Fire",
+      "Force",
+      "Water"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Elemental Flux (Strike) [Air, Earth, Fire, Force, Water]</p>\n<p><strong>Level</strong> 9</p>\n<p><strong>Prerequisites</strong> Four Elemental Flux maneuvers</p>\n<p><strong>Initiation Action</strong> 1 full-round action</p>\n<p><strong>Range</strong> 30 feet</p>\n<p><strong>Target</strong> Up to five creatures</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>The ultimate expression of elemental power can only be unleashed by a master of the Elemental Flux discipline, and by calling upon the arcane forces of magic as well as the terrific power of the elements, the disciple may crush his opponents under a fierce magical assault. The maneuver creates five distinct blasts of energy, one of each element and one of pure force. These blasts may be fired at the same or different targets, as long as each target is within 30 feet of you.</p>\n<p>Each blast requires a ranged touch attack to hit and has one of the following effects if it hits:</p>\n<ul><li><strong>Air:</strong> A bolt of electrical energy that deals 25 points of electricity damage and staggers the opponent for 1d4 rounds. If the target is wearing metal armor or a metal shield, or wielding a primarily metal weapon then the attack gains a +4 circumstance bonus on hit.</li><li><strong>Earth:</strong> A jet of boiling acid that deals 25 points of acid damage and blinds the target for 1d4 rounds.</li><li><strong>Fire:</strong> A stream of sulfurous fire that deals 25 points of fire damage, nauseates the target for 1d4 rounds, and sets them on fire for the same duration.</li><li><strong>Force:</strong> A hammering blast of arcane force that deals 50 points of force damage.</li><li><strong>Water:</strong> A freezing beam of cold that deals 25 points of cold damage and the target must succeed at a Fortitude save (DC 19 + your initiation modifier) or become dazed for 1d4 rounds.</li></ul>\n<p><strong>Animus augmentation:</strong> For each blast, you may spend up to three points of animus to increase its initial damage by 10 per point of animus spent and its save DC (if any) by +1 per point of animus spent. You may spend any number of animus points to augment this strike, regardless of your level. However, each blast must be augmented separately, and you cannot spend more than three points per blast. The blasts of this strike are otherwise immutable; you cannot use abilities such as the mystic's elemental attunement class feature to change the damage types dealt.</p>",
+      "summary": "You fire five elemental rays, each dealing energy damage and an effect based on the element of the ray"
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "122",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "full",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "3",
+      "damage": "10*@animus",
+      "dc": "@animus"
+    },
+    "actions": {
+      "XgWDwCqi1ntSJYjP": {
+        "_id": "XgWDwCqi1ntSJYjP",
+        "name": "Air",
+        "activation": {
+          "type": "full",
+          "cost": 1,
+          "unchained": {
+            "type": "action",
+            "cost": 3
+          }
+        },
+        "actionType": "rsak",
+        "touch": true,
+        "damage": {
+          "parts": [
+            {
+              "formula": "25",
+              "types": [
+                "electric"
+              ]
+            }
+          ]
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "Up to five creatures"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "save": {
+          "type": "fort",
+          "dc": "@initiator.dc",
+          "description": "Water: negates dazed"
+        }
+      },
+      "lbISv1uyhpZzk4KY": {
+        "_id": "lbISv1uyhpZzk4KY",
+        "name": "Earth",
+        "activation": {
+          "type": "full",
+          "cost": 1,
+          "unchained": {
+            "type": "action",
+            "cost": 3
+          }
+        },
+        "actionType": "rsak",
+        "touch": true,
+        "damage": {
+          "parts": [
+            {
+              "formula": "25",
+              "types": [
+                "acid"
+              ]
+            }
+          ]
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "Up to five creatures"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "save": {
+          "type": "fort",
+          "dc": "@initiator.dc",
+          "description": "Water: negates dazed"
+        }
+      },
+      "tTrtusl4n9W6rfkE": {
+        "_id": "tTrtusl4n9W6rfkE",
+        "name": "Fire",
+        "activation": {
+          "type": "full",
+          "cost": 1,
+          "unchained": {
+            "type": "action",
+            "cost": 3
+          }
+        },
+        "actionType": "rsak",
+        "touch": true,
+        "damage": {
+          "parts": [
+            {
+              "formula": "25",
+              "types": [
+                "fire"
+              ]
+            }
+          ]
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "Up to five creatures"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "save": {
+          "type": "fort",
+          "dc": "@initiator.dc",
+          "description": "Water: negates dazed"
+        }
+      },
+      "EzEOFm6UB4qZWqWL": {
+        "_id": "EzEOFm6UB4qZWqWL",
+        "name": "Force",
+        "activation": {
+          "type": "full",
+          "cost": 1,
+          "unchained": {
+            "type": "action",
+            "cost": 3
+          }
+        },
+        "actionType": "rsak",
+        "touch": true,
+        "damage": {
+          "parts": [
+            {
+              "formula": "50",
+              "types": [
+                "force"
+              ]
+            }
+          ]
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "Up to five creatures"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "save": {
+          "type": "fort",
+          "dc": "@initiator.dc",
+          "description": "Water: negates dazed"
+        }
+      },
+      "kx2Hi0TRIxkSUJ5q": {
+        "_id": "kx2Hi0TRIxkSUJ5q",
+        "name": "Water",
+        "activation": {
+          "type": "full",
+          "cost": 1,
+          "unchained": {
+            "type": "action",
+            "cost": 3
+          }
+        },
+        "actionType": "rsak",
+        "touch": true,
+        "damage": {
+          "parts": [
+            {
+              "formula": "25",
+              "types": [
+                "cold"
+              ]
+            }
+          ]
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "Up to five creatures"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "save": {
+          "type": "fort",
+          "dc": "@initiator.dc",
+          "description": "Water: negates dazed"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "GnVtQiJB": {
+        "name": "Staggered, 1d4 rounds",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Staggered (Strike of Elemental Devastation)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1d4",
+              "end": "initiative"
+            },
+            "conditions": [
+              "staggered"
+            ]
+          },
+          "flags": {}
+        }
+      },
+      "LGYTWBMQ": {
+        "name": "Blinded, 1d4 rounds",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Blinded (Strike of Elemental Devastation)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1d4",
+              "end": "initiative"
+            },
+            "conditions": [
+              "blind"
+            ]
+          },
+          "flags": {}
+        }
+      },
+      "UGSRqr17": {
+        "name": "Nauseated and Burning, 1d4 rounds",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Nauseated and Burning (Strike of Elemental Devastation)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1d4",
+              "end": "initiative"
+            },
+            "conditions": [
+              "nauseated",
+              "burning"
+            ]
+          },
+          "flags": {}
+        }
+      },
+      "ems3SMWi": {
+        "name": "Dazed, 1d4 rounds",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Dazed (Strike of Elemental Devastation)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1d4",
+              "end": "initiative"
+            },
+            "conditions": [
+              "dazed"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Strike_of_Elemental_Devastation"
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "_id": "zwC19Euh3WKbwwy5",
+  "_key": "!items!zwC19Euh3WKbwwy5",
+  "name": "Iron Monger's Throw",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "kWPKj6e88jo0cqTB",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "broken-blade",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Broken Blade (Strike)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Broken Blade maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>Opponents with their deadly blades and powerful spears can harry the disciple who fights with his hands, and the truth that is forgotten by filling one's hands with iron and steel is that the one with open hands may use them for whatever purpose suits them, and in this case it is for taking a foe and viciously hurling him away to give the disciple room to maneuver and plan his next move. The initiator makes a CMB check with a +4 competence bonus that does not provoke attacks of opportunity, and if successful the initiator rolls into a reverse somersault to hurl his foe up to 20-ft. away from him (the disciple's player chooses the flight path of the thrown foe) where they land in heavily, taking 6d6 points of damage.</p>",
+      "summary": "Make a CMB check with a +4 bonus, if successful, with a rolling throw to land 20-ft. away, inflicting 6d6 points of damage upon landing."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "60",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "xt7OtHtw3Thph5AE": {
+        "_id": "xt7OtHtw3Thph5AE",
+        "name": "Initiate",
+        "activation": {
+          "type": "standard",
+          "cost": 1,
+          "unchained": {
+            "type": "action",
+            "cost": 2
+          }
+        },
+        "actionType": "mcman",
+        "maneuverType": "grapple",
+        "attackBonus": "4",
+        "damage": {
+          "parts": [
+            {
+              "formula": "6d6",
+              "types": [
+                "untyped"
+              ]
+            }
+          ]
+        },
+        "range": {
+          "units": "melee"
+        },
+        "target": {
+          "value": "One creature"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Iron_Monger's_Throw"
+    }
+  }
+}

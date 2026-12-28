@@ -1,0 +1,49 @@
+{
+  "_id": "vdOsXeYxGYjYJSWS",
+  "_key": "!items!vdOsXeYxGYjYJSWS",
+  "name": "Style Veil",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "IM0bC0f0wr19RIwJ",
+  "sort": 6015000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "styleVeil",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The Shi Fu gains the Style Veil ability of the gōngfujia guru philosophy, but can only shape them on those affected by their pupillage class feature as if the style veil had the title descriptor. They can still benefit from the style veil themself by shaping the The Demiurge veil. A Shi Fu needs to be at least 7th level to choose this heraldry. When the Shi Fu reaches 13th class level, they gain the Style Veil Mastery ability.</p><p><em>This modifies the rajah’s Heraldry class feature.</em></p>"
+    },
+    "tags": [
+      "Heraldry"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 7,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.archetypes.Item.IwjDo2vb0N44IHWh"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

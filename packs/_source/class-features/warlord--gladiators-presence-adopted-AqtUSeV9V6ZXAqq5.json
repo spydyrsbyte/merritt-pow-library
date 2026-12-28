@@ -1,0 +1,34 @@
+{
+  "_id": "AqtUSeV9V6ZXAqq5",
+  "_key": "!items!AqtUSeV9V6ZXAqq5",
+  "name": "Gladiator's Presence (adopted)",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U0EWqhojOpVLboqG",
+  "sort": 6055000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "perm"
+    },
+    "tag": "gladiatorsPresenceAdoptedBuff",
+    "description": {
+      "value": "<p>The warlord maintains this presence.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "group": "tacticalPresence",
+      "aura": {
+        "uuid": "Compendium.merritt-pow-library.class-features.Item.S2WDrigO4R3s8Te3",
+        "level": "@item.level",
+        "feet": 30,
+        "self": true
+      }
+    }
+  }
+}

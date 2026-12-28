@@ -1,0 +1,81 @@
+{
+  "_id": "LQPMtz8YV7ySNjXX",
+  "_key": "!items!LQPMtz8YV7ySNjXX",
+  "name": "Charge of the Ravager",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "QG3cbad7TCgy4C7Q",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "black-seraph",
+    "level": 7,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Black Seraph (Strike)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Two Black Seraph maneuvers</p>\n<p><strong>Initiation Action</strong> 1 full round action</p>\n<p><strong>Range</strong> Up to twice base movement</p>\n<p><strong>Target</strong> One creature and all adjacent targets along charge path</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>The path to victory is not a curved line, it is a straight, bloody line. The Black Seraph teaches its disciples this and urges them to greater glory and carnage on the field of battle. The disciple makes a charge attack against an opponent to start this maneuver and he may make a full attack upon the target of this charge. This charge does not provoke attacks of opportunity. The disciple may also make one attack at his highest attack bonus against any opponent along his charge path, and all successful attacks inflict an additional 2d6 points of damage. He may only make one attack per target when he initiates this maneuver.</p>",
+      "summary": "Make a charge attack, may make a full attack upon target, make attacks on foes along charge path, inflicts +2d6 points of damage per attack without provoking attacks of opportunity."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "54",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "2d6",
+      "damageTypes": [],
+      "activation": "full",
+      "attacks": "",
+      "fullAttack": true,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Charge_of_the_Ravager",
+      "attackOptions": {
+        "TEyQ1OMS": {
+          "any": true,
+          "label": "Charge",
+          "attack": "2",
+          "checked": true
+        },
+        "FIqwE956": {
+          "any": true,
+          "label": "Foes along the path",
+          "amount": "10",
+          "attacks": "@amount"
+        }
+      }
+    }
+  }
+}

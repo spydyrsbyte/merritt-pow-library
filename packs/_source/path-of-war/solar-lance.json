@@ -1,0 +1,73 @@
+{
+  "_id": "rGB2cwiLmwnNsv3o",
+  "_key": "!items!rGB2cwiLmwnNsv3o",
+  "name": "Solar Lance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "O59Ch05sdgm30CsX",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "solar-wind",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Solar Wind (Strike)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>The disciple focuses his energies into his weapon and lets loose a powerful shot in a gusting wind. The initiator makes a ranged attack against his foe and if successful, the attack inflicts an additional 2d6 points of damage. The force of the wind that accompanies this blow is enough to potentially bull rush an opponent, allowing the initiator to make a free bull rush attempt as part of this attack, using his initiation modifier to calculate his CMB for the attempt with a +2 circumstance bonus. This is a supernatural ability.</p>",
+      "summary": "Ranged attack that inflicts an additional 2d6 damage and allows for a bull rush attempt as part of the strike."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "97",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "ranged",
+      "attackBonus": "",
+      "damage": "2d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "kCITXMeT": {
+        "text": "Free bull rush: [[1d20+@attributes.bab.total+@initiator.mod+2]]",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Solar_Lance"
+    }
+  }
+}

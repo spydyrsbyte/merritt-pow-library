@@ -1,0 +1,58 @@
+{
+  "_id": "y3cPfPaZrykhxmcR",
+  "_key": "!items!y3cPfPaZrykhxmcR",
+  "name": "Glyph: Elemental Armor (Acid)",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "7DcpxXI1BsH1NCwk",
+  "sort": 6020000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "actions": {
+      "oA6lBgySdTfzAgR7": {
+        "_id": "oA6lBgySdTfzAgR7",
+        "name": "Strike Back",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "touch"
+        },
+        "target": {
+          "value": "creature that hit you in melee"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "2d6",
+              "types": [
+                "acid"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "tag": "glyphElementalArmorAcid",
+    "description": {
+      "value": "<p>Creatures that hit with a melee attack take energy damage.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

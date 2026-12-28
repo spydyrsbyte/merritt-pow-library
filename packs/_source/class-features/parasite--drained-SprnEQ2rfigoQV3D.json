@@ -1,0 +1,76 @@
+{
+  "_id": "SprnEQ2rfigoQV3D",
+  "_key": "!items!SprnEQ2rfigoQV3D",
+  "name": "Drained",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "xeCbARVHxStZLSLX",
+  "sort": 6021000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "actions": {
+      "pPVgnlT7Os3iZWpu": {
+        "_id": "pPVgnlT7Os3iZWpu",
+        "name": "Drained",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "unlimited"
+        },
+        "target": {
+          "value": "creature affected by siphon"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "H6xn55vh": {
+        "_id": "H6xn55vh",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "cripplingSiphonDrained",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The target loses a number of animus points equal to the value of the siphon penalty</p>"
+    },
+    "tags": [
+      "Crippling Siphon"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "pPVgnlT7Os3iZWpu": {
+          "to": "target",
+          "note": "The target loses [[1 + floor(@class.unlevel / 8)]] animus."
+        }
+      }
+    }
+  }
+}

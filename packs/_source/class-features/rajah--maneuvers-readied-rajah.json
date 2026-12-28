@@ -1,0 +1,71 @@
+{
+  "_id": "MsTM4CSjatXY6hI4",
+  "_key": "!items!MsTM4CSjatXY6hI4",
+  "name": "Maneuvers Readied (Rajah)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Zyiy3QcxumEX7dNr",
+  "sort": 101000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>A rajah can ready three of her five maneuvers known at 1st level, and as she advances in level and learns more maneuvers, she is able to ready more, but must still choose which maneuvers to ready. A rajah must always ready her maximum number of maneuvers readied. She readies her maneuvers by meditating over her akashic might and her duties as a ruler for ten minutes. The maneuvers she chooses remain readied until she decides to meditate again and change them. The rajah does not need to sleep or rest for any long period of time in order to ready her maneuvers; any time she spends ten minutes in communion with her akashic power, she can change her readied maneuvers.</p>\n<p>A rajah begins an encounter with all her readied maneuvers unexpended, regardless of how many times she might have already used them since she chose them. When she initiates a maneuver, she expends it for the current encounter, so each of her readied maneuvers can be used once per encounter (unless she recovers them, as described below).</p>\n<p>In order for the rajah to recover maneuvers, she must tap into her akashic power by using her royal mandate class feature. When she does, she recovers a number of expended maneuvers equal to her rajah initiation modifier (minimum 2). Alternately, the rajah may concentrate on the akasha that flows through her and recover a single maneuver as a standard action.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "dLvQVIwawIQ3DYjJ": {
+        "_id": "dLvQVIwawIQ3DYjJ",
+        "name": "Recover a Maneuver",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "0tqVZdA4": {
+        "_id": "0tqVZdA4",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "showInCombat": true,
+    "tag": "maneuversReadied"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Rajah",
+      "use": {
+        "dLvQVIwawIQ3DYjJ": {
+          "recover": 1,
+          "recoverOnly": true
+        }
+      }
+    }
+  }
+}

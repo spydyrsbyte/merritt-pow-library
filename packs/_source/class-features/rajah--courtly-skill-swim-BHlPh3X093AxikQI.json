@@ -1,0 +1,44 @@
+{
+  "_id": "BHlPh3X093AxikQI",
+  "_key": "!items!BHlPh3X093AxikQI",
+  "name": "Courtly Skill (Swim)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "cEoaeS15ykH0fPvp",
+  "sort": 6054000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "8GnjQwdY": {
+        "_id": "8GnjQwdY",
+        "formula": "ifelse(gte(@class.unlevel, 12), 3, 2)",
+        "target": "skill.swim",
+        "type": "untyped"
+      }
+    },
+    "tag": "courtlySkillSwim",
+    "description": {
+      "value": "<p>Bonus on Swim checks from Warrior of the Court.</p>"
+    },
+    "tags": [
+      "Warrior of the Court"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

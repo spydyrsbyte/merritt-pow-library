@@ -1,0 +1,113 @@
+{
+  "_id": "cq1JxCUekYhD3Xji",
+  "_key": "!items!cq1JxCUekYhD3Xji",
+  "name": "Grand Challenge",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "RxdDO0s67G2kHPu4",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "UEkKg6OvLqHtVQm3": {
+        "_id": "UEkKg6OvLqHtVQm3",
+        "name": "Grand Challenge",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "all enemies within 30 ft."
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "actionType": "save",
+        "save": {
+          "type": "will",
+          "dc": "10 + floor(@class.unlevel / 2) + @abilities.int.mod",
+          "description": "Will negates"
+        }
+      },
+      "enVcUHybLeXon5SY": {
+        "_id": "enVcUHybLeXon5SY",
+        "name": "Mark Those Who Failed",
+        "sort": 100000,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "enemies that failed the save"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "p1LEyzQH": {
+        "_id": "p1LEyzQH",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "grandChallenge",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 9th level, the warder may expend two uses of her armiger's mark to make a grand challenge to all enemies within a 30 ft. radius and mark them with her words alone. Creatures affected must make a Will save (DC 10 + 1/2 warder level + warder initiation modifier) against the warder's mark ability or suffer the penalties of being marked for a number of rounds equal to her warder initiation modifier. This does not count against her normal marking limit. This is a language-dependent ability and does not effect creatures of less than 1 Intelligence.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "UEkKg6OvLqHtVQm3": {
+          "spend": {
+            "tag": "armigersMark",
+            "cost": 2
+          }
+        },
+        "enVcUHybLeXon5SY": {
+          "to": "targets",
+          "max": 99,
+          "feet": 30,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.O2jq0jEZj412j5Wn",
+              "level": "@classLevel",
+              "duration": "@initiation",
+              "unique": true
+            }
+          ]
+        }
+      }
+    }
+  }
+}

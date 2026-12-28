@@ -1,0 +1,90 @@
+{
+  "_id": "9u9vjL8WJKHlEBH8",
+  "_key": "!items!9u9vjL8WJKHlEBH8",
+  "name": "Call the Soul's Blade",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "tJX3JozhJy3RlEeE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "sleeping-goddess",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sleeping Goddess (Boost)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> 1 round/level (see text)</p>\n<hr>\n<p>As an adept of the Sleeping Goddess discipline, your greatest weapon is your personal ideology given form. By focusing on all you view as right and just, you can shape psionic might into a <em>soul’s blade</em>. When you initiate this boost, a <em>soul’s blade </em>appears in your hands, taking the form of a masterwork melee weapon you are proficient with. A <em>soul’s blade </em>created with this boost has hardness 10 and 10 hit points, and is treated as a magic weapon for the purposes of overcoming damage reduction. The blade lasts a number of rounds equal to your initiator level before vanishing. If you throw your <em>soul’s blade </em>or otherwise relinquish your grip on it (such as by being disarmed), it dissipates after one round unless you reclaim it. You can have multiple <em>soul’s blades </em>created at once if you initiate this boost or other boosts that create a <em>soul’s blade </em>multiple times, although only as many as you can wield.</p>\n<p>If you are currently wielding a mind blade or equivalent weapon (such as a deadly fist’s empowered strikes, a psychic armory’s panoply of blades, or a soulbolt’s mind bolt), you can choose to amplify it instead of this boost’s normal effects. Until the start of your next turn, all such weapons you wield (including those created after initiating this boost) gain the benefit of a weapon special ability equivalent to a +1 enhancement bonus. This ability must be chosen from the list of weapon special abilities you can normally place on your mind blade (see Mind Blade Enhancement).</p>",
+      "summary": "Create a weapon of ideals or empower your mind blade."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "155",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "qSWLRBCz6IZTcbdY": {
+        "_id": "qSWLRBCz6IZTcbdY",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "seeText"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Call_the_Soul's_Blade"
+    }
+  }
+}

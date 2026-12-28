@@ -1,0 +1,75 @@
+{
+  "_id": "fmJEjhyKLCRkKkDo",
+  "_key": "!items!fmJEjhyKLCRkKkDo",
+  "name": "Divine Abolishment",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "05R8EDIqOFxgdOdw",
+  "sort": 6016000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "isD8rvMVlj68Of4Y": {
+        "_id": "isD8rvMVlj68Of4Y",
+        "name": "Divine Abolishment",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "mDvNUZNA": {
+        "_id": "mDvNUZNA",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "divineAbolishment",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The strengths of an enemy wither in the face of the judge's divinely mandated execution of his deity's will. When initiating a martial strike while using a judgment, the judge may expend a point of ki from his ki pool to strip away the magical protections of his foe. This functions as a targeted dispel magic, greater using his initiator level as his caster level, and this targets spells or spell-like abilities functioning on a target (with a duration of one round or longer), and may target a number of ongoing effects equal to his Wisdom modifier.</p><p><em>This replaces the improved blending class feature.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "isD8rvMVlj68Of4Y": {
+          "spend": {
+            "tag": "kiPool",
+            "cost": 1
+          }
+        }
+      }
+    }
+  }
+}

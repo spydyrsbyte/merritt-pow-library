@@ -1,0 +1,37 @@
+{
+  "_id": "RiZa0m2rcDA1GBdO",
+  "_key": "!items!RiZa0m2rcDA1GBdO",
+  "name": "Combat Focus",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "oyU2WgfDQXl2ACED",
+  "sort": 206000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 2nd level, an empathic armsmaster learns to center himself so as to avoid losing his psychic abilities in the midst of combat. He may ignore any emotion components that his psychic spells possess.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Empathic Armsmaster"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Adepts of the Inward Eye",
+        "pages": "5-8",
+        "publisher": "Total Party Kill Games"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Empathic_Armsmaster"
+    }
+  }
+}

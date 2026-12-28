@@ -1,0 +1,81 @@
+{
+  "_id": "FRryzAeVqVBG1zeg",
+  "_key": "!items!FRryzAeVqVBG1zeg",
+  "name": "Martial Counterspell",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FqozexpMaXYlMZUD",
+  "sort": 709000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 7th level, the bladecaster learns to be able to use a readied counter and his own arcane energies to counter an enemy spellcaster's magic. If the bladecaster is targeted by or subjected to a spell or spell-like ability, he may as an immediate action expend a readied counter and steel himself against it with a bold act of martial prowess (the expended counter's effects are lost in the use of this ability) and make a Spellcraft check (DC 15 + the spell's level) as a free action to identify the spell being used. He may then make an initiator level check (1d20 + the bladecaster's initiator level) against a DC equal to 11 + the spell's caster level; if successful, the spell is successfully countered. If he is unsuccessful, the spell functions as normal.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Bladecaster"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "141-144",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "QUHP2Dkmi0Pa1JlG": {
+        "_id": "QUHP2Dkmi0Pa1JlG",
+        "name": "Counter the Spell",
+        "sort": 0,
+        "activation": {
+          "type": "immediate"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "r2yqxrEN": {
+        "_id": "r2yqxrEN",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "martialCounterspell"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Bladecaster",
+      "use": {
+        "QUHP2Dkmi0Pa1JlG": {
+          "expend": {
+            "types": [
+              "counter"
+            ],
+            "count": 1
+          },
+          "note": "Initiator level check [[1d20 + @initiator]] against 11 + the spell's caster level."
+        }
+      }
+    }
+  }
+}

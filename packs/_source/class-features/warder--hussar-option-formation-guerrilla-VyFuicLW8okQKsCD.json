@@ -1,0 +1,80 @@
+{
+  "_id": "VyFuicLW8okQKsCD",
+  "_key": "!items!VyFuicLW8okQKsCD",
+  "name": "Guerrilla",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "rEBRsUg2KNLZcy3A",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "4f47Euou8499wKA3": {
+        "target": "attack",
+        "text": "Allies in the Guerrilla formation gain a +2 bonus on attack and damage rolls against creatures they flank."
+      },
+      "uAliLrgQg1iVBvvV": {
+        "target": "damage",
+        "text": "Allies in the Guerrilla formation gain a +2 bonus on attack and damage rolls against creatures they flank."
+      }
+    },
+    "actions": {
+      "gJ2BF8DPCrrwxbGg": {
+        "_id": "gJ2BF8DPCrrwxbGg",
+        "name": "Guerrilla",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "1",
+            "per": "round"
+          }
+        }
+      }
+    },
+    "tag": "guerrilla",
+    "description": {
+      "value": "<p>Allies in the Guerrilla formation gain a +2 bonus on attack and damage rolls against creatures they flank. At 7th level, allies in the formation can take a 5-foot step once per round as a free action (even if it isn't their turn) as long as that 5-foot step would place them in a position to flank an opponent. At 15th level, as long as two allies in the formation are adjacent to the same opponent, they are considered to be flanking that opponent.</p><p>Range: 15 feet.</p>"
+    },
+    "tags": [
+      "Formation"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 5,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

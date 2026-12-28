@@ -1,0 +1,67 @@
+{
+  "_id": "1iu5WC6XVGeibgOq",
+  "_key": "!items!1iu5WC6XVGeibgOq",
+  "name": "Flowing Stream",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "KWjzt4OBa1xazN1X",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "mithral-current",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Mithral Current (Counter)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Mithral Current maneuvers</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>Your graceful movements allow you to distance yourself from enemies' attacks. You can initiate this counter response to a melee or ranged attack being made against you or when caught in an effect that requires a Reflex saving throw. Make a Perform (dance) check, using your opponent's attack roll or the Reflex save DC as the DC. If you succeed, the attack is negated or you are otherwise unaffected by the effect, and you can move up to your speed without provoking attacks of opportunity towards the originator of the attack or effect. If your weapon is sheathed when you initiate this counter, you may draw it and make a melee attack against your attacker. If it hits, it deals weapon damage as normal plus an additional 3d6 points of damage. You cannot make this counterattack if the target is not within your melee reach or otherwise targetable with a melee attack.</p>",
+      "summary": "Make a Perform (Dance) check to negate an attack or in place of a Reflex Save. If you succeed, you can move up to your speed, drawing a sheathed weapon and making an attack back against the creature for +3d6 damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "132",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "3d6",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "perform",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Flowing_Stream"
+    }
+  }
+}

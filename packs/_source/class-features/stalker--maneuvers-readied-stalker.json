@@ -1,0 +1,125 @@
+{
+  "_id": "37GGTRajYvQUSiKy",
+  "_key": "!items!37GGTRajYvQUSiKy",
+  "name": "Maneuvers Readied (Stalker)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U9qxHGiBL6aGnHAq",
+  "sort": 101000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>A stalker can ready four of his six starting maneuvers, but as he advances in level and learns more maneuvers, he must choose which maneuvers to ready. He readies his maneuvers by meditating and focusing his <em>ki</em> for 10 minutes. The maneuvers he chooses remain readied until he decides to repeat this again and change them. Stalkers do not need to sleep or be well rested to ready their maneuvers; any time he spends 10 minutes in meditation, he can change his readied maneuvers. He may not ready any individual maneuver more than once. He begins an encounter with all readied maneuvers unexpended, regardless of how many times he may have already used them since he chose them. When the stalker initiates a maneuver, he expends it for the current encounter, so each of his readied maneuvers can be used once per encounter (until they are recovered, see below).</p>\n<p>Stalkers may recover their maneuvers in one of two ways. The stalker may either center his awareness of the combat momentarily as a standard action and recover a single expended maneuver of his choice.</p>\n<p>Alternately, he may recover his stalker initiation modifier in expended maneuvers (min of 2) as a full round action that does not provoke attacks of opportunity, centering his spirit completely to re-align his perceptions of the battle and change his place in it. When recovering his maneuvers in this way, he may move up to his base speed and adds a +4 insight bonus to his Armor Class as his <em>ki</em> defends his form while he re-centers himself. In addition, the next attack he makes this encounter adds his deadly strike damage if it hits.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "bhEGKrJ49CVYb59G": {
+        "_id": "bhEGKrJ49CVYb59G",
+        "name": "Recover a Maneuver",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "6X1HV3m1XPycHnT6": {
+        "_id": "6X1HV3m1XPycHnT6",
+        "name": "Recover Maneuvers (full round)",
+        "sort": 100000,
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "8cFMp35A": {
+        "_id": "8cFMp35A",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "showInCombat": true,
+    "tag": "maneuversReadied"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Stalker",
+      "use": {
+        "bhEGKrJ49CVYb59G": {
+          "recover": 1,
+          "recoverOnly": true,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.c7HvzQpQhtXgKmHE",
+              "feature": "concealedRecovery"
+            }
+          ]
+        },
+        "6X1HV3m1XPycHnT6": {
+          "recover": "max(2, @initiation)",
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.1XK7nPWLPQTKic0X",
+              "values": {
+                "modifier": "max(0, @initiation)"
+              },
+              "needsLevel": 2
+            },
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.lMiAG7PRGBmOuAxn"
+            },
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.c7HvzQpQhtXgKmHE",
+              "feature": "concealedRecovery"
+            },
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.XBag5DHJov5lfBtu",
+              "feature": "deadlyRecoveryArt",
+              "values": {
+                "modifier": "max(0, @initiation)"
+              }
+            }
+          ],
+          "note": "You may move up to your base speed; this does not provoke attacks of opportunity."
+        }
+      }
+    }
+  }
+}

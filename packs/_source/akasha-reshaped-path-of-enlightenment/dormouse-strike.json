@@ -1,0 +1,93 @@
+{
+  "_id": "NSsP1bw7NyzM1cf6",
+  "_key": "!items!NSsP1bw7NyzM1cf6",
+  "name": "Dormouse Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "OZ69GPcKdT6rnoDF",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "roaring-mouse",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Roaring Mouse (Strike)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> 2 Roaring Mouse maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>You send your foe into a deep sleep with this precision strike. Make an attack. If it hits, you deal weapon damage as normal plus an additional 5d6 damage. Additionally, your foe must make a Fortitude save (DC 16 + initiation modifier) or fall unconscious for a number of rounds equal to 1d6 + initiation modifier. If they are damaged while unconscious, they receive another save to wake up.</p>\n<p><em>Exploit:</em> This maneuver can even affect creatures normally immune to sleep or unconsciousness. In addition, you may change the save required to a Will save, if you wish. This exploit changes the maneuver into a supernatural maneuver.</p>",
+      "summary": "Deal 5d6 additional damage, foe must save or fall asleep."
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "28",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "5d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "fort",
+        "dc": "",
+        "description": "negates unconscious"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "2AKOU5wX": {
+        "name": "Unconscious, rounds",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Unconscious (Dormouse Strike)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1d6+@initiation",
+              "end": "initiative"
+            },
+            "conditions": [
+              "unconscious"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Dormouse_Strike"
+    }
+  }
+}

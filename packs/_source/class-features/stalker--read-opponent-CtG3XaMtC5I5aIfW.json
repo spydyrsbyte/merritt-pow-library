@@ -1,0 +1,26 @@
+{
+  "_id": "CtG3XaMtC5I5aIfW",
+  "_key": "!items!CtG3XaMtC5I5aIfW",
+  "name": "Read by a Stalker",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U9qxHGiBL6aGnHAq",
+  "sort": 6034000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "tag": "deadlyStrikeRead",
+    "description": {
+      "value": "<p>The stalker who read this creature deals deadly strike damage to it with martial strikes, and with all attacks when the stalker has Deadly Insight.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

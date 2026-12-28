@@ -1,0 +1,65 @@
+{
+  "_id": "CHMJ8dJdzrwJQK42",
+  "_key": "!items!CHMJ8dJdzrwJQK42",
+  "name": "Sovereignty",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "uxiPmECGmwJQOljC",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "LF1LNlGrCnzp9HC5": {
+        "_id": "LF1LNlGrCnzp9HC5",
+        "name": "Sovereignty",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "ft",
+          "value": "60"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "actionType": "save",
+        "save": {
+          "type": "fort",
+          "dc": "10 + floor(@class.unlevel / 2) + @abilities.int.mod",
+          "description": "negates"
+        }
+      }
+    },
+    "tag": "sovereignty",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>Starting at 14th level, if the crimson countess has at least 8 Vitae points stored, she can activate this ability as a standard action. Each creature she has Claimed must succeed at a Fortitude save (DC 10 + 1/2 the crimson countess' class level + the crimson countess' initiation modifier) or be teleported to an unoccupied space of the crimson countess' choice within 60 feet of her. The crimson countess may not teleport Claimed creatures into spaces that are intrinsically dangerous (such as those filled with lava, spaces underwater, or spaces in the air if the creature cannot fly).</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

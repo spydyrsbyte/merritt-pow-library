@@ -1,0 +1,31 @@
+{
+  "_id": "TxB3AlN2FamPwPTh",
+  "_key": "!items!TxB3AlN2FamPwPTh",
+  "name": "Blurring Movement",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5119000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p>The effects of <em>blur</em> for 1 round.</p>"
+    },
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "contextNotes": {
+      "tRzbx2vbo1sxHfSB": {
+        "target": "ac",
+        "text": "20% miss chance (blur)."
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

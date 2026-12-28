@@ -1,0 +1,59 @@
+{
+  "_id": "oGbyYQlUyjyFi2nX",
+  "_key": "!items!oGbyYQlUyjyFi2nX",
+  "name": "Glyph: Illusionary State",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "7DcpxXI1BsH1NCwk",
+  "sort": 6025000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "contextNotes": {
+      "HGQdN4E7vCmIE4bv": {
+        "target": "ac",
+        "text": "An attack can hit an image instead; an attack that misses by 5 or less destroys one."
+      }
+    },
+    "actions": {
+      "huoo9khl6AD3KH0U": {
+        "_id": "huoo9khl6AD3KH0U",
+        "name": "Lose an Image",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "1"
+        }
+      }
+    },
+    "uses": {
+      "per": "charges",
+      "value": 8,
+      "maxFormula": "min(8, 1d4 + floor(@item.level / 3))"
+    },
+    "tag": "glyphIllusionaryState",
+    "description": {
+      "value": "<p>Images as with mirror image. The glyph ends when all images are destroyed.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

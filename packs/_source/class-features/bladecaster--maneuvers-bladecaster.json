@@ -1,0 +1,47 @@
+{
+  "_id": "jmrGXXHnFHxvBi7C",
+  "_key": "!items!jmrGXXHnFHxvBi7C",
+  "name": "Maneuvers (Bladecaster)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FqozexpMaXYlMZUD",
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>At every even-numbered level, a bladecaster gains new maneuvers known, chosen from Elemental Flux, Shattered Mirror, and any discipline he previously had access to (either from a martial disciple class or from the Martial Training feat). He must meet a maneuver's prerequisites to learn it. The character adds his full bladecaster levels to his initiator level to determine his total initiator level and his highest-level maneuvers known.</p>\n<p>At 3rd, 6th, and 9th levels, he gains additional maneuvers readied per day.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Bladecaster"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "141-144",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Bladecaster",
+      "disciplines": {
+        "list": [
+          "elemental-flux",
+          "shattered-mirror"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "_id": "TBSsRC9gjBfTwda5",
+  "_key": "!items!TBSsRC9gjBfTwda5",
+  "name": "Siphon: Faltering",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "rvhJENF9fQMsvqM9",
+  "sort": 6011000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "changes": {
+      "0GQYIbXA": {
+        "_id": "0GQYIbXA",
+        "formula": "-@item.level",
+        "target": "ref",
+        "type": "untyped"
+      }
+    },
+    "tag": "siphonFaltering",
+    "description": {
+      "value": "<p>The target takes a penalty to Reflex saving throws</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

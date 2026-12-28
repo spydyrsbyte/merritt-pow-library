@@ -1,0 +1,67 @@
+{
+  "_id": "BE5iYigWz6zLmAvH",
+  "_key": "!items!BE5iYigWz6zLmAvH",
+  "name": "Ride the Current",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "KWjzt4OBa1xazN1X",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "mithral-current",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Mithral Current (Counter)</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> One Mithral Current maneuver</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>By reading the movements of a foe, you are able to position yourself out of your enemy's reach, striking as a final parting gift. You can initiate this counter in response to a melee or ranged attack being made against you. If your weapon is sheathed, you may draw it and make a melee attack against your attacker. If it hits, it deals weapon damage as normal. Regardless of whether or not you attacked, you can move up to 10 feet without provoking attacks of opportunity. You cannot make this counterattack if the target is not within your melee reach or otherwise targetable with a melee attack.</p>",
+      "summary": "You move up to10 feet after an attack is made against you. If you have a sheathed weapon, you may draw it and attack the creature back."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "132",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Ride_the_Current"
+    }
+  }
+}

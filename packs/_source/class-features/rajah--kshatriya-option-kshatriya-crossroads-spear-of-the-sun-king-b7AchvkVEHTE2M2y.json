@@ -1,0 +1,94 @@
+{
+  "_id": "b7AchvkVEHTE2M2y",
+  "_key": "!items!b7AchvkVEHTE2M2y",
+  "name": "Spear of the Sun King",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "CtEIjRe1nM9a8SgA",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "3ajVkFAKFzE2lD5a": {
+        "_id": "3ajVkFAKFzE2lD5a",
+        "name": "Spear of the Sun King",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "creatures in the area"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "1",
+            "per": "round"
+          }
+        },
+        "actionType": "save",
+        "save": {
+          "type": "ref",
+          "dc": "10 + floor(@class.unlevel / 2) + @abilities.cha.mod",
+          "description": "negates"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(ceil(@class.unlevel / 2))d6 + ceil(@class.unlevel / 2)",
+              "types": [
+                "untyped"
+              ]
+            }
+          ]
+        },
+        "areaTemplate": {
+          "type": "line",
+          "size": "30"
+        }
+      }
+    },
+    "tag": "spearOfTheSunKing",
+    "description": {
+      "value": "<p>Once per round, when the kshatriya hits a creature with an attack, or succeeds on a combat maneuver using their vassalage ability, they can create a 30-foot line or 15-foot cone of light and fire through the target. Opponents within the affected area must succeed at a Reflex save or take 1d6+1 points of damage per odd-numbered class level. The DC of this save is equal to 10 + 1/2 the kshatriya's class level + their practitioner modifier. This damage comes from an akashic pulse of power, and as such is not reduced by damage reduction, hardness, resistances, or immunities. The target of the initial attack or combat maneuver does not take this damage, even if they are within the affected area. At 8th level and again at 15th level, the area of this line and cone increases by 10 and 5 feet respectively.</p>"
+    },
+    "tags": [
+      "Kshatriya Crossroads"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

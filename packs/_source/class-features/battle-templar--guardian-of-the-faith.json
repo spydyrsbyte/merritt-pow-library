@@ -1,0 +1,139 @@
+{
+  "_id": "tDmKKEHvRgbP1utL",
+  "_key": "!items!tDmKKEHvRgbP1utL",
+  "name": "Guardian of the Faith",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "RoWyA6lRaJ8NpQKR",
+  "sort": 507000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>At 5th level, the battle templar learns a signature stance of his calling, and with it he can better protect himself and those he considers his allies. This is a 5th level stance of no particular discipline. To enter this stance, as a swift action the battle templar abandons a martial stance he is currently using. The benefits of this ability end if the battle templar assumes a martial stance. Once within this stance, the battle templar gains damage reduction 10/adamantine, and allies within 20 ft of his position (excluding himself) gain a +4 sacred or profane (alignment dependent) bonus to AC, CMD, and to saving throws.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Battle Templar"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "139-141",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "CmYnTH9dDCXC0yyL": {
+        "_id": "CmYnTH9dDCXC0yyL",
+        "name": "Enter the Stance (Sacred)",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "H6MlJ6KQqXpp3A7h": {
+        "_id": "H6MlJ6KQqXpp3A7h",
+        "name": "Enter the Stance (Profane)",
+        "sort": 100000,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "iUqGwAWT48VsTfFR": {
+        "_id": "iUqGwAWT48VsTfFR",
+        "name": "Leave the Stance",
+        "sort": 200000,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "yhi9e8O4": {
+        "_id": "yhi9e8O4",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "guardianOfTheFaith"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Battle_Templar",
+      "use": {
+        "CmYnTH9dDCXC0yyL": {
+          "stance": true,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.gfMD5RRrnqeZj9b4",
+              "level": "@classLevel",
+              "values": {
+                "initiation": "@initiation",
+                "initiator": "@initiator"
+              }
+            }
+          ]
+        },
+        "H6MlJ6KQqXpp3A7h": {
+          "stance": true,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.tyU8BR4JHtbNFmiI",
+              "level": "@classLevel",
+              "values": {
+                "initiation": "@initiation",
+                "initiator": "@initiator"
+              }
+            }
+          ]
+        },
+        "iUqGwAWT48VsTfFR": {
+          "ends": "guardianOfTheFaith"
+        }
+      }
+    }
+  }
+}

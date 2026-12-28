@@ -1,0 +1,49 @@
+{
+  "_id": "J1oPjH2mKl2xVA7k",
+  "_key": "!items!J1oPjH2mKl2xVA7k",
+  "name": "Fists of Akashic Fury",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "IM0bC0f0wr19RIwJ",
+  "sort": 6013000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "fistsOfAkashicFury",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>When shaping their veils for the day, the Shi Fu can draw on martial arts knowledge stored within the Akashic Records to temporarily learn a Style Strike. They can choose any Style Strike from those available to the unchained monk, using their rajah level as their unchained monk level. The Shi Fu must be at least 5th level to choose this heraldry.</p>"
+    },
+    "tags": [
+      "Heraldry"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 5,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.archetypes.Item.IwjDo2vb0N44IHWh"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

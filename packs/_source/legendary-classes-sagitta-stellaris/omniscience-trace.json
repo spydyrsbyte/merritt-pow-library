@@ -1,0 +1,93 @@
+{
+  "_id": "KXnetx6IY1iIPxnU",
+  "_key": "!items!KXnetx6IY1iIPxnU",
+  "name": "Omniscience Trace",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "YDJlZSE7HncZnmpV",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "sagitta-stellaris",
+    "level": 7,
+    "prerequisite": 3,
+    "descriptors": [
+      "Teleportation"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sagitta Stellaris (Boost) [Teleportation]</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Three Sagitta Stellaris maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Unlimited</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> 1 round</p>\n<hr>\n<p>There is nowhere in the universe, or even the multiverse, that is outside the range of your marksmanship. When you initiate this boost, choose a creature that you can currently see or have seen within the last round, including indirect viewing such as via the Scrying spell. The next ranged attack you make this turn can target that creature no matter where they are: after being fired, the attack tears open a portal within 30 ft. of you that fills an unoccupied 5-foot. space and is linked to an identical portal that appears in a random unoccupied space that is adjacent to the target and has line of effect to it, where the attack continues out of and targets the enemy. You may make the attack roll for this attack three times and take the highest result.</p>\n<p>The portals persist for 1 round, but you may dismiss them earlier as an immediate action. Creatures that can see through one portal can also see anything that they would be able to see if they were inside the space of the other portal: if you can see the target through the portals, your attack does not take any penalties for being unable to see the target when the attack was made. Any creature that enters the space of one portal is teleported to an eligible space of their choice adjacent to the other portal as a free action. Ranged attacks, spells, and other targeted effects can be aimed through a portal, entering it and continuing out of the linked portal in a direction of the user's choice, totaling the distance travelled towards one portal and out the other for range and range increments. [Trail] strikes that enter a portal continue being drawn after emerging from the other portal as normal. However, melee attacks, threatened areas, auras, area effects, unattended objects, and environmental effects such as heat, air, water, and gravity do not cross over between portals.</p>\n<p>This maneuver has no effect if either portal would be created in an area where teleportation is barred, if there are no eligible spaces for a portal to appear, or if the target is under the nondetection spell or similar effect that hides their location from divination magic. Otherwise, this maneuver's range even extends to other planes, as long as either portal would not be created in an area where planar travel is barred. At 16th initiator level, effects that protect from divination do not stop this maneuver from working unless they also guard against the discern location spell.</p>",
+      "summary": "Target an enemy no matter where they are, and tear open a portal to them."
+    },
+    "sources": [
+      {
+        "title": "Legendary Classes: Sagitta Stellaris",
+        "pages": "16",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "eyZo9NhhwHZ75KsC": {
+        "_id": "eyZo9NhhwHZ75KsC",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "spec"
+        },
+        "target": {
+          "value": "One creature"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Omniscience_Trace"
+    }
+  }
+}

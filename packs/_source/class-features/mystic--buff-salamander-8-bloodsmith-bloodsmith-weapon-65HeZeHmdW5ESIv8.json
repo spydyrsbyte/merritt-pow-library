@@ -1,0 +1,37 @@
+{
+  "_id": "65HeZeHmdW5ESIv8",
+  "_key": "!items!65HeZeHmdW5ESIv8",
+  "name": "Bloodsmith (Weapon)",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5174000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><em>Greater magic weapon</em> on one weapon.</p>"
+    },
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "3C82NoHQ": {
+        "_id": "3C82NoHQ",
+        "formula": "min(5, floor(@item.level / 4))",
+        "target": "wattack",
+        "type": "enh"
+      },
+      "XBiDHQgc": {
+        "_id": "XBiDHQgc",
+        "formula": "min(5, floor(@item.level / 4))",
+        "target": "wdamage",
+        "type": "enh"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

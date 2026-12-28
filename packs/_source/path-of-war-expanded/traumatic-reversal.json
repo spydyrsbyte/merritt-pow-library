@@ -1,0 +1,103 @@
+{
+  "_id": "fvtNeZ6yHVexxJJC",
+  "_key": "!items!fvtNeZ6yHVexxJJC",
+  "name": "Traumatic Reversal",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "tJX3JozhJy3RlEeE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "sleeping-goddess",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [
+      "Mind-affecting"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sleeping Goddess (Counter) [Mind-affecting]</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> One Sleeping Goddess maneuver</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal (see text)</p>\n<p><strong>Target</strong> You and one opponent (see text)</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>Just as a warrior with a superior weapon may try to sunder an attacker's blade, you are able to shatter your foe's mind in order to defend yourself, creating a momentary psionic link along which the effects of their attack are shared. You can activate this counter when you take damage from an attack or effect originating from an opponent. You take only half damage from the attack or effect, although any other effects are resolved normally. In addition, the opponent that damaged you must succeed at a Will save (DC 14 + your initiation modifier) or take damage equal to half the damage they would have dealt.</p>\n<p><strong>Augment:</strong> You can augment this maneuver in one or more of the following ways:</p>\n<ul><li>If you spend 6 power points, you take no damage from the attack, and the opponent that damaged you takes the full amount of damage they dealt to you on a failed saving throw.</li><li>If you expend your psionic focus while initiating this counter, you can use it in response to an attack or effect damaging an ally within 60 feet. If you do, you apply the effects of this counter to that ally and the opponent that damaged that ally rather than yourself.</li></ul>",
+      "summary": "You take half damage from an effect, and the effect's originator must succeed at a Will save or take half the damage they would have dealt."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "159-160",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "YpKpUiNGgN9EV97H": {
+        "_id": "YpKpUiNGgN9EV97H",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "save",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You and one opponent (see text)"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "save": {
+          "type": "will",
+          "dc": "@initiator.dc",
+          "description": "negates the reflected damage"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "pv43OiCs": {
+        "text": "You take half damage; the opponent takes the other half on a failed save.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Traumatic_Reversal"
+    }
+  }
+}

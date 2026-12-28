@@ -1,0 +1,106 @@
+{
+  "_id": "9HY2RmM2B3RZ86Dc",
+  "_key": "!items!9HY2RmM2B3RZ86Dc",
+  "name": "Maneuvers Readied (Zealot)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "0QoyAFa4DkfkzCm7",
+  "sort": 101000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>A zealot can ready three of his five maneuvers known at 1st level, and as he advances in level and learns more maneuvers, he is able to ready more, but must still choose which maneuvers to ready. A zealot must always ready his maximum number of maneuvers readied. He readies his maneuvers by meditating for ten minutes. The maneuvers he chooses remain readied until he decides to meditate again and change them. The zealot does not need to sleep or rest for any long period of time in order to ready his maneuvers; any time he spends ten minutes in contemplation, he can change his readied maneuvers.</p>\n<p>A zealot begins an encounter with all his readied maneuvers unexpended, regardless of how many times he might have already used them since he chose them. When he initiates a maneuver, he expends it for the current encounter, so each of his readied maneuvers can be used once per encounter (unless he recovers them, as described below).</p>\n<p>In order for the zealot to recover maneuvers, he must activate his zeal class feature by using the Aid Another action. Using the Aid Another action in this way is a move action, and when he does so, he recovers a number of expended maneuvers equal to his zealot initiation modifier (minimum 2), regardless of whether or not the Aid Another attempt was successful. Maneuvers initiated during the zealot's current turn cannot be recovered in this way. Using the Aid Another action as any other action (such as with the Bodyguard feat or the Battlesense power) does not allow the zealot to recover maneuvers. Alternately, the zealot may focus inwards, meditating and recovering a single maneuver as a standard action.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "FIANffo1vls6p4AR": {
+        "_id": "FIANffo1vls6p4AR",
+        "name": "Aid Another (recover maneuvers)",
+        "sort": 0,
+        "activation": {
+          "type": "move"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "m0QfQ4yfGCPXIcHq": {
+        "_id": "m0QfQ4yfGCPXIcHq",
+        "name": "Focus Inwards",
+        "sort": 100000,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "5toHY4SG": {
+        "_id": "5toHY4SG",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "showInCombat": true,
+    "tag": "maneuversReadied"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Zealot",
+      "use": {
+        "FIANffo1vls6p4AR": {
+          "to": "bearers",
+          "tag": "collectiveMember",
+          "selfToo": true,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.fgiVf27242A01NOG",
+              "level": "1 + floor(@classLevel / 5)",
+              "duration": "1"
+            }
+          ],
+          "recover": "max(2, @initiation)"
+        },
+        "m0QfQ4yfGCPXIcHq": {
+          "recover": 1,
+          "recoverOnly": true
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "_id": "HOO8j3GVUDunBO9b",
+  "_key": "!items!HOO8j3GVUDunBO9b",
+  "name": "Living Bastion",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "nstySrj5J6Qd9QHH",
+  "sort": 6040000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "MDGe9acH": {
+        "_id": "MDGe9acH",
+        "formula": "5 * @dFlags.psionicFocus.focused",
+        "target": "reach",
+        "type": "untyped"
+      }
+    },
+    "actions": {
+      "RTVp5nZ6apG7DeYd": {
+        "_id": "RTVp5nZ6apG7DeYd",
+        "name": "Shield an Ally",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "reach"
+        },
+        "target": {
+          "value": "one ally within reach"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "aC37Yj6g": {
+        "_id": "aC37Yj6g",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>When a zealot's allies are wounded from battle, they can find a refuge at his side. At 4th level, as long as the zealot is psionically focused, his reach increases by 5 feet. In addition, whenever an ally within his reach takes hit point damage, the zealot can expend his psionic focus as a free action (even if it isn't his turn) to surround the ally with a telekinetic shield which reduces the damage they take by half (after applying damage reduction and energy resistance). A creature can only benefit from this ability once per round.</p>"
+    },
+    "tag": "livingBastion",
+    "tags": [
+      "Mission"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "RTVp5nZ6apG7DeYd": {
+          "needs": {
+            "tag": "psionicFocus",
+            "name": "Psionic Focus"
+          },
+          "ends": "psionicFocus",
+          "note": "The damage the ally takes is halved, after damage reduction and energy resistance."
+        }
+      }
+    }
+  }
+}

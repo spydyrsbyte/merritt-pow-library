@@ -1,0 +1,46 @@
+{
+  "_id": "oWgLopzF7OdTeLgM",
+  "_key": "!items!oWgLopzF7OdTeLgM",
+  "name": "Spark of Battle",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "VYFwe69zKpA1c0Dh",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Voltaic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "4-6",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "tag": "sparkOfBattle",
+    "description": {
+      "value": "<p>The spheres voltaic gains Combat Stamina as a bonus feat and must select the Card Stamina variant. The spheres voltaic gains Sparking Printer as a bonus feat, applying the feat to their Card Stamina.</p>"
+    },
+    "tags": [
+      "Divergent Spark"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "_id": "pECjqBxbo2hd9fAG",
+  "_key": "!items!pECjqBxbo2hd9fAG",
+  "name": "Unwanted Missive",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "XMO8dbtnaJHqCbxq",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "XKpHUJi61veSLbcH": {
+        "_id": "XKpHUJi61veSLbcH",
+        "name": "Unwanted Missive",
+        "sort": 0,
+        "activation": {
+          "type": "immediate"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "1"
+        }
+      }
+    },
+    "uses": {
+      "per": "combat",
+      "value": 3,
+      "maxFormula": "1 + gte(@class.unlevel, 17)"
+    },
+    "tag": "unwantedMissive",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 11 level, a ravenlord gains the ability to swap places with his dark messenger once per encounter as an immediate action. In order to use this ability, the ravenlord and his dark messenger must be within long range (400 feet + 40 feet per ravenlord level) of each other. If the ravenlord uses this ability in response to one or more attacks or effects targeting himself or the dark messenger, each becomes the potential target of such effects targeting the other. For example, if the ravenlord is targeted with a charge attack, he can activate this ability to exchange places with his dark messenger. The dark messenger would then be the target of the charge attack. This is a teleportation effect, and if either the ravenlord or his dark messenger are prevented from teleporting for any reason (such as by a dimensional anchor spell), the ability fails and its use for the encounter is expended. At 17th level, the ravenlord can use this ability twice per encounter.</p><p><em>This ability replaces black omen and rumors of war.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

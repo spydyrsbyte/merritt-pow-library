@@ -1,0 +1,39 @@
+{
+  "_id": "dYKswpUJ8XHsWYpq",
+  "_key": "!items!dYKswpUJ8XHsWYpq",
+  "name": "Gambit's Reward (damage)",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U0EWqhojOpVLboqG",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "tag": "gambitDamageBuff",
+    "description": {
+      "value": "<p>Morale bonus on the damage roll of the next attack.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "attackOptions": {
+        "reward": {
+          "label": "Gambit's Reward (damage)",
+          "always": true,
+          "first": true,
+          "once": true,
+          "type": "morale",
+          "damage": "@item.level"
+        }
+      }
+    }
+  }
+}

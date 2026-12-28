@@ -1,0 +1,33 @@
+{
+  "_id": "0IVQsRMWCk5NdvJG",
+  "_key": "!items!0IVQsRMWCk5NdvJG",
+  "name": "Greater Prana Mudra",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "skwjGjte07kPw7SH",
+  "sort": 6010000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ],
+    "tag": "greaterPranaMudra",
+    "description": {
+      "value": "<p>At 6th level, the dao healer can apply the effect of two medic's expertises of her choice to any use of her prana mudra ability.</p><p>At 10th level, the dao healer may spend up to 3 animus as part of using their prana mudra ability to increase their qigong by 2d4 for each animus spent.</p><p>Finally, at 15th level the dao healer may apply the effect of a third medic's expertise to their prana mudra.</p><p><em>This ability replaces, but qualifies as Improved Triage, for the purpose of feats and abilities</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

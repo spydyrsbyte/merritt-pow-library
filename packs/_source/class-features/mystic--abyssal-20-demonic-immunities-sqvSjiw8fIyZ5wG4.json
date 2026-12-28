@@ -1,0 +1,39 @@
+{
+  "_id": "sqvSjiw8fIyZ5wG4",
+  "_key": "!items!sqvSjiw8fIyZ5wG4",
+  "name": "Demonic Immunities",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5043000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 20th level, you’re immune to electricity and poison. You have this benefit constantly, even while not bloodraging.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "contextNotes": {
+      "mdqonAZLDZt3A1ks": {
+        "target": "fort",
+        "text": "Immune to electricity and poison."
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

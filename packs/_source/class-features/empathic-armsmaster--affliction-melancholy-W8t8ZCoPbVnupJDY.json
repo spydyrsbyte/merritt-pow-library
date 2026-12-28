@@ -1,0 +1,29 @@
+{
+  "_id": "W8t8ZCoPbVnupJDY",
+  "_key": "!items!W8t8ZCoPbVnupJDY",
+  "name": "Empathic Affliction: Melancholy",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "oyU2WgfDQXl2ACED",
+  "sort": 6009000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "conditions": [
+      "nauseated"
+    ],
+    "tag": "afflictionMelancholyBuff",
+    "description": {
+      "value": "<p>Nauseated.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,73 @@
+{
+  "_id": "tnG2R3YXmMa4EXtQ",
+  "_key": "!items!tnG2R3YXmMa4EXtQ",
+  "name": "Triple Solar Reflection",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "O59Ch05sdgm30CsX",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "solar-wind",
+    "level": 7,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Solar Wind (Strike)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Two Solar Wind maneuvers</p>\n<p><strong>Initiation Action</strong> 1 full round action</p>\n<p><strong>Range</strong> Ranged attack</p>\n<p><strong>Target</strong> Up to four creatures, see description</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>The Solar Wind disciple has mastered the art of the ricochet shot and may target up to four attackers. The initiator makes a single ranged attack roll and if this roll is successful, he may apply this same attack roll against another opponent within 20-ft. of the first, and if this is also successful, he may use the same attack roll to strike a third target no farther than 20ft. away (but not the original target), and again on a fourth target no farther than 20-ft. from the last. This strike inflicts an additional +6d6 points to the first target, +4d6 points of damage to the second, +2d6 on the third, and normal damage to the fourth, and final, target. Each reflection attack is considered a separate attack for the purposes of determining the effectiveness of single attack boosting abilities, such as boosts that affect one attack or spells like true strike. If the ammunition had special properties, the ammunition retains its properties on each attack until the strike ends.</p>",
+      "summary": "Shot strikes four targets with one attack roll. First target takes +6d6 damage, second takes +4d6 damage, third takes +2d6 damage, and the fourth attack takes normal damage. No two targets can be more than 20 ft. apart."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "101",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "ranged",
+      "attackBonus": "",
+      "damage": "6d6",
+      "damageTypes": [],
+      "activation": "full",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "MrctJTrC": {
+        "text": "The same roll strikes a second (@Damage[4d6]{+4d6}), third (@Damage[2d6]{+2d6}) and fourth target (normal damage).",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Triple_Solar_Reflection"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "_id": "OZR46vusUbMDIHPs",
+  "_key": "!items!OZR46vusUbMDIHPs",
+  "name": "Protection from Arrows",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5055000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p>DR 10/magic against ranged weapons.</p>"
+    },
+    "duration": {
+      "units": "perm"
+    },
+    "contextNotes": {
+      "Uucqt9br5WLxstEE": {
+        "target": "ac",
+        "text": "DR 10/magic against ranged weapons."
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

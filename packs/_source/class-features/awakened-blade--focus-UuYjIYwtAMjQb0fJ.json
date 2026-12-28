@@ -1,0 +1,29 @@
+{
+  "_id": "UuYjIYwtAMjQb0fJ",
+  "_key": "!items!UuYjIYwtAMjQb0fJ",
+  "name": "Psionic Focus",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "uKZ4B2u7gVOYTfUl",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "perm"
+    },
+    "tag": "psionicFocus",
+    "flags": {
+      "dictionary": {
+        "focused": 1
+      }
+    },
+    "description": {
+      "value": "<p>Psionic focus is held until it is expended, or the character sleeps or falls unconscious.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

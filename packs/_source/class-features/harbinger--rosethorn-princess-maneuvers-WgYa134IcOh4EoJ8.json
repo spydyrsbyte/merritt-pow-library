@@ -1,0 +1,85 @@
+{
+  "_id": "WgYa134IcOh4EoJ8",
+  "_key": "!items!WgYa134IcOh4EoJ8",
+  "name": "Maneuvers (Rosethorn Princess)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FZGr2gWUuIXg6C8s",
+  "sort": 6011000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "GRVXmqEqAnE1KfAw": {
+        "_id": "GRVXmqEqAnE1KfAw",
+        "name": "Choose",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "kB8elH4q": {
+        "_id": "kB8elH4q",
+        "name": "Choose",
+        "value": "if (action.name !== \"Choose\") return;\nshared.reject = true;\ngame.modules.get(\"merritt-pow\").api.openChoices(item);",
+        "category": "use"
+      }
+    },
+    "tag": "maneuvers",
+    "description": {
+      "value": "<p>The rosethorn princess loses access to the Scarlet Throne and Cursed Razor disciplines, and adds Sagitta Stellaris to her list of available disciplines, gaining Knowledge (geography) as a class skill. She also adds either Solar Wind or Tempest Gale to her list of available disciplines, gaining Perception or Sleight of Hand as a class skill respectively. She otherwise learns, readies and initiates maneuvers as a standard harbinger.</p><p><em>This ability alters maneuvers.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "disciplines": {
+        "choice": [
+          {
+            "count": 1,
+            "options": [
+              "solar-wind",
+              "tempest-gale"
+            ],
+            "alignment": "",
+            "trade": true
+          }
+        ],
+        "list": []
+      }
+    }
+  }
+}

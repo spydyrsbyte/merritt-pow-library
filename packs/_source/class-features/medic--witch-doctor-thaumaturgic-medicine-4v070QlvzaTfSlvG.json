@@ -1,0 +1,34 @@
+{
+  "_id": "4v070QlvzaTfSlvG",
+  "_key": "!items!4v070QlvzaTfSlvG",
+  "name": "Thaumaturgic Medicine",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "NgtNwHM8FWlJdcfQ",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ],
+    "tag": "thaumaturgicMedicine",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>Although the witch doctor lacks any true innate magical talent, her understanding of magical principles is such that she is able to utilize a number of magical devices with such skill that she may as well be casting spells herself. The witch doctor is considered to have a spell list that contains all spells with the healing descriptor, along with the following additional spells for purposes of determining whether or not she can cast a spell from any spell trigger or spell completion item without having to make a Use Magical Device check. This list also allows the witch doctor to craft such items, should she possess the appropriate feats. For all purposes related to caster level for these spells, the witch doctor treats her caster level as being equal to her initiator level and uses the lowest level available of the spell for determining the minimum level spell her items are crafted at, and she learns these spells at the same time that she learns maneuvers of the same level. The spells are as follows:</p><ul><li>1st— Air bubble, detect undead, diagnose disease, endure elements, moment of greatness, protection from chaos, protection from evil, protection from good, protection from law, remove fear, shield, shield of faith</li><li>2nd— Abeyance, aid, bear's endurance, blood of the martyr, bull's strength, calm emotions, cat's grace, death knell, delay pain, eagle's splendor, fox's cunning, ironskin, owl's wisdom, path of glory, protection from chaos, communal, protection from evil, communal, protection from good, communal, protection from law, communal, protection from outsiders, resist energy, shield other, status</li><li>3rd— Archon's aura, dispel magic, protection from energy, remove curse, resist energy, communal, sacred bond, water breathing</li><li>4th— Anti-incorporeal shell, death ward, healing warmth, path of glory, greater, protection from energy, communal, rest eternal, restoration</li><li>5th— Cleanse, life bubble, spell resistance, undeath ward</li><li>6th— Antilife shell, bear's endurance, mass, bull's strength, mass, cat's grace, mass, fox's cunning, mass, eagle's splendor, mass, owl's wisdom, mass, stone to flesh</li><li>7th— Circle of clarity, spell turning</li><li>8th— Mind blank, protection from spells</li><li>9th— Freedom, mind blank, communal</li></ul><p><em>This ability replaces the medic's expertise gained at 2nd, 4th, 8th, 12th, 14th, 16th, 18th and 20th levels, as well as resuscitation, improved resuscitation, and greater resuscitation.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

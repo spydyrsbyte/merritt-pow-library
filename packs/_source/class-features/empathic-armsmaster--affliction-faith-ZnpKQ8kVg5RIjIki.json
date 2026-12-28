@@ -1,0 +1,34 @@
+{
+  "_id": "ZnpKQ8kVg5RIjIki",
+  "_key": "!items!ZnpKQ8kVg5RIjIki",
+  "name": "Empathic Affliction: Faith",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "oyU2WgfDQXl2ACED",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "minute",
+      "value": "1",
+      "end": "initiative"
+    },
+    "changes": {
+      "CqBDFCQK": {
+        "_id": "CqBDFCQK",
+        "formula": "25",
+        "target": "asf",
+        "type": "untyped"
+      }
+    },
+    "tag": "afflictionFaithBuff",
+    "description": {
+      "value": "<p>25% more spell failure.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

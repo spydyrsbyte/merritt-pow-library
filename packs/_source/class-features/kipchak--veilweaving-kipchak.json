@@ -1,0 +1,36 @@
+{
+  "_id": "1Gc84RkbaSNgVTS0",
+  "_key": "!items!1Gc84RkbaSNgVTS0",
+  "name": "Veilweaving (Kipchak)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "VQr0PZe01RNKsgvJ",
+  "sort": 102000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>At each level, a kipchak advances their veils shaped, chakra binds, essence cap improvements (such as from improved essence capacity, regality, or similar abilities), and essence points as if they had also gained a level in whatever veilweaving class they belonged to before they added the prestige class. They do not, however, gain any other benefit a character of that class would have gained (bonus feats, akashic or item creation feats, and so on). This essentially means that they add the level of kipchak to the level of whatever veilweaving class the character has, and then determine veils shaped, chakra binds, essence cap improvements, and essence points accordingly.</p>\n<p>If a character had more than one veilweaving class before they became a kipchak, they must decide to which class they add the new level of kipchak for the purpose of determining their abilities.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Kipchak"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Apocryphal Disciplines — Intoxicating Petal",
+        "pages": "15-17",
+        "publisher": "Studio M—"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Kipchak"
+    }
+  }
+}

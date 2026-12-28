@@ -1,0 +1,43 @@
+{
+  "_id": "4XUbqCly66rfEgpj",
+  "_key": "!items!4XUbqCly66rfEgpj",
+  "name": "Revitalizing Touch",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 4017000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "tag": "revitalizingTouch",
+    "tags": [
+      "Medic's Expertise"
+    ],
+    "description": {
+      "value": "<p>The target of the medic's triage ability heals an amount of ability score damage equal to the medic's initiation modifier instead of healing hit point damage. This healing may be divided up as the medic chooses between multiple ability scores as necessary.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Medic",
+        "pages": "5-6",
+        "publisher": "Dreamscarred Press"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "expertise": "revitalizingTouch",
+      "triageOption": {
+        "scope": "target"
+      }
+    }
+  }
+}

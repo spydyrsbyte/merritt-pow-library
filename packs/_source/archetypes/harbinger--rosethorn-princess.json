@@ -1,0 +1,341 @@
+{
+  "_id": "lJcFZOYb8u4tY15V",
+  "_key": "!items!lJcFZOYb8u4tY15V",
+  "name": "Rosethorn Princess",
+  "type": "merritt-qol.archetype",
+  "img": "icons/sundries/books/book-worn-brown-grey.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": {
+      "value": "<p>Every harbinger draws power from their comprehension of negative thoughts - but there are some especially known for their grace and optimism. Rosethorn princes and princesses are ranged-combat harbingers with a dedicated appreciation of beauty, both in themselves and the world around them. This is not just superficial consumption or vanity: with their pasts often marked by the loss of something truly precious, a rosethorn princess' mindset is linked with a specific type of sorrow - fear of change. All beauty eventually diminishes, and the charms of what one treasures are constantly at risk of distorting or fading, until a source of former joy becomes unrecognizable. Rosethorn princesses glamorize the past and desperately cling on to the present, trying to immutably root down the things they love and wishing that time would move slower- while ever yet keeping their distance, as they fear drawing close enough to verify the inevitable. All this causes their abilities to manifest in the forms of iridescent flowers: the ultimate symbol of ephemeral splendor.</p><p>Several of a rosethorn princess' class features depend on her having Claimed a creature, or affect creatures she has Claimed. For the purposes of these class features, only creatures Claimed using her dark claim ability count; they do not apply to other Claims (such as the Soul Hunter stalker's soul claiming class feature).</p><p>Class Skills: The rosethorn princess adds Appraise and Knowledge (Nature) to her list of class skills, and removes Knowledge (Religion).</p><p>Weapon and Armor Proficiency: The rosethorn princess is proficient with all simple weapons, martial ranged weapons, and light armor, but not with shields.</p><p>This ability alters the harbinger's weapon and armor proficiencies.</p><p>Maneuvers: The rosethorn princess loses access to the Scarlet Throne and Cursed Razor disciplines, and adds Sagitta Stellaris to her list of available disciplines, gaining Knowledge (geography) as a class skill. She also adds either Solar Wind or Tempest Gale to her list of available disciplines, gaining Perception or Sleight of Hand as a class skill respectively. She otherwise learns, readies and initiates maneuvers as a standard harbinger.</p><p>This ability alters maneuvers.</p><p>Accursed Will: Any attack that receives a bonus to damage from the rosethorn princess' accursed will feature cannot add any of her other positive ability score modifiers to its damage rolls. The rosethorn princess can choose to not apply the damage bonus from accursed will to an attack if she wishes.</p><p>This modifies accursed will.</p><p>In the Eye of the Beholder: At 1st level, the rosethorn princess gains Precise Shot as a bonus feat. She is also considered to have the Point-Blank Shot feat for the purposes of prerequisites but does not gain its benefits unless she actually possesses the feat.</p><p>This replaces ill tidings.</p><p>Dark Claim (Su): The range at which a rosethorn princess may Claim a creature is always 60 feet + 5 feet per harbinger level if it would otherwise be shorter, including with feats such as Grasp of Darkness. The rosethorn princess loses the ability to make attacks of opportunity against a Claimed creature using the withdraw action to leave a square she threatens.</p><p>This modifies dark claim.</p><p>Woodland Stride (Ex): Starting at 2nd level, a rosethorn princess may move through any sort of undergrowth (such as natural thorns, briars, overgrown areas, and similar terrain) at her normal speed and without taking damage or suffering any other impairment. Thorns, briars, and overgrown areas that have been magically manipulated to impede motion, however, still affect her.</p><p>Kiss from a Rose (Su): A rosethorn princess imbues her desire for stagnancy into her ammunition as phantasmal seeds, which sprout from the wounds of her enemies into lush flowers and vines. Starting at 3rd level, she gains the ability to inflict a unique condition, bloom, onto her enemies. Bloom is a stacking condition that starts at bloom 1 and gets more severe with repeated applications: for example, a creature suffering from bloom 3 being inflicted with bloom 2 would then have the bloom 5 condition. However, bloom conditions inflicted by multiple rosethorn princesses on the same creature are tracked separately and do not stack with each other: apply only the effects of the highest severity.</p><p>The rosethorn princess can inflict bloom in the following ways:</p><ul><li>Whenever she hits a creature with a ranged weapon attack and deals damage, she inflicts [bloom 1]; if it was the first successful attack from a strike maneuver that turn, she instead inflicts [bloom 2].</li><li>Enemies Claimed by the rosethorn princess are inflicted with [bloom 1] whenever they start their turn.</li><li>If a Claimed creature ends their turn without moving at least 5 feet, they gain [bloom 1].</li></ul><p>Each creature can only gain bloom from a specific rosethorn princess once per round per above method.</p><p>The bloom condition has the following effects:</p><ul><li>When a creature's bloom is at least 2, thin vines and flower buds wrap their limbs. They move at half speed (rounded up to the nearest 5-foot increment) and are cursed.</li><li>Starting at 5th level, the flowers on a creature with bloom 6 flourish, decorating them with a full bouquet of colors. The creature moves at one quarter speed (rounded up to the nearest 5-foot increment), is entangled, and can no longer take 5-foot steps.</li><li>Starting at 9th level, a creature at bloom 10 is on the verge of being consumed in a cloak of flowers, to the point their face or body can barely be recognized. The creature's speed is reduced to 5 feet, and they are also staggered, with the exception that they can still use a full-round action to tear blooms off themselves as below.</li><li>Starting at 15th level, creatures take a penalty to their highest ability score (before penalties) equal to half the amount of bloom they have. This cannot reduce the ability score to below 1.</li><li>A creature can tear all bloom off themselves or a willing ally within their reach. A standard action halves the total bloom on a creature, and a full-round action removes all bloom. Bloom deals 1d4 untyped damage to a creature for each stack of the condition removed from them in this way.</li><li>Otherwise, all bloom fades harmlessly after the affected creature has been outside of combat for more than one minute, or if the rosethorn princess dies.</li></ul><p>Bloom's speed reduction does not stack with any other speed reduction. However, if the rosethorn princess would ever reduce a creature's speed with the entangled condition via any of her other abilities (but not with items like tanglefoot bags), she may choose to have that ability inflict [bloom 3] instead of entangled. Bloom is a curse effect: a creature immune to curses is immune to bloom, and the successful use of Break Enchantment, Remove Curse, or similar effects removes the bloom condition from the target in addition to their normal effects. If the rosethorn princess gains the whispers of atrocity feature at 19th level, her bloom also ignores all of a target's immunities.</p><p>This replaces grim news and elusive shadow.</p><p>In Memoriam (Su): Once the blooming flowers can fully capture a creature's beauty, the original is no longer needed, and should fade before they sully their legacy. At 4th level, when a creature suffering any bloom from the rosethorn princess dies, or otherwise falls unconscious from hit point loss or nonlethal damage, the cursed plants around them surge and grow into a giant blossom that fills the creature's space, even if the creature did not leave a corpse. If the creature is alive or still has a body, the blossom is linked to them. Creatures with fewer Hit Dice than half the rosethorn princess' character level do not create blossoms.</p><p>A blossom hovers in position (it does not fall unless the rosethorn princess wants it to), and the linked creature or corpse cannot move or be moved from their space while the blossom exists - if they are teleported, the blossom teleports with them. Blossoms do not impede other creatures' movement or prevent the linked creature from being healed: a blossom fades if the linked creature is able to act again (this includes being recreated as an undead, or similar). Blossoms have one quarter of the rosethorn princess' maximum hit points, an armor class of 10 + her initiation modifier, and share the rosethorn princess' saving throw bonuses when relevant. The rosethorn princess can erase any of her blossoms in range of her Claim ability as a swift action. Otherwise, blossoms last for one minute before crumbling to dust.</p><p>Once per round when within 5 ft. of a blossom, each ally of the rosethorn princess can use a free action to gain temporary hit points equal to the rosethorn princess' level that last for 1 round. When an enemy is within 5 ft. of a blossom, they are inflicted with [bloom 1], and always considered flanked against melee attacks, no matter where their attacker is. Each enemy can only gain bloom this way once per round. Creatures linked to a blossom can no longer gain additional bloom.</p><p>This replaces massacre.</p><p>The Language of Flowers (Su): At 7th level, the rosethorn princess is under a constant speak with plants spell effect.</p><p>This replaces sorcerous deception.</p><p>Drifting Memories (Su): Treasured recollections often shift over time, no longer reflecting what once was. At 8th level, once on each of her turns as a free action, the rosethorn princess can make one of her blossoms in range of her Claim ability move up to 15 feet. If the blossom is linked to a creature or corpse, the creature or corpse moves with it. No movement from this ability provokes attacks of opportunity. A blossom does not inflict bloom on adjacent enemies while moving, but it applies bloom as normal to adjacent enemies after it stops.</p><p>This replaces ill intentions.</p><p>Mourning Glory (Su): At 10th level, enemies within 5-foot of a blossom are automatically sickened for as long as they remain in range of it.</p><p>Reminiscence (Su): At 11th level, the rosethorn princess gains the ability to teleport to any free space adjacent to one of her blossoms in medium range (100 feet + 10 feet per level) as an immediate action once per encounter.</p><p>This ability replaces black omen.</p><p>Harvest (Su): At 16th level, the rosethorn princess can make attacks of opportunity through her blossoms, spending her own attacks of opportunity to let blossoms attack when a creature would provoke one from them. Her blossoms each threaten an area out to 10 ft. around them, use the attack bonus of the rosethorn princess (including her strength or dexterity modifier, accursed will, and the enhancement bonus of any one weapon she is wielding) and her combat maneuver defense, and on hit deal 4d8 magical piercing damage and inflict the entangled condition for 1 round. The rosethorn princess can make an additional number of attacks of opportunity each round equal to half her intelligence modifier.</p><p>Cherished Moment (Su): Starting 18th level, once per encounter as a move action, the rosethorn princess can draw on an idealized memory of a fallen enemy. She erases a blossom in range of her Claim ability, and in its space conjures a phantasmal copy of the creature that was linked to that blossom at full hit points, and with copies of all its equipment except artifacts. The copy is loyal to the rosethorn princess but has no true will of its own. The copy can immediately take a full turn of actions following directions from the rosethorn princess, and then disappears along with all its possessions when its turn ends. However, this copy can only use abilities or personal possessions that the rosethorn princess observed the original creature performing, and the original creature is immune to being directly affected by anything its copy does.</p><p>This ability replaces voices in the dark.</p><table><tr><th>The rosethorn princess is a ranged-attack harbinger archetype that is not centered on the Sagitta Stellaris discipline, but still has high mechanical synergy with it. While beauty of the night sky isn't an uncommon thing for a rosethorn princess to wish to emulate, players may still prefer to not have to reconcile such a distinct pair of thematics on a single character. Here are some official suggestions to adapt one to match the other:</th></tr></table>"
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "class": "harbinger",
+    "classSource": {
+      "uuid": "Compendium.merritt-pow-library.classes.Item.JzzfoNoXfuPkyYGG",
+      "name": "Harbinger"
+    },
+    "classSkills": [
+      "appraise",
+      "knowledge.nature",
+      "knowledge.geography"
+    ],
+    "weaponProf": [
+      "Longbow",
+      "Shortbow",
+      "Composite Longbow",
+      "Composite Shortbow"
+    ],
+    "features": [
+      {
+        "id": "kxgVEyiHYHib0oGH",
+        "level": 1,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.5covg7wseliamq7c",
+          "name": "Ill Tidings",
+          "level": 1
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.uXGH7WLt5OlyylpR",
+          "name": "Accursed Will (Rosethorn Princess)"
+        }
+      },
+      {
+        "id": "1ByIO49DqnHbul4D",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.pf1.feats.Item.53urYIbYYpQuoSLd",
+          "name": "Precise Shot"
+        }
+      },
+      {
+        "id": "unAAo1IHINNp9eIs",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.9VkPofCCBa0BbTx4",
+          "name": "Dark Claim (Rosethorn Princess)"
+        }
+      },
+      {
+        "id": "5w0s5sTRE74ttiHC",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.WgYa134IcOh4EoJ8",
+          "name": "Maneuvers (Rosethorn Princess)"
+        }
+      },
+      {
+        "id": "cK31ND1Tz9LMmCPo",
+        "level": 2,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.FeKiWBqEKr5fbIUP",
+          "name": "Woodland Stride"
+        }
+      },
+      {
+        "id": "41XKpXmnab9LKiz0",
+        "level": 3,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.1DCZxECUPCsFKKAP",
+          "name": "Grim News",
+          "level": 3
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.ySkYzH0PJMaChSn1",
+          "name": "Kiss from a Rose"
+        }
+      },
+      {
+        "id": "QQlHCLGECiqLAUfG",
+        "level": 4,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.2McT9t8XvF2kWn9m",
+          "name": "Massacre",
+          "level": 4
+        },
+        "gained": {
+          "uuid": "",
+          "name": ""
+        }
+      },
+      {
+        "id": "oaNtEtQ6lbh0jkRu",
+        "level": 5,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.ZsQQgM165eCdXiqj",
+          "name": "Elusive Shadow",
+          "level": 5
+        },
+        "gained": {
+          "uuid": "",
+          "name": ""
+        }
+      },
+      {
+        "id": "l0U5NkyKDtuJDfcR",
+        "level": 7,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.UqCoD0H48VptWEVJ",
+          "name": "Sorcerous Deception",
+          "level": 7
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.FKbDKH3BM7yDOkta",
+          "name": "The Language of Flowers"
+        }
+      },
+      {
+        "id": "5YVc959klYN9yWHk",
+        "level": 8,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.C6d14MFF2QAkaEbJ",
+          "name": "Ill Intentions",
+          "level": 8
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.pHa5LV0XlpDQUpHB",
+          "name": "Drifting Memories"
+        }
+      },
+      {
+        "id": "0MCXxkG3lgZ1K4Ge",
+        "level": 10,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.yhodn05Ad5iaTLMN",
+          "name": "Mourning Glory"
+        }
+      },
+      {
+        "id": "fFxUVcfUMCVAcrVF",
+        "level": 11,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.3Zc0o1RufLblOrT0",
+          "name": "Black Omen",
+          "level": 11
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.t8m5k3GVqDt9eyWS",
+          "name": "Reminiscence"
+        }
+      },
+      {
+        "id": "W2wxjpFCtiKNo6Pz",
+        "level": 16,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.ZAnZEhICgObhrqNs",
+          "name": "Harvest"
+        }
+      },
+      {
+        "id": "gEUTi8eB15JT2g8v",
+        "level": 18,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.6egeui2WTTFawO1V",
+          "name": "Voices in the Dark",
+          "level": 18
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.dm1Ev8sWhvq4aAmA",
+          "name": "Cherished Moment"
+        }
+      }
+    ],
+    "statistics": {
+      "removed": {
+        "classSkills": [
+          "knowledge.religion"
+        ],
+        "weaponProf": [
+          "Ankus",
+          "Armor Spikes",
+          "Bardiche",
+          "Battle Axe",
+          "Bec de Corbin",
+          "Bill",
+          "Blade Boot",
+          "Boarding Axe",
+          "Butterfly Sword",
+          "Cat-o'-Nine-Tails",
+          "Combat Scabbard",
+          "Cutlass",
+          "Dagger",
+          "Dogslicer",
+          "Double Chicken Saber",
+          "Dueling Dagger",
+          "Earth Breaker",
+          "Falchion",
+          "Gandasa",
+          "Gladius",
+          "Glaive",
+          "Glaive-Guisarme",
+          "Greataxe",
+          "Greatclub",
+          "Greatsword",
+          "Guisarme",
+          "Halberd",
+          "Handaxe",
+          "Heavy Flail",
+          "Heavy Pick",
+          "Hooked Lance",
+          "Horsechopper",
+          "Iron Brush",
+          "Jutte",
+          "Kerambit",
+          "Kukri",
+          "Lance",
+          "Light Flail",
+          "Light Hammer",
+          "Light Pick",
+          "Lizard King War Trident",
+          "Longsword",
+          "Lucerne Hammer",
+          "Lungchuan Tamo",
+          "Machete",
+          "Manople",
+          "Mattock",
+          "Monk's Spade",
+          "Naginata",
+          "Nine-Ring Broadsword",
+          "Nodachi",
+          "Ogre Hook",
+          "Pickaxe",
+          "Planson",
+          "Punching Dagger",
+          "Ranseur",
+          "Rapier",
+          "Ratfolk Tailblade",
+          "Rhomphaia",
+          "Sansetsukon",
+          "Sap",
+          "Sarissa",
+          "Scimitar",
+          "Scizore",
+          "Scythe",
+          "Sea-Knife",
+          "Shang Gou",
+          "Sharpened Combat Scabbard",
+          "Shield Spikes (Heavy)",
+          "Shield Spikes (Light)",
+          "Shortsword",
+          "Sibat",
+          "Starknife",
+          "Sword Cane",
+          "Syringe Spear",
+          "Tailblade",
+          "Tepoztopilli",
+          "Terbutje",
+          "Throwing Axe",
+          "Tiger Fork",
+          "Tonfa",
+          "Tri-Point Double-Edged Sword",
+          "Trident",
+          "War Razor",
+          "Warhammer",
+          "Wushu Dart"
+        ],
+        "armorProf": [
+          "shl"
+        ]
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "sourcebook": "merritt-pow.path-of-war-expanded",
+      "initiator": {
+        "disciplines": {
+          "added": [
+            "sagitta-stellaris"
+          ],
+          "removed": []
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "_id": "uH8NtrOVzakSBW9A",
+  "_key": "!items!uH8NtrOVzakSBW9A",
+  "name": "Siphon: Agitated",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "rvhJENF9fQMsvqM9",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "changes": {
+      "43Oc7ddK": {
+        "_id": "43Oc7ddK",
+        "formula": "-@item.level",
+        "target": "dexSkills",
+        "type": "untyped"
+      }
+    },
+    "tag": "siphonAgitated",
+    "description": {
+      "value": "<p>The target takes a penalty to all Dexterity-based skill checks</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

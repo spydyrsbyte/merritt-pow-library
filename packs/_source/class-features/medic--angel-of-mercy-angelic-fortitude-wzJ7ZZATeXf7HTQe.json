@@ -1,0 +1,42 @@
+{
+  "_id": "wzJ7ZZATeXf7HTQe",
+  "_key": "!items!wzJ7ZZATeXf7HTQe",
+  "name": "Angelic Fortitude",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "dy2UN6kbfHSrgUqK",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ],
+    "eres": [
+      {
+        "formula": "5",
+        "types": [
+          "acid"
+        ]
+      }
+    ],
+    "tag": "angelicFortitude",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>Starting at 1st level, the angel of mercy is blessed with some of the inherent fortitude of the Angels from which she draws her power. She gains resistance to acid 5 and cold 5. At 8th level she also gains resistance to fire 5 and electricity 5.</p><p><em>This ability replaces one of her medic's expertises gained at 1st level.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

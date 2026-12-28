@@ -1,0 +1,76 @@
+{
+  "_id": "1xWoe2E5L4RFbCFA",
+  "_key": "!items!1xWoe2E5L4RFbCFA",
+  "name": "Lord's Crossroads",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "b74cIioRg7BnXSrY",
+  "sort": 6007000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "nyHpFq3YUIO7y9tc": {
+        "_id": "nyHpFq3YUIO7y9tc",
+        "name": "Lord's Crossroads",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "1",
+            "per": "round"
+          }
+        },
+        "actionType": "save",
+        "save": {
+          "type": "ref",
+          "dc": "10 + floor(@class.unlevel / 2) + @abilities.cha.mod",
+          "description": "negates"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(ceil(@class.unlevel / 2))d6 + ceil(@class.unlevel / 2)",
+              "types": [
+                "untyped"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "tag": "lordsCrossroads",
+    "description": {
+      "value": "<p>For a lordly champion, the crown of the moon queen ability instead has the following effects:</p><ul><li>Crown of the Moon Queen: Once per round, whenever one of the lordly champion's vassals within Close range of them is targeted by an attack the lordly champion may expend their martial focus to retaliate against the attacker with a pulse of retributive akasha. The lordly champion can choose to use this ability after the results of the attack are revealed, but before damage is dealt. The attacker must make a Reflex save (DC 10 + 1/2 the lordly champion's level + their Charisma). If they fail, their attack misses and the attacker takes 1d6+1 points of damage per odd-numbered class level. This damage is from a pulse of akashic power that bypasses damage reduction, resistances, and hardness.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

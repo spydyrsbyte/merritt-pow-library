@@ -1,0 +1,95 @@
+{
+  "_id": "IvjDjDumaxD4b9SA",
+  "_key": "!items!IvjDjDumaxD4b9SA",
+  "name": "Ambrosia",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FXUBousSM7NHrdJF",
+  "sort": 6012000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "ca9AAb5kR4sUCA5j": {
+        "_id": "ca9AAb5kR4sUCA5j",
+        "name": "Create Water (servants)",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "DgCOZb70CUFBkx4j": {
+        "_id": "DgCOZb70CUFBkx4j",
+        "name": "Enhance Water (servants)",
+        "sort": 100000,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "7WzWFrJ2KMK5Zgwq": {
+        "_id": "7WzWFrJ2KMK5Zgwq",
+        "name": "Tears to Wine (servants)",
+        "sort": 200000,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "3",
+            "per": "day"
+          }
+        }
+      }
+    },
+    "abilityType": "sp",
+    "description": {
+      "value": "<p>Your unseen servants gain the ability to cast <em>create water </em>and <em>enhance water </em>at will as spell-like abilities, as well as <em>tears to wine </em>three times per day as a spell-like ability.</p>"
+    },
+    "tag": "ambrosia",
+    "tags": [
+      "Heraldry"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

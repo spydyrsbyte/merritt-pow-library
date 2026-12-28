@@ -1,0 +1,50 @@
+{
+  "_id": "TtolmpyEnFINRsSM",
+  "_key": "!items!TtolmpyEnFINRsSM",
+  "name": "Maneuvers (Zealot)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "0QoyAFa4DkfkzCm7",
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>A zealot begins his career with knowledge of five martial maneuvers. The disciplines available to him are Eternal Guardian, Golden Lion, Piercing Thunder, Sleeping Goddess, and Solar Wind.</p>\n<p>Once the zealot knows a maneuver, he must ready it before he can use it (see Maneuvers Readied, below). A maneuver usable by zealot is considered an extraordinary ability unless otherwise noted in it or its discipline's description. A zealot's maneuvers are not affected by spell resistance, and he does not provoke attacks of opportunity when he initiates one.</p>\n<p>The zealot learns additional maneuvers at higher levels, as indicated on Table: Zealot. A zealot must meet a maneuver's prerequisite to learn it. See Systems and Use for more details on how maneuvers are used.</p>\n<p>Upon reaching initiator level 4th, and at every even numbered initiator level thereafter (6th, 8th, 10th, and so on), the zealot can choose to learn a new maneuver in place of one he already knows. In effect, he loses the old maneuver in exchange for the new one. He can choose a new maneuver of any level he likes, as long as he observes the restriction on the highest-level maneuvers he knows; the zealot need not replace the old maneuver with a maneuver of the same level. He can swap only a single maneuver at any given level. A zealot's initiation modifier is Charisma.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Zealot",
+      "disciplines": {
+        "list": [
+          "eternal-guardian",
+          "golden-lion",
+          "piercing-thunder",
+          "sleeping-goddess",
+          "solar-wind"
+        ]
+      }
+    }
+  }
+}

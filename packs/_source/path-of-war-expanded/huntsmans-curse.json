@@ -1,0 +1,124 @@
+{
+  "_id": "QVJDOwn8SNIgy4mf",
+  "_key": "!items!QVJDOwn8SNIgy4mf",
+  "name": "Huntsman's Curse",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "d19tJnpWcrM9RzC3",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "cursed-razor",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [
+      "Curse"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Cursed Razor (Strike) [Curse]</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> One Cursed Razor maneuver</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>Creatures struck down by this curse find themselves slowed as though in a nightmare, unable to escape their pursuers. Make a melee attack. If it hits, it deals weapon damage as normal, and the target must succeed at a Will save (DC 13 + your initiation modifier) or become Cursed and staggered for a number of rounds equal to your initiator level. In addition, a target that fails its save takes a –1 penalty on attack rolls, Reflex saves, and to its AC, and moves at half its normal speed for the same duration.</p>",
+      "summary": "Your melee attack curses, staggers, and penalizes the target unless they succeed at a Will save."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "110",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "negates"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "nhkjwO5u": {
+        "name": "Cursed and staggered",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Cursed and staggered",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiator",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Cursed.</p>"
+            },
+            "changes": {
+              "ReT3WUEg": {
+                "_id": "ReT3WUEg",
+                "formula": "-1",
+                "target": "attack",
+                "type": "untyped"
+              },
+              "5iU7HQkB": {
+                "_id": "5iU7HQkB",
+                "formula": "-1",
+                "target": "ref",
+                "type": "untyped"
+              },
+              "cE36jHUc": {
+                "_id": "cE36jHUc",
+                "formula": "-1",
+                "target": "ac",
+                "type": "untyped"
+              },
+              "yOhauG3O": {
+                "_id": "yOhauG3O",
+                "formula": "-floor(@attributes.speed.land.base/2)",
+                "target": "landSpeed",
+                "type": "untyped"
+              }
+            },
+            "conditions": [
+              "staggered"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Huntsman's_Curse"
+    }
+  }
+}

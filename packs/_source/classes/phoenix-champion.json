@@ -1,0 +1,170 @@
+{
+  "_id": "sHXOgJFxF1AR0SCd",
+  "_key": "!items!sHXOgJFxF1AR0SCd",
+  "name": "Phoenix Champion",
+  "type": "class",
+  "img": "icons/skills/melee/weapons-crossed-swords-black-gray.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "prestige",
+    "tag": "phoenixChampion",
+    "hd": 10,
+    "bab": "high",
+    "skillsPerLevel": 4,
+    "savingThrows": {
+      "fort": {
+        "value": "high"
+      },
+      "ref": {
+        "value": "high"
+      },
+      "will": {
+        "value": "low"
+      }
+    },
+    "classSkills": [
+      "diplomacy",
+      "perception",
+      "sleightOfHand",
+      "stealth",
+      "survival"
+    ],
+    "description": {
+      "value": "<p>The Phoenix Champions are a loose organization of master archers and thrown weapon users dedicated to spreading the light of the sun into the deepest and darkest places of the world. Though not necessarily religious in nature, the organization reveres the phoenix as a symbol of the sun and of life. Phoenix Champions often work as travelling heroes, moving from place to place at a whim and putting down any evil they find there with fire, both in the form of actual flames and in terms of the sheer amount of ammunition they unload.<br />Though the Phoenix Champions may seem the type to stand boldly before any odds, unyielding forces or foes which oppose them, they are generally more practical about their heroism than other champions of good. A Phoenix Champion is just as likely to sneak into a city or abandoned mausoleum undetected and remove the monster or villain with a single, unseen shot as they are to announce their presence in a hail of flaming arrows or spears. In short, the Phoenix Champions value results more than methods.<br />The Phoenix Champions are made up of a large variety of heroes. Stalkers and warlords are common, as are mystics and the occasional warder who expresses interest in ranged combat. But the Phoenix Champions accept anyone with skill with a bow and a will to better the world around them. With the advent of guns, some Phoenix Champions have grown enamored of their firepower and welcomed gunslingers and their like into the fold.</p>\n<p><strong>Hit Die:</strong> d10.</p>\n<p><strong>Requirements:</strong></p>\n<ul><li><strong>Base Attack Bonus:</strong> +4.</li><li><strong>Alignment:</strong> Any non-evil.</li><li><strong>Feats:</strong> Point-Blank Shot, Precise Shot, and either Discipline Focus (Solar Wind) or Discipline Focus (Tempest Gale).</li><li><strong>Initiating:</strong> Ability to initiate maneuvers, initiator level 5th.</li></ul>\n<p><strong>Class Skills:</strong> The phoenix champion's class skills are Diplomacy (Cha), Perception (Wis), Sleight of Hand(Dex), Sleight of Hand (Dex), Stealth (Dex), and Survival (Wis).</p>\n<p><strong>Skill Ranks per Level:</strong> 4 + Int modifier.</p>\n<p>The following are the class features of the phoenix champion.</p><h3>Weapon and Armor Proficiency</h3><p>Phoenix champions gain no additional weapon or armor proficiencies.</p>"
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "69-71",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "links": {
+      "supplements": [
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.qeL8whHP9vVFBtHe"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.kx6ivto3REMiH6fL"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.ZDxlcbnBgSHl4wTU"
+        },
+        {
+          "level": 2,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.O5prvi7mkKY77ecI"
+        },
+        {
+          "level": 3,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.aZBqaiodEYTADmsW"
+        },
+        {
+          "level": 4,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.zL5KW1Eo33j4iiPv"
+        },
+        {
+          "level": 7,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.9PstVdPrc8mPpN20"
+        },
+        {
+          "level": 9,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.sCzQv5KE2k0puEz2"
+        },
+        {
+          "level": 10,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.ZFP0sWziGG83SN3F"
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Phoenix_Champion",
+      "sourcebook": "merritt-pow.path-of-war-expanded",
+      "initiator": {
+        "level": {
+          "delta": {
+            "1": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "2": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "3": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 0
+              }
+            },
+            "4": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 1
+              }
+            },
+            "5": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "6": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 1
+              }
+            },
+            "7": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "8": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "9": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 0
+              }
+            },
+            "10": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

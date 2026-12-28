@@ -1,0 +1,128 @@
+{
+  "_id": "0sLw7GJUSwBPVSsr",
+  "_key": "!items!0sLw7GJUSwBPVSsr",
+  "name": "Stance of the Eternal Guardian",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "TbWeWUeS1PJpvqJe",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "eternal-guardian",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Eternal Guardian (Stance)</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> One Eternal Guardian maneuver</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal and 60 ft. (see text)</p>\n<p><strong>Target</strong> You and one ally (see text)</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>You bind your soul in a protective embrace around one of your allies. When you enter this stance, choose an ally within 60 feet. While you maintain this stance and as long as that ally is within 60 feet of you, that gains a +1 deflection bonus to its AC and a +1 bonus on all saving throws. At initiator level 8th and at every four initiator levels thereafter, these bonuses increase by +1 (up to a maximum of +5 at 20th level). In addition, as long as that ally is within 60 feet of you, it takes only half damage from all wounds and attacks (including special abilities) that deal hit point damage. The amount of damage not taken by the your ally is taken by you. Forms of harm that do not involve hit points, such as charm effects, temporary ability damage, level draining, and death effects, are not shared. If the subject suffers a reduction of hit points from a lowered Constitution score, the reduction is not split with you because it is not hit point damage.</p>",
+      "summary": "You tie your soul to a creature, giving benefits similar to a shield other spell."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "125",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "TPvwKLUSG1qxQupd": {
+        "_id": "TPvwKLUSG1qxQupd",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You and one ally (see text)"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "JJ1YWPi2": {
+        "name": "Stance of the Eternal Guardian, encounter",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Stance of the Eternal Guardian",
+          "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "combat"
+            },
+            "description": {
+              "value": "<p>Takes half damage within 60 ft.; the initiator takes the other half.</p>"
+            },
+            "changes": {
+              "hjfJLCdj": {
+                "_id": "hjfJLCdj",
+                "formula": "(1 + max(0, 1 + floor((@initiator - 8) / 4)))",
+                "target": "ac",
+                "type": "deflection"
+              },
+              "onm6oGMi": {
+                "_id": "onm6oGMi",
+                "formula": "(1 + max(0, 1 + floor((@initiator - 8) / 4)))",
+                "target": "allSavingThrows",
+                "type": "untyped"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Stance_of_the_Eternal_Guardian"
+    }
+  }
+}

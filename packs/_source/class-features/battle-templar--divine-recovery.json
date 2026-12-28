@@ -1,0 +1,89 @@
+{
+  "_id": "KDsR9gVd5D0xUffz",
+  "_key": "!items!KDsR9gVd5D0xUffz",
+  "name": "Divine Recovery",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "RoWyA6lRaJ8NpQKR",
+  "sort": 406000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>Beginning at 4th level, a battle templar may channel divine power to recharge his martial maneuvers. As a swift action, the character can recover an expended maneuver by sacrificing a spell with a level equal to or greater than the maneuver's. If the spell's level is higher than the maneuver's level, then additional level “overage” restores 1d8 hit points of damage to the battle templar per excess spell level.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Battle Templar"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "139-141",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "g0sxRYBi1D8kbJOa": {
+        "_id": "g0sxRYBi1D8kbJOa",
+        "name": "Recover a Maneuver",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "ojmnM0gm": {
+        "_id": "ojmnM0gm",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "divineRecovery",
+    "showInCombat": true
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Battle_Templar",
+      "use": {
+        "g0sxRYBi1D8kbJOa": {
+          "slot": {
+            "kinds": [
+              "divine"
+            ]
+          },
+          "recover": 1,
+          "recoverOnly": true,
+          "recoverLevel": "@slot",
+          "healing": "(max(0, @slot - @recoveredLevel))d8"
+        }
+      }
+    }
+  }
+}

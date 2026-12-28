@@ -1,0 +1,52 @@
+{
+  "_id": "pWCzehuB61nt3fwm",
+  "_key": "!items!pWCzehuB61nt3fwm",
+  "name": "Spider's Boon",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FAwVhvMnE2conGzA",
+  "sort": 4005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The harbinger gains a climb speed equal to her base land speed. In addition, she develops a sticky grip that aids her in battle, granting her a +4 racial bonus on grapple checks and to her CMD.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "changes": {
+      "MyXC96ps": {
+        "_id": "MyXC96ps",
+        "formula": "@movement.land.base",
+        "target": "climbSpeed",
+        "type": "base"
+      },
+      "3TFIFQM4": {
+        "_id": "3TFIFQM4",
+        "formula": "4",
+        "target": "cmd",
+        "type": "racial"
+      }
+    },
+    "contextNotes": {
+      "rSF6PBS7mE3GHGN7": {
+        "target": "cmb",
+        "text": "+4 racial bonus on grapple checks."
+      }
+    },
+    "tag": "spidersBoon",
+    "tags": [
+      "Grim News"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {}
+  }
+}

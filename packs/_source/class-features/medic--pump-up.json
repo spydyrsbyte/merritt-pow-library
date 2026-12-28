@@ -1,0 +1,44 @@
+{
+  "_id": "ujCmEtp50CN5oNpj",
+  "_key": "!items!ujCmEtp50CN5oNpj",
+  "name": "Pump Up",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 4027000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "tag": "pumpUp",
+    "tags": [
+      "Medic's Expertise"
+    ],
+    "description": {
+      "value": "<p>When you use triage to heal an ally you may expend a readied boost, granting both yourself and the ally the effects of that boost as normal. You and that ally are fatigued for 1 round following the end of your next turns after using this medic expertise.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "expertise": "pumpUp",
+      "triageOption": {
+        "scope": "use",
+        "note": "both gain the effects of the boost, then are fatigued for 1 round."
+      }
+    }
+  }
+}

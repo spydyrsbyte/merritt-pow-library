@@ -1,0 +1,45 @@
+{
+  "_id": "Xksi8OWf60AnOY0B",
+  "_key": "!items!Xksi8OWf60AnOY0B",
+  "name": "Sanguine Empowerment",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "uxiPmECGmwJQOljC",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "kMnHCM983Zo83IJG": {
+        "target": "attack",
+        "text": "Sanguine Empowerment: The crimson countess gains a morale bonus on attack and damage rolls made as part of a strike or counter equal to 1/2 her stored Vitae points."
+      }
+    },
+    "tag": "sanguineEmpowerment",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 2nd level, a crimson countess develops the ability to gain and store Vitae. The crimson countess gains 1 point of Vitae whenever she Claims a creature. At the beginning of each of her turns, she gains Vitae points equal to the number of creatures she has Claimed. The maximum amount of Vitae a crimson countess may have stored is equal to her class level. A crimson countess' Vitae pool resets to 0 after she has spent 1 minute out of combat.</p><p>The crimson countess gains a morale bonus on attack and damage rolls made as part of a strike or counter equal to 1/2 her stored Vitae points. These bonuses increases by +2 when initiating such maneuvers against a Claimed creatures. In addition, she gains the following abilities as her Vitae pool grows:</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

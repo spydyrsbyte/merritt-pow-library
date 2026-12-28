@@ -1,0 +1,42 @@
+{
+  "_id": "HkwocN6tn9rnDDvJ",
+  "_key": "!items!HkwocN6tn9rnDDvJ",
+  "name": "Dance of the Reforged",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "VQr0PZe01RNKsgvJ",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "tFdSroxF": {
+        "_id": "tFdSroxF",
+        "formula": "floor(@item.level / 2)",
+        "target": "damage",
+        "type": "untyped"
+      }
+    },
+    "contextNotes": {
+      "j1ntsxHRoWx4DYGX": {
+        "target": "effect",
+        "text": "Reallocating essence lets you move 10 feet without provoking, ignoring difficult terrain."
+      }
+    },
+    "tag": "danceOfTheReforged",
+    "description": {
+      "value": "<p>Bonus on damage rolls, 10 feet of movement when essence is reallocated, and temporary essence from Clashing Essence and Flow of Battle.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "signatureStance": true
+    }
+  }
+}

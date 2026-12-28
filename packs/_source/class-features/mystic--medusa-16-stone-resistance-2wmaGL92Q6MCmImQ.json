@@ -1,0 +1,70 @@
+{
+  "_id": "2wmaGL92Q6MCmImQ",
+  "_key": "!items!2wmaGL92Q6MCmImQ",
+  "name": "Stone Resistance",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 16th level, you gain acid resistance 10 and are immune to disease, poison, and the sickened and staggered conditions. You also cannot be flanked.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "contextNotes": {
+      "WvbYCraYzm8INYua": {
+        "target": "fort",
+        "text": "Immune to disease, poison, sickened and staggered."
+      },
+      "0gc6iZu804HNGCUn": {
+        "target": "ac",
+        "text": "Cannot be flanked."
+      }
+    },
+    "eres": [
+      {
+        "formula": "10",
+        "types": [
+          "acid"
+        ]
+      }
+    ],
+    "tags": [
+      "16th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.q5psc0WaQb9uSrat"
+        ],
+        "not": []
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "_id": "7SVvVR5rlVFF1ULW",
+  "_key": "!items!7SVvVR5rlVFF1ULW",
+  "name": "Disciplines",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "yNA5YwgTOH906MQo",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "disciplines",
+    "description": {
+      "value": "<p>The vanguard commander gains access to Iron Tortoise and loses access to Solar Wind. Perception is no longer a class skill, Bluff is now a class skill.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

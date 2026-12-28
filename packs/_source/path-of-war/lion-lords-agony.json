@@ -1,0 +1,93 @@
+{
+  "_id": "qqJFCVknGYCMuSEa",
+  "_key": "!items!qqJFCVknGYCMuSEa",
+  "name": "Lion Lord's Agony",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "1EVrH0JljGO6tpWJ",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "golden-lion",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Golden Lion (Strike)</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> 3 Golden Lion maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>With a fury born of desperation and determination for victory, the Golden Lion disciple pours his pain into his swings so that the enemy may drink deeply of it. The initiator makes a melee attack, and in lieu of the weapon's damage the attack instead inflicts a number of points of damage equal to the initiator's maximum hit points minus his current hit points (example, if the disciple has 200 maximum hit points and has been wounded down to 54 remaining hit points, this attack inflicts 146 points of damage). The initiator is shaken for 1 round after using this strike.</p>",
+      "summary": "Strike inflicts additional damage equal to the hit point damage the disciple has received."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "69",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "@attributes.hp.max-@attributes.hp.value",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": true,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "I2vNCPbA": {
+        "name": "Shaken, 1 round",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Shaken (Lion Lord's Agony)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "shaken"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Lion_Lord's_Agony"
+    }
+  }
+}

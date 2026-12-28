@@ -1,0 +1,32 @@
+{
+  "_id": "cSabhKwWaKarkIFM",
+  "_key": "!items!cSabhKwWaKarkIFM",
+  "name": "Flanker's Gambit",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U0EWqhojOpVLboqG",
+  "sort": 6013000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "turnEnd"
+    },
+    "contextNotes": {
+      "lZ7GF5N3FlCnClUR": {
+        "target": "melee",
+        "text": "Flanker's Gambit: you count as flanking the opponent of the gambit."
+      }
+    },
+    "tag": "flankerRewardBuff",
+    "description": {
+      "value": "<p>Counts as flanking the opponent.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

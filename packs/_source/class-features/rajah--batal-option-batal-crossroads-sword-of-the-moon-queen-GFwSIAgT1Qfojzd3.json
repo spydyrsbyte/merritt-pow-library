@@ -1,0 +1,52 @@
+{
+  "_id": "GFwSIAgT1Qfojzd3",
+  "_key": "!items!GFwSIAgT1Qfojzd3",
+  "name": "Sword of the Moon Queen",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "IRXHamNRxa3bfOGG",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "RmNRrSZfxpABwEgU": {
+        "target": "ac",
+        "text": "At second level, whenever the batal initiates a counter, she gains a +2 bonus to her armor class and +1 bonus on all of her saves until the start of her next turn."
+      }
+    },
+    "tag": "swordOfTheMoonQueen",
+    "description": {
+      "value": "<p>While wearing medium or heavy armor, the batal does not incur movement speed penalties from her armor. At second level, whenever the batal initiates a counter, she gains a +2 bonus to her armor class and +1 bonus on all of her saves until the start of her next turn. The bonus to her armor class increases by 2 at 6th level and every 6 levels thereafter, and the bonus on her saves increases by 1 at 6th level and every 6 levels thereafter.</p>"
+    },
+    "tags": [
+      "Batal Crossroads"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

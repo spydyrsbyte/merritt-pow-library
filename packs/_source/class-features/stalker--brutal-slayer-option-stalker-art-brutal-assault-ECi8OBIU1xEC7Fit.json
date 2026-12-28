@@ -1,0 +1,90 @@
+{
+  "_id": "ECi8OBIU1xEC7Fit",
+  "_key": "!items!ECi8OBIU1xEC7Fit",
+  "name": "Brutal Assault",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "leAKKl0854ktMsQu",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "x0iVtTxwL1Gl96Bl": {
+        "_id": "x0iVtTxwL1Gl96Bl",
+        "name": "Brutal Assault",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "duration": {
+          "value": "max(1, @initiation)",
+          "units": "round"
+        }
+      }
+    },
+    "scriptCalls": {
+      "pxKevDuY": {
+        "_id": "pxKevDuY",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "brutalAssault",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>As a swift action, the brutal slayer can spend a point of ki and target a single creature he can see. He gains the benefit of his brutal strikes ability when making attacks against that creature for a number of rounds equal to his initiation modifier.</p>"
+    },
+    "tags": [
+      "Stalker Art"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "x0iVtTxwL1Gl96Bl": {
+          "spend": {
+            "tag": "kiPool",
+            "cost": 1
+          }
+        }
+      }
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.archetypes.Item.uHxWkAfjFvoijm52"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "_id": "qfYKvWqCA1FXghs5",
+  "_key": "!items!qfYKvWqCA1FXghs5",
+  "name": "Coral Shatter",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "Qu0StDAIZmUkOrPW",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "surging-shark",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Surging Shark (Strike)</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> One Surging Shark maneuver</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee or ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>With a mighty blow, you break your foe's defense like fragile coral. Make an attack. If it hits, you deal an additional 4d6 damage, and the foe must make a Fortitude save (DC 14 + initiation modifier) or become stunned for 1 round.</p>\n<p><strong>Call of the Deep:</strong> Your strike causes ripples that explode out from your target in a 15 foot cone. Compare the initial attack roll against the AC of any opponents caught in the cone. Any creatures that are hit also take 4d6 damage and are stunned for 1 round unless they succeed at a Fortitude save with the same DC as the main target. A successful save negates the stun effect. Do not apply the effects of boosts to the cone. If you use this call of the deep effect with an ability that turns an attack into an area of effect (such as a zealot's destruction augment), the strike only creates one cone, originating from the closest affected creature. Using this call of the deep effect makes this maneuver supernatural.</p>",
+      "summary": "Your attack deals 4d6 extra damage and may stun target"
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Moon and Tides",
+        "pages": "7-8",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "4d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "fort",
+        "dc": "",
+        "description": "negates stunned"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "7LKQxvW9": {
+        "name": "Stunned, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Stunned (Coral Shatter)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "stunned"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "72PZwFlg": {
+        "text": "Call of the Deep: 15-ft. cone, @Damage[4d6]{4d6 damage}",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Coral_Shatter"
+    }
+  }
+}

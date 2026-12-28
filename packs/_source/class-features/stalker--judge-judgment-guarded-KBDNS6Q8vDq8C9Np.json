@@ -1,0 +1,39 @@
+{
+  "_id": "KBDNS6Q8vDq8C9Np",
+  "_key": "!items!KBDNS6Q8vDq8C9Np",
+  "name": "Guarded",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "05R8EDIqOFxgdOdw",
+  "sort": 6008000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "Ot0AF1iSZxzBJ65A": {
+        "target": "allSavingThrows",
+        "text": "Guarded: +[[1 + floor(@class.unlevel / 5)]] insight, doubled against curses, diseases and poisons from 10th level"
+      }
+    },
+    "tag": "guarded",
+    "description": {
+      "value": "<p>The judge's senses protect him from the vile taint of his foes, granting a +1 insight bonus on all saving throws. This bonus increases by +1 for every five judge levels he possesses. At 10th level, the bonus is doubled against curses, diseases, and poisons.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

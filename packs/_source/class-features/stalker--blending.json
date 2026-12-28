@@ -1,0 +1,58 @@
+{
+  "_id": "VA1gpmv32v69FeEL",
+  "_key": "!items!VA1gpmv32v69FeEL",
+  "name": "Blending",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U9qxHGiBL6aGnHAq",
+  "sort": 608000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 6th level the stalker's natural attunement to the flow of <em>ki</em> in other people grants him insight in reading others and avoiding their notice. The character gains a +2 insight bonus to Perception, Sense Motive and Stealth checks. At 16th level, the stalker's abilities improve further, and the character is permanently under the effects of a <em>pass without trace</em> spell.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "lB05Ks6p": {
+        "_id": "lB05Ks6p",
+        "formula": "2",
+        "target": "skill.perception",
+        "type": "insight"
+      },
+      "kItW2OTr": {
+        "_id": "kItW2OTr",
+        "formula": "2",
+        "target": "skill.senseMotive",
+        "type": "insight"
+      },
+      "KCGbFTuq": {
+        "_id": "KCGbFTuq",
+        "formula": "2",
+        "target": "skill.stealth",
+        "type": "insight"
+      }
+    },
+    "tag": "blending"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Stalker"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "_id": "ZFP0sWziGG83SN3F",
+  "_key": "!items!ZFP0sWziGG83SN3F",
+  "name": "Solar Inspiration",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Ymv08isuZBR2bZpU",
+  "sort": 1008000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 10th level, the light of the sun fills the phoenix champion with wisdom and fury. He gains a +10 insight bonus on Perception and Diplomacy checks, and when he uses his <em>phoenix wing strike</em> ability, the Reflex saving throw only halves the fire damage from the blast.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Phoenix Champion"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "69-71",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "FnDTQoZb": {
+        "_id": "FnDTQoZb",
+        "formula": "10",
+        "target": "skill.perception",
+        "type": "insight"
+      },
+      "3etkPgMZ": {
+        "_id": "3etkPgMZ",
+        "formula": "10",
+        "target": "skill.diplomacy",
+        "type": "insight"
+      }
+    },
+    "contextNotes": {
+      "6A3CiEIMysDsYd8j": {
+        "target": "effect",
+        "text": "Phoenix Wing Strike: a Reflex save halves only the fire damage."
+      }
+    },
+    "tag": "solarInspiration"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Phoenix_Champion"
+    }
+  }
+}

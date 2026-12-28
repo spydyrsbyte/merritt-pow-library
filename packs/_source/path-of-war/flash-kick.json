@@ -1,0 +1,67 @@
+{
+  "_id": "walWztG1Y2QiPzSz",
+  "_key": "!items!walWztG1Y2QiPzSz",
+  "name": "Flash Kick",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "CxgX2S63C5iu5kxU",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "thrashing-dragon",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Thrashing Dragon (Boost)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>As part of a full attack action, the disciple may make a powerful and swift kick while his blades strike. The initiator makes an additional unarmed strike against a target as part of his full attack action at his full attack bonus but suffers a -2 penalty. If this attack hits then it inflicts an additional 2d6 points of damage. The character does not provoke attacks of opportunity for not possessing the Improved Unarmed Strike feat when using this strike, but damage is only considered lethal if the character does possess that feat or weapon that would be worn on one's foot.</p>",
+      "summary": "Make an additional unarmed attack as part of a full attack action at a -2 penalty to hit but the attack gains +2d6 points of damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "110",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "-2",
+      "damage": "2d6",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Flash_Kick"
+    }
+  }
+}

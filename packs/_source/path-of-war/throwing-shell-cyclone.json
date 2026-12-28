@@ -1,0 +1,113 @@
+{
+  "_id": "yFtXxSoFregWf2Gi",
+  "_key": "!items!yFtXxSoFregWf2Gi",
+  "name": "Throwing Shell Cyclone",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "NYv2Jy0frkHmyirj",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "iron-tortoise",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Iron Tortoise (Strike)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> 2 Iron Tortoise Maneuvers</p>\n<p><strong>Initiation Action</strong> 1 full round action</p>\n<p><strong>Range</strong> 20 ft.</p>\n<p><strong>Area</strong> 20 ft. radius burst, centered on initiator</p>\n<p><strong>Saving Throw</strong> Reflex half</p>\n<hr>\n<p>The disciple of the Iron Tortoise levels his shield out and spins, releasing it to strike out as his foes in a flurry of clanging steel as it ricochets mercilessly against all within his range and lands firmly back in his waiting hand. The initiator throws his shield and it ricochets between all enemy targets within a 20 ft. burst of his position as a full round action before returning to his hand. This attack inflicts 12d6 points of damage to all targets who fail to make a Reflex save (DC 16 + initiation modifier) for half damage.</p>",
+      "summary": "Thrown shield attacks all targets in a 20 ft. radius before returning to discipline, inflicting 12d6 points of damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "74-75",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "full",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "5oG7svMylSHoG6UH": {
+        "_id": "5oG7svMylSHoG6UH",
+        "name": "Initiate",
+        "activation": {
+          "type": "full",
+          "cost": 1,
+          "unchained": {
+            "type": "action",
+            "cost": 3
+          }
+        },
+        "actionType": "other",
+        "damage": {
+          "parts": [
+            {
+              "formula": "12d6",
+              "types": [
+                "untyped"
+              ]
+            }
+          ]
+        },
+        "areaTemplate": {
+          "type": "circle",
+          "size": "20",
+          "origin": {
+            "self": true
+          }
+        },
+        "range": {
+          "units": "ft",
+          "value": "20"
+        },
+        "target": {
+          "value": "20 ft. radius burst, centered on initiator"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "save": {
+          "type": "ref",
+          "dc": "@initiator.dc",
+          "description": "half"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Throwing_Shell_Cyclone"
+    }
+  }
+}

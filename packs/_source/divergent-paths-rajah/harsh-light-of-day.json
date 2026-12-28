@@ -1,0 +1,99 @@
+{
+  "_id": "dQkGQkSdSdoC2O60",
+  "_key": "!items!dQkGQkSdSdoC2O60",
+  "name": "Harsh Light of Day",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "dpmL6rIAEca3V1xs",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "radiant-dawn",
+    "level": 7,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Radiant Dawn (Strike)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Three Radiant Dawn maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee or ranged attack</p>\n<p><strong>Target</strong> One creature; see text</p>\n<p><strong>Duration</strong> Instantaneous; see text</p>\n<hr>\n<p>This attack brings with it a blast of light, forcing enemies to reveal their true selves. Make an attack. This attack ignores miss chance (such as granted by concealment, or spells) and attempts at redirection (Such as Mirror Image), and if it hits, you deal weapon damage as normal plus an additional 5d6 points of damage. The target must then make a Will save (DC 17 + Initiation modifier) or have all illusions and polymorph eﬀects you choose dispelled from them. Additionally, if they fail this will save, the target loses the ability to benefit from miss chance for rounds equal to your initiation modifier.</p>\n<p>You may attack an empty space with this maneuver. If you do so, the attack automatically veers towards the nearest enemy to the targeted space within 10ft of it, even enemies that you are unaware of or cannot see, and aﬀects them as if they were the original target of this maneuver, even if they are out of range of the original attack. Creatures you are completely unaware of count as enemies if their attitude to you is unfriendly or worse, or if they have used a harmful ability on you or your allies within the last minute.</p>\n<p><strong>Essence:</strong> Each point of essence invested in this veil in creases the save DC and the duration of this maneuver by 1, and increase the seeking radius of an attack aimed at an empty square by 5 feet.</p>",
+      "summary": "A strike that reveals an enemy’s true form."
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "29",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "5d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "negates"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "zRCMfCAc": {
+        "name": "No miss chance",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "No miss chance",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiation",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Cannot benefit from miss chances; chosen illusions and polymorph effects are dispelled.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "sPLvZMSE": {
+        "text": "Ignores miss chances.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Harsh_Light_of_Day"
+    }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "_id": "ushOsssLumoqb5hG",
+  "_key": "!items!ushOsssLumoqb5hG",
+  "name": "Mangled Gear Stance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "hkqz3Yhqfmk1d5cT",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "mangled-gear",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Mangled Gear (Stance)</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> One Mangled Gear Maneuver</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> 30-foot radius centered on you.</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> stance</p>\n<hr>\n<p>You activate a signal which makes the usage of equipment or magic difficult. All creatures and objects within the are take a -5 penalty on concentration checks as well as to the DCs to dispel any effects upon them. In addition, all items which use magic or advanced technology are treated as timeworn technological items, rolling on the appropriate glitch table each time they are used (use the pharmaceutical glitch table for spell trigger or spell completion items). Your own equipment is unaffected by this stance.</p>",
+      "summary": "All equipment and magic within 30 feet suffers an increasing chance of mishap."
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "76",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "AS4C8zx1F4a4yO4w": {
+        "_id": "AS4C8zx1F4a4yO4w",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "6aUWnKSp": {
+        "name": "-5 concentration in the area",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "-5 concentration in the area",
+          "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "changes": {
+              "JA3tZHtC": {
+                "_id": "JA3tZHtC",
+                "formula": "-5",
+                "target": "concentration",
+                "type": "untyped"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Mangled_Gear_Stance"
+    }
+  }
+}

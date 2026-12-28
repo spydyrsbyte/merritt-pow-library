@@ -1,0 +1,195 @@
+{
+  "_id": "OgeQHBeHwFFNiZgn",
+  "_key": "!items!OgeQHBeHwFFNiZgn",
+  "name": "Awakened Blade",
+  "type": "class",
+  "img": "icons/skills/melee/weapons-crossed-swords-black-gray.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "prestige",
+    "tag": "awakenedBlade",
+    "hd": 10,
+    "bab": "high",
+    "skillsPerLevel": 4,
+    "savingThrows": {
+      "fort": {
+        "value": "low"
+      },
+      "ref": {
+        "value": "low"
+      },
+      "will": {
+        "value": "high"
+      }
+    },
+    "classSkills": [
+      "acrobatics",
+      "diplomacy",
+      "intimidate",
+      "spellcraft",
+      "stealth"
+    ],
+    "description": {
+      "value": "<p>Some wielders of psychic power seek to extend and stretch the depths of their psionic power to assist their abilities in many different ways. Some small select few, those who are quite gifted in the clairsentient arts, find that they are able to distil certain psionic powers into a fighting style of extreme potency. The style is a deadly mix of precognition abilities coupled with martial techniques that when utilized together, allows for its user to react to danger faster and defend himself while simultaneously mapping out his foe's defenses for maximum effect. Awakened blades, as they are called, learn to use their precognitive mastery as both offense and defense in pursuit of greater psionic knowledge and personal glory or power.</p>\n<p><strong>Hit Die:</strong> d10</p>\n<p><strong>Requirements:</strong></p>\n<ul><li><strong>Skills:</strong> Acrobatics 5 ranks, Autohypnosis 4 ranks, Knowledge (Martial) 3 ranks, Knowledge (Psionics) 3 ranks</li><li><strong>Feats:</strong> Psionic Body, Psionic Meditation</li><li><strong>Psionics:</strong> Ability to manifest Precognition, Defensive and Precognition, Offensive.</li><li><strong>Maneuvers:</strong> Ability to initiate 2nd level maneuvers, including at least one stance.</li></ul>\n<p><strong>Class Skills:</strong> The awakened blade's class skills (and the key ability for each skill) are Acrobatics (Dex), Autohypnosis (Wis), Diplomacy (Cha), Intimidate (Cha), Knowledge (psionics) (Int), Spellcraft (Int), and Stealth (Dex).</p>\n<p><strong>Skill Points per Level:</strong> 4 + Int modifier.</p>\n<p>All of the following are class features of the awakened blade.</p><h3>Weapon and Armor Proficiency</h3><p>The awakened blade gains no new weapon or armor proficiencies.</p>"
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "137-139",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "links": {
+      "supplements": [
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.YHoXMBpapHySiBu7"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.dkvCEULBf56DYQtE"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.AE94E3T4QloMP8KT"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.2gBs16f70wVmWhld"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.uGnn6J0ZfdnCuASq"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.zOwTG77bj03RzrcB"
+        },
+        {
+          "level": 2,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.tTqbOjiRJe7Yju3Q"
+        },
+        {
+          "level": 4,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.rmdvnhI4Qg03BEjd"
+        },
+        {
+          "level": 5,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.inub3Cg5QVPDzYy4"
+        },
+        {
+          "level": 6,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.SmVJJNAB8DnmtGSW"
+        },
+        {
+          "level": 7,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.mIM2URS1pQmGtkZn"
+        },
+        {
+          "level": 10,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.kMXciVulYHgWin1w"
+        },
+        {
+          "uuid": "Compendium.pf1.class-abilities.Item.7WaQxnVaaoL4AGr8",
+          "level": 3
+        },
+        {
+          "uuid": "Compendium.pf1.class-abilities.Item.ZfnHhhTFQVo0Lj4P",
+          "level": 9
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Awakened_Blade",
+      "sourcebook": "merritt-pow.path-of-war",
+      "initiator": {
+        "level": {
+          "delta": {
+            "1": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "2": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "3": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 1
+              }
+            },
+            "4": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "5": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "6": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 0
+              }
+            },
+            "7": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "8": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 1
+              }
+            },
+            "9": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 0
+              }
+            },
+            "10": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

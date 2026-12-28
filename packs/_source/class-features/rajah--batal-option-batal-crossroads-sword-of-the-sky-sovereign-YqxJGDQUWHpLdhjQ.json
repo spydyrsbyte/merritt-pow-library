@@ -1,0 +1,46 @@
+{
+  "_id": "YqxJGDQUWHpLdhjQ",
+  "_key": "!items!YqxJGDQUWHpLdhjQ",
+  "name": "Sword of the Sky Sovereign",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "IRXHamNRxa3bfOGG",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "swordOfTheSkySovereign",
+    "description": {
+      "value": "<p>The batal gains the Sunrise, High Noon, or Sunset feat as a bonus feat at 1st level, even if she does not meet the feat requirements. At second level, whenever the batal initiates a boost, she gains one temporary essence, plus an additional essence at 6th level and every 6 levels thereafter for 1 round that she may immediately invest into any of her containers, respecting essence limits. She may invest this essence into the boost she just used, gaining the benefits as if she initiated the boost with that amount of essence invested into it.</p>"
+    },
+    "tags": [
+      "Batal Crossroads"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

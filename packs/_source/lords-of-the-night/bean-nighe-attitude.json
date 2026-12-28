@@ -1,0 +1,98 @@
+{
+  "_id": "ovqWGGc9zMAEBXNW",
+  "_key": "!items!ovqWGGc9zMAEBXNW",
+  "name": "Bean nighe Attitude",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "eVTOhEgrbvD6VYpE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "unquiet-grave",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Unquiet Grave (Stance)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>By reading whispers of impending death, you stay one step ahead of your fate, avoiding even magical attempts on your life. While you maintain this stance, your clothing and equipment takes on a ravaged, blood-splattered appearance, as though you have been horrifically slain; additionally, you gain a +1 insight bonus on saving throws, which improves by 1 at 4th level and again every 4 levels thereafter.</p>",
+      "summary": "Gain a prophetic awareness of impending death that increases your saving throws."
+    },
+    "sources": [
+      {
+        "title": "Lords of the Night",
+        "pages": "41",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "WqZaojw1wGAi2Msx": {
+        "_id": "WqZaojw1wGAi2Msx",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "changes": {
+      "bc0FL3qe": {
+        "_id": "bc0FL3qe",
+        "formula": "(1 + max(0, 1 + floor((@initiator.level - 4) / 4)))",
+        "target": "allSavingThrows",
+        "type": "insight"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Bean_nighe_Attitude"
+    }
+  }
+}

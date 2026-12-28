@@ -1,0 +1,85 @@
+{
+  "_id": "5I2Zid4vnizoTwCK",
+  "_key": "!items!5I2Zid4vnizoTwCK",
+  "name": "Electric Pinwheel",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "wbzsktBCZItAZ9aH",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "spark-of-battle",
+    "level": 8,
+    "prerequisite": 0,
+    "descriptors": [
+      "Electricity"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Spark of Battle (Strike) [Electricity]</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>Hurtling at their enemy in a destructive cartwheel, the initiator may make a single melee attack with a manufactured weapon. If successful, they may make an attack with a weapon from the fighter’s close weapon group (including an unarmed strike) or natural attack against the opponent at the same bonus -2, and if this attack is successful, they may make another attack against the opponent with their manufactured weapon at an additional -2 penalty. The initiator may continue this sequence of attacks until they miss, or until they’ve made a total of 8 attacks (4 with a manufactured weapon, 4 with a close weapon or natural attack). Each attack in this sequence deals an additional 1d6 electricity damage, plus an additional 1d6 electricity damage for each previous successful attack in the sequence (for example, an initiator who had struck with two weapon attacks and two unarmed strikes would make his next weapon attack at a -8 penalty and deal an additional 5d6 electricity damage on the attack it successful). Unarmed strikes made as part of this maneuver never provoke attacks of opportunity. This is a supernatural maneuver.</p>\n<p><strong>Special: </strong>If the initiator has the Spark of Inspiration feat, they may spend an additional stamina point when activating this maneuver to decrease the penalty for each subsequent attack by 1 and use d8s for the electrical damage instead of d6s.</p>",
+      "summary": "Alternating between weapon attacks and unarmed strikes, you tear into your foe with a cartwheel of electrically charged attacks."
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "14",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "-2*@attackCount",
+      "damage": "(1+@attackCount)d6",
+      "damageTypes": [
+        "electric"
+      ],
+      "activation": "standard",
+      "attacks": "8",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "KEUuiOSP": {
+        "text": "Alternate the manufactured weapon and a close weapon or natural attack; stops at the first miss.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Electric_Pinwheel",
+      "attackOptions": {
+        "toqENtkx": {
+          "any": true,
+          "label": "Stamina",
+          "attack": "@attackCount",
+          "note": "d8s in place of d6s"
+        }
+      }
+    }
+  }
+}

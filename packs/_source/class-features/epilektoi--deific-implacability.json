@@ -1,0 +1,37 @@
+{
+  "_id": "3efXiLxhbdhgVEA3",
+  "_key": "!items!3efXiLxhbdhgVEA3",
+  "name": "Deific Implacability",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "StYFnC7d359oHJjh",
+  "sort": 2014000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>At 20th level, the epilektoi comes as close to godhood as a mortal can be. They immediately learn two normal implacabilities, but also learn a third implacability chosen from the list of deific implacabilities, representing their spark of divinity becoming a roaring flame. Additionally, all of their maneuvers are considered to come from a mythic source.</p>\n<h3>Ex-Epilektoi</h3>\n<p>An epilektoi who grossly violates the code of conduct required by their deity or strays too far from their deity's alignment loses all maneuvers and class features, except for bonus feats, armor and shield proficiencies, and proficiency with simple and martial weapons. They cannot thereafter gain levels as an epilektoi of that god until they atone for their deeds (see the <em>atonement</em> spell description). An epilektoi can also serve a new deity when they atone. If they do, they choose new disciplines and maneuvers for any alignment aspects that changed during their conversion.</p>\n<ul><li>@UUID[Compendium.merritt-pow-library.class-features.Item.fmXDeGE9Y7TWpiNM]{Body and Soul}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.KYYeThAEMDUSn6xt]{Divine Regeneration}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.YfuBqvhQ7hFUASNa]{Immortal Hero}</li><li>@UUID[Compendium.merritt-pow-library.class-features.Item.SxaRgWCaIEH4raVK]{Orichalcum Flesh}</li></ul>"
+    },
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "tag": "deificImplacability"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Epilektoi"
+    }
+  }
+}

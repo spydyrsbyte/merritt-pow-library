@@ -1,0 +1,77 @@
+{
+  "_id": "udWiwBO2vMGTLAln",
+  "_key": "!items!udWiwBO2vMGTLAln",
+  "name": "Animus Endurance",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "rvhJENF9fQMsvqM9",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "actions": {
+      "AGXGDp8AUnlvvozo": {
+        "_id": "AGXGDp8AUnlvvozo",
+        "name": "Animus Endurance",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "6kFHSJ7y": {
+        "_id": "6kFHSJ7y",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>When initiating a counter, the parasite can gain temporary hit points equal to their class level that last for 1 round. This augmentation costs two points of animus.</p>"
+    },
+    "tag": "animusEndurance"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "AGXGDp8AUnlvvozo": {
+          "animus": 2,
+          "temporary": {
+            "uuid": "Compendium.merritt-pow-library.class-features.Item.MFqnCZlYVhbfz0MO",
+            "amount": "@classLevel",
+            "duration": 1
+          }
+        }
+      }
+    }
+  }
+}

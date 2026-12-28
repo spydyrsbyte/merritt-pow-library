@@ -1,0 +1,58 @@
+{
+  "_id": "bIm1E0EYQzXZzF6e",
+  "_key": "!items!bIm1E0EYQzXZzF6e",
+  "name": "Reward",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "yNA5YwgTOH906MQo",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "reward",
+    "description": {
+      "value": "<p>If the shield bash attempt is successful, the warlord and all allies within 30-ft. may make a free 5-ft. step, even if they have already made one this turn.</p>"
+    },
+    "tags": [
+      "Gambit"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.archetypes.Item.9Xdq7RujK47qLm5f"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

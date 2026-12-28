@@ -1,0 +1,66 @@
+{
+  "_id": "NM7dN3LkszqAhYjL",
+  "_key": "!items!NM7dN3LkszqAhYjL",
+  "name": "Celestial Resistances",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5083000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 4th level, you gain resistance 5 to acid and cold. At 12th level, these resistances increase to 10.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "eres": [
+      {
+        "formula": "ifelse(gte(@class.unlevel, 12), 10, 5)",
+        "types": [
+          "acid"
+        ]
+      },
+      {
+        "formula": "ifelse(gte(@class.unlevel, 12), 10, 5)",
+        "types": [
+          "cold"
+        ]
+      }
+    ],
+    "tags": [
+      "4th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.jpynIMBvrTIhzYTx"
+        ],
+        "not": []
+      }
+    }
+  }
+}

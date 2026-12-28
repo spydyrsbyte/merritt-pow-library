@@ -1,0 +1,188 @@
+{
+  "_id": "JOU9K9ogXQn46FVf",
+  "_key": "!items!JOU9K9ogXQn46FVf",
+  "name": "Landsknecht",
+  "type": "class",
+  "img": "icons/skills/melee/weapons-crossed-swords-black-gray.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "prestige",
+    "tag": "landsknecht",
+    "hd": 10,
+    "bab": "high",
+    "skillsPerLevel": 4,
+    "savingThrows": {
+      "fort": {
+        "value": "high"
+      },
+      "ref": {
+        "value": "high"
+      },
+      "will": {
+        "value": "low"
+      }
+    },
+    "classSkills": [
+      "acrobatics",
+      "bluff",
+      "diplomacy",
+      "intimidate",
+      "perform",
+      "senseMotive",
+      "survival"
+    ],
+    "description": {
+      "value": "<p>The Landsknecht are elite mercenaries, travelling warriors for hire who serve as auxiliary forces for armies the world over. Whether in companies of their own or as elite individual soldiers, the title of landsknecht carries with it the weight of battlefield experience and martial supremacy. Landsknecht are proficient with many different weapons and military tactics, but many prefer to use a sword and shield or to simply wield a sword in a one handed style. The most elite landsknecht serve as bodyguards to kings, generals and standard bearers, where their skill at fending off large numbers of enemies makes them especially suited for such tasks. Such soldiers often command double or even triple the pay of their peers, and their skill at arms more than makes them worth the cost.</p>\n<p><strong>Hit Die:</strong> d10.</p>\n<p><strong>Requirements:</strong></p>\n<ul><li><strong>Base Attack Bonus:</strong> +5.</li><li><strong>Feats:</strong> Quick Draw, Combat Reflexes.</li><li><strong>Initiating:</strong> One Mithral Current or Scarlet Throne maneuver known, initiator level 5th.</li></ul>\n<p><strong>Class Skills:</strong> The landsknecht’s class skills are Acrobatics (Dex), Bluff (Cha), Diplomacy (Cha), Intimidate (Cha), Perform (dance) (Cha), Sense Motive (Wis), and Survival (Wis).</p>\n<p><strong>Skill Ranks per Level:</strong> 4 + Int modifier.</p><h3>Weapon and Armor Proficiency</h3><p>Landsknechts gain no additional weapon or armor proficiencies.</p>"
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "67-69",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "links": {
+      "supplements": [
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.czLK9FxFoXt1nhM0"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.WqvjqypXHzBBnLiw"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.aSY3SrH8rbwBINtf"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.BrsHB2CBTg0Lm5ss"
+        },
+        {
+          "level": 2,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.teTneyAyLEIEjfmw"
+        },
+        {
+          "level": 2,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.BuJL611UC4rK6O79"
+        },
+        {
+          "level": 3,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.RDhSyaG1A5lF3JOd"
+        },
+        {
+          "level": 4,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.t7LYcFFeyUNcSbKy"
+        },
+        {
+          "level": 5,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.106FY0Hjm4AvuKFr"
+        },
+        {
+          "level": 5,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.SRmNkjDGXki5aUAz"
+        },
+        {
+          "level": 7,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.Bxv9YDFXwlCieMBZ"
+        },
+        {
+          "level": 8,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.t1ATo2CNCFC6OwS2"
+        },
+        {
+          "level": 10,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.fXGyRnAGHJB5cVFt"
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Landsknecht",
+      "sourcebook": "merritt-pow.path-of-war-expanded",
+      "initiator": {
+        "level": {
+          "delta": {
+            "1": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "2": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "3": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 0
+              }
+            },
+            "4": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 1
+              }
+            },
+            "5": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "6": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 1
+              }
+            },
+            "7": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "8": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "9": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 0
+              }
+            },
+            "10": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

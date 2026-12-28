@@ -1,0 +1,67 @@
+{
+  "_id": "yshjgPd2dxXbLyDZ",
+  "_key": "!items!yshjgPd2dxXbLyDZ",
+  "name": "Warping Majesty",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "nstySrj5J6Qd9QHH",
+  "sort": 6032000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The zealot's strikes distort the very makeup of the universe, twisting targets into vessels of his will. At 8th level, the zealot gains the ability to augment his strikes in one or more of the following ways:</p><ul><li>If the zealot spends 5 power points on a martial strike, a single target damaged by the strike is affected as if by the Malefic Metamorphosis power using the zealot's initiator level as the manifester level. The zealot may spend additional power points to augment the power as normal, to a maximum of his manifester level.</li><li>If the zealot spends 4 additional power points on a martial strike, the target is forcibly inducted into the zealot's collective. As a swift action, the zealot may command the target to perform any standard or move action the zealot wishes, with the creature being allowed a Will save against the strike's DC to stop themself from performing the action. Regardless of whether the creature succeeds or fails at this saving throw, they leave the collective immediately after the action is resolved. An affected creature may spend a move action to attempt a Will save against this effect, with success meaning that it leaves the collective.</li></ul>"
+    },
+    "tag": "warpingMajesty",
+    "tags": [
+      "Mission"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "attackOptions": {
+        "morph": {
+          "label": "Warping Majesty: malefic metamorphosis",
+          "maneuver": "strike",
+          "own": true,
+          "spend": {
+            "tag": "powerPoints",
+            "cost": 5
+          },
+          "note": "one damaged target is affected as by malefic metamorphosis"
+        },
+        "induct": {
+          "label": "Warping Majesty: forced induction",
+          "maneuver": "strike",
+          "own": true,
+          "spend": {
+            "tag": "powerPoints",
+            "cost": 4
+          },
+          "note": "the target joins your collective by force"
+        }
+      }
+    }
+  }
+}

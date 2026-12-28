@@ -1,0 +1,53 @@
+{
+  "_id": "TI99jsVOtEuHFHxE",
+  "_key": "!items!TI99jsVOtEuHFHxE",
+  "name": "Voidwalker",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "X96OD09ELoWLiaVp",
+  "sort": 6066000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "contextNotes": {
+      "BBjBWcgk3VWn0Gv3": {
+        "target": "effect",
+        "text": "No need to breathe; ignores high and low gravity and vacuum."
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The parasite no longer needs to breathe, and may ignore the effects of high gravity, low gravity, or the vacuum of space. The parasite must be at least 8th level to select this mutation.</p>"
+    },
+    "tag": "voidwalker",
+    "tags": [
+      "Mutation"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 8,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

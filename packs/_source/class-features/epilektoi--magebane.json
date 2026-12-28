@@ -1,0 +1,69 @@
+{
+  "_id": "JMlMPfsRSgBvy00h",
+  "_key": "!items!JMlMPfsRSgBvy00h",
+  "name": "Magebane",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "StYFnC7d359oHJjh",
+  "sort": 3012000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "class": "epilektoi",
+    "tags": [
+      "Implacability"
+    ],
+    "description": {
+      "value": "<p><strong>Prerequisites:</strong> Epilektoi level 8th</p>\n<p><strong>Benefit:</strong> When targeted by a spell, maneuver, power, veil, spell-like ability, or psi-like ability, the epilektoi may delay the onset of its effects until the end of their next turn as though it were damage. Each effect is treated as if it were an amount of hit point damage equal to its caster, initiator, manifester, or veilweaver level for the purpose of the delayed damage pool. If they do not have enough space remaining in the delayed damage pool, they may not delay the effect.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "4-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "actions": {
+      "shNytI3GHf6HRCcB": {
+        "_id": "shNytI3GHf6HRCcB",
+        "name": "Delay Effect",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    },
+    "scriptCalls": {
+      "Dsz4X89m": {
+        "_id": "Dsz4X89m",
+        "name": "Delay an effect",
+        "value": "const pool = actor.items.find((other) => other.type === \"feat\" && other.system.tag === \"delayedDamagePool\" && other.isActive);\nconst { createFormGroup, createNumberInput, createTextInput } = foundry.applications.fields;\nconst chosen = pool ? await foundry.applications.api.DialogV2.prompt({\n  window: { title: item.name },\n  content: [\n    createFormGroup({ label: \"Effect\", input: createTextInput({ name: \"effect\", value: \"\" }) }).outerHTML,\n    createFormGroup({ label: \"Caster, initiator, manifester or veilweaver level\", input: createNumberInput({ name: \"level\", value: 1, min: 1, step: 1 }) }).outerHTML\n  ].join(\"\"),\n  ok: { label: \"Delay\", callback: (event, button) => ({ name: button.form.elements.effect.value.trim() || \"Effect\", level: Math.max(1, Math.floor(Number(button.form.elements.level.value)) || 1) }) },\n  rejectClose: false\n}) : null;\nif (!chosen) {\n  shared.reject = true;\n  return;\n}\nconst stored = pool.system.uses.value ?? 0;\nconst room = pool.system.maxCharges - stored;\nif (chosen.level > room) {\n  ui.notifications.warn(`${pool.name} has room for ${room}; ${chosen.name} needs ${chosen.level}.`);\n  shared.reject = true;\n  return;\n}\nconst { due = 0, effects = [] } = pool.getFlag(\"merritt-pow\", \"delayed\") ?? {};\nawait pool.update({\n  \"system.uses.value\": stored + chosen.level,\n  \"flags.merritt-pow.delayed\": { due, effects: [...effects, { ...chosen, due: false }] }\n});",
+        "category": "use"
+      }
+    },
+    "tag": "magebane"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Epilektoi_Implacability"
+    }
+  }
+}

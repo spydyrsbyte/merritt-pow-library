@@ -1,0 +1,62 @@
+{
+  "_id": "VmpaoL6dZYEwzrlX",
+  "_key": "!items!VmpaoL6dZYEwzrlX",
+  "name": "House of Jesters",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FXUBousSM7NHrdJF",
+  "sort": 6017000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "fSMeAp684wWj61U5": {
+        "target": "effect",
+        "text": "Servants' Perform checks: [[10 + @class.unlevel + @abilities.cha.mod]] (take 10)."
+      }
+    },
+    "actions": {
+      "mS4Pbywlqubx9Cmk": {
+        "_id": "mS4Pbywlqubx9Cmk",
+        "name": "Summon Instrument (servants)",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "abilityType": "sp",
+    "description": {
+      "value": "<p>Your <em>unseen servants </em>gain the ability to entertain yourself and guests. Your unseen servants can make Perform checks with a bonus equal to your rajah level plus your initiation modifier. They may always take 10 on these checks, and, in fact, must do so. They can also cast <em>summon instrument </em>at will as a spell-like ability. Any individual who spends at least 1 hour being entertained by these unseen servants gains the benefit of one of the effects of the <em>polypurpose panacea </em>spell. If they fall asleep while under the effect of the spell, they are instead affected by <em>restful sleep</em>. Three times per day, you may have one of your unseen servants play a quick tune on their instrument, allowing you to immediately re-roll a diplomacy, bluff, or intimidate check. You cannot use this to reroll skill checks made as part of a maneuver.</p>"
+    },
+    "tag": "houseOfJesters",
+    "tags": [
+      "Heraldry"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

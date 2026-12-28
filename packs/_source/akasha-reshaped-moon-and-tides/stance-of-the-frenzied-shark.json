@@ -1,0 +1,92 @@
+{
+  "_id": "QN2ZKv4wlKkdNetL",
+  "_key": "!items!QN2ZKv4wlKkdNetL",
+  "name": "Stance of the Frenzied Shark",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "Qu0StDAIZmUkOrPW",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "surging-shark",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [
+      "Lock"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Surging Shark (Stance) [Lock]</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Surging Shark maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>You become a dweller of the deep, swift, powerful, unstoppable. None can escape your grasp, nor the bite of your weapons. Whenever you make a melee attack against a creature you may make a second attack using the first attack's modifier with a -5 penalty. This second attack is not considered to be part of a strike, nor does it gain any additional damage from strikes. This second attack does not trigger the effect of this stance. Additionally, creatures you hit are automatically locked.</p>",
+      "summary": "Make an extra attack whenever you make an attack. Creatures you hit are locked."
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Moon and Tides",
+        "pages": "10-11",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "ZmrbSNArLjca2RKC": {
+        "_id": "ZmrbSNArLjca2RKC",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Stance_of_the_Frenzied_Shark"
+    }
+  }
+}

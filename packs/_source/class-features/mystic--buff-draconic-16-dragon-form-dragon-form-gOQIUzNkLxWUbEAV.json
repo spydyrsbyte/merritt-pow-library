@@ -1,0 +1,66 @@
+{
+  "_id": "gOQIUzNkLxWUbEAV",
+  "_key": "!items!gOQIUzNkLxWUbEAV",
+  "name": "Dragon Form",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5101000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p>The form of a Large dragon, as <em>form of the dragon II</em>.</p>"
+    },
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "im92rZzS": {
+        "_id": "im92rZzS",
+        "formula": "1",
+        "target": "size",
+        "type": "untyped"
+      },
+      "zb61lWMd": {
+        "_id": "zb61lWMd",
+        "formula": "6",
+        "target": "str",
+        "type": "size"
+      },
+      "ax4AFO3P": {
+        "_id": "ax4AFO3P",
+        "formula": "4",
+        "target": "con",
+        "type": "size"
+      },
+      "EZdXeH11": {
+        "_id": "EZdXeH11",
+        "formula": "6",
+        "target": "nac",
+        "type": "untyped"
+      },
+      "8RuV5Ele": {
+        "_id": "8RuV5Ele",
+        "formula": "90",
+        "target": "flySpeed",
+        "type": "base"
+      },
+      "eUGDFdgn": {
+        "_id": "eUGDFdgn",
+        "formula": "max(60, @traits.senses.dv.total)",
+        "target": "sensedv",
+        "type": "untyped",
+        "operator": "set",
+        "priority": -1
+      }
+    },
+    "changeFlags": [
+      "lowLightVision"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

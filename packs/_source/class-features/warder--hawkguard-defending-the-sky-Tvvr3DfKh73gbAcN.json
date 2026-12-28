@@ -1,0 +1,61 @@
+{
+  "_id": "Tvvr3DfKh73gbAcN",
+  "_key": "!items!Tvvr3DfKh73gbAcN",
+  "name": "Defending the Sky",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "1IufaR5uXip3ujCr",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "HgAwPXLpr0BTDvcd": {
+        "_id": "HgAwPXLpr0BTDvcd",
+        "name": "Defending the Sky",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "1"
+        }
+      }
+    },
+    "uses": {
+      "per": "day",
+      "value": 3,
+      "maxFormula": "max(1, min(5, 1 + floor((@class.unlevel - 5) / 3)))"
+    },
+    "tag": "defendingTheSky",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>Upon reaching 5th level, the hawkguard becomes increasingly adept at protecting his allies from harm. Once per day he is capable of extending the use of his counters to react to multiple attacks. Any counter that the hawkguard possesses that has a duration of instant instead has a duration of 1 round. He may then use this counter against any attack targeting an allied creature that it could normally be used to repel. Every three levels beyond this (8th, 11th, 14th, and 17th levels) he may use this ability an additional time per day.</p><p><em>This ability replaces the extended defense class feature.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

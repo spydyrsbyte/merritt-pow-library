@@ -1,0 +1,85 @@
+{
+  "_id": "oMwhczUQERvQrLCe",
+  "_key": "!items!oMwhczUQERvQrLCe",
+  "name": "Arcane Assault",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FqozexpMaXYlMZUD",
+  "sort": 1011000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 10th level, the bladecaster is capable of fully blending his arcane abilities with his martial talent. The bladecaster is capable of sculpting his very magic into the implements of war, enabling it to deliver his martial maneuvers. The bladecaster may activate this ability as a free action when he casts a spell that requires an attack roll. He may initiate a strike as a free part of casting that spell, using the spell in place of his normal ranged or melee attack, as appropriate (the spell effectively delivers the maneuver's effects in place of the bladecaster's weapon.) The spell's range is reduced to 30-ft or closer (if the spell's range is smaller, then use that), and spell resistance or a successful saving throw against the spell effect negates the maneuver being used. Spells that create multiple attacks or that target multiple creatures only have the strike added to the first such attack. This ability may be used a number of times equal to 1 + initiator modifier per day.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Bladecaster"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "141-144",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "swuGlkAFRYEcQTLL": {
+        "_id": "swuGlkAFRYEcQTLL",
+        "name": "Initiate a Strike through a Spell",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "1"
+        }
+      }
+    },
+    "scriptCalls": {
+      "TfpiN7xf": {
+        "_id": "TfpiN7xf",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "uses": {
+      "per": "day",
+      "value": 3,
+      "maxFormula": "max(1, 1 + @initiation)"
+    },
+    "tag": "arcaneAssault"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Bladecaster",
+      "use": {
+        "swuGlkAFRYEcQTLL": {
+          "initiate": {
+            "types": [
+              "strike"
+            ],
+            "count": 1
+          }
+        }
+      }
+    }
+  }
+}

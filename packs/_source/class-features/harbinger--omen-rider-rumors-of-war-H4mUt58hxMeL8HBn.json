@@ -1,0 +1,39 @@
+{
+  "_id": "H4mUt58hxMeL8HBn",
+  "_key": "!items!H4mUt58hxMeL8HBn",
+  "name": "Rumors of War (Omen Rider)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "MEZHTWXrH4fmao98",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "rumorsOfWar",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>This ability functions normally, even when mounted.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

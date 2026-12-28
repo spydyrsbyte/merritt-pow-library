@@ -1,0 +1,53 @@
+{
+  "_id": "X8bxFDjxmGuswv9o",
+  "_key": "!items!X8bxFDjxmGuswv9o",
+  "name": "Acharya's Crossroads",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Vke3t8aBofE2Fw4h",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "acharyasCrossroads",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>With their divine symbol held on high, the acharya guides their allies to victory. At 1st level, they choose one of the following symbols, granting them unique benefits when casting their divine spells. Once this choice is made, it cannot be changed.</p><p><em>This ability modifies the rajah's crossroads class feature.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "picks": [
+        {
+          "id": "WTvO1UjSeEcbUofJ",
+          "level": 1,
+          "name": "Acharya's Crossroad",
+          "filters": {
+            "tag": [
+              "Acharya's Crossroads"
+            ],
+            "class": [
+              "Rajah"
+            ],
+            "pack": []
+          }
+        }
+      ]
+    }
+  }
+}

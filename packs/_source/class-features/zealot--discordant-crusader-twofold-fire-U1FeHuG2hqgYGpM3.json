@@ -1,0 +1,81 @@
+{
+  "_id": "U1FeHuG2hqgYGpM3",
+  "_key": "!items!U1FeHuG2hqgYGpM3",
+  "name": "Twofold Fire",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Iv376XFHaOAaF8yQ",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "lFlJHG6AME64FqH3": {
+        "_id": "lFlJHG6AME64FqH3",
+        "name": "Twofold Fire",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "actionType": "save",
+        "save": {
+          "type": "will",
+          "dc": "10 + @initiation",
+          "description": "plus the strike's level"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d6",
+              "types": [
+                "untyped"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute"
+        }
+      }
+    },
+    "tag": "twofoldFire",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>Starting at 8th level, a discordant crusader gains the ability to augment his strikes from the Black Seraph and Silver Crane disciplines by spending power points. A discordant crusader can spend a maximum number of power points augmenting a maneuver equal to one plus one additional power point for every four initiator levels he possesses (up to a maximum of 6 at 20th level). If the zealot has the ability to augment his maneuvers in other ways, such as from another class feature or the maneuver itself, this cannot be combined with the augments granted by this ability; he must choose which augmentation type to use when initiating the maneuver. The discordant crusader can augment his Black Seraph and Silver Crane strikes in one or more of the following ways:</p><ul><li>For every power point the discordant crusader spends, this strike deals an additional 1d6 points of profane damage (if a Black Seraph strike) or sacred damage (if a Silver Crane strike).</li><li>For every 3 power points the discordant crusader spends, his target takes a –4 penalty to their AC (if a Black Seraph strike) or on their attack rolls (if a Silver Crane strike) for one minute. A successful Will save (DC 10 + the strike's level + the discordant crusader's initiation modifier) negates this penalty. These penalties do not stack with themselves if the discordant crusader hits an opponent with multiple augmented strikes, although a creature can suffer from both penalties simultaneously.</li></ul><p><em>This ability replaces the mission augments gained at 8th level.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

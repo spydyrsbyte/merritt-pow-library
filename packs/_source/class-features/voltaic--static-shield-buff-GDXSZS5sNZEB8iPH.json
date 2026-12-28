@@ -1,0 +1,40 @@
+{
+  "_id": "GDXSZS5sNZEB8iPH",
+  "_key": "!items!GDXSZS5sNZEB8iPH",
+  "name": "Static Shield",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "aVhWdL31PvHeZAtR",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "turnStart"
+    },
+    "changes": {
+      "BQwcDoEv": {
+        "_id": "BQwcDoEv",
+        "formula": "@item.level",
+        "target": "ac",
+        "type": "deflection"
+      },
+      "2DZjQ9hX": {
+        "_id": "2DZjQ9hX",
+        "formula": "@item.level * @item.dFlags.saves",
+        "target": "allSavingThrows",
+        "type": "insight"
+      }
+    },
+    "tag": "staticShieldBuff",
+    "description": {
+      "value": "<p>Deflection bonus to AC equal to the number rolled on the High Voltage die; from 18th level also an insight bonus on saving throws.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

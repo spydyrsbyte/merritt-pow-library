@@ -1,0 +1,43 @@
+{
+  "_id": "MOtwqcwEcuzYBoIM",
+  "_key": "!items!MOtwqcwEcuzYBoIM",
+  "name": "Recovering Touch",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 4014000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "tag": "recoveringTouch",
+    "tags": [
+      "Medic's Expertise"
+    ],
+    "description": {
+      "value": "<p>The medic may remove one of the following conditions from the target of her triage ability: fatigued, sickened, staggered, or shaken.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Medic",
+        "pages": "5-6",
+        "publisher": "Dreamscarred Press"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "expertise": "recoveringTouch",
+      "triageOption": {
+        "scope": "target"
+      }
+    }
+  }
+}

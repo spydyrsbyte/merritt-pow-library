@@ -1,0 +1,90 @@
+{
+  "_id": "gzjZjzRog5gRs6Pr",
+  "_key": "!items!gzjZjzRog5gRs6Pr",
+  "name": "The Best Weapon is Theirs",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "MqX9J6X0ARzAkfTU",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "fools-errand",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Fool's Errand (Counter)</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> One Fool's Errand maneuver</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>As a disciple of the Fool's Errand discipline, you are taught to never rely on your body alone—though you are a deadly weapon, a sword is deadlier. You've learned to steal the advantage when you find yourself unarmed versus an armed opponent. You can initiate this counter in response to a melee or ranged attack being made against you. Make a Climb check, using your opponent's attack roll as the DC. If you succeed, the attack is negated. If the attack was made with a melee weapon, you can make a disarm attempt against your attacker, using your Climb check's result in place of your combat maneuver check. This disarm attempt does not provoke an attack of opportunity, and if you successfully disarm your attacker and have a free hand, you may catch the weapon. If you used this counter to negate a ranged attack with a weapon, you instead catch that weapon or piece of ammunition (you need not attempt a disarm).</p>",
+      "summary": "Make a Climb check to negate an attack; if the attack was with a weapon, you also disarm the attacker."
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Fool's Errand",
+        "pages": "7",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "YO0DPgM1oaBCIyGb": {
+        "_id": "YO0DPgM1oaBCIyGb",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "climb",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/The_Best_Weapon_is_Theirs"
+    }
+  }
+}

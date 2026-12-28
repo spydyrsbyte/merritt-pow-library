@@ -1,0 +1,85 @@
+{
+  "_id": "27NQBhO0DtkXWrlD",
+  "_key": "!items!27NQBhO0DtkXWrlD",
+  "name": "Precocious Step",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "F74dANMyfMAOHfjW",
+  "sort": 6026000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "15SZZg8J9OETUJnz": {
+        "_id": "15SZZg8J9OETUJnz",
+        "name": "Precocious Step",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "duration": {
+          "value": "max(1, @abilities.wis.mod)",
+          "units": "round"
+        }
+      }
+    },
+    "scriptCalls": {
+      "B59MPSTx": {
+        "_id": "B59MPSTx",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>By relying on his combat insight to steer him effortlessly through a dangerous spot, the stalker may spend one point of <em>ki</em> as a swift action and move without provoking attacks of opportunity for a number rounds equal to his stalker initiation modifier (min 1).</p>"
+    },
+    "tag": "precociousStep",
+    "tags": [
+      "Stalker Art"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "15SZZg8J9OETUJnz": {
+          "spend": {
+            "tag": "kiPool",
+            "cost": 1
+          },
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.6ovMX7o5LQP2lsQB",
+              "duration": "@initiation"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

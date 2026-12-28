@@ -1,0 +1,34 @@
+{
+  "_id": "ONqv7XXom6gmkhkN",
+  "_key": "!items!ONqv7XXom6gmkhkN",
+  "name": "Patient Retrieval",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "B1NZPkixknzdJGcp",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ],
+    "tag": "patientRetrieval",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 6th level, an ambu-lancer gains the following medic's expertise:</p><p><strong>Patient Retrieval:</strong> When the medic uses her triage to heal an ally while mounted, she may pull that ally up and onto her mount. So long as her ally remains mounted on the ambu-lancer's mount, the ambu-lancer may use her Mounted Combat feat to negate attacks against the ally on her mount. The medic's mount may only take on one additional rider at a time, however the addition of a second rider does not otherwise interfere with the mount's ability to move or be ridden, though excessive weight may affect its base speed as normal for a medium or heavy load. This ability replaces the medic's expertise gained at 6th level.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

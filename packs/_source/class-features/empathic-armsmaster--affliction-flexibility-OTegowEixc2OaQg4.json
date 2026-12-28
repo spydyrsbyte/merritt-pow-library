@@ -1,0 +1,34 @@
+{
+  "_id": "OTegowEixc2OaQg4",
+  "_key": "!items!OTegowEixc2OaQg4",
+  "name": "Empathic Affliction: Flexibility",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "oyU2WgfDQXl2ACED",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "minute",
+      "value": "1",
+      "end": "initiative"
+    },
+    "changes": {
+      "36MzJXMM": {
+        "_id": "36MzJXMM",
+        "formula": "-6",
+        "target": "allSavingThrows",
+        "type": "untyped"
+      }
+    },
+    "tag": "afflictionFlexibilityBuff",
+    "description": {
+      "value": "<p>-6 on the next saving throw.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

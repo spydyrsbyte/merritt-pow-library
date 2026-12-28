@@ -1,0 +1,40 @@
+{
+  "_id": "IxZErSLeTkOxzSXK",
+  "_key": "!items!IxZErSLeTkOxzSXK",
+  "name": "Touch of the Dao",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 4028000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "tag": "touchOfTheDao",
+    "tags": [
+      "Medic's Expertise"
+    ],
+    "description": {
+      "value": "<p>You may treat your Qigong ability as an unarmed strike for the purpose of veils that affect unarmed strikes (such as the Astral Pugilism or Forcestrike Knuckles veils). The Medic must possess the qigong ability and be able to shape at least 1 veil to learn this medic expertise.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "expertise": "touchOfTheDao"
+    }
+  }
+}

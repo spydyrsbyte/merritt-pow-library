@@ -1,0 +1,81 @@
+{
+  "_id": "R1bRJf23mzIQJTPl",
+  "_key": "!items!R1bRJf23mzIQJTPl",
+  "name": "Maneuvers (Ruler of the Damned)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "xiE2Ex8cBN1Ioqab",
+  "sort": 6008000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "GIBtUm2w5XOhnySj": {
+        "_id": "GIBtUm2w5XOhnySj",
+        "name": "Choose",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "30l2XVk7": {
+        "_id": "30l2XVk7",
+        "name": "Choose",
+        "value": "if (action.name !== \"Choose\") return;\nshared.reject = true;\ngame.modules.get(\"merritt-pow\").api.openChoices(item);",
+        "category": "use"
+      }
+    },
+    "tag": "maneuvers",
+    "description": {
+      "value": "<p>The disciplines of the Ruler of the Damned.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "disciplines": {
+        "list": [
+          "black-seraph",
+          "cursed-razor",
+          "eternal-guardian",
+          "unquiet-grave"
+        ],
+        "choice": [
+          {
+            "count": 1,
+            "options": [],
+            "alignment": ""
+          }
+        ]
+      }
+    }
+  }
+}

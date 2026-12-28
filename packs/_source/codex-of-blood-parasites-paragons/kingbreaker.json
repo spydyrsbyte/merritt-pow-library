@@ -1,0 +1,145 @@
+{
+  "_id": "wFtyyP4t6uvDgTMy",
+  "_key": "!items!wFtyyP4t6uvDgTMy",
+  "name": "Kingbreaker",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "flzdq0gmvWrIf8Jl",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "leaden-hyena",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Leaden Hyena (Boost)</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Leaden Hyena Maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> see text</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> 1 round/level</p>\n<hr>\n<p>Few things rattle an army quite like seeing one of their own struck down, and you capitalize upon this fact ruthlessly. When a creature is struck by one of your attacks, you may initiate this boost to cause the creature and all of its allies within 30 feet to become wracked with discomfort. The target creature and its allies suffer a -4 penalty to AC and to all D20 rolls for one round/level.</p>",
+      "summary": "On hitting a creature, make bluff check to grant all other creatures a -4 penalty on all die rolls and to AC."
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "72",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "b7siSiMrWlEeDQX0": {
+        "_id": "b7siSiMrWlEeDQX0",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "spec"
+        },
+        "target": {
+          "value": "One creature"
+        },
+        "duration": {
+          "units": "seeText"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "FdM5rjXc": {
+        "name": "Kingbreaker, rounds",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Kingbreaker",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiator",
+              "end": "initiative"
+            },
+            "changes": {
+              "hobfFPok": {
+                "_id": "hobfFPok",
+                "formula": "-4",
+                "target": "ac",
+                "type": "untyped"
+              },
+              "U1WBFRFh": {
+                "_id": "U1WBFRFh",
+                "formula": "-4",
+                "target": "attack",
+                "type": "untyped"
+              },
+              "y4l7399H": {
+                "_id": "y4l7399H",
+                "formula": "-4",
+                "target": "allSavingThrows",
+                "type": "untyped"
+              },
+              "1pJQjuid": {
+                "_id": "1pJQjuid",
+                "formula": "-4",
+                "target": "skills",
+                "type": "untyped"
+              },
+              "YtiyiQLD": {
+                "_id": "YtiyiQLD",
+                "formula": "-4",
+                "target": "allChecks",
+                "type": "untyped"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Kingbreaker"
+    }
+  }
+}

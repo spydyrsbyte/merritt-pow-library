@@ -1,0 +1,62 @@
+{
+  "_id": "UQed0rlLfGkUHXdw",
+  "_key": "!items!UQed0rlLfGkUHXdw",
+  "name": "Divine Mandate",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Zyiy3QcxumEX7dNr",
+  "sort": 6055000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "3Fxz8jsq": {
+        "_id": "3Fxz8jsq",
+        "formula": "@item.dFlags.str",
+        "target": "str",
+        "type": "untyped"
+      },
+      "0JbVGBTK": {
+        "_id": "0JbVGBTK",
+        "formula": "@item.dFlags.dex",
+        "target": "dex",
+        "type": "untyped"
+      },
+      "vSo0U4Gx": {
+        "_id": "vSo0U4Gx",
+        "formula": "@item.dFlags.con",
+        "target": "con",
+        "type": "untyped"
+      },
+      "PDmvL9AP": {
+        "_id": "PDmvL9AP",
+        "formula": "@item.dFlags.int",
+        "target": "int",
+        "type": "untyped"
+      },
+      "3L20jADu": {
+        "_id": "3L20jADu",
+        "formula": "@item.dFlags.wis",
+        "target": "wis",
+        "type": "untyped"
+      },
+      "HrJIjQj5": {
+        "_id": "HrJIjQj5",
+        "formula": "@item.dFlags.cha",
+        "target": "cha",
+        "type": "untyped"
+      }
+    },
+    "tag": "divineMandate",
+    "description": {
+      "value": "<p>Blessed by a rajah, who knows this creature's condition as with <em>status</em>.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

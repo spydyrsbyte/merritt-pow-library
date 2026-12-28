@@ -1,0 +1,253 @@
+{
+  "_id": "kLEmOtac5qDKcKJW",
+  "_key": "!items!kLEmOtac5qDKcKJW",
+  "name": "Dervish Defender",
+  "type": "merritt-qol.archetype",
+  "img": "icons/sundries/books/book-worn-brown-grey.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": {
+      "value": "<p>Not all warders find solace in a thick coat of steel on their body and a stout shield in hand, some warders eschew this for the more mobile fighting styles enjoyed by those who practice the Thrashing Dragon discipline.</p><p>Weapon and Armor Proficiencies: Dervish defender are proficient in all simple weapons and martial melee weapons, double weapons, and with light armor. They are not proficient with shields.</p><p>Disciplines: The dervish defender gains access to Thrashing Dragon and loses access to Iron Tortoise. Bluff is no longer a class skill; Acrobatics is now a class skill. In addition, a dervish defender chooses between Eternal Guardian and Riven Hourglass, rather than Eternal Guardian and Piercing Thunder.</p><p>Bonus Feat: The dervish defender gains Two-Weapon Fighting as a bonus feat at 1st level.</p><p>Two-Weapon Defense (Ex): While not all dervish defenders fight in the same manner, most do and all are extensively trained in these fighting philosophies. While wearing light armor or no armor, wielding a weapon in each hand (or using a double weapon), and not using a shield heavier than a buckler, the warder may add her Intelligence bonus (if any) to her Armor Class. She retains this bonus even against touch attacks or when flat-footed, but loses this bonus should she be rendered helpless by any means.</p><p>Dervish Defense (Ex): A dervish defender is capable of an aggressive defense, attacking even as they defend. At 4th level, the dervish defender may use a counter against an enemy's attack and if she successfully counters it, she may make an immediate attack of opportunity against that foe.</p><p>This replaces the tactical acumen class feature.</p><p>Shield of Blades (Ex): At 6th level, when fighting unarmed or with a weapon from the light blades, double weapon or close weapon weapon group in each hand, the dervish defender improves her shield bonus to AC by an amount equal to her aegis bonus. As an immediate action, the dervish defender may lose her shield bonus to armor class until the beginning of her next turn and grant an adjacent creature an equivalent shield bonus to armor class until the beginning of the dervish defender's next turn.</p><p>This replaces the clad in steel class feature.</p><p>Grace of Blades (Ex): At 15th level the dervish defender gains mastery over her two-weapon style. Whenever the dervish defender makes an attack with one weapon while holding two or more weapons or using a double weapon (such as during a full attack during which she is not two-weapon fighting, or using a strike that includes a melee attack) she increases that attack's damage by an amount equal to one of her off-hand weapons' damage (including any extraordinary and magical enhancements) plus one-half her Strength modifier. Whenever the dervish defender makes an attack with more than one weapon (such as when making a full attack while two-weapon fighting or a strike that includes an attack with two or more weapons) she increases the damage of her weapons (and their enhancements) by one die step (as if increasing in size).</p><p>This replaces the steel defense class feature.</p><p>Critical Evasion (Ex): This functions as the born of steel class feature, but only functions if the character is wearing light armor or no armor.</p>"
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "class": "warder",
+    "classSource": {
+      "uuid": "Compendium.merritt-pow-library.classes.Item.TxBFkq6F2wtdtYH7",
+      "name": "Warder"
+    },
+    "weaponProf": [
+      "martial"
+    ],
+    "features": [
+      {
+        "id": "Bc5FApGLChQbt4JG",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.j6N4RRP5hd1fKvOT",
+          "name": "Disciplines"
+        }
+      },
+      {
+        "id": "qaI7wEyBIDpH8L98",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.affEANxnu3a6GVoA",
+          "name": "Bonus Feat"
+        }
+      },
+      {
+        "id": "xs24mdvCnYj8irnF",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.pf1.feats.Item.Ee7JHADKEK37tTHs",
+          "name": "Two-Weapon Fighting"
+        }
+      },
+      {
+        "id": "sm6iQSvSsZGInVj8",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.KDeLKFgqPOC4Kk6f",
+          "name": "Two-Weapon Defense"
+        }
+      },
+      {
+        "id": "GWgOG8WUovpb9GZg",
+        "level": 4,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.jNSYUOdPs8wMjCvR",
+          "name": "Tactical Acumen",
+          "level": 4
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.Uk7taLn2UX8VTK4e",
+          "name": "Dervish Defense"
+        }
+      },
+      {
+        "id": "awmEVftRaG0s8Az3",
+        "level": 6,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.p3ZQvynjibwMNl0e",
+          "name": "Clad in Steel",
+          "level": 6
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.3eDtaUTsneCa8BZ6",
+          "name": "Shield of Blades"
+        }
+      },
+      {
+        "id": "tsKk7VWphupas5cX",
+        "level": 15,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.cx4uCgXnjDmgS49E",
+          "name": "Steel Defense",
+          "level": 15
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.sHNAOb5lKJEZ2PLy",
+          "name": "Grace of Blades"
+        }
+      },
+      {
+        "id": "zB9DHy3XUK3xopKh",
+        "level": 19,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.J6Ot5gsBlKjIgjCL",
+          "name": "Born of Steel",
+          "level": 19
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.HAtC7jWfxdoFHfsU",
+          "name": "Critical Evasion"
+        }
+      }
+    ],
+    "statistics": {
+      "removed": {
+        "classSkills": [],
+        "weaponProf": [
+          "Ankus",
+          "Armor Spikes",
+          "Bardiche",
+          "Battle Axe",
+          "Bec de Corbin",
+          "Bill",
+          "Blade Boot",
+          "Boarding Axe",
+          "Butterfly Sword",
+          "Cat-o'-Nine-Tails",
+          "Combat Scabbard",
+          "Cutlass",
+          "Dagger",
+          "Dogslicer",
+          "Double Chicken Saber",
+          "Dueling Dagger",
+          "Earth Breaker",
+          "Falchion",
+          "Gandasa",
+          "Gladius",
+          "Glaive",
+          "Glaive-Guisarme",
+          "Greataxe",
+          "Greatclub",
+          "Greatsword",
+          "Guisarme",
+          "Halberd",
+          "Handaxe",
+          "Heavy Flail",
+          "Heavy Pick",
+          "Hooked Lance",
+          "Horsechopper",
+          "Iron Brush",
+          "Jutte",
+          "Kerambit",
+          "Kukri",
+          "Lance",
+          "Light Flail",
+          "Light Hammer",
+          "Light Pick",
+          "Lizard King War Trident",
+          "Longsword",
+          "Lucerne Hammer",
+          "Lungchuan Tamo",
+          "Machete",
+          "Manople",
+          "Mattock",
+          "Monk's Spade",
+          "Naginata",
+          "Nine-Ring Broadsword",
+          "Nodachi",
+          "Ogre Hook",
+          "Pickaxe",
+          "Planson",
+          "Punching Dagger",
+          "Ranseur",
+          "Rapier",
+          "Ratfolk Tailblade",
+          "Rhomphaia",
+          "Sansetsukon",
+          "Sap",
+          "Sarissa",
+          "Scimitar",
+          "Scizore",
+          "Scythe",
+          "Sea-Knife",
+          "Shang Gou",
+          "Sharpened Combat Scabbard",
+          "Shield Spikes (Heavy)",
+          "Shield Spikes (Light)",
+          "Shortsword",
+          "Sibat",
+          "Starknife",
+          "Sword Cane",
+          "Syringe Spear",
+          "Tailblade",
+          "Tepoztopilli",
+          "Terbutje",
+          "Throwing Axe",
+          "Tiger Fork",
+          "Tonfa",
+          "Tri-Point Double-Edged Sword",
+          "Trident",
+          "War Razor",
+          "Warhammer",
+          "Wushu Dart"
+        ],
+        "armorProf": [
+          "med",
+          "hvy",
+          "shl",
+          "twr"
+        ]
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "sourcebook": "merritt-pow.path-of-war",
+      "initiator": {
+        "disciplines": {
+          "added": [
+            "thrashing-dragon"
+          ],
+          "removed": [
+            "iron-tortoise"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "_id": "WgPD38roFG6jINU0",
+  "_key": "!items!WgPD38roFG6jINU0",
+  "name": "Proof of Victory",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "MqX9J6X0ARzAkfTU",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "fools-errand",
+    "level": 9,
+    "prerequisite": 4,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Fool's Errand (Strike)</p>\n<p><strong>Level</strong> 9</p>\n<p><strong>Prerequisites</strong> Four Fool's Errand maneuvers</p>\n<p><strong>Initiation Action</strong> See text</p>\n<p><strong>Range</strong> See text</p>\n<p><strong>Target</strong> See text</p>\n<p><strong>Area</strong> See text</p>\n<p><strong>Effect</strong> See text</p>\n<p><strong>Duration</strong> See text</p>\n<hr>\n<p>At its heart, the Fool's Errand discipline is founded on stolen ideas. You have seen and experienced a great many maneuvers and techniques, and in a moment of perfect clarity, you can recall your wealth of knowledge and create a brand new move, if only for a moment. You can initiate this maneuver to emulate another maneuver (not a stance) off the following list.</p>\n<ul><li>An 8th-level or lower maneuver of a discipline you know at least one maneuver or stance from.</li><li>A 7th-level or lower maneuver of a discipline you do not know at least one maneuver or stance from.</li></ul>\n<p>You must follow any restriction that maneuver has (such as if a counter is normally initiated in response to something, or if a maneuver has restrictions on what actions it can be taken with). The save DCs of any saving throws prompted by the maneuver are determined using this maneuver's level, and as such are equal to 19 + your initiation modifier. In addition, observers trying to identify the exact maneuver you've used have great difficulty; a successful Knowledge (martial) check to identify this maneuver only reveals the maneuver it is emulating. An observer must beat the DC by 10 or more in order to fully understand what you've done. In all other ways, this maneuver acts as the maneuver you are emulating.</p>",
+      "summary": "You use your mastery of disparate techniques to emulate another maneuver."
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Fool's Errand",
+        "pages": "12",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "1a4AYN0FmisiWegj": {
+        "_id": "1a4AYN0FmisiWegj",
+        "name": "Initiate",
+        "activation": {
+          "type": "standard",
+          "cost": 1,
+          "unchained": {
+            "type": "action",
+            "cost": 2
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "spec"
+        },
+        "target": {
+          "value": "See text"
+        },
+        "duration": {
+          "units": "seeText"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Proof_of_Victory"
+    }
+  }
+}

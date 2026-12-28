@@ -1,0 +1,91 @@
+{
+  "_id": "S4J4zVSaaJq8Y4Jr",
+  "_key": "!items!S4J4zVSaaJq8Y4Jr",
+  "name": "Mind Bending",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "F74dANMyfMAOHfjW",
+  "sort": 6021000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "EKwfjz5EDLQU3ARF": {
+        "_id": "EKwfjz5EDLQU3ARF",
+        "name": "Mind Bending",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "one creature with eye contact"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "actionType": "save",
+        "save": {
+          "type": "will",
+          "dc": "13 + @abilities.wis.mod",
+          "description": "Will negates (charm monster)"
+        }
+      }
+    },
+    "scriptCalls": {
+      "hrzpRtcm": {
+        "_id": "hrzpRtcm",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The stalker's inner sense learns the workings of another being's mind, granting him the ability to impose his own will over those weak enough to succumb to this art. As a standard action, the character spends one <em>ki</em> point and must make eye contact with the target creature and begin speaking to them, using his <em>ki</em> to influence his target's thoughts. The target then must make a Will save (DC 13 + his stalker initiation modifier) or be subject to a charm monster spell. Minimum stalker level 5th.</p>"
+    },
+    "tag": "mindBending",
+    "tags": [
+      "Stalker Art"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "EKwfjz5EDLQU3ARF": {
+          "spend": {
+            "tag": "kiPool",
+            "cost": 1
+          }
+        }
+      }
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 5,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

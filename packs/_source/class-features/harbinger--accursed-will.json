@@ -1,0 +1,57 @@
+{
+  "_id": "GOSRfFugriV6AWwN",
+  "_key": "!items!GOSRfFugriV6AWwN",
+  "name": "Accursed Will",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FAwVhvMnE2conGzA",
+  "sort": 104000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>A harbinger is not an entirely physical being; the darkness within her supplements her body, impelling her to acts of stunning violence. Starting at 1st level, the harbinger gains an insight bonus on attack rolls equal to 1/2 her harbinger initiation modifier (minimum +1). At 10th level, she gains an insight bonus on damage rolls equal to her harbinger initiation modifier.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "ZaWJmQSU": {
+        "_id": "ZaWJmQSU",
+        "formula": "max(1, floor(@abilities.int.mod / 2))",
+        "target": "attack",
+        "type": "insight"
+      },
+      "KdWbTbAH": {
+        "_id": "KdWbTbAH",
+        "formula": "max(0, @abilities.int.mod) * min(1, floor(@class.unlevel / 10))",
+        "target": "damage",
+        "type": "insight"
+      }
+    },
+    "tag": "accursedWill"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Harbinger"
+    }
+  }
+}

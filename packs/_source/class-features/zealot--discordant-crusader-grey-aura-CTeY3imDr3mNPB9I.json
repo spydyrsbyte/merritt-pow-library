@@ -1,0 +1,58 @@
+{
+  "_id": "CTeY3imDr3mNPB9I",
+  "_key": "!items!CTeY3imDr3mNPB9I",
+  "name": "Grey Aura",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Iv376XFHaOAaF8yQ",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "6EJsqsOjHrUIDdFd": {
+        "_id": "6EJsqsOjHrUIDdFd",
+        "name": "Grey Aura",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "tag": "greyAura",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>Starting at 4th level, as long as the discordant crusader is psionically focused, his alignment cannot be discerned by spells and effects as long as his class level is higher than the effect's caster level. In addition, whenever he deals profane damage, he can expend his psionic focus as a free action to instead deal an equal amount of sacred damage. Alternatively, he can use this ability when he deals sacred damage to instead deal an equal amount of profane damage.</p><p><em>This ability replaces the mission ability gained at 4th level. A discordant crusader never gains a mission.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

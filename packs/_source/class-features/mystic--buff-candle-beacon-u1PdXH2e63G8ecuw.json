@@ -1,0 +1,51 @@
+{
+  "_id": "u1PdXH2e63G8ecuw",
+  "_key": "!items!u1PdXH2e63G8ecuw",
+  "name": "Lantern Beacon",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 5224000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "tag": "candleBeacon",
+    "description": {
+      "value": "<p>Teleport to an unoccupied space adjacent to the knight-chandler as a move action.</p>"
+    },
+    "duration": {
+      "units": "perm"
+    },
+    "scriptCalls": {
+      "i74fXSAE": {
+        "_id": "i74fXSAE",
+        "name": "Teleport",
+        "value": "if (!await game.modules.get(\"merritt-pow\").api.teleportBeside(item)) shared.reject = true;",
+        "category": "use"
+      }
+    },
+    "actions": {
+      "BYRYqjt12SzzMfAV": {
+        "_id": "BYRYqjt12SzzMfAV",
+        "sort": 0,
+        "name": "Teleport to the Knight-chandler",
+        "activation": {
+          "type": "move"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,253 @@
+{
+  "_id": "PhzOyc3FL9EjcBPB",
+  "_key": "!items!PhzOyc3FL9EjcBPB",
+  "name": "Voltaic",
+  "type": "class",
+  "img": "icons/skills/melee/weapons-crossed-swords-black-gray.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "base",
+    "tag": "voltaic",
+    "hd": 10,
+    "bab": "high",
+    "skillsPerLevel": 4,
+    "savingThrows": {
+      "fort": {
+        "value": "high"
+      },
+      "ref": {
+        "value": "high"
+      },
+      "will": {
+        "value": "low"
+      }
+    },
+    "classSkills": [
+      "acrobatics",
+      "bluff",
+      "climb",
+      "craft",
+      "escapeArtist",
+      "handleAnimal",
+      "intimidate",
+      "knowledge.engineering",
+      "knowledge.history",
+      "knowledge.local",
+      "knowledge.nobility",
+      "perception",
+      "profession",
+      "ride",
+      "senseMotive",
+      "sleightOfHand",
+      "swim"
+    ],
+    "wealth": "3d6 * 10",
+    "description": {
+      "value": "<p>\"I am the storm, lightning is my blade, and thunder echoes in my steps.</p>\n<p>A voltaic is a martial genius, able to adapt their combat style or even create an entirely new style of fighting with a single flash of inspiration. A voltaic is at their best in the thick of combat, the calm eye in a hurricane of steel and lightning.</p>\n<p><strong>Alignment</strong>: A voltaic can be of any alignment.</p>\n<p><strong>Hit die</strong>: d10</p>\n<p><strong>Starting Wealth: </strong>3d6 x 10 gp (Average 105 gp).</p>\n<p><strong>Class Skills</strong>: The voltaic's class skills are Acrobatics (Dex), Bluff (Cha), Climb (Str), Craft (Int), Escape Artist (Dex), Handle Animal (Cha), Intimidate (Cha), Knowledge (engineering) (Int), Knowledge (history) (Int), Knowledge (local) (Int), Knowledge (nobility) (Int), Perception (Wis), Profession (Wis), Ride (Dex), Sense Motive (Wis), Sleight of Hand (Dex), and Swim (Str).</p>\n<p><strong>Skill Ranks Per Level</strong>: 4 + Int modifier.</p>\n<p>The following are the class features of the voltaic.</p><h3>Weapon and Armor Proficiency</h3><p>A voltaic is proficient with all simple and martial weapons and with all armor (heavy, light, and medium) and shields (including tower shields).</p>"
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "4-6",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "links": {
+      "supplements": [
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.VnJiqxMkQiG0GiST"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.GCymb6vD56nvacIv"
+        },
+        {
+          "level": 2,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.J23G43qsvM3mfFAg"
+        },
+        {
+          "level": 3,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.sCE1FFD65b99Cut7"
+        },
+        {
+          "level": 4,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.xCgWSX0omhp7rZwi"
+        },
+        {
+          "level": 14,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.VLR27D3G4mPVlMeY"
+        }
+      ]
+    },
+    "weaponProf": [
+      "simple",
+      "martial"
+    ],
+    "armorProf": [
+      "lgt",
+      "med",
+      "hvy",
+      "shl",
+      "twr"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Voltaic",
+      "sourcebook": "merritt-pow.lost-paths-voltaic",
+      "initiator": {
+        "level": {
+          "delta": {
+            "1": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 3,
+                "stances": 0
+              }
+            },
+            "2": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "3": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "4": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 0
+              }
+            },
+            "5": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "6": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 0
+              }
+            },
+            "7": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "8": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 0
+              }
+            },
+            "9": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "10": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 0
+              }
+            },
+            "11": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "12": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 0
+              }
+            },
+            "13": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "14": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 0
+              }
+            },
+            "15": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "16": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 0
+              }
+            },
+            "17": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "18": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 0
+              }
+            },
+            "19": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "20": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 0
+              }
+            }
+          }
+        },
+        "access": "readied"
+      }
+    }
+  }
+}

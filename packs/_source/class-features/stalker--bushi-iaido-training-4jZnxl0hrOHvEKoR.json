@@ -1,0 +1,34 @@
+{
+  "_id": "4jZnxl0hrOHvEKoR",
+  "_key": "!items!4jZnxl0hrOHvEKoR",
+  "name": "Iaido Training",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "zBnDmp8aCFMHDlqH",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "iaidoTraining",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 1st level, a bushi gains Exotic Weapon Proficiency (katana) and Exotic Weapon Proficiency (wakizashi) as bonus feats, even if he does not meet their prerequisites.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

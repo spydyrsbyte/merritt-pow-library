@@ -1,0 +1,75 @@
+{
+  "_id": "osFXQuCl6lgef9Ln",
+  "_key": "!items!osFXQuCl6lgef9Ln",
+  "name": "Force Majeure",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "LQ3e0BGYAyYJO70w",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "elemental-flux",
+    "level": 7,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Elemental Flux (Strike)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Three Elemental Flux maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee or ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>You infuse your weapon with pure elemental power, striking with a force beyond mere steel. Make an attack. If it hits, it deals weapon damage as normal plus an additional 14d6 points of damage. Unlike with a normal attack, all damage dealt by this attack is to be considered to be of your active element's associated energy type (including weapon damage, weapon enchantments, and bonuses from a high strength or from feats).</p>\n<p><strong>Animus augmentation:</strong> You may spend three points of animus to infuse your strike with raw arcane energy, unaligned to any elemental forces. If you do, your attack deals force damage rather than elemental damage.</p>",
+      "summary": "Your melee attack deals +14d6 energy damage. All the damage dealt by the attack is considered energy damage, rather than its normal type. You can augment to instead deal force damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "121",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "14d6",
+      "damageTypes": [
+        "activeElement"
+      ],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 3,
+      "maxPoints": "3",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "UDj6Awwy": {
+        "text": "All damage is of the active element's energy type (force for three points of animus).",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Force_Majeure"
+    }
+  }
+}

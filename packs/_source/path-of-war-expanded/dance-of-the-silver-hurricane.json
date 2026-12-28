@@ -1,0 +1,84 @@
+{
+  "_id": "O49qhelFRKqKmoBG",
+  "_key": "!items!O49qhelFRKqKmoBG",
+  "name": "Dance of the Silver Hurricane",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "KWjzt4OBa1xazN1X",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "mithral-current",
+    "level": 9,
+    "prerequisite": 4,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Mithral Current (Counter)</p>\n<p><strong>Level</strong> 9</p>\n<p><strong>Prerequisites</strong> Four Mithral Current Maneuvers</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> 1 round</p>\n<hr>\n<p>Having reached the epitome of the Mithral Current discipline, you know the dance of battle perfectly, and every step you take is attuned to that deadly rhythm. After initiating this counter, you can make a Perform (dance) check and use it in place of your AC or CMD against any attack or combat maneuver made against you until the start of your next turn. In addition, any time an attack or combat maneuver misses you during the duration of this counter, you can move up to 10 feet as a free action. You may choose to not provoke attacks of opportunity during this movement, or to provoke attacks of opportunity as normal.</p>\n<p>At the start of your next turn, make melee attack roll and compare it to the AC of each creature that attacked you and missed while this counter was in effect. If the attack roll hits a target, it deals weapon damage as normal, and is treated as silver for the purposes of vulnerabilities and overcoming damage reduction. This attack affects creatures regardless of the distance between you and your opponents. If you drew your weapon as part of this counter, a struck opponent takes an additional 1d6 points of damage for each time it missed you while the counter was in effect (up to a maximum of 6d6 points of additional damage per creature).</p>",
+      "summary": "For one round, you can make a Perform (dance) check in place of your AC and CMD, and can move up to 10 feet when attacked. At the start of your next turn, you can attack each creature that made an attack against you in the previous round, dealing +1d6 damage for each time a given creature missed you."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "135",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "perform",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "3dVBFyE5": {
+        "text": "Compare the attack roll with each creature that missed you; counts as silver.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Dance_of_the_Silver_Hurricane",
+      "attackOptions": {
+        "giwZf76z": {
+          "any": true,
+          "label": "Misses against you (weapon drawn)",
+          "amount": "6",
+          "dice": {
+            "count": "(@amount)",
+            "size": "6"
+          }
+        }
+      }
+    }
+  }
+}

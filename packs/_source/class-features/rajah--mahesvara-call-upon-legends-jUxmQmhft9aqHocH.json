@@ -1,0 +1,33 @@
+{
+  "_id": "jUxmQmhft9aqHocH",
+  "_key": "!items!jUxmQmhft9aqHocH",
+  "name": "Call upon Legends",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "KD1zXhaRzf4BGSqX",
+  "sort": 6006000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "callUponLegends",
+    "description": {
+      "value": "<p>At 4th level the mahesvara gains the ability to summon the legends that have lent him their power. At the beginning of each day when you shape your veils select a single constellation from those you know that has a champion form with an essence burn cost of up to 5 (before abilities that would reduce the cost). You gain the ability to manifest the champion form of that constellation for half its normal essence cost (rounded down, minimum 1). The champion manifested in this way is their Servant. A servant functions as a normal champion with the following exceptions and limitations:</p><ul><li>A servant is not dismissed unless it is slain, this is inclusive of any [dismiss] effects the champion form may possess. It remains manifested even if the manifesting character is unconscious, but is dismissed if the manifesting character is slain.</li><li>If a servant is slain it can not be summoned again for 24 hours.</li><li>Servants do not heal naturally except as follows, but can still benefit from any fast healing or regeneration they may have.</li><li>Dismissing a servant for any period of time does not normally cause it to recover hit points. However, for each hour it is dismissed it is cured of one negative condition of the manifesting character's choice, and heals a number of points of ability damage or drain up to the zodiac's Charisma modifier.</li><li>When the servant is manifested, its hit points are unchanged from the last time it manifested, unless the servant was dismissed by being slain; in which case, the servant manifests with half its maximum number of hit points.</li></ul><p>At 6th level and every 2 rajah levels thereafter, the maximum essence burn cost of constellations that they can select as their servant increases by 1.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

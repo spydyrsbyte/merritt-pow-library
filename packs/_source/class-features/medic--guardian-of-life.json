@@ -1,0 +1,71 @@
+{
+  "_id": "HenzeWXARohnAyO9",
+  "_key": "!items!HenzeWXARohnAyO9",
+  "name": "Guardian of Life",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 609000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The medic's dedication to the health and wellbeing of her allies is translated into an aggressive defense of their lives. Starting at 6th level, once per day the medic can initiate a counter as a free action (even if it is not her turn) in defense of her ally. This counter can only be used to protect an ally within 30 feet of the medic. The ally is treated as if they had initiated the counter in response to the attack, but uses any relevant modifiers (initation modifier, base attack bonus, skill bonus, and the like) from the medic instead of the ally. She may only use this ability once per round. The medic can use this ability one additional time per day at 12th and 18th level.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Medic",
+        "pages": "2-7",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "uses": {
+      "per": "day",
+      "value": 1,
+      "maxFormula": "max(1, 1 + floor((@class.unlevel - 6) / 6))"
+    },
+    "actions": {
+      "IrQAyjDWN6R4fTZe": {
+        "_id": "IrQAyjDWN6R4fTZe",
+        "name": "Guardian of Life",
+        "sort": 0,
+        "activation": {
+          "type": "free",
+          "unchained": {
+            "type": "free"
+          }
+        },
+        "range": {
+          "value": "30",
+          "units": "ft"
+        },
+        "target": {
+          "value": "one ally"
+        }
+      }
+    },
+    "scriptCalls": {
+      "RZyBQY5a": {
+        "_id": "RZyBQY5a",
+        "name": "Initiate a counter",
+        "value": "const { distanceBetween, chooseManeuvers } = game.modules.get(\"merritt-pow\").api;\nconst stop = (key, data = {}) => {\n  ui.notifications.warn(`MERRITT_POW.Medic.${key}`, { format: data });\n  shared.reject = true;\n};\nconst [ally, ...others] = game.user.targets;\nif (!ally?.actor || others.length || ally.actor === actor) return stop(\"OneAlly\");\nif (!token) return stop(\"NoToken\");\nconst range = pf1.utils.convertDistance(30)[0];\nif (distanceBetween(token, ally) > range) return stop(\"OutOfRange\", { name: ally.name, range });\nconst combat = game.combat?.started ? game.combat : null;\nconst round = combat ? `${combat.id}.${combat.round}` : \"\";\nif (round && item.getFlag(\"merritt-pow\", \"usedRound\") === round) return stop(\"OncePerRound\");\nconst counters = (item.$meta.initiator?.system.usableManeuvers ?? []).filter((maneuver) => maneuver.system.subType === \"counter\");\nif (!counters.length) return stop(\"NoCounters\");\nconst chosen = await chooseManeuvers({\n  title: item.name,\n  confirm: \"MERRITT_POW.Harbinger.Initiate\",\n  choices: [{ name: \"counter\", label: \"MERRITT_POW.Medic.Counter\", items: counters }]\n});\nconst used = chosen ? await actor.items.get(chosen.counter).use() : null;\nif (!used || used.error) {\n  shared.reject = true;\n  return;\n}\nif (round) await item.setFlag(\"merritt-pow\", \"usedRound\", round);",
+        "category": "use"
+      }
+    },
+    "tag": "guardianOfLife"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Medic"
+    }
+  }
+}

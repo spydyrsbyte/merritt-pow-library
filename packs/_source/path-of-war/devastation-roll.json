@@ -1,0 +1,73 @@
+{
+  "_id": "O5tc9kVCNi7tw110",
+  "_key": "!items!O5tc9kVCNi7tw110",
+  "name": "Devastation Roll",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "CxgX2S63C5iu5kxU",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "thrashing-dragon",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Thrashing Dragon (Strike)</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> 1 Thrashing Dragon maneuver</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> One melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> One round</p>\n<hr>\n<p>The martial disciple's movements are so quick and precise, his deadly strikes are hard to evade. With a sudden twist and jump through the opponent's defenses, the disciple strikes hard into the exposed and undefended foe. The initiator must move at least 10-ft. through two spaces that his opponent threatens and make a Acrobatics check equal to the target's CMD (this roll counts as both a check to use the maneuver as well as to negate potential attacks of opportunity from moving through a threatened area). If successful, make an attack against the target's flat-footed Armor Class, and the attack inflicts an additional 6d6 points of damage.</p>",
+      "summary": "Move by an opponent and make a successful Acrobatics check against the target’s AC, if successful, make an attack against the target’s flat-footed AC and the attack inflicts an additional 6d6 points of damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "112",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "6d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "acrobatics",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "mVrmvUTG": {
+        "text": "Resolves against the flat-footed armor class.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Devastation_Roll"
+    }
+  }
+}

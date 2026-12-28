@@ -1,0 +1,77 @@
+{
+  "_id": "PRR8X4KWcJvJ3Y4K",
+  "_key": "!items!PRR8X4KWcJvJ3Y4K",
+  "name": "Mockery",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "d19tJnpWcrM9RzC3",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "cursed-razor",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Cursed Razor (Strike)</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>This strike amplifies the misfortune already afflicting an enemy, turning their curse into deep wounds. Make a melee attack. If it hits, it deals weapon damage as normal plus an additional 1d6 points of damage. If the target is Cursed, this strike's additional damage increases to 3d6.</p>",
+      "summary": "Your melee attack deals +1d6 damage, or +3d6 against a cursed opponent."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "109",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "1d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Mockery",
+      "attackOptions": {
+        "oXvlqJjl": {
+          "any": true,
+          "label": "Target Cursed",
+          "dice": {
+            "count": "2",
+            "size": "6"
+          }
+        }
+      }
+    }
+  }
+}

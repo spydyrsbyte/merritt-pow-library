@@ -1,0 +1,33 @@
+{
+  "_id": "OlFq5t6q3HFbfCZe",
+  "_key": "!items!OlFq5t6q3HFbfCZe",
+  "name": "Combat Training",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "CtEIjRe1nM9a8SgA",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "combatTraining",
+    "description": {
+      "value": "<p>A kshatriya may combine combat spheres and talents to create powerful martial techniques. Kshatriya are considered Adept combatants and use Charisma as their practitioner modifier.</p><p><em>This replaces the rajah's maneuvers, maneuvers readied, and stances known class features.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

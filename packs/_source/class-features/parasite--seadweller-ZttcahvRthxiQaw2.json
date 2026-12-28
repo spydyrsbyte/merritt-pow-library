@@ -1,0 +1,51 @@
+{
+  "_id": "ZttcahvRthxiQaw2",
+  "_key": "!items!ZttcahvRthxiQaw2",
+  "name": "Seadweller",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "X96OD09ELoWLiaVp",
+  "sort": 6064000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "changes": {
+      "yxa0L97Z": {
+        "_id": "yxa0L97Z",
+        "formula": "@movement.land.base",
+        "target": "swimSpeed",
+        "type": "base"
+      }
+    },
+    "contextNotes": {
+      "m6G1jLkAXlgZJrEe": {
+        "target": "effect",
+        "text": "Aquatic subtype and amphibious."
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The parasite gains the aquatic subtype and the amphibious universal monster ability, allowing them to operate effectively in water as well as on land. In addition, they gain a swim speed equal to their base land speed.</p>"
+    },
+    "tag": "seadweller",
+    "tags": [
+      "Mutation"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

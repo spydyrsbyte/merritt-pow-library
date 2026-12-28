@@ -1,0 +1,69 @@
+{
+  "_id": "jBkuCi5apJLcJFBm",
+  "_key": "!items!jBkuCi5apJLcJFBm",
+  "name": "Spark Strike",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "LQ3e0BGYAyYJO70w",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "elemental-flux",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Elemental Flux (Strike)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee or ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>By letting the elements flow through you and into your attack, you're able to strike with raw primal energies at your unlucky foe. Make an attack. If it hits, it deals weapon damage as normal plus an additional 2d4 points of damage of your active element's associated energy type.</p>\n<p><strong>Animus augmentation:</strong> You may spend one point of animus to increase this strike's additional damage to 3d4.</p>",
+      "summary": "Your attack deals +2d4 energy damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "115",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "2d4",
+      "damageTypes": [
+        "activeElement"
+      ],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "1",
+      "damage": "@animus*1d4",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Spark_Strike"
+    }
+  }
+}

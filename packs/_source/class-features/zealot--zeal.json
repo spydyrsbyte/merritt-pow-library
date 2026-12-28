@@ -1,0 +1,91 @@
+{
+  "_id": "Z1BE8A1tnKkNUkFc",
+  "_key": "!items!Z1BE8A1tnKkNUkFc",
+  "name": "Zeal",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "0QoyAFa4DkfkzCm7",
+  "sort": 106000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The zealot's martial competence and inspiring exhortations give his collective the courage to fight no matter the odds. Whenever a zealot successfully hits an opponent with a strike maneuver, all allies in his collective (including him) gain a +1 morale bonus on attack rolls for one round. This bonus increases by +1 at 5th level and every five levels thereafter.</p>\n<p>A zealot's zeal is also activated when he uses the Aid Another action as to recover maneuvers (regardless of whether or not the Aid Another attempt was successful). In addition, when he uses the Aid Another action to grant an ally a bonus on a skill check or to their AC, he adds the intensity of his zeal to the bonus granted.</p>\n<p>In addition, the zealot's ardor for his beliefs draws others to follow and support him. The zealot adds the intensity of his zeal to the maximum number of creatures he may have in his collective.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "93TjITpETDSus0bL": {
+        "_id": "93TjITpETDSus0bL",
+        "name": "Strike Hit",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "your collective and you"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "scriptCalls": {
+      "3i5N7n75": {
+        "_id": "3i5N7n75",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "zeal"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Zealot",
+      "use": {
+        "93TjITpETDSus0bL": {
+          "to": "bearers",
+          "tag": "collectiveMember",
+          "selfToo": true,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.fgiVf27242A01NOG",
+              "level": "1 + floor(@classLevel / 5)",
+              "duration": "1"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

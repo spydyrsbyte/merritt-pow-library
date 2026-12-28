@@ -1,0 +1,60 @@
+{
+  "_id": "dlXDqFBvTSvqBnXI",
+  "_key": "!items!dlXDqFBvTSvqBnXI",
+  "name": "Raise the Flag",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "fMg2I5jnlya7ViFW",
+  "sort": 6010000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "actions": {
+      "V1Uu690erms2BD2u": {
+        "_id": "V1Uu690erms2BD2u",
+        "name": "Raise the Flag",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "1"
+        }
+      }
+    },
+    "uses": {
+      "per": "combat",
+      "value": 3,
+      "maxFormula": "1"
+    },
+    "tag": "raiseTheFlag",
+    "description": {
+      "value": "<p>At 9th level, each blood bonded ally may initiate one of the populist's granted counters, once per encounter.</p><p>Additionally, the populist may initiate a counter for a blood bonded ally once per encounter. The ally is treated as if they had initiated the counter in response to the attack, but uses any relevant modifiers (initation modifier, base attack bonus, skill bonus, and the like) from the populist instead of the ally.</p><p><em>This ability replaces aligned defense.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,48 @@
+{
+  "_id": "ihRpPENfZlLE8rh7",
+  "_key": "!items!ihRpPENfZlLE8rh7",
+  "name": "Curse Conduit",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5012000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 20th level, you gain immunity to negative energy damage and all spells with the curse descriptor. Whenever you confirm a critical hit with a melee weapon, you can immediately target your opponent with a @UUID[Compendium.pf1.spells.lsboosfk26m0ycqv]{Bestow Curse} spell or spell-like ability as a free action.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "contextNotes": {
+      "2YAF9Lb0vHP0WRJD": {
+        "target": "fort",
+        "text": "Immune to negative energy damage and curse spells."
+      },
+      "yibrfarQqWM4VMqc": {
+        "target": "critical",
+        "text": "A confirmed melee critical hit can carry bestow curse as a free action."
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    }
+  }
+}

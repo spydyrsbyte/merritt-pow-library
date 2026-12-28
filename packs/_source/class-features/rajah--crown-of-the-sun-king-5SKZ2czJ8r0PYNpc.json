@@ -1,0 +1,129 @@
+{
+  "_id": "5SKZ2czJ8r0PYNpc",
+  "_key": "!items!5SKZ2czJ8r0PYNpc",
+  "name": "Crown of the Sun King",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "WhH3Din9HxiA8Tf9",
+  "sort": 6007000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "DltWXVACWdlmeHOa": {
+        "_id": "DltWXVACWdlmeHOa",
+        "name": "Line of Fire",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "unlimited"
+        },
+        "target": {
+          "value": "opponents in the line"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "1",
+            "per": "round"
+          }
+        },
+        "actionType": "save",
+        "save": {
+          "type": "ref",
+          "dc": "10 + floor(@class.unlevel / 2) + @abilities.cha.mod",
+          "description": "Reflex negates"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(ceil(@class.unlevel / 2))d6 + ceil(@class.unlevel / 2)",
+              "types": [
+                "untyped"
+              ]
+            }
+          ]
+        },
+        "areaTemplate": {
+          "type": "line",
+          "size": "30 + 10 * (gte(@class.unlevel, 8) + gte(@class.unlevel, 15))"
+        }
+      },
+      "9INOnoNlILBRstXE": {
+        "_id": "9INOnoNlILBRstXE",
+        "name": "Cone of Fire",
+        "sort": 100000,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "unlimited"
+        },
+        "target": {
+          "value": "opponents in the cone"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "1",
+            "per": "round"
+          }
+        },
+        "actionType": "save",
+        "save": {
+          "type": "ref",
+          "dc": "10 + floor(@class.unlevel / 2) + @abilities.cha.mod",
+          "description": "Reflex negates"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(ceil(@class.unlevel / 2))d6 + ceil(@class.unlevel / 2)",
+              "types": [
+                "untyped"
+              ]
+            }
+          ]
+        },
+        "areaTemplate": {
+          "type": "cone",
+          "size": "15 + 5 * (gte(@class.unlevel, 8) + gte(@class.unlevel, 15))"
+        }
+      }
+    },
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>Once per round, when the rajah hits a creature with an attack using her vassalage class feature, she can create a 30-foot line or a 15-foot cone of light and fire through the target. Opponents within the affected area must succeed at a Reﬂex save or take 1d6+1 points of damage per odd-numbered class level. The DC of this save is equal to 10 + 1/2 the rajah's class level + her initiation modifier. This damage comes from an akashic pulse of power, and as such is not reduced by damage reduction, hardness, resistances, or immunities. The target of the initial attack does not take this damage, even if they are within affected area. At 8th level and again at 15th level, the area of this line and cone increases by 10 and 5 feet respectively.</p>"
+    },
+    "tag": "crownOfTheSunKing",
+    "tags": [
+      "The Crossroads"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

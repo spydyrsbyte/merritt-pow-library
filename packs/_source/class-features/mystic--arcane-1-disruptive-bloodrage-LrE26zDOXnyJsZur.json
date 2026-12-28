@@ -1,0 +1,44 @@
+{
+  "_id": "LrE26zDOXnyJsZur",
+  "_key": "!items!LrE26zDOXnyJsZur",
+  "name": "Disruptive Bloodrage",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5053000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 1st level, the DC to cast spells defensively increases by 2 for enemies within your threatened area. This increase stacks with that granted by the @UUID[Compendium.pf1.feats.QaMwiDFQdDwycTUO]{Disruptive} feat.</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "contextNotes": {
+      "Xj9vE32ShCIofoZh": {
+        "target": "melee",
+        "text": "Enemies in the threatened area cast defensively at a DC 2 higher."
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    }
+  }
+}

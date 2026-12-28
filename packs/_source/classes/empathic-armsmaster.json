@@ -1,0 +1,194 @@
+{
+  "_id": "ESzlDgJB7pWDGKtl",
+  "_key": "!items!ESzlDgJB7pWDGKtl",
+  "name": "Empathic Armsmaster",
+  "type": "class",
+  "img": "icons/skills/melee/weapons-crossed-swords-black-gray.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "prestige",
+    "tag": "empathicArmsmaster",
+    "hd": 8,
+    "bab": "high",
+    "skillsPerLevel": 4,
+    "savingThrows": {
+      "fort": {
+        "value": "low"
+      },
+      "ref": {
+        "value": "low"
+      },
+      "will": {
+        "value": "high"
+      }
+    },
+    "classSkills": [
+      "acrobatics",
+      "appraise",
+      "craft",
+      "knowledge.arcana",
+      "linguistics",
+      "perception",
+      "senseMotive",
+      "spellcraft",
+      "stealth"
+    ],
+    "description": {
+      "value": "<p>In the eyes of a wise soldier, the most dangerous foe is not he who carries the largest weapon or that which can move the fastest, but the entity which can best capitalize upon the weaknesses of foes. Though most combatants are keen on protecting their bodies, none expect their emotions and mental faculties to be targeted on the field of battle. An empathic armsmaster excels at just this, reading and twisting the thoughts of foes until they can no longer resist.</p>\n<p><strong>Hit Dice:</strong> d8</p>\n<p><strong>Requirements:</strong></p>\n<ul><li><strong>Skills:</strong> Knowledge (arcana) 3 ranks, Knowledge (martial) 3 ranks, Perception or Sense Motive 5 ranks.</li><li><strong>Feats:</strong> Empath.</li><li><strong>Casting:</strong> Able to cast 2nd-level psychic spells.</li><li><strong>Maneuvers:</strong> Able to initiate 2nd-level maneuvers, including at least one stance.</li></ul>\n<p><strong>Class Skills:</strong> Acrobatics (Dex), Appraise (Int), Craft (Int), Knowledge (arcana) (Int), Knowledge (martial) (Int), Linguistics (Int), Perception (Wis), Sense Motive (Wis), Spellcraft (Int), Stealth (Dex)</p>\n<p><strong>Skill Ranks at Each Level:</strong> 4 + Int modifier</p><h3>Weapon and Armor Proficiency</h3><p>The empathic armsmaster gains no new weapon or armor proficiencies.</p>"
+    },
+    "sources": [
+      {
+        "title": "Adepts of the Inward Eye",
+        "pages": "5-8",
+        "publisher": "Total Party Kill Games"
+      }
+    ],
+    "links": {
+      "supplements": [
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.jgCYppKtVJeXKyd6"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.9GrHjUjVJAW6qBJJ"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.NmCZrkxRKAxGSEG1"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.QuVQuCxZuEXRTwGp"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.4k4ue6iq8UEyI7D7"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.0c6tlI6h0fewKNzu"
+        },
+        {
+          "level": 2,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.RiZa0m2rcDA1GBdO"
+        },
+        {
+          "level": 2,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.lyCA8jqj8pxclAJ1"
+        },
+        {
+          "level": 4,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.KZjwnDJ1UbiRXF9b"
+        },
+        {
+          "level": 5,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.RvXyB17HDy0ffhTo"
+        },
+        {
+          "level": 6,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.UVAhK17u7gBOyj22"
+        },
+        {
+          "level": 7,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.R6b1IdZctAvJT5aU"
+        },
+        {
+          "level": 8,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.KGLbk3zaLGqfVP53"
+        },
+        {
+          "level": 10,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.Ry9LGvPzuH7FBPqT"
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Empathic_Armsmaster",
+      "sourcebook": "",
+      "initiator": {
+        "level": {
+          "delta": {
+            "1": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "2": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "3": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "4": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "5": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "6": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "7": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "8": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "9": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "10": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

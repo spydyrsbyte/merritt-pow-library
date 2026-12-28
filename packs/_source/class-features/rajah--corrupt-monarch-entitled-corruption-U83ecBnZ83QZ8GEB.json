@@ -1,0 +1,33 @@
+{
+  "_id": "U83ecBnZ83QZ8GEB",
+  "_key": "!items!U83ecBnZ83QZ8GEB",
+  "name": "Entitled Corruption",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "o09TajffG7ctHtAx",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "entitledCorruption",
+    "description": {
+      "value": "<p>The corrupt monarch shares the effects of all of their corruption feats with their entitled allies; those entitled allies gain the benefits of these feats at any range, even if the veil they are entitled with is suppressed. When an entitled ally gains the effects of a corruption feat that grants 1 point of essence in this way, they do not gain that point of essence. The entitled ally does not need to meet the prerequisites of these feats; whenever one of these shared feats references their veilweaving modifier or veilweaving level, they use the corrupt monarch's in place of their own.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

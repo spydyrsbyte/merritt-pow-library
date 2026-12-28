@@ -1,0 +1,44 @@
+{
+  "_id": "ibyja38hAxSY9vM7",
+  "_key": "!items!ibyja38hAxSY9vM7",
+  "name": "First Responder",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 4007000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "tag": "firstResponder",
+    "tags": [
+      "Medic's Expertise"
+    ],
+    "description": {
+      "value": "<p>The medic may instead move up to twice her speed when using her triage ability. If the medic is using her triage ability as a full round action, she can instead move up to triple her speed. This does not count towards the limit of expertises she can apply to her triage ability.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Medic",
+        "pages": "5-6",
+        "publisher": "Dreamscarred Press"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "expertise": "firstResponder",
+      "triageOption": {
+        "scope": "free",
+        "note": "may move up to twice her speed, or up to triple with the full-round version."
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "_id": "zKLcHTdzoLkFZHha",
+  "_key": "!items!zKLcHTdzoLkFZHha",
+  "name": "Deadeye Gambit",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U0EWqhojOpVLboqG",
+  "sort": 6007000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "combat"
+    },
+    "tag": "deadeyeRewardBuff",
+    "description": {
+      "value": "<p>Temporary hit points until the end of the encounter.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

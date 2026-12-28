@@ -1,0 +1,33 @@
+{
+  "_id": "E3UoUyYw98G8Jq5T",
+  "_key": "!items!E3UoUyYw98G8Jq5T",
+  "name": "Siphon Surge",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "rvhJENF9fQMsvqM9",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "turn",
+      "end": "turnEnd"
+    },
+    "scriptCalls": {
+      "X7o3uX08": {
+        "_id": "X7o3uX08",
+        "name": "Gain animus at the end",
+        "value": "if (state || !actor.inCombat) return;\nconst { animusPoints, setAnimusPoints } = game.modules.get(\"merritt-pow\").api;\nawait setAnimusPoints(actor, animusPoints(actor) + 1);",
+        "category": "toggle"
+      }
+    },
+    "tag": "siphonSurgeBuff",
+    "description": {
+      "value": "<p>One more point of animus at the end of this round.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

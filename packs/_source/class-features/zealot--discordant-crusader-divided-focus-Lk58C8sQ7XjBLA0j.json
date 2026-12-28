@@ -1,0 +1,39 @@
+{
+  "_id": "Lk58C8sQ7XjBLA0j",
+  "_key": "!items!Lk58C8sQ7XjBLA0j",
+  "name": "Divided Focus",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Iv376XFHaOAaF8yQ",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "dividedFocus",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 6th level, a discordant crusader gains Discipline Focus (Black Seraph) and Discipline Focus (Silver Crane) as bonus feats, even if he does not meet their prerequisites.</p><p><em>This ability replaces the conviction gained at 6th level.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

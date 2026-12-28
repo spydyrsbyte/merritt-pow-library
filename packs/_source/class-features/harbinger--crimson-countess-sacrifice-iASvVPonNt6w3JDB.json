@@ -1,0 +1,69 @@
+{
+  "_id": "iASvVPonNt6w3JDB",
+  "_key": "!items!iASvVPonNt6w3JDB",
+  "name": "Sacrifice",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "uxiPmECGmwJQOljC",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "qSUMowECF4pieABi": {
+        "_id": "qSUMowECF4pieABi",
+        "name": "Sacrifice",
+        "sort": 0,
+        "activation": {
+          "type": "immediate"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "1"
+        },
+        "actionType": "save",
+        "save": {
+          "type": "fort",
+          "dc": "10 + floor(@class.unlevel / 2) + @abilities.int.mod",
+          "description": "half"
+        }
+      }
+    },
+    "uses": {
+      "per": "combat",
+      "value": 3,
+      "maxFormula": "1"
+    },
+    "tag": "sacrifice",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>Starting at 10th level, if the crimson countess has at least 6 Vitae points stored, she can activate this ability as an immediate action when she would be take hit point or ability damage. If she does, she chooses a creature she has Claimed; that creature must succeed at a Fortitude save (DC 10 + 1/2 the crimson countess' class level + the crimson countess' initiation modifier) or take the damage instead of the crimson countess. On a successful save, the creature takes half the damage (rounded down) and the crimson countess takes the remainder. A crimson countess may only use this ability once per encounter.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

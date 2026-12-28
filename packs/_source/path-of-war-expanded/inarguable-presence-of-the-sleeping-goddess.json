@@ -1,0 +1,96 @@
+{
+  "_id": "N3zL3aXyDVjHMRnO",
+  "_key": "!items!N3zL3aXyDVjHMRnO",
+  "name": "Inarguable Presence of the Sleeping Goddess",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "tJX3JozhJy3RlEeE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "sleeping-goddess",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sleeping Goddess (Stance)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Sleeping Goddess maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>Your psionic might and the strength of your belief exert an immense pressure on the minds of your foes merely by being near them. You are a fact, and your power will not be denied. While you maintain this stance, your maneuvers and other abilities treat creatures that are normally immune to mind-affecting effects as if they were not immune. Such creatures gain a +5 resistance bonus on saving throws against your mind-affecting effects, rather than ignoring them outright. In addition, attacks made against you suffer a 20% miss chance.</p>",
+      "summary": "You ignore immunity to mind-affecting effects and gain a 20% miss chance against attacks"
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "160",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "6SrxTsDccxknxtBa": {
+        "_id": "6SrxTsDccxknxtBa",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "contextNotes": {
+      "lwgQsNLy": {
+        "target": "ac",
+        "text": "20% miss chance"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Inarguable_Presence_of_the_Sleeping_Goddess"
+    }
+  }
+}

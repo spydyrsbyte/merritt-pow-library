@@ -1,0 +1,44 @@
+{
+  "_id": "pQskvcBwOk9zBvbC",
+  "_key": "!items!pQskvcBwOk9zBvbC",
+  "name": "Courtly Skill (Bluff)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "cEoaeS15ykH0fPvp",
+  "sort": 6030000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "r9iTqNbs": {
+        "_id": "r9iTqNbs",
+        "formula": "ifelse(gte(@class.unlevel, 12), 3, 2)",
+        "target": "skill.bluff",
+        "type": "untyped"
+      }
+    },
+    "tag": "courtlySkillBluff",
+    "description": {
+      "value": "<p>Bonus on Bluff checks from Warrior of the Court.</p>"
+    },
+    "tags": [
+      "Warrior of the Court"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

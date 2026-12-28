@@ -1,0 +1,46 @@
+{
+  "_id": "WWABeJ4idf3Pv8VS",
+  "_key": "!items!WWABeJ4idf3Pv8VS",
+  "name": "Symbol of the Sky Sovereign",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Vke3t8aBofE2Fw4h",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "symbolOfTheSkySovereign",
+    "description": {
+      "value": "<p>The acharya's symbol radiates the piercing blue light of the clear sky when they call upon their divine power. When making an attack with a spell cast through their divine vassalage class feature, the acharya may use their casting modifier in place of their Strength or Dexterity modifiers on their attack rolls. Any time the acharya successfully hits a target when making an attack with a spell cast through their divine vassalage class feature, or when a creature fails a saving throw against a spell cast through their divine vassalage class feature, allies within Close range of the acharya gain a +1 sacred (or profane, if the acharya is of evil alignment or worships an evil deity) bonus to attack rolls and a sacred (or profane) bonus to damage rolls against the affected creature equal to the acharya's casting modifier until the end of the acharya's next turn. This bonus to attack rolls increases by an additional +1 at 6th, 11th, and 16th level.</p>"
+    },
+    "tags": [
+      "Acharya's Crossroads"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

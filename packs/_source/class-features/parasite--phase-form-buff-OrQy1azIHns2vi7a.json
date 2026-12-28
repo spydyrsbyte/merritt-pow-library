@@ -1,0 +1,43 @@
+{
+  "_id": "OrQy1azIHns2vi7a",
+  "_key": "!items!OrQy1azIHns2vi7a",
+  "name": "Phase Form",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "rvhJENF9fQMsvqM9",
+  "sort": 6045000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "uWDfKIlO": {
+        "_id": "uWDfKIlO",
+        "formula": "@movement.land.base",
+        "target": "flySpeed",
+        "type": "base"
+      },
+      "X9l7tM7A": {
+        "_id": "X9l7tM7A",
+        "formula": "max(2, @movement.fly.maneuverability)",
+        "target": "flyManeuverability",
+        "type": "untyped",
+        "operator": "set",
+        "priority": -1
+      }
+    },
+    "conditions": {
+      "incorporeal": true
+    },
+    "tag": "phaseForm",
+    "description": {
+      "value": "<p>Incorporeal, with a fly speed equal to land speed (perfect).</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

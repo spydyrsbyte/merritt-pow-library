@@ -1,0 +1,182 @@
+{
+  "_id": "d0htLfcYast4XaN1",
+  "_key": "!items!d0htLfcYast4XaN1",
+  "name": "Illumination",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 5218000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "tag": "illumination",
+    "description": {
+      "value": "<p>Unlike a normal mystic, a knight-chandler tempers her inner animus into an energy called illumination, fueling her candle and its effects. Outside combat, a knight-chandler has one point of illumination in her illumination pool; she may not gain additional points of illumination outside of combat. When a knight-chandler enters combat, she adds one point of illumination to her illumination pool at the start of her first turn, and one more point of illumination to her illumination pool at the start of each turn thereafter. In addition, a knight-chandler gains one point of illumination whenever she initiates a boost, and she can focus her power as a swift action to add two points of illumination to her pool. A knight-chandler's illumination pool persists for one minute after the last enemy combatant is defeated or the encounter otherwise ends, after which it drops back down to one point.</p><p>In addition, the knight-chandler gains Tap Animus as a bonus feat, even if she does not meet the prerequisites. Her levels in knight-chandler count as arcane spellcaster levels for the purposes of qualifying for prerequisites (such as those of item creation feats or the Arcane Strike feat), and if a knight-chandler ever develops arcane spellcasting from another class, she may add her knight-chandler level to her levels in that class to determine her overall caster level for the purposes of item creation feats.</p><p>A knight-chandler's inner illumination manifests in both her candle and a powerful enhancement of her body and soul:</p><ul><li>Starting at 1st level, a knight-chandler can empower her attacks with a brilliant luminescence. Whenever the knight-chandler hits a creature with an attack, she can choose to have her target become outlined as if by a <em>faerie fire</em> spell, with a caster level equal to the knight-chandler's initiator level. Successive uses of this ability against the same creature do not stack; instead, they extend the duration.</li><li>Starting at 4th level, a knight-chandler deals additional damage equal to her initiator level on any attack she makes as part of a strike against an opponent that threatens one of her allies other than herself.</li><li>Starting at 9th level, when a knight-chandler hits a creature outlined by her illumination with an attack, she can choose to snuff out the light affecting that creature to heal herself for a number of hit points equal to 1/2 the damage dealt by her attack. Activating this ability is a free action that can be taken even if it isn't the knight-chandler's turn, although it can only be used once per round. The knight-chandler cannot heal more damage than her target's maximum hit points with this ability.</li><li>Starting at 17th level, the knight-chandler can perceive the surroundings of her candle as if she herself were there. She can treat the candle's space as her own for the purposes of determining line of sight, making Perception checks, or the range of any special senses she possesses (such as blindsense). In addition, once per encounter, the knight-chandler can teleport to her candle as a standard action. The knight-chandler does not require line of effect to use this ability, although if her candle's space is occupied by another creature, she is shunted to the nearest unoccupied space. This is a teleportation effect.</li></ul><p><em>This ability replaces animus.</em></p>"
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "28-30",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "Ehn6EVFvUUBVY8Yu": {
+        "_id": "Ehn6EVFvUUBVY8Yu",
+        "sort": 0,
+        "name": "Focus the Light",
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "ZJE53Pp6jdCeHEfw": {
+        "_id": "ZJE53Pp6jdCeHEfw",
+        "sort": 100000,
+        "name": "Outline the Target",
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "spec"
+        },
+        "target": {
+          "value": "creature hit"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "dba94PwwwY8dQlNa": {
+        "_id": "dba94PwwwY8dQlNa",
+        "sort": 200000,
+        "name": "Snuff Out the Light",
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "1",
+            "per": "round"
+          }
+        }
+      },
+      "3RtGzgU4TFasXcpc": {
+        "_id": "3RtGzgU4TFasXcpc",
+        "sort": 300000,
+        "name": "Teleport to the Candle",
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "1",
+            "per": "combat"
+          }
+        }
+      }
+    },
+    "scriptCalls": {
+      "3zlQbjx7": {
+        "_id": "3zlQbjx7",
+        "name": "Use illumination",
+        "value": "const { gainIllumination, illuminationPoints, encounterOf, placedBuffs, applyAid, teleportToCandle } = game.modules.get(\"merritt-pow\").api;\nconst text = (key, data = {}) => game.i18n.format(`MERRITT_POW.Candle.${key}`, data);\nconst note = (value) => (shared.templateData.footnotes ??= []).push({ text: value });\nconst stop = (message) => {\n  if (message) ui.notifications.warn(message);\n  shared.reject = true;\n};\nconst { operation, level: needed = 1 } = item.getFlag(\"merritt-pow\", \"requests\")?.[action.id] ?? {};\nconst level = item.$meta.class?.system.level ?? 0;\nif (level < needed) return stop(game.i18n.format(\"MERRITT_POW.Bloodline.NeedsLevel\", { level: needed }));\nconst outlined = item.getFlag(\"merritt-pow\", \"buffs\").outlined;\nconst lights = placedBuffs(item).filter((buff) => buff._stats.compendiumSource === outlined);\nif (operation === \"focus\") {\n  if (!encounterOf(actor)) return stop(text(\"Combat\"));\n  await gainIllumination(actor, 2);\n  note(text(\"Gained\", { points: illuminationPoints(actor) }));\n}\nelse if (operation === \"outline\") {\n  const targets = [...game.user.targets].filter((target) => target.actor);\n  if (!targets.length) return stop(text(\"Target\"));\n  const minutes = item.$meta.initiator?.system.settings.level || level;\n  for (const target of targets) {\n    const held = lights.find((buff) => buff.actor === target.actor);\n    const { value, start } = held?.system.duration ?? {};\n    const left = held ? Math.max(0, Math.ceil(Number(value) - (game.time.worldTime - (start ?? game.time.worldTime)) / 60)) : 0;\n    const lastDamage = held?.getFlag(\"merritt-pow\", \"lastDamage\") ?? 0;\n    await applyAid({ source: item, target: target.actor, aid: { buffs: [{ buff: outlined, duration: minutes + left, system: { duration: { start: game.time.worldTime } }, flags: { lastDamage } }] } });\n  }\n  note(text(\"Outlined\", { minutes, names: targets.map(({ name }) => name).join(\", \") }));\n}\nelse if (operation === \"snuff\") {\n  const hurt = lights.filter((buff) => buff.getFlag(\"merritt-pow\", \"lastDamage\") > 0);\n  if (!hurt.length) return stop(text(\"NoOutlined\"));\n  let picked = hurt[0].uuid;\n  if (hurt.length > 1) {\n    const { createFormGroup, createSelectInput } = foundry.applications.fields;\n    const options = hurt.map((buff) => ({ value: buff.uuid, label: text(\"SnuffOption\", { name: buff.actor.name, damage: buff.getFlag(\"merritt-pow\", \"lastDamage\") }) }));\n    picked = await foundry.applications.api.DialogV2.prompt({\n      window: { title: action.name },\n      classes: [\"merritt-pow\"],\n      content: createFormGroup({ label: text(\"Snuff\"), input: createSelectInput({ name: \"light\", options, value: picked }) }).outerHTML,\n      ok: { label: text(\"Choose\"), callback: (event, button) => button.form.elements.light.value },\n      rejectClose: false\n    });\n    if (!picked) return stop();\n  }\n  const light = hurt.find((buff) => buff.uuid === picked);\n  const target = light.actor;\n  const healing = Math.min(Math.floor(light.getFlag(\"merritt-pow\", \"lastDamage\") / 2), target.system.attributes.hp.max);\n  await applyAid({ source: item, target, aid: { replaces: [outlined] } });\n  if (healing > 0) await actor.applyDamage(-healing);\n  note(text(\"Healed\", { name: target.name, healing }));\n}\nelse if (operation === \"teleport\") {\n  const candle = actor.items.find((other) => other.type === \"feat\" && other.isActive && other.getFlag(\"merritt-pow\", \"candle\"));\n  if (!candle) return stop(text(\"NoCandle\"));\n  if (!await teleportToCandle(candle)) shared.reject = true;\n}",
+        "category": "use"
+      },
+      "ndneLlKI": {
+        "_id": "ndneLlKI",
+        "name": "Target threatens an ally",
+        "value": "const [app, element] = args;\nconst { usedManeuver } = game.modules.get(\"merritt-pow\").api;\nconst { config } = app.shared;\nconst name = \"merrittPowThreatensAlly\";\nfor (const previous of element.querySelectorAll(\".merritt-pow-threatens-ally\")) previous.remove();\nconst maneuver = usedManeuver(app.shared);\nconst initiator = item.$meta.initiator;\nconst section = element.querySelector(\"section[data-tooltip-class]\") ?? element.querySelector(\"section\");\nif (!section || (item.$meta.class?.system.level ?? 0) < 4 || maneuver?.system.subType !== \"strike\" || !app.action.hasAttack) {\n  delete config[name];\n  return;\n}\nconfig[name] = Number(config[name]) ? \"1\" : \"0\";\nconst text = (key, data = {}) => game.i18n.format(`MERRITT_POW.Candle.${key}`, data);\nconst { createFormGroup, createSelectInput } = foundry.applications.fields;\nconst input = createSelectInput({\n  name,\n  value: config[name],\n  options: [{ value: \"0\", label: text(\"No\") }, { value: \"1\", label: text(\"ThreatensOption\", { bonus: initiator?.system.settings.level ?? 0 }) }]\n});\nconst group = createFormGroup({ label: text(\"Threatens\"), input });\ngroup.classList.add(\"merritt-pow-threatens-ally\");\nconst before = [...section.querySelectorAll(\".merritt-pow-strike, .merritt-pow-animus\")].at(-1);\nif (before) before.after(group);\nelse section.prepend(group);",
+        "category": "merritt-qol-custom"
+      },
+      "28wkLuLR": {
+        "_id": "28wkLuLR",
+        "name": "Damage for an ally",
+        "value": "const [, options, { changes }] = args;\nconst shared = options?.shared;\nconst maneuver = game.modules.get(\"merritt-pow\").api.usedManeuver(shared);\nconst bonus = item.$meta.initiator?.system.settings.level ?? 0;\nif (!Number(shared?.config?.merrittPowThreatensAlly) || maneuver?.system.subType !== \"strike\" || !bonus) return;\nchanges.push(new pf1.models.components.MetaChange({ formula: String(bonus), operator: \"add\", target: \"damage\", type: \"untyped\", value: bonus, flavor: item.name }));",
+        "category": "merritt-qol-custom"
+      },
+      "OZzChEJv": {
+        "_id": "OZzChEJv",
+        "name": "Damage note",
+        "value": "const [{ shared }] = args;\nconst maneuver = game.modules.get(\"merritt-pow\").api.usedManeuver(shared);\nif (!Number(shared.config?.merrittPowThreatensAlly) || maneuver?.system.subType !== \"strike\") return;\n(shared.templateData.footnotes ??= []).push({ text: game.i18n.format(\"MERRITT_POW.Candle.ThreatensNote\", { bonus: item.$meta.initiator?.system.settings.level ?? 0 }) });",
+        "category": "merritt-qol-custom"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "illumination": true,
+      "buffs": {
+        "outlined": "Compendium.merritt-pow-library.class-features.Item.le22KnAL5UCtpDfw"
+      },
+      "requests": {
+        "Ehn6EVFvUUBVY8Yu": {
+          "operation": "focus"
+        },
+        "ZJE53Pp6jdCeHEfw": {
+          "operation": "outline"
+        },
+        "dba94PwwwY8dQlNa": {
+          "operation": "snuff",
+          "level": 9
+        },
+        "3RtGzgU4TFasXcpc": {
+          "operation": "teleport",
+          "level": 17
+        }
+      }
+    },
+    "merritt-qol": {
+      "scriptHooks": {
+        "ndneLlKI": {
+          "hook": "renderActionDialog",
+          "runOn": "user"
+        },
+        "28wkLuLR": {
+          "hook": "pf1.action.damage.configure",
+          "runOn": "user"
+        },
+        "OZzChEJv": {
+          "hook": "pf1.action.prepared",
+          "runOn": "user"
+        }
+      }
+    }
+  }
+}

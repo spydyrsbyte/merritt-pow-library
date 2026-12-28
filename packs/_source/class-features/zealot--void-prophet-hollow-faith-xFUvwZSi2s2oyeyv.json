@@ -1,0 +1,64 @@
+{
+  "_id": "xFUvwZSi2s2oyeyv",
+  "_key": "!items!xFUvwZSi2s2oyeyv",
+  "name": "Hollow Faith",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Ycpy5Uh4mFORBh5V",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "D3KtKK15rjNMyuRH": {
+        "_id": "D3KtKK15rjNMyuRH",
+        "name": "Hollow Faith",
+        "sort": 0,
+        "activation": {
+          "type": "move"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "actionType": "save",
+        "save": {
+          "type": "will",
+          "dc": "10 + floor(@class.unlevel / 2) + @abilities.cha.mod",
+          "description": "negates"
+        }
+      }
+    },
+    "tag": "hollowFaith",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The void prophet shares the patient emptiness of the void with her enemies, inviting them to gaze into the pitiless nothing. Her devotion to the hollow hunger of the void spurs her to feats of psionic and martial prowess.</p><p>At 1st level, she may add unwilling members to her collective as a move action, and may expend her psionic focus to add an unwilling member as a swift action instead. A void prophet never loses power points as a result of an unwilling member of her collective dying.</p><p>At 4th level, the void prophet may designate any number of creatures in her collective as a free action at the beginning of her turn. Those creatures suffer a –2 penalty to armor class, attack rolls, skill checks, caster level checks (such as those made to overcome spell resistance), and manifester level checks (such as those made to overcome power resistance). These penalties persist until those creatures leave the void prophet's collective or she is rendered unconscious or dead, or else chooses to rescind the penalties as a free action at the beginning of her turn.</p><p>Starting at 8th level, a void prophet's hollow faith grants her the ability to augment her maneuvers by spending power points. A void prophet can spend a maximum number of power points augmenting a maneuver equal to one plus one additional power point for every four initiator levels she possesses (up to a maximum of 6 at 20th level). If the void prophet has the ability to augment her maneuvers in other ways, such as from another class feature or the maneuver itself, this cannot be combined with the augments granted by this ability; she must choose which augmentation type to use when initiating the maneuver.</p><ul><li>For every power point the void prophet spends when initiating a strike, the target of the strike has any insight and morale bonuses affecting them reduced by 1 for the duration of the bonus or 24 hours, whichever is shorter. This can reduce a bonus below 0 (effectively creating a penalty), but only if such a bonus is already affecting the creature. If the strike allows a saving throw, a successful save against it negates this effect. If it does not allow a saving throw, then the target can make a Will save (DC 10 + 1/2 the void prophet's initiator level + the void prophet's initiation modifier) to negate this effect.</li><li>If the void prophet spends 3 power points when initiating a counter and that counter successfully negates an attack against the void prophet (either through making the attack miss or otherwise preventing the attack from occurring), the void prophet may have the attack target a member of her collective instead. The redirected attack uses the same attack and damage rolls as the initial attack against the void prophet, but can target the member of the collective regardless of the range.</li></ul><p><em>This ability replaces mission.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

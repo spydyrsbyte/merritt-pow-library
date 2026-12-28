@@ -1,0 +1,33 @@
+{
+  "_id": "5qRClGbuyGMrcSE1",
+  "_key": "!items!5qRClGbuyGMrcSE1",
+  "name": "Way of the Palm",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "BJXni4pEhwOIY2dq",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ],
+    "tag": "wayOfThePalm",
+    "description": {
+      "value": "<p>The botanfist loses access to Broken Blade and Tempest Gale. They instead gain Fool's Errand and Intoxicating Petal.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

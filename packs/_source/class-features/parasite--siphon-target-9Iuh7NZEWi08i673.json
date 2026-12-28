@@ -1,0 +1,95 @@
+{
+  "_id": "9Iuh7NZEWi08i673",
+  "_key": "!items!9Iuh7NZEWi08i673",
+  "name": "Siphon",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "rvhJENF9fQMsvqM9",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "changes": {
+      "iGzZJELE": {
+        "_id": "iGzZJELE",
+        "formula": "-@item.level",
+        "target": "attack",
+        "type": "untyped"
+      }
+    },
+    "tag": "siphon",
+    "description": {
+      "value": "<p>Siphoned by a parasite: a penalty on attack rolls.</p>"
+    },
+    "actions": {
+      "YRZQp3xASqcACl1r": {
+        "_id": "YRZQp3xASqcACl1r",
+        "name": "Siphon",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "unlimited"
+        },
+        "target": {
+          "value": "creature affected by your strike, counter or boosted attack"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "1",
+            "per": "round"
+          }
+        },
+        "duration": {
+          "value": "max(2, @abilities.cha.mod)",
+          "units": "round"
+        }
+      }
+    },
+    "scriptCalls": {
+      "POF1Wsss": {
+        "_id": "POF1Wsss",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "YRZQp3xASqcACl1r": {
+          "to": "target",
+          "animus": -1,
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.9Iuh7NZEWi08i673",
+              "level": "1 + floor(@classLevel / 8)",
+              "duration": "max(2, @initiation)",
+              "unique": true
+            }
+          ],
+          "selfBuffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.E3UoUyYw98G8Jq5T"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

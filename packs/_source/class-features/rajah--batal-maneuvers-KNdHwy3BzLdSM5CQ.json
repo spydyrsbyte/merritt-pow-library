@@ -1,0 +1,94 @@
+{
+  "_id": "KNdHwy3BzLdSM5CQ",
+  "_key": "!items!KNdHwy3BzLdSM5CQ",
+  "name": "Maneuvers (Batal)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "IRXHamNRxa3bfOGG",
+  "sort": 6009000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "AHVHwbXryaBmSaCu": {
+        "_id": "AHVHwbXryaBmSaCu",
+        "name": "Recover a Maneuver",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "930lLlVyV2692vIW": {
+        "_id": "930lLlVyV2692vIW",
+        "name": "Recover Maneuvers from the Trigger",
+        "sort": 100000,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "EpNwq70A": {
+        "_id": "EpNwq70A",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "maneuvers",
+    "showInCombat": true,
+    "description": {
+      "value": "<p>In order for the batal to recover maneuvers, she must tap into her akashic power by using her batal's mandate class feature. When she does, she recovers a number of expended maneuvers equal to her rajah initiation modifier (minimum 2). Alternately, the rajah may concentrate on the akasha that flows through her and recover a single maneuver as a standard action.</p><p>This otherwise functions as the rajah's Maneuvers readied class feature.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "AHVHwbXryaBmSaCu": {
+          "recover": 1,
+          "recoverOnly": true
+        },
+        "930lLlVyV2692vIW": {
+          "recover": "max(2, @initiation)",
+          "note": "When she does, she recovers a number of expended maneuvers equal to her rajah initiation modifier (minimum 2)."
+        }
+      }
+    }
+  }
+}

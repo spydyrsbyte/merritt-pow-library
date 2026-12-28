@@ -1,0 +1,39 @@
+{
+  "_id": "0TJRiKZKROsziPUB",
+  "_key": "!items!0TJRiKZKROsziPUB",
+  "name": "Channel of Woe",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "XMO8dbtnaJHqCbxq",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "channelOfWoe",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 3rd level, a ravenlord's dark messenger gains the ability to initiate counters and strikes that the ravenlord has readied (expending them from the ravenlord's readied maneuvers as normal). The dark messenger's initiation modifier is Intelligence, and its initiator level is equal to the ravenlord's initiator level. Only one of the ravenlord or his dark messenger can initiate a strike in a single round (that is, if the dark messenger initiates a strike, the ravenlord may not initiate a strike until the next round, and vice versa). When either the ravenlord or his dark messenger initiates a strike, the other generates a 10-foot-radius sphere of Gloom for one round. The Gloom is stationary and grants concealment to the creature that generated it for as long as that creature is within its area.</p><p>Starting at 3rd level, opponents within the Gloom become cursed and take a –2 penalty on skill checks and Reflex saves while within its area.</p><p>Starting at 9th level, opponents within the Gloom also take a –4 penalty to their AC and on attack and damage rolls within its area.</p><p>Starting at 15th level, opponents within the Gloom also take a –2 penalty on Fortitude and Will saves and may not make attacks of opportunity while within its area.</p><p>These effects on opponents within the Gloom are considered energy drain effects (which means, among other things, that undead and constructs are not subject to them).</p><p><em>This ability replaces grim news.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,42 @@
+{
+  "_id": "O6unGX9MzLuAjbK6",
+  "_key": "!items!O6unGX9MzLuAjbK6",
+  "name": "Improved Battlecasting",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FqozexpMaXYlMZUD",
+  "sort": 910000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 9th level, the bladecaster has become so accomplished at blending his arcane magic with his martial prowess that he may now utilize ranged touch spells against foes with as if they were melee touch spells when utilizing his battlecaster's strike.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Bladecaster"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "141-144",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Bladecaster"
+    }
+  }
+}

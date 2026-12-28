@@ -1,0 +1,46 @@
+{
+  "_id": "ENcqE3qAKqet9V7t",
+  "_key": "!items!ENcqE3qAKqet9V7t",
+  "name": "Dodge Bonus",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U9qxHGiBL6aGnHAq",
+  "sort": 107000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The stalker's heightened perception of danger allows him to defend himself from attacks as they are made against him, anticipating the attacks as they come. A stalker gains a +1 dodge bonus to his Armor Class at 2nd level, which improves by an additional +1 every four stalker levels thereafter. When recovering maneuvers as a full round action, the character may add his stalker initiation modifier to his AC as an additional dodge bonus; his defensive precognition being heightened by centering his <em>ki</em> through maneuver recovery.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "VIGxQVHr": {
+        "_id": "VIGxQVHr",
+        "formula": "ifelse(gte(@class.unlevel, 2), 1 + floor((@class.unlevel - 2) / 4), 0)",
+        "target": "ac",
+        "type": "dodge"
+      }
+    },
+    "tag": "dodgeBonus"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Stalker"
+    }
+  }
+}

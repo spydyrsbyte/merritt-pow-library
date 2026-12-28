@@ -1,0 +1,96 @@
+{
+  "_id": "MyfE3q1wUQw8ToUp",
+  "_key": "!items!MyfE3q1wUQw8ToUp",
+  "name": "Daayan",
+  "type": "merritt-qol.archetype",
+  "img": "icons/sundries/books/book-worn-brown-grey.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": {
+      "value": "<p>Ancients witches and warlocks who lead a coven of their own design, daayan are masters of the dark arts who utilize their black magic to bolster their allies and afflict their foes with horrific conditions.</p><p>Veilweaving: A daayan's study of the dark arts stored within the akashic record have granted them the ability to shape the magical power known as akasha into powerful veils, which they draw from the Volur Veil List. They know and can shape any veil from this list. The daayan uses their Charisma as their veilweaving modifier, and has a veilweaving level equal to their class level. The saving throw DCs of the daayan's veils are equal to 10 + the essence invested in the veil + the daayan's veilweaving modifier.</p><p>The daayan can only shape a limited number of veils per day. They can shape 2 veils at 1st level, and gain the ability to shape 1 additional veil each day at 2nd, 6th, 10th, 14th and 19th level.</p><p>Whenever the daayan shapes a veil with the [brand] descriptor using shaped veils granted by this archetype, those veils do not take up one of the daayan's chakra slots, and cannot be bound using their chakras. This ability does not allow the daayan to shape the same brand multiple times, but does allow them to shape multiple brands that would normally be shaped in the same slot, along with any other veils they would normally shape in those slots.</p><p>At 1st level, the daayan gains access to a pool of essence which can be invested into their veils and other essence receptacles to increase their power. The daayan gains 1 point of essence at each class level.</p><p>This modifies the rajah's veilweaving class feature.</p><p>Branded Vassal: For the purpose of their rajah class features, the daayan treats creatures branded by their veils with the [brand] descriptor within Close range (25 feet + 5 feet per 2 rajah levels) of them as their entitled allies. If they have the ability to attack creatures through an entitled ally, they can also attack the creature branded by the [brand] veil itself. The daayan gains no additional benefits or penalties when doing so. If the daayan gains the ability to increase the range of the brands, it does not increase the range at which they can treat them as their entitled allies.</p><p>Empowered Brands: At 4th level, the daayan‘s mastery over their brands allows them to bind their brands for greater effects. When the daayan shapes their veils for the day, they can bind one of their [brand] veils shaped using their daayan veil slots. If a brand has multiple chakras it can be shaped to, the daayan chooses which chakra slot they treat it as bound to when they shape the brand. At 8th, 12th, 16th, and 20th level the daayan can bind an additional one of their [brand] veils shaped using their daayan veil slots.</p><p>This replaces the rajah's empowered titles class feature.</p><p>Improved Essence Capacity: The daayan's mastery over the dark arts of akasha has improved their ability to invest their essence. At 4th, 16th level the maximum essence capacity of all of the daayan's essence receptacles increases by 1.</p>"
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "class": "rajah",
+    "classSource": {
+      "uuid": "Compendium.merritt-pow-library.classes.Item.XRxYpO4bFAkl8txA",
+      "name": "Rajah"
+    },
+    "features": [
+      {
+        "id": "CyIwCBhJG05zOa3X",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.6fVsE8vCrcfDSitc",
+          "name": "Veilweaving"
+        }
+      },
+      {
+        "id": "A30OxK1tw1swB8SI",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.iIbFGeOh04sekBJk",
+          "name": "Branded Vassal"
+        }
+      },
+      {
+        "id": "KGfjmDyh3bWErWY2",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.f8hnTkw1FIkgVOmp",
+          "name": "Improved Essence Capacity"
+        }
+      },
+      {
+        "id": "r53nQkMaH6bByRAF",
+        "level": 4,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.4sxuheFVVosv38Uo",
+          "name": "Empowered Titles",
+          "level": 4
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.xtSK3oJMNHBKrRef",
+          "name": "Empowered Brands"
+        }
+      }
+    ],
+    "statistics": {
+      "removed": {
+        "classSkills": [],
+        "weaponProf": [],
+        "armorProf": []
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "sourcebook": "merritt-pow.divergent-paths-rajah"
+    }
+  }
+}

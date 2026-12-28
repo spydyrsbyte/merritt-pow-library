@@ -1,0 +1,34 @@
+{
+  "_id": "KEsp5iUbJyQCyA61",
+  "_key": "!items!KEsp5iUbJyQCyA61",
+  "name": "The Dark Mark",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "vlsGQG3d5AWFNYOA",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "theDarkMark",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>A fiendbound marauder's armiger's mark is tainted by his eldritch power, causing marked creatures to also become cursed for the duration of the mark. The mark is now a supernatural ability, but otherwise functions as the armiger's mark class feature. The fiendbound marauder can use feats and abilities that require or alter the armiger's mark class feature as normal.</p><p><em>This ability alters armiger's mark.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

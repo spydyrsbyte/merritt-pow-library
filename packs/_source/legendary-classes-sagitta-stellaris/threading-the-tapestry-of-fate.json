@@ -1,0 +1,69 @@
+{
+  "_id": "s1mDEJUD9SkwTJWL",
+  "_key": "!items!s1mDEJUD9SkwTJWL",
+  "name": "Threading the Tapestry of Fate",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "YDJlZSE7HncZnmpV",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "sagitta-stellaris",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [
+      "Teleportation"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sagitta Stellaris (Counter) [Teleportation]</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Sagitta Stellaris maneuvers</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>Striking an enemy at the meridian of their cosmic alignment, you rewrite their entire immediate destiny. You can initiate this counter in response to an enemy targeting one or more creatures or an area with any effect, including attacks, areaof-effect abilities, spells, and spell-like abilities. Make a ranged attack against that creature. If it hits, it deals weapon damage as normal, and the creature can no longer choose their intended targets for that ability for the rest of that round. The creature must then make a will save (DC 18 + your initiation modifier). If it fails, you may teleport the creature to any space of your choice within 60 ft., and then force it to choose a new target (or targets) of your choice, subject to the original targeting requirements, but treating its other allies as enemies and its enemies as allies.</p>\n<p>If they were making a full attack action, you can choose all the targets for its attacks that turn. If it was an ability that affected an area, you choose the area. Spells with a personal range can instead be cast with a range of touch. When a creature fails their save against this maneuver, you may choose to forgo any concentration checks they may have needed to make as a result of taking damage from it.</p>\n<p>If the target of this maneuver passes their save, they may choose to instead take a different action if they wish and are able to.</p>",
+      "summary": "Make an attack to force an enemy to choose a different target, if they fail a will save you choose their targets."
+    },
+    "sources": [
+      {
+        "title": "Legendary Classes: Sagitta Stellaris",
+        "pages": "17-18",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "strike": {
+      "weapon": "ranged",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "negates"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Threading_the_Tapestry_of_Fate"
+    }
+  }
+}

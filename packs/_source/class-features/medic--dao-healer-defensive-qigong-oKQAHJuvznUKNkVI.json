@@ -1,0 +1,34 @@
+{
+  "_id": "oKQAHJuvznUKNkVI",
+  "_key": "!items!oKQAHJuvznUKNkVI",
+  "name": "Defensive Qigong",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "skwjGjte07kPw7SH",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ],
+    "tag": "defensiveQigong",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>When in combat a dao healer's qigong techniques reinforce their body with energy, warding off blows. Whenever the dao healer has at least one point of animus in theiranimus pool and they are not wearing armor heavier than light, they may add their initiation modifier as a bonus to their AC, up to their dao healer level. This bonus to AC applies even against touch attacks or when the dao healer is flat-footed. Note that the dao healer's defensive qigong comes into being at the start of their first turn in a combat (at the same time as their animus pool); meaning they do not gain this defense against attacks made before they act. The defensive qigong dissipates shortly after combat ends, at the same time the dao healer's animus pool does.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

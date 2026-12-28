@@ -1,0 +1,37 @@
+{
+  "_id": "KsSWcqTg4g0hgjBq",
+  "_key": "!items!KsSWcqTg4g0hgjBq",
+  "name": "Mass Martial Glyphs",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "7DcpxXI1BsH1NCwk",
+  "sort": 405000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 4th level, an animus adept’s control over his roiling arcane might is such that he can become a living font of animus-infused glyphs. As a full-round action, the animus adept can cast a martial glyph against a number of allies within 30 feet equal to his highest initiation modifier.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Animus Adept"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "64-67",
+        "publisher": "Dreamscarred Press"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Animus_Adept"
+    }
+  }
+}

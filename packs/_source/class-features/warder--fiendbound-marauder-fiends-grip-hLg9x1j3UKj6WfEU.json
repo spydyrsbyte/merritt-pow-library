@@ -1,0 +1,65 @@
+{
+  "_id": "hLg9x1j3UKj6WfEU",
+  "_key": "!items!hLg9x1j3UKj6WfEU",
+  "name": "Fiend's Grip",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "vlsGQG3d5AWFNYOA",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "vYvpEbO1FrlSQL5s": {
+        "_id": "vYvpEbO1FrlSQL5s",
+        "name": "Fiend's Grip",
+        "sort": 0,
+        "activation": {
+          "type": "move"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "actionType": "other",
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d8",
+              "types": [
+                "bludgeoning",
+                "slashing"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "tag": "fiendsGrip",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The signature feature of fiendbound marauders is the ability to manifest an oversized, spiny spectral claw, often wrapped in barbed chains. To manifest her fiend's grip, a warder must be wearing gauntlets or spiked gauntlets, which act as a focus for the weapon to come into the world. The warder can manifest up to one fiend's grip for each gauntleted hand she has. Manifesting a fiend's grip is a move action, and dismissing one is a free action.</p><p>A fiend's grip is a light weapon that deals 1d8 points of bludgeoning or slashing damage (for a Medium-sized wielder). It threatens a critical hit on a natural roll of 20 and deals double damage on a successful critical hit. A fiend's grip has the grapple and reach weapon properties, and the fiendbound marauder gains the grab universal monster ability for attacks made with her fiend's grip. Unlike a normal reach weapon, the fiendbound marauder can be used against adjacent foes. In addition, the fiendbound marauder can apply her full Strength bonus on damage rolls with her fiend's grip, even if wielding it in her off hand. A fiend's grip is treated as a spiked gauntlet for the purposes of Weapon Focus, being discipline weapon for a discipline, or other feats and abilities. A fiendbound marauder is always proficient in her fiend's grip.</p><p>A fiend's grip is treated as both a manufactured weapon and a natural weapon for the purpose of spells and effects that enhance or improve either manufactured weapons or natural weapons. It is also considered a magic weapon for the purpose of overcoming damage reduction, affecting incorporeal creatures, and similar effects.</p><p>When attacking with her fiend's grip, the fiendbound marauder may apply any magical properties and enhancement bonus of the gauntlet or spiked gauntlet that fiend's grip used as a focus to her attacks. She can also treat a fiend's grip as being made of the special material of the gauntlet or spiked gauntlet used as a focus. For example, a fiendbound marauder wearing a +1 flaming gauntlet and a +2 adamantine defending gauntlet would grow a +1 flaming fiend's grip and a +2 adamantine defending fiend's grip.</p><p>As a supernatural ability, manifesting a fiend's grip does not provoke attacks of opportunities. A fiend's grip cannot be counterspelled or dispelled, although it winks out while within an antimagic field or similar effect. If a fiend's grip is sundered or disarmed, the spectral weapon disappears, and may be manifested again on the fiendbound marauder's next turn (although if the gauntlet it was using as a focus is sundered or otherwise removed, the fiend's grip cannot be recalled until the fiendbound marauder has a new gauntlet).</p><p><em>This ability replaces aegis and clad in steel.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

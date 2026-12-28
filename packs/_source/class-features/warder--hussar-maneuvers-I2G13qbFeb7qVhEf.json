@@ -1,0 +1,82 @@
+{
+  "_id": "I2G13qbFeb7qVhEf",
+  "_key": "!items!I2G13qbFeb7qVhEf",
+  "name": "Maneuvers (Hussar)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "rEBRsUg2KNLZcy3A",
+  "sort": 6012000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "pqx6crhfeb6ruO3B": {
+        "_id": "pqx6crhfeb6ruO3B",
+        "name": "Recover after a Negated Attack",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "jE9xYKd7": {
+        "_id": "jE9xYKd7",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "maneuvers",
+    "showInCombat": true,
+    "description": {
+      "value": "<p><strong>Maneuvers</strong></p><p>The disciplines available to a hussar are Golden Lion, Iron Tortoise, Piercing Thunder, Primal Fury, and Solar Wind. If the hussar does not have these disciplines' associated skills as class skills, he gains them as class skills. He otherwise learns, readies, and initiates maneuvers as a standard member of his base class.</p><p><em>This ability alters maneuvers.</em></p><p><strong>Maneuvers Readied</strong></p><p>In addition to his base class' normal maneuver recovery, a hussar recovers one expended maneuver every time he successfully negates an attack using the Mounted Combat feat.</p><p><em>This ability alters maneuvers readied.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "disciplines": {
+        "list": [
+          "golden-lion",
+          "iron-tortoise",
+          "piercing-thunder",
+          "primal-fury",
+          "solar-wind"
+        ]
+      },
+      "use": {
+        "pqx6crhfeb6ruO3B": {
+          "recover": 1,
+          "note": "When you negate an attack with the Mounted Combat feat."
+        }
+      }
+    }
+  }
+}

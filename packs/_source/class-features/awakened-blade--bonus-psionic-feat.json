@@ -1,0 +1,50 @@
+{
+  "_id": "rmdvnhI4Qg03BEjd",
+  "_key": "!items!rmdvnhI4Qg03BEjd",
+  "name": "Bonus Psionic Feat",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "uKZ4B2u7gVOYTfUl",
+  "sort": 407000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>The awakened blade gains a bonus combat feat or psionic feat of his choice at 4th level. He gains an additional bonus combat feat or psionic feat of his choice at 8th level. The character must meet all prerequisites for this feat to select it.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Awakened Blade"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "137-139",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "Z2L1bk0S": {
+        "_id": "Z2L1bk0S",
+        "formula": "1 + gte(@class.unlevel, 8)",
+        "target": "bonusFeats",
+        "type": "untyped"
+      }
+    },
+    "tag": "bonusPsionicFeat"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Awakened_Blade"
+    }
+  }
+}

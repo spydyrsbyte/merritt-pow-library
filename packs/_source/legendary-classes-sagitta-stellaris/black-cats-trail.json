@@ -1,0 +1,126 @@
+{
+  "_id": "oGY8McXy7dvZOsuF",
+  "_key": "!items!oGY8McXy7dvZOsuF",
+  "name": "Black Cat's Trail",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "YDJlZSE7HncZnmpV",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "sagitta-stellaris",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [
+      "Curse",
+      "Rain",
+      "Trail"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sagitta Stellaris (Strike) [Curse, Rain, Trail]</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 standard action, or [Rain]</p>\n<p><strong>Range</strong> Ranged attack, [Trail] 90 ft.</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>Your attack traces a path of tragedy and misfortune that curses those who cross it, who can then either fulfill the curse on their own terms or suffer the consequences. Make a 90-foot trail ranged attack. If it hits, it deals weapon damage as normal plus an additional 1d6 points of damage, and the creature hit is affected as if they entered the trail. Enemies entering the trail are marked with a sigil, becoming Cursed as long as they are marked. Whenever a marked enemy makes an attack roll, saving throw, or concentration check, they may choose to activate the sigil to suffer a -4 penalty to their roll, and remove the sigil. Activating this sigil deos not require an action.</p>\n<p>If a sigil-marked creature's turn ends and they still carry the sigil, they must make a Will save (DC 12 + your initiation modifier), activating the sigil with the -4 penalty to this save; if they fail, they are dazed until the end of their next turn. A creature automatically passes this save if they did not take a standard or full-round action on their turn.</p>",
+      "summary": "Creatures passing through this trail receive an omen of failure."
+    },
+    "sources": [
+      {
+        "title": "Legendary Classes: Sagitta Stellaris",
+        "pages": "7",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "strike": {
+      "weapon": "ranged",
+      "attackBonus": "",
+      "damage": "1d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "ending a turn with the sigil: negates dazed"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "YptKZOaX": {
+        "name": "Sigil",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Sigil",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "description": {
+              "value": "<p>Cursed. May take -4 on an attack roll, save or concentration check to remove the sigil.</p>"
+            }
+          },
+          "flags": {}
+        }
+      },
+      "rPbuYLzz": {
+        "name": "Dazed, until the end of the next turn",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Dazed (Black Cat's Trail)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "turnEnd"
+            },
+            "conditions": [
+              "dazed"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "HoTatUug": {
+        "text": "Trail 90 ft.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Black_Cat's_Trail"
+    }
+  }
+}

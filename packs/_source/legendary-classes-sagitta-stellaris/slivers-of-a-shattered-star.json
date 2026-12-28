@@ -1,0 +1,133 @@
+{
+  "_id": "hQzAQBGuhF6MduGK",
+  "_key": "!items!hQzAQBGuhF6MduGK",
+  "name": "Slivers of a Shattered Star",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "YDJlZSE7HncZnmpV",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "sagitta-stellaris",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sagitta Stellaris (Stance)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>Your projectiles carry the explosive energy of a destroyed star within them - but it manifests as fate rather than force. While you maintain this stance, all your ranged attacks have their range increment increased by 10 feet, and once per attack they may change direction in mid-air in any empty space of their path, determining cover and line of effect to their target from the space they changed direction in. This does not negate total concealment against targets you cannot see.</p>\n<p>When a non-trail attack changes course, it leaves behind an insubstantial mote of energy that remains in that space for 1 round or until claimed. An ally in a mote's space may claim the mote as a free action, gaining a +10-foot sacred bonus to their speed (which stacks with itself, and immediately applies to any current movement), and a +1 sacred bonus to their attack and damage rolls for 1 round (this bonus does not stack). The bonus to attack and damage increases by 1 at 6th initiator level and again every 6 levels after.</p>\n<p>[Trail] strikes made when in this stance instead are drawn as normal but have their maximum range increased by 15 feet and can create their mote within any space in the trail, determining cover from the mote's position.</p>",
+      "summary": "Projectile attacks can turn once in midair, and leave magic motes where they turn."
+    },
+    "sources": [
+      {
+        "title": "Legendary Classes: Sagitta Stellaris",
+        "pages": "6",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "T6uStlEP8rJOBrbF": {
+        "_id": "T6uStlEP8rJOBrbF",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "Qg4f2xfq": {
+        "name": "Claim a mote",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Claim a mote",
+          "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "changes": {
+              "Tb6nuAtE": {
+                "_id": "Tb6nuAtE",
+                "formula": "1+floor(@initiator/6)",
+                "target": "attack",
+                "type": "sacred"
+              },
+              "GLcUBeV0": {
+                "_id": "GLcUBeV0",
+                "formula": "1+floor(@initiator/6)",
+                "target": "damage",
+                "type": "sacred"
+              },
+              "mMaeu3Q3": {
+                "_id": "mMaeu3Q3",
+                "formula": "10",
+                "target": "landSpeed",
+                "type": "sacred"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Slivers_of_a_Shattered_Star"
+    }
+  }
+}

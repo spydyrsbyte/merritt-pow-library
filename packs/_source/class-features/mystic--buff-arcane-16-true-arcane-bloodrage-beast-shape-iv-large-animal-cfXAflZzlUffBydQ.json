@@ -1,0 +1,55 @@
+{
+  "_id": "cfXAflZzlUffBydQ",
+  "_key": "!items!cfXAflZzlUffBydQ",
+  "name": "Beast Shape IV (Large Animal)",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5069000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p>The form of a Large animal.</p>"
+    },
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "qfOdicy6": {
+        "_id": "qfOdicy6",
+        "formula": "1",
+        "target": "size",
+        "type": "untyped"
+      },
+      "S9cUs5Xl": {
+        "_id": "S9cUs5Xl",
+        "formula": "6",
+        "target": "str",
+        "type": "size"
+      },
+      "Q1FqZ6Pv": {
+        "_id": "Q1FqZ6Pv",
+        "formula": "-2",
+        "target": "dex",
+        "type": "size"
+      },
+      "zR8iAnUc": {
+        "_id": "zR8iAnUc",
+        "formula": "2",
+        "target": "con",
+        "type": "size"
+      },
+      "gOXw7IHl": {
+        "_id": "gOXw7IHl",
+        "formula": "6",
+        "target": "nac",
+        "type": "untyped"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

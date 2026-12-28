@@ -1,0 +1,61 @@
+{
+  "_id": "jRRlkZfzrvvnvt1W",
+  "_key": "!items!jRRlkZfzrvvnvt1W",
+  "name": "Combat Adaptation",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "X96OD09ELoWLiaVp",
+  "sort": 6050000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "changes": {
+      "AAWc9iCj": {
+        "_id": "AAWc9iCj",
+        "formula": "1",
+        "target": "bonusFeats",
+        "type": "untyped"
+      }
+    },
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The parasite gains a single combat feat as a bonus feat. This ability can be selected an additional time starting at 6th level and every 4 levels thereafter.</p>"
+    },
+    "tag": "combatAdaptation",
+    "tags": [
+      "Mutation"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": [
+          1,
+          6,
+          10,
+          14,
+          18
+        ],
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

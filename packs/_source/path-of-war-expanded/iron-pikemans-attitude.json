@@ -1,0 +1,104 @@
+{
+  "_id": "PIdgbLdTwPZHeWSp",
+  "_key": "!items!PIdgbLdTwPZHeWSp",
+  "name": "Iron Pikeman's Attitude",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "JAiZLBB2NhQyIKqf",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "piercing-thunder",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Piercing Thunder (Stance)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>You have practiced ways to mitigate and circumvent the woes of heavy armor and gear. While you maintain this stance, you gain the benefits of the Endurance feat and you may treat armor you are wearing as one category lower (heavy armor is treated as medium armor, and so forth, to a minimum of light armor). In addition, you reduce the armor check penalty of armor you are wearing by 1 (to a minimum of 0) and increase the maximum Dexterity bonus allowed by your armor by 1. For every 3 initiator levels you possess beyond 1st level, you reduce the armor check penalty and increase the maximum Dexterity bonus by an additional 1 (up to a maximum of a –5 armor check penalty reduction and a +5 increase to maximum Dexterity bonus).</p>",
+      "summary": "Gain the benefits of the Endurance feat and reduce armor's restrictive qualities."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "135-136",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "ESXh8vlvmC3Td0U5": {
+        "_id": "ESXh8vlvmC3Td0U5",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "changes": {
+      "u2dAxXd0": {
+        "_id": "u2dAxXd0",
+        "formula": "min(5,1+floor((@initiator.level-1)/3))",
+        "target": "mDexA",
+        "type": "untyped"
+      },
+      "NAE6jtG1": {
+        "_id": "NAE6jtG1",
+        "formula": "-min(5,1+floor((@initiator.level-1)/3))",
+        "target": "acpA",
+        "type": "untyped"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Iron_Pikeman's_Attitude"
+    }
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "_id": "ZY8HKysLneIi7uGk",
+  "_key": "!items!ZY8HKysLneIi7uGk",
+  "name": "Tempest Gale Stance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "HYkyFgZDaSH4qPdy",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "tempest-gale",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Tempest Gale (Stance)</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> One Tempest Gale maneuver</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>You move as swiftly as the wind, and strike with all the fury of the storm. While you maintain this stance, you add your initiation modifier to damage rolls made with ranged weapons and gain a bonus on ranged combat maneuver checks and the save DCs of Tempest Gale maneuvers you initiate equal to 1/4 your initiator level (minimum +1).</p>",
+      "summary": "You add your initiation modifier to damage rolls with ranged weapons and gain a bonus on ranged combat maneuver attempts and the save DCs of Tempest Gale maneuvers equal to 1/4 your initiator level."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "167",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "rujUCoTDgyTtHidF": {
+        "_id": "rujUCoTDgyTtHidF",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "contextNotes": {
+      "27zcEhW0": {
+        "target": "cmb",
+        "text": "+[[max(1,floor(@initiator.level/4))]] with ranged attacks"
+      }
+    },
+    "changes": {
+      "vyWbvm3Z": {
+        "_id": "vyWbvm3Z",
+        "formula": "@initiator.mod",
+        "target": "rdamage",
+        "type": "untyped"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Tempest_Gale_Stance",
+      "attackOptions": {
+        "nmFMmhf0": {
+          "always": true,
+          "dc": "max(1,floor(@initiator/4))",
+          "maneuver": true,
+          "discipline": "tempest-gale",
+          "any": true,
+          "quiet": true,
+          "label": "Tempest Gale Stance"
+        }
+      }
+    }
+  }
+}

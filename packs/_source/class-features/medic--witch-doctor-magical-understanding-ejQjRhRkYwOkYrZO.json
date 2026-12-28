@@ -1,0 +1,34 @@
+{
+  "_id": "ejQjRhRkYwOkYrZO",
+  "_key": "!items!ejQjRhRkYwOkYrZO",
+  "name": "Magical Understanding",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "NgtNwHM8FWlJdcfQ",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Whispers of Immortality",
+        "pages": "9",
+        "publisher": "Studio M—"
+      }
+    ],
+    "tag": "magicalUnderstanding",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The witch doctor gains Scribe Scroll as a bonus feat at 1st level, even if she does not meet the prerequisites. At 5th level she gains Craft Wand as a bonus feat, even if she does not meet the prerequisites. In addition, the witch doctor can use her initiator level in place of her caster level to meet the prerequisites of Item Creation feats.</p><p><em>This ability replaces both of the medic's expertises gained at 1st level.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

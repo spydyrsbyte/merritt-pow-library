@@ -1,0 +1,50 @@
+{
+  "_id": "hsLz8hUVbdN4sLiX",
+  "_key": "!items!hsLz8hUVbdN4sLiX",
+  "name": "Black Blood Bloodline",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5081000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "tag": "bloodstainedBloodline",
+    "description": {
+      "value": "<p><em>Contact with the black blood of Orv—by you or one of your ancestors—transformed your bloodline. This necromantic taint in your blood mutates you into something peculiar.</em></p><p><b>Bonus Feats:</b> </p>\n<ul>\n<li>@UUID[Compendium.pf1.feats.h9nHYLxXvIXBTmup]{Combat Reflexes}</li>\n<li>@UUID[Compendium.pf1.feats.O0e0UCim27GPKFuW]{Diehard}</li>\n<li>@UUID[Compendium.pf1.feats.ehqx8txNRGMaNOPt]{Endurance}</li>\n<li>@UUID[Compendium.pf1.feats.fVRnBIHR4Jq6btvm]{Great Fortitude}</li>\n<li>@UUID[Compendium.pf1.feats.Uuiu3p982omhMEPj]{Improved Initiative}</li>\n<li>@UUID[Compendium.pf1.feats.iAbIGhm7T2OK9Brt]{Iron Will}</li>\n<li>@UUID[Compendium.pf1.feats.8snLqsJN4LLL00Nq]{Toughness}</li>\n</ul>\n<p><b>Bonus Spells:</b> </p>\n<ul>\n<li>@UUID[Compendium.pf1.spells.to1cdmyh5rtfyg2s]{Chill Touch} (7th), </li>\n<li>@UUID[Compendium.pf1.spells.wifi44l62ymqdvt8]{Unshakable Chill} (10th), </li>\n<li>@UUID[Compendium.pf1.spells.q35l6m4pggb4y98v]{Elemental Aura} (13th), </li>\n<li>@UUID[Compendium.pf1.spells.wralcmyi4tdcai24]{Black Tentacles} (16th)</li>\n</ul>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "tags": [
+      "Bloodline (Bloodstained Scion)"
+    ],
+    "links": {
+      "supplements": [
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.g6hNTXRM6LnPyuz1",
+          "level": 2,
+          "name": "Black Blood"
+        },
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.FPd5oSfblP4TcYiE",
+          "level": 20,
+          "name": "Black Blood Immunity"
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

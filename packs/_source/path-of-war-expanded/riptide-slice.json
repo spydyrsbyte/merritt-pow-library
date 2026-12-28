@@ -1,0 +1,74 @@
+{
+  "_id": "yKfFbhw99vluLg0v",
+  "_key": "!items!yKfFbhw99vluLg0v",
+  "name": "Riptide Slice",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "KWjzt4OBa1xazN1X",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "mithral-current",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Mithral Current (Strike)</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Mithral Current maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>As a master of the Mithral Current discipline, you can make a cut so light and gentle it feels like a mere breeze while still rending your enemy to their very core. Make a melee attack. If it hits, it deals weapon damage as normal plus an additional 12d6 points of damage. If you drew your weapon as part of this strike, this attack is made against your opponent's touch AC.</p>",
+      "summary": "Your melee attack deals +12d6 damage. If you drew your weapon as part of this strike, this attack is made against your opponent’s touch AC."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "135",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "12d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Riptide_Slice",
+      "attackOptions": {
+        "LJN1wMlB": {
+          "any": true,
+          "label": "Weapon drawn as part of this",
+          "touch": true
+        }
+      }
+    }
+  }
+}

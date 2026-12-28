@@ -1,0 +1,93 @@
+{
+  "_id": "zyX1NXnXNMGLhfMA",
+  "_key": "!items!zyX1NXnXNMGLhfMA",
+  "name": "Oakrender",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "wbzsktBCZItAZ9aH",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "spark-of-battle",
+    "level": 8,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Spark of Battle (Strike)</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>Leaping into the air, the initiator crashes to earth with such force that their attack can split an opponent in twain. When performing this maneuver, the initiator makes an Acrobatics check before making their attack roll. For every 5 points in this check, the initiator adds 1d6 electricity and 1d6 sonic to their successful attack. If this attack would be enough to drop the opponent to 0 or fewer hit points, they are cut in half and the force of the blow annihilates their body utterly, preventing them from being returned to life by any effect other than a <em>miracle</em>, <em>true resurrection</em>, or <em>wish</em>.</p>\n<p><strong>Special: </strong>If the initiator has the Spark of Inspiration feat, they may spend an additional stamina point when activating this maneuver to increase the damage die of the electricity and sonic damage dealt by this attack from d6s to d8s.</p>",
+      "summary": "You make a single attack that strikes with the force of a dozen lightning bolts, shattering armor, flesh, and earth alike."
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "16",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "acrobatics",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Oakrender",
+      "attackOptions": {
+        "E5XLv8o1": {
+          "any": true,
+          "label": "Acrobatics result divided by 5",
+          "amount": "12",
+          "dice": {
+            "count": "(@amount)",
+            "size": "6"
+          },
+          "damageTypes": [
+            "electric"
+          ]
+        },
+        "BabYWeUC": {
+          "any": true,
+          "label": "Acrobatics result divided by 5, sonic",
+          "amount": "12",
+          "dice": {
+            "count": "(@amount)",
+            "size": "6"
+          },
+          "damageTypes": [
+            "sonic"
+          ]
+        }
+      }
+    }
+  }
+}

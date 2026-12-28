@@ -1,0 +1,37 @@
+{
+  "_id": "F2SiydykgzptaOP0",
+  "_key": "!items!F2SiydykgzptaOP0",
+  "name": "Wild Instinct",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5201000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p>+2 on initiative checks and Survival checks.</p>"
+    },
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "WlMZo9mD": {
+        "_id": "WlMZo9mD",
+        "formula": "2",
+        "target": "init",
+        "type": "untyped"
+      },
+      "mLDJvq8j": {
+        "_id": "mLDJvq8j",
+        "formula": "2",
+        "target": "skill.survival",
+        "type": "untyped"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

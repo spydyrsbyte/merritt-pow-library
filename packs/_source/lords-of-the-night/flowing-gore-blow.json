@@ -1,0 +1,94 @@
+{
+  "_id": "iUBOKsRfltojvltL",
+  "_key": "!items!iUBOKsRfltojvltL",
+  "name": "Flowing Gore Blow",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "eVTOhEgrbvD6VYpE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "unquiet-grave",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Unquiet Grave (Strike)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> 2 Unquiet Grave maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> Creature struck</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>Your axe flows forth with negative energy, creating a cursed wound. Make a melee attack. If it hits, it deals weapon damage as normal, plus an additional 4d8 points of bleed damage. The wound left behind is laced with negative energy; the caster of a healing spell or similar effect must succeed at a caster level check (DC 11 + initiator level) to halt the bleed damage (healing from the spell or effect still occurs even if the check fails to halt the bleeding), and the DC to apply first aid with the Heal skill increases by 5 + your initiation modifier.</p>",
+      "summary": "Mke a melee attack, deal an additional 4d8 bleed damage that is difficult to heal."
+    },
+    "sources": [
+      {
+        "title": "Lords of the Night",
+        "pages": "45",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "Tar4WHKO": {
+        "name": "Bleed 4d8",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Bleed 4d8",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "description": {
+              "value": "<p>Bleeds 4d8 points of damage each round. Magic needs a caster level check DC [[11+@initiator]]; Heal DC [[20+@initiation]].</p>"
+            },
+            "conditions": [
+              "bleed"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Flowing_Gore_Blow"
+    }
+  }
+}

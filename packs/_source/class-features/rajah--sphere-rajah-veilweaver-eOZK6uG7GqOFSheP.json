@@ -1,0 +1,33 @@
+{
+  "_id": "eOZK6uG7GqOFSheP",
+  "_key": "!items!eOZK6uG7GqOFSheP",
+  "name": "Veilweaver",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "TuKmubBE7ZBIpt8B",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "veilweaver",
+    "description": {
+      "value": "<p>At 1st level, the sphere rajah gains the Veilweaving sphere and the Rajah's Tradition talent as bonus talents. If they already have either of these talents, they may select a Veilweaving talent of their choice to replace either duplicate.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

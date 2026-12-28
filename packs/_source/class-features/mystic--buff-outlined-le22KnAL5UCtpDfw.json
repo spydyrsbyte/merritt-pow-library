@@ -1,0 +1,49 @@
+{
+  "_id": "le22KnAL5UCtpDfw",
+  "_key": "!items!le22KnAL5UCtpDfw",
+  "name": "Outlined by Illumination",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 5217000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "tag": "outlinedByIllumination",
+    "description": {
+      "value": "<p>Outlined as by <em>faerie fire</em>: no benefit from the concealment of darkness (of 2nd level or lower), <em>blur</em>, <em>displacement</em>, <em>invisibility</em> or similar effects, and visible in the dark.</p>"
+    },
+    "duration": {
+      "units": "minute",
+      "value": "1",
+      "end": "initiative"
+    },
+    "contextNotes": {
+      "P6oShLJ8NJUul6UP": {
+        "target": "skill.stealth",
+        "text": "Outlined by light: -20 on Stealth checks."
+      }
+    },
+    "scriptCalls": {
+      "6O2semGj": {
+        "_id": "6O2semGj",
+        "name": "Damage from the knight-chandler",
+        "value": "const [, options] = args;\nconst knight = fromUuidSync(item.getFlag(\"merritt-pow\", \"placed\")?.by ?? \"\")?.actor;\nconst attacker = options.message?.itemSource?.actor;\nif (!knight || attacker !== knight || !(options.value > 0)) return;\nitem.setFlag(\"merritt-pow\", \"lastDamage\", Math.floor(options.value * (options.ratio ?? 1)));",
+        "category": "merritt-qol-custom"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "scriptHooks": {
+        "6O2semGj": {
+          "hook": "pf1.damage.configure",
+          "runOn": "user"
+        }
+      }
+    }
+  }
+}

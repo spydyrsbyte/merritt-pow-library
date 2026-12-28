@@ -1,0 +1,41 @@
+{
+  "_id": "gfMD5RRrnqeZj9b4",
+  "_key": "!items!gfMD5RRrnqeZj9b4",
+  "name": "Guardian of the Faith: Sacred",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "RoWyA6lRaJ8NpQKR",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "perm"
+    },
+    "dr": [
+      {
+        "formula": "10",
+        "types": [
+          "adamantine"
+        ]
+      }
+    ],
+    "tag": "guardianOfTheFaith",
+    "description": {
+      "value": "<p>Damage reduction 10/adamantine; allies within 20 feet gain a +4 sacred bonus to AC, CMD and saving throws.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "signatureStance": true,
+      "aura": {
+        "uuid": "Compendium.merritt-pow-library.class-features.Item.RN7DVZyDaR0wwWWE",
+        "level": 1,
+        "feet": 20
+      }
+    }
+  }
+}

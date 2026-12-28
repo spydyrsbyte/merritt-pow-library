@@ -1,0 +1,102 @@
+{
+  "_id": "AaEoLBIoxP27nrUI",
+  "_key": "!items!AaEoLBIoxP27nrUI",
+  "name": "Enter the Vortex",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "LQ3e0BGYAyYJO70w",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "elemental-flux",
+    "level": 5,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Elemental Flux (Stance)</p>\n<p><strong>Level</strong> 5</p>\n<p><strong>Prerequisites</strong> Two Elemental Flux maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>Riding on the currents of elemental energy, you gain the benefit of a new form of movement. While you maintain this stance, you gain the ability to throw blasts of elemental energy as if using a ranged weapon. These blasts are considered to be part of the thrown weapon group, have a range increment of 30 feet, and deal double damage on a critical hit. Attacks made with these blasts are ranged touch attacks that deal 4d6 points of damage of your active element's associated energy type. In addition, you gain one of the following effects, based on your active element:</p>\n<ul><li><strong>Air:</strong> You gain a fly speed equal to your base land speed, with good maneuverability.</li><li><strong>Earth:</strong> You gain a burrow at a speed equal to your base land speed, and you gain tremorsense with a range of 30 feet. In addition, you can breath freely while underground.</li><li><strong>Fire:</strong> You gain a +4 circumstance bonus on initiative checks and your base land speed increases by 30 feet.</li><li><strong>Water:</strong> You gain a swim speed equal to twice your base land speed, and you also gain the aquatic and amphibious subtypes.</li></ul>",
+      "summary": "You can fire blasts of energy that deal 4d6 damage, and gain a movement type based on your active element."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "119",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "0KuAE7gvo2MFaSBq": {
+        "_id": "0KuAE7gvo2MFaSBq",
+        "name": "Elemental blast",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "rsak",
+        "touch": true,
+        "damage": {
+          "parts": [
+            {
+              "formula": "4d6",
+              "types": [
+                "activeElement"
+              ]
+            }
+          ]
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Enter_the_Vortex"
+    }
+  }
+}

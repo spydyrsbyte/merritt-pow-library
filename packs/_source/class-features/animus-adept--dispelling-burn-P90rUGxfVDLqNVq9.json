@@ -1,0 +1,122 @@
+{
+  "_id": "P90rUGxfVDLqNVq9",
+  "_key": "!items!P90rUGxfVDLqNVq9",
+  "name": "Dispelling Burn",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "RFhNkREHvhUuppkG",
+  "sort": 6053000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Animus Adept"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "64-67",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "MpYbXTGCpePIQ5XG": {
+        "_id": "MpYbXTGCpePIQ5XG",
+        "name": "Cast",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "duration": {
+          "value": "max(1, 1 + @initiation)",
+          "units": "round"
+        }
+      },
+      "Hbz3U7KaQIfTcnms": {
+        "_id": "Hbz3U7KaQIfTcnms",
+        "name": "Cast on a Strike",
+        "sort": 100000,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "1",
+            "per": "round"
+          }
+        },
+        "duration": {
+          "value": "max(1, 1 + @initiation)",
+          "units": "round"
+        }
+      }
+    },
+    "scriptCalls": {
+      "rgD4os1t": {
+        "_id": "rgD4os1t",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>This glyph acts as a targeted greater dispel magic spell against the target, with a caster level equal to the animus adept’s initiator level. The target takes 1d4 points of damage for each level of the spell or effect dispelled by this ability.</p>"
+    },
+    "tag": "dispellingBurn",
+    "tags": [
+      "Martial Glyph"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "MpYbXTGCpePIQ5XG": {
+          "animus": 1,
+          "to": "target",
+          "feet": "25 + 5 * floor(@initiator / 2)",
+          "selfToo": false,
+          "note": "Dispel check [[1d20 + @initiator]] as greater dispel magic. The target takes 1d4 damage for each level of the dispelled spell."
+        },
+        "Hbz3U7KaQIfTcnms": {
+          "animus": 1,
+          "to": "target",
+          "feet": "25 + 5 * floor(@initiator / 2)",
+          "selfToo": false,
+          "note": "Dispel check [[1d20 + @initiator]] as greater dispel magic. The target takes 1d4 damage for each level of the dispelled spell."
+        }
+      }
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 5,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

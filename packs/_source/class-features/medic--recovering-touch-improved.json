@@ -1,0 +1,51 @@
+{
+  "_id": "qzlQg8BPOWGnx9ld",
+  "_key": "!items!qzlQg8BPOWGnx9ld",
+  "name": "Recovering Touch, Improved",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 4015000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "tag": "improvedRecoveringTouch",
+    "tags": [
+      "Medic's Expertise"
+    ],
+    "description": {
+      "value": "<p>The medic may remove up to two conditions with her recovering touch expertise. In addition, she adds the following conditions to the list of conditions her recovering touch can remove: blinded, dazed, deafened, exhausted, frightened, nauseated, paralyzed or stunned. The medic must have the recovering touch expertise and be at least 6th level to select this ability.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Medic",
+        "pages": "5-6",
+        "publisher": "Dreamscarred Press"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "expertise": "improvedRecoveringTouch"
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 6,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.class-features.Item.MOtwqcwEcuzYBoIM"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

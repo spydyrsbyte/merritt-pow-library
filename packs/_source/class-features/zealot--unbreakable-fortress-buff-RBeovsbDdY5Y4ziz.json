@@ -1,0 +1,32 @@
+{
+  "_id": "RBeovsbDdY5Y4ziz",
+  "_key": "!items!RBeovsbDdY5Y4ziz",
+  "name": "Unbreakable Fortress",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "0QoyAFa4DkfkzCm7",
+  "sort": 6028000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "dr": [
+      {
+        "formula": "@item.level",
+        "types": []
+      }
+    ],
+    "tag": "unbreakableFortressBuff",
+    "description": {
+      "value": "<p>Damage reduction equal to the level of the maneuver.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

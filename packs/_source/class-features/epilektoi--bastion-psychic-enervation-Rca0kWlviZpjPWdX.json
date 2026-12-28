@@ -1,0 +1,34 @@
+{
+  "_id": "Rca0kWlviZpjPWdX",
+  "_key": "!items!Rca0kWlviZpjPWdX",
+  "name": "Psychic Enervation",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "I2ttZGIrZyECDNp7",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "tag": "psychicEnervation",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>Pushing oneself by invoking a surge of devotion is dangerous. Immediately following each surge of devotion, a bastion may be overcome by the strain of his effort. This causes them to be staggered until the end of their next turn, suffer one point of damage per class level that cannot be delayed or mitigated, and lose a power point per three class levels. The chance of suffering psychic enervation is 15%.</p><p>If the bastion suffers psychic enervation and loses more power points than they have available, they instead lose 3 hit points for every power point lost beyond their available amount.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

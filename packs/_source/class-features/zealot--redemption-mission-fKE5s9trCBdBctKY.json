@@ -1,0 +1,56 @@
+{
+  "_id": "fKE5s9trCBdBctKY",
+  "_key": "!items!fKE5s9trCBdBctKY",
+  "name": "Redemption Mission",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "nstySrj5J6Qd9QHH",
+  "sort": 6045000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "redemptionMission",
+    "description": {
+      "value": "<p>The zealot's mission. It gives Pacifying Aura at 4th level and Easing Intercession at 8th level.</p>"
+    },
+    "tags": [
+      "Mission",
+      "Mission (Zealot)"
+    ],
+    "links": {
+      "supplements": [
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.nUMRZbE7DKX652CU",
+          "level": 4,
+          "name": "Pacifying Aura"
+        },
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.T1WPCxVfVfyOMn8c",
+          "level": 8,
+          "name": "Easing Intercession"
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

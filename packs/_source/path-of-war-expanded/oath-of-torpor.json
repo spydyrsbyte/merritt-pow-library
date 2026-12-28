@@ -1,0 +1,168 @@
+{
+  "_id": "8D7MmbHJNM3cKQRY",
+  "_key": "!items!8D7MmbHJNM3cKQRY",
+  "name": "Oath of Torpor",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "TbWeWUeS1PJpvqJe",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "eternal-guardian",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [
+      "Curse"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Eternal Guardian (Boost) [Curse]</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> One Eternal Guardian maneuver</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>You swear an oath to your foes, that their limbs will be heavy and their wills sapped. After initiating this boost, each successful attack or combat maneuver attempt you make against an opponent before the start of your next turn also causes that opponent to become Cursed for one minute. Each time a creature cursed by this boost moves, it must succeed at a Will save (DC 14 + your initiation modifier) or become <em>slow</em>ed (as the spell) until the end of its next turn. A successful save against this effect ends the curse. Alternatively, if a creature cursed by this boost does not willingly move from its space for two consecutive rounds, the curse ends without a need for a saving throw. A creature forced to move (such as by a bull rush) does not trigger this effect.</p>",
+      "summary": "Your attacks lay a binding curse on their targets, possibly slowing them if they move."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "125",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "CwB3b2SkOlC30vHX": {
+        "_id": "CwB3b2SkOlC30vHX",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "save",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "save": {
+          "type": "will",
+          "dc": "@initiator.dc",
+          "description": "negates"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "xzlivujq": {
+        "name": "Cursed",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Cursed",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "minute",
+              "value": "1",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Cursed.</p>"
+            }
+          },
+          "flags": {}
+        }
+      },
+      "kHBtESk9": {
+        "name": "Slowed",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Slowed",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "turnEnd"
+            },
+            "description": {
+              "value": "<p>As the slow spell.</p>"
+            },
+            "changes": {
+              "FxrM13Ir": {
+                "_id": "FxrM13Ir",
+                "formula": "-1",
+                "target": "attack",
+                "type": "untyped"
+              },
+              "jFj9oiC6": {
+                "_id": "jFj9oiC6",
+                "formula": "-1",
+                "target": "ac",
+                "type": "dodge"
+              },
+              "fxEse9wC": {
+                "_id": "fxEse9wC",
+                "formula": "-1",
+                "target": "ref",
+                "type": "untyped"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Oath_of_Torpor"
+    }
+  }
+}

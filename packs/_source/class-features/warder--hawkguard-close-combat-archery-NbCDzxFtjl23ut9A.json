@@ -1,0 +1,34 @@
+{
+  "_id": "NbCDzxFtjl23ut9A",
+  "_key": "!items!NbCDzxFtjl23ut9A",
+  "name": "Close Combat Archery",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "1IufaR5uXip3ujCr",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "closeCombatArchery",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 3rd level, the hawkguard no longer provokes attacks of opportunity when firing or reloading his favored weapon while threatened in melee combat. When using his ranged defensive focus ability, he may now attack foes in adjacent spaces to himself.</p><p><em>This replaces the improved defensive focus class feature.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

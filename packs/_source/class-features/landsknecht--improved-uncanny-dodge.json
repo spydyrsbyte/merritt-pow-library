@@ -1,0 +1,44 @@
+{
+  "_id": "106FY0Hjm4AvuKFr",
+  "_key": "!items!106FY0Hjm4AvuKFr",
+  "name": "Improved Uncanny Dodge",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "MIrJ6ZrPOFz0pAwu",
+  "sort": 508000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 5th level and higher, a landsknecht can no longer be flanked. This defense denies a rogue the ability to sneak attack the landsknecht by flanking him, unless the attacker has at least four more rogue levels than the landsknecht’s class level.</p>\n<p>If a landsknecht already has uncanny dodge (see above) from another class, the levels from the classes that grant uncanny dodge stack to determine the minimum rogue level required to flank the landsknecht.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Landsknecht"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "67-69",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "2SAuwFPB4K6tiki0": {
+        "target": "ac",
+        "text": "Cannot be flanked, except by a rogue of level [[@class.unlevel + 4]] or higher."
+      }
+    },
+    "tag": "improvedUncannyDodge"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Landsknecht"
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "_id": "NPB0rGAPQQYBU3K0",
+  "_key": "!items!NPB0rGAPQQYBU3K0",
+  "name": "Botanfist",
+  "type": "merritt-qol.archetype",
+  "img": "icons/sundries/books/book-worn-brown-grey.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": {
+      "value": "<p>A warrior's blade sings through the air, slicing the future short as surely as it slices flesh. The woman before him gurgles as she grasps her throat. He turns to face the next foe but chills grasp him when the gurgling turns to laughter. His scream is cut short, vines wrap around him as surely as the cloak of the reaper. The voice in his ear rasps, \"You cannot kill me in a way that matters.\"</p><p>Way of the Palm: The botanfist loses access to Broken Blade and Tempest Gale. They instead gain Fool's Errand and Intoxicating Petal.</p><p>Treeage: At first level, the botanfist may perform treeage. Treeage is identical to triage except that instead of healing adjacent allies, the botanfist inflicts [sprout 1] on them. Allies do not suffer any penalties, damage, or other ill effects from the botanfist's sprouts. At the beginning of each ally's turn they heal a number of hit points equal to their current sprout stacks inflicted by the botanfist. The sprout stacks inflicted on allies increases to 2 at 7th level and 3 at 14th level. Medic expertises may be applied to treeage as though it were triage.</p><p>This ability alters triage but otherwise counts as triage.</p><p>Greenhouse: Starting at 3rd level, whenever the botanfist initiates a strike, they may also heal an ally as part of that strike. If they do, they may remove any number of sprout stacks from that ally and the ally is healed 1d4 damage for each stack removed. If the strike inflicts sprout, they may also inflict any sprout stacks the maneuver would normally inflict onto the ally after the healing and strike are resolved. At 7th level and every 4 levels thereafter, the healing increases by +1d4 for every sprout stack removed.</p><p>This ability replaces cura te ipsum.</p><p>Ingrained: At 6th level, the botanfist gains Sprouting Palms as a bonus feat. If they already had it, they gain another Combat feat for which they qualify. Allies multiply the amount of healing they receive at the start of their turn from sprout stacks by the number of enemies sprouted and locked by the botanfist.</p><p>This ability replaces guardian of life.</p><h4>Archetype List</h4>"
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Medic",
+        "pages": "2-7",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "class": "medic",
+    "classSource": {
+      "uuid": "Compendium.merritt-pow-library.classes.Item.FCxpQeYaVFzo27NR",
+      "name": "Medic"
+    },
+    "classSkills": [
+      "climb"
+    ],
+    "features": [
+      {
+        "id": "A9sWZ3wKtoetYC1i",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.5qRClGbuyGMrcSE1",
+          "name": "Way of the Palm"
+        }
+      },
+      {
+        "id": "TuJXNaCfRycuQkkx",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.wkDbkJ6MHLfxXo99",
+          "name": "Treeage"
+        }
+      },
+      {
+        "id": "bvW4HwW4kXE2qt7U",
+        "level": 3,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.6ayjDryWdqvExvgK",
+          "name": "Cura Te Ipsum",
+          "level": 3
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.VbkOruZO4LRil1Fb",
+          "name": "Greenhouse"
+        }
+      },
+      {
+        "id": "HrUFtNnZP1pF8l7C",
+        "level": 6,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.HenzeWXARohnAyO9",
+          "name": "Guardian of Life",
+          "level": 6
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.AFyW9nbaK3yAxCiN",
+          "name": "Ingrained"
+        }
+      }
+    ],
+    "statistics": {
+      "removed": {
+        "classSkills": [],
+        "weaponProf": [],
+        "armorProf": []
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "initiator": {
+        "disciplines": {
+          "added": [
+            "fools-errand",
+            "intoxicating-petal"
+          ],
+          "removed": [
+            "broken-blade",
+            "tempest-gale"
+          ]
+        }
+      }
+    }
+  }
+}

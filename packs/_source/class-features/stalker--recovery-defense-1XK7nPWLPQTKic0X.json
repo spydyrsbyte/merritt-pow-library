@@ -1,0 +1,40 @@
+{
+  "_id": "1XK7nPWLPQTKic0X",
+  "_key": "!items!1XK7nPWLPQTKic0X",
+  "name": "Ki Defense",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U9qxHGiBL6aGnHAq",
+  "sort": 6036000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "turnStart"
+    },
+    "changes": {
+      "hQNEkGMp": {
+        "_id": "hQNEkGMp",
+        "formula": "4",
+        "target": "ac",
+        "type": "insight"
+      },
+      "44icI9fm": {
+        "_id": "44icI9fm",
+        "formula": "@item.dFlags.modifier",
+        "target": "ac",
+        "type": "dodge"
+      }
+    },
+    "tag": "recoveryDefenseBuff",
+    "description": {
+      "value": "<p>While recovering maneuvers as a full-round action: +4 insight bonus to AC and the initiation modifier as a dodge bonus to AC.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

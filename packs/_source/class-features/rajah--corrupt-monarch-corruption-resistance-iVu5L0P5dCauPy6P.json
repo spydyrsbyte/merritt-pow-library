@@ -1,0 +1,33 @@
+{
+  "_id": "iVu5L0P5dCauPy6P",
+  "_key": "!items!iVu5L0P5dCauPy6P",
+  "name": "Corruption Resistance",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "o09TajffG7ctHtAx",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "corruptionResistance",
+    "description": {
+      "value": "<p>At 1st level, the corrupt monarch gains Resist Corruption as a bonus feat. The point of essence they gain from this feat is corrupted essence.</p><p><em>Additionally, the corrupt monarch may use their veilweaving modifier in place of their Constitution when meeting the prerequisites for corruption feats.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

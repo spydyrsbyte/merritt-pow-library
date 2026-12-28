@@ -1,0 +1,38 @@
+{
+  "_id": "s9ErIjSxsZXLvOlf",
+  "_key": "!items!s9ErIjSxsZXLvOlf",
+  "name": "Mage Harrier Stance",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "sIksUoPKsmq6r5br",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "DWNihChm": {
+        "_id": "DWNihChm",
+        "formula": "max(15 + @item.dFlags.initiator, @attributes.sr.total)",
+        "target": "spellResist",
+        "type": "untyped",
+        "operator": "set",
+        "priority": -1
+      }
+    },
+    "tag": "mageHarrier",
+    "description": {
+      "value": "<p>Creatures within melee reach cannot cast defensively. Spell resistance, and temporary hit points from spells that fail.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "signatureStance": true
+    }
+  }
+}

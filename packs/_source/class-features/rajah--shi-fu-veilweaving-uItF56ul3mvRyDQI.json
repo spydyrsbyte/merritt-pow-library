@@ -1,0 +1,33 @@
+{
+  "_id": "uItF56ul3mvRyDQI",
+  "_key": "!items!uItF56ul3mvRyDQI",
+  "name": "Veilweaving",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "IM0bC0f0wr19RIwJ",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "veilweaving",
+    "description": {
+      "value": "<p>The Shi Fu’s veilweaving modifier is Wisdom. This modifies the rajah’s veilweaving.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

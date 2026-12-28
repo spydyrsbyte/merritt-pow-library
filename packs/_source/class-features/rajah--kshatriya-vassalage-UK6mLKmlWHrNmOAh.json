@@ -1,0 +1,59 @@
+{
+  "_id": "UK6mLKmlWHrNmOAh",
+  "_key": "!items!UK6mLKmlWHrNmOAh",
+  "name": "Vassalage (Kshatriya)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "CtEIjRe1nM9a8SgA",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "8Q9T4dPsAS9hSgR3": {
+        "_id": "8Q9T4dPsAS9hSgR3",
+        "name": "Vassalage",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "touch"
+        },
+        "target": {
+          "value": "ally"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "actionType": "msak",
+        "touch": true,
+        "ability": {
+          "attack": "str",
+          "critMult": 2
+        }
+      }
+    },
+    "tag": "vassalage",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>A kshatriya can make attacks and utilize their combat talents through their entitled allies within Close (25 feet plus 5 feet per two rajah levels) range of them. The kshatriya uses special rules when attacking and utilizing their combat talents through their allies, listed below.</p><p>When performing an attack action or a combat maneuver as a standard action, the kshatriya may use an entitled ally's space and reach as if it were their own for this attack, but uses their own weapons. The kshatriya still suffers any penalties for attacking a creature they cannot see.</p><p>Attacks and combat maneuvers made using this ability are treated in all ways as if the kshatriya had made the attack or maneuver (for the purposes of attack bonus, weapon used, feats, the effects of boosts or spells, and the like). Ranged attacks made through allies with this ability do not provoke attacks of opportunity.</p><p>When using a combat sphere ability that has additional effects on the kshatriya (such as allowing movement, teleporting them, or granting bonuses), the kshatriya is the one who gains such effects. For example, if the kshatriya uses the shove ability of the Brute sphere as a move action, the kshatriya may move up to half their speed, and then make a melee touch attack through one of their entitled allies.</p><p>If a sphere ability allows an attack or combat maneuver and isn't performed as an attack action, the kshatriya can choose to make it through their ally with the rules noted above. If the kshatriya grapples or impales a creature using their vassalage feature, the grapple or impale automatically ends if the ally you made the grapple or impale through moves out of reach of the grappled or impaled creature. The kshatriya suffers the normal penalties for grappling or impaling a creature, and must use their actions to maintain a grapple as normal.</p><p>Finally, the kshatriya treats their base attack bonus from rajah levels as equal to their class level for attacks, combat maneuvers, and combat sphere effects made through their vassalage class feature. They also gain a bonus to damage rolls on attacks made using this feature equal to the number of title veils they have shaped onto other creatures.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

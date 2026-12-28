@@ -1,0 +1,116 @@
+{
+  "_id": "bELcGGBgNGOKTrEG",
+  "_key": "!items!bELcGGBgNGOKTrEG",
+  "name": "Equinox",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "YDJlZSE7HncZnmpV",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "sagitta-stellaris",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Sagitta Stellaris (Counter)</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> One Sagitta Stellaris maneuver</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> See text</p>\n<p><strong>Target</strong> See text</p>\n<p><strong>Duration</strong> See text</p>\n<hr>\n<p>Trusting fate and fortune to guide your arrow, you launch it into the sky to fall at the perfect moment. You may initiate this counter at any time, including on your turn as a swift action. Make a Knowledge (geography) check, and record the result. You launch one thrown weapon or piece of ammunition upwards when initiating this maneuver, which cannot be retrieved until it triggers or otherwise ends.</p>\n<p>Once before the start of your next turn, as a free action that can be taken at any time when a weapon attack is made within medium range of you (100 ft. + 10 ft./level), you may trigger the maneuver to make the projectile fall at that instant and attempt to interrupt the attack, even if you are unconscious or unable to act at the time. If the result of your Knowledge (geography) check equals or exceeds the attack roll, the attack is negated and the attacker is flat-footed against the next attack made against them within 1 round.</p>\n<p>You instinctively know whether an attack is able to be negated by the result of your knowledge check after the attack roll is made. The projectile used lands in a space of your choice adjacent to the user of the triggering attack, or adjacent to you if the duration ends without any trigger, unless you have another ability that would return it to you.</p>",
+      "summary": "Your projectile chooses the perfect moment to fall, negating an attack of your choice."
+    },
+    "sources": [
+      {
+        "title": "Legendary Classes: Sagitta Stellaris",
+        "pages": "9",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "A5QOF8o8BFrnBTYk": {
+        "_id": "A5QOF8o8BFrnBTYk",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "spec"
+        },
+        "target": {
+          "value": "See text"
+        },
+        "duration": {
+          "units": "seeText"
+        }
+      }
+    },
+    "check": {
+      "skill": "knowledge.geography",
+      "bonus": ""
+    },
+    "effects": {
+      "AL5Ji9Gd": {
+        "name": "Flat-footed, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Flat-footed (Equinox)",
+          "img": "icons/skills/melee/shield-block-gray-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "flatFooted"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Equinox"
+    }
+  }
+}

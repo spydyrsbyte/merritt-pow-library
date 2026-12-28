@@ -1,0 +1,118 @@
+{
+  "_id": "onsxRXiUXSyydDtm",
+  "_key": "!items!onsxRXiUXSyydDtm",
+  "name": "Cursed Fate",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "w71DiFEp1K9dDXI5",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "veiled-moon",
+    "level": 2,
+    "prerequisite": 0,
+    "descriptors": [
+      "Mind-affecting"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Veiled Moon (Strike) [Mind-affecting]</p>\n<p><strong>Level</strong> 2</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee or ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<p><strong>Saving Throw</strong> Will negates</p>\n<hr>\n<p>The disciple can befuddle and bewilder his opponent with this strike, causing a grave imbalance in the psyche of the victim. The initiator must make a successful attack against the target, inflicting an additional 2d6 points of damage and the target must attempt a Will save (DC 12 + initiation modifier) or suffer a -4 to all d20 rolls until the disciple's next turn.</p>",
+      "summary": "Make an attack against a target, inflict +2d6 damage -4 to all d20 rolls for one round."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "117",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "2d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "negates"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "0VdaKB58": {
+        "name": "Cursed Fate, until the start of your turn",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Cursed Fate",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "turnStart"
+            },
+            "changes": {
+              "mGQTnZQr": {
+                "_id": "mGQTnZQr",
+                "formula": "-4",
+                "target": "attack",
+                "type": "untyped"
+              },
+              "yGNx7rkA": {
+                "_id": "yGNx7rkA",
+                "formula": "-4",
+                "target": "allSavingThrows",
+                "type": "untyped"
+              },
+              "v8UDWmwD": {
+                "_id": "v8UDWmwD",
+                "formula": "-4",
+                "target": "skills",
+                "type": "untyped"
+              },
+              "tC5AuSjq": {
+                "_id": "tC5AuSjq",
+                "formula": "-4",
+                "target": "allChecks",
+                "type": "untyped"
+              }
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Cursed_Fate"
+    }
+  }
+}

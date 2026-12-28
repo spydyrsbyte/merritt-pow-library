@@ -1,0 +1,95 @@
+{
+  "_id": "BxTa9D7y23oyGFE6",
+  "_key": "!items!BxTa9D7y23oyGFE6",
+  "name": "Light of Day",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FXUBousSM7NHrdJF",
+  "sort": 6020000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "x1Vv1KZKz96AI5Jm": {
+        "_id": "x1Vv1KZKz96AI5Jm",
+        "name": "Dancing Lights (servants)",
+        "sort": 0,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "pPWvCubqrJWEwaPE": {
+        "_id": "pPWvCubqrJWEwaPE",
+        "name": "Silent Image (servants)",
+        "sort": 100000,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "eVk8opXcKNA0hCiV": {
+        "_id": "eVk8opXcKNA0hCiV",
+        "name": "Discovery Torch (servants)",
+        "sort": 200000,
+        "activation": {
+          "type": "standard"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "3",
+            "per": "day"
+          }
+        }
+      }
+    },
+    "abilityType": "sp",
+    "description": {
+      "value": "<p>Your unseen servants gain the ability to cast <em>dancing light</em>s at will as a spell-like ability. They also gain the <em>discovery torch </em>spell as a spell-like ability usable a total of three times per day between them; they may cast <em>discovery torch </em>on one of their <em>dancing lights</em>, and it always sheds light out to 40 feet. Your unseen servants also gain the ability to cast silent image at-will as a spell-like ability, using it to entertain guests or display information, but anyone who views these illusions automatically recognizes them for what they are, automatically passing a Will save to disbelieve the illusion.</p>"
+    },
+    "tag": "lightOfDay",
+    "tags": [
+      "Heraldry"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

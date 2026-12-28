@@ -1,0 +1,46 @@
+{
+  "_id": "sfOKBmHJbRwKiVk9",
+  "_key": "!items!sfOKBmHJbRwKiVk9",
+  "name": "Siphon: Blindsided",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "rvhJENF9fQMsvqM9",
+  "sort": 6007000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "changes": {
+      "FbzaqM22": {
+        "_id": "FbzaqM22",
+        "formula": "-@item.level",
+        "target": "init",
+        "type": "untyped"
+      },
+      "MImYSnGD": {
+        "_id": "MImYSnGD",
+        "formula": "-@item.level",
+        "target": "skill.perception",
+        "type": "untyped"
+      },
+      "pjQdFtX0": {
+        "_id": "pjQdFtX0",
+        "formula": "-@item.level",
+        "target": "skill.senseMotive",
+        "type": "untyped"
+      }
+    },
+    "tag": "siphonBlindsided",
+    "description": {
+      "value": "<p>The target takes a penalty to Initiative, Perception, and Sense Motive checks</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

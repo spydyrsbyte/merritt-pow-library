@@ -1,0 +1,43 @@
+{
+  "_id": "pfsO8YrZhBciumP5",
+  "_key": "!items!pfsO8YrZhBciumP5",
+  "name": "Ki Pool",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U9qxHGiBL6aGnHAq",
+  "sort": 103000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 1st level, a stalker gains a pool of <em>ki</em> points, supernatural energy he can use to accomplish amazing feats. The number of points in the stalker's <em>ki </em>pool is equal to 1/2 her stalker level + his stalker initiation modifier (minimum of 1).</p>\n<p>At 1st level, the stalker may spend 1 point of <em>ki</em> to grant himself a +4 insight bonus to a single Perception or Sense Motive check as an immediate action, as he uses his <em>ki</em> to feel out the vibrations of others and their hidden motives.</p>\n<p>At 5th level, the stalker may use his deadly strikes in conjunction with his combat insight to “read” his opponent's defenses and deliver devastating blows beyond his foe's guard. The stalker spends one point of <em>ki</em> as a swift action to read his target opponent, and may apply his deadly strike to all martial strikes initiated by the stalker for a number of rounds equal to his stalker initiation modifier against this target. If the stalker scores a successful critical hit against the target while this ability is active, then he activates deadly strike as normal.</p>\n<p>At 7th level, the stalker may spend 1 point from his <em>ki</em> pool to gain a +4 insight bonus on a saving throw as an immediate action.</p>\n<p>At 9th level, the stalker can delve into his subconscious in battle and remember key lessons from his training. The stalker envisions potential scenarios where martial abilities he has not readied come into play and gains a momentary burst of martial insight. A number of times per day equal to his stalker initiation modifier, the stalker can spend one <em>ki</em> point as a swift action and trade one readied maneuver for another maneuver known of the same level or lower. The new maneuver is immediately readied and accessible for use. The character may initiate this maneuver and recover it as if he had prepared at the beginning of the day (or when ever the stalker readied his maneuvers last) until the end of the combat encounter.</p>\n<p>The <em>ki</em> pool is replenished each day after 8 hours of rest and meditation; these hours do not need to be consecutive. If the stalker possesses levels in another class that grants points to a <em>ki</em> pool, stalker levels stack with the levels of that class to determine the total number of <em>ki</em> points in the combined pool, but only one ability score modifier is added to the total. The choice of which score to use is made when the second class ability is gained, and once made, the choice is set. The stalker can now use <em>ki </em>points from this pool to power the abilities of every class he possesses that grants a <em>ki</em> pool.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "uses": {
+      "per": "day",
+      "value": 3,
+      "maxFormula": "max(1, floor(@class.unlevel / 2) + @abilities.wis.mod)"
+    },
+    "tag": "kiPool"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Stalker"
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "_id": "Feds1Ha8muYY7K8u",
+  "_key": "!items!Feds1Ha8muYY7K8u",
+  "name": "Arcane Edge",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FqozexpMaXYlMZUD",
+  "sort": 6016000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Bladecaster"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "141-144",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "MfgHNkmD6nWqvGiv": {
+        "_id": "MfgHNkmD6nWqvGiv",
+        "name": "Arcane Edge",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "duration": {
+          "value": "1 + gte(@class.unlevel, 5) + gte(@class.unlevel, 9)",
+          "units": "round"
+        }
+      }
+    },
+    "scriptCalls": {
+      "snHNkahC": {
+        "_id": "snHNkahC",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The bladecaster gains an insight bonus on attack rolls equal to the spell's level.</p>"
+    },
+    "tag": "arcaneEdge"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "MfgHNkmD6nWqvGiv": {
+          "slot": {
+            "kinds": [
+              "arcane"
+            ]
+          },
+          "needs": {
+            "tag": "arcaneSteelStance",
+            "name": "Stance of Arcane Steel"
+          },
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.IEAf7WDPUIj2c2ts",
+              "level": "@slot",
+              "duration": "1 + gte(@classLevel, 5) + gte(@classLevel, 9)"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "_id": "pJ21leRGnD6Mm6w9",
+  "_key": "!items!pJ21leRGnD6Mm6w9",
+  "name": "Gore",
+  "type": "attack",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "rvhJENF9fQMsvqM9",
+  "sort": 6041000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "natural",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "actions": {
+      "6bM8rMazDSTGDi3j": {
+        "_id": "6bM8rMazDSTGDi3j",
+        "name": "Gore",
+        "sort": 0,
+        "activation": {
+          "type": "attack"
+        },
+        "range": {
+          "units": "melee"
+        },
+        "target": {
+          "value": ""
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "actionType": "mwak",
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 6, @size + @dFlags.largerGore.step)",
+              "types": [
+                "piercing"
+              ]
+            }
+          ]
+        },
+        "ability": {
+          "attack": "str",
+          "damage": "str",
+          "critMult": 2
+        }
+      }
+    },
+    "description": {
+      "value": "<p>Natural attack from the Natural Attacks mutation. Untick the primary attack box for a secondary attack.</p>"
+    },
+    "tag": "naturalAttackGore"
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,64 @@
+{
+  "_id": "7tHbmxIHpic8Dm8T",
+  "_key": "!items!7tHbmxIHpic8Dm8T",
+  "name": "Sea Legs",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "vHWKBSjla4qeG7Jq",
+  "sort": 6012000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "2s0eCOJg15ivpBCg": {
+        "target": "allSavingThrows",
+        "text": "The privateer gains a +1 bonus on saving throws against effects that would cause him to become sickened, nauseated, fatigued, or exhausted."
+      }
+    },
+    "tag": "seaLegs",
+    "description": {
+      "value": "<p>The privateer gains a +1 bonus on saving throws against effects that would cause him to become sickened, nauseated, fatigued, or exhausted. At 5th level and again at every five levels thereafter, this bonus increases by +1.</p>"
+    },
+    "tags": [
+      "Gambit"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.archetypes.Item.bOaJCSQlQ3eSc3fj"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

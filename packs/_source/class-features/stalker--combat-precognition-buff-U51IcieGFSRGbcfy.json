@@ -1,0 +1,32 @@
+{
+  "_id": "U51IcieGFSRGbcfy",
+  "_key": "!items!U51IcieGFSRGbcfy",
+  "name": "Combat Precognition",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U9qxHGiBL6aGnHAq",
+  "sort": 6001000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "turnStart"
+    },
+    "contextNotes": {
+      "oqT2zHWb9RdINmTU": {
+        "target": "ac",
+        "text": "Attackers roll twice and take the worse result."
+      }
+    },
+    "tag": "combatPrecognitionBuff",
+    "description": {
+      "value": "<p>Opponents who attack the stalker roll their attack rolls twice and take the worse result.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

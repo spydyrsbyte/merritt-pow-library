@@ -1,0 +1,196 @@
+{
+  "_id": "11eWHIY3lSudZYGP",
+  "_key": "!items!11eWHIY3lSudZYGP",
+  "name": "Stigmata of Storm",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "wbzsktBCZItAZ9aH",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "spark-of-battle",
+    "level": 9,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Spark of Battle (Strike)</p>\n<p><strong>Level</strong> 9</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>Masters of the Spark of Battle may unleash this devastating attack in a destructive and lightning fast flurry that decimates their opponent. The initiator can make 5 attacks against the target; the first attack is made at the initiator’s full attack bonus, and each subsequent attack is made at a -2 penalty. Each successful attack deals the initiator’s normal weapon damage plus 5d6 sonic and 5d6 electricity damage. The target of these attacks suffers additional penalties depending on the total number of attacks they take damage from as part of this maneuver. Each successive effect is in addition to the ones previously granted:</p>\n<ul><li>1 hit) The opponent suffers 1d4 bleed damage and is deafened for 1d4 rounds (DC 19 + initiator modifier Fortitude save negates the deafened condition).</li><li>2 hits) The opponent is staggered for 1d4 rounds.</li><li>3 hits) The bleed damage dealt to the opponent increases to 3d4.</li><li>4 hits) The opponent is blinded for 1d4 rounds (DC 19 + initiator modifier Fortitude save negates).</li><li>5 hits) The bleed damage dealt to the opponent increases to 5d4, and the duration of the blinded and deafened conditions changes to permanent.</li></ul>\n<p>The target of these attacks makes a single save to resist both the blinded and deafened conditions.</p>\n<p><strong>Special: </strong>If the initiator has the Spark of Inspiration feat, they may spend an additional stamina point when activating this maneuver to increase the damage die of the electricity and sonic damage dealt by this attack from d6s to d10s.</p>",
+      "summary": "Your rapid attacks strike with the speed and ferocity of a lightning storm, piercing your foes limbs and leaving bleeding wounds in their wake."
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "18",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "-2*min(1,@attackCount)",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "5",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "fort",
+        "dc": "",
+        "description": "negates deafened and blinded"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "Cfh9tdVM": {
+        "name": "Bleed: 1d4, 3d4 at 3 hits, 5d4 at 5 hits",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Bleed: 1d4, 3d4 at 3 hits, 5d4 at 5 hits",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "description": {
+              "value": "<p>Bleeds 1d4 (3 hits: 3d4, 5 hits: 5d4) points of damage each round.</p>"
+            },
+            "conditions": [
+              "bleed"
+            ]
+          },
+          "flags": {}
+        }
+      },
+      "De4TGAr3": {
+        "name": "Deafened, 1d4 rounds",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Deafened (Stigmata of Storm)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1d4",
+              "end": "initiative"
+            },
+            "conditions": [
+              "deaf"
+            ]
+          },
+          "flags": {}
+        }
+      },
+      "RUXk4KsG": {
+        "name": "Staggered, 1d4 rounds",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Staggered (Stigmata of Storm)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1d4",
+              "end": "initiative"
+            },
+            "conditions": [
+              "staggered"
+            ]
+          },
+          "flags": {}
+        }
+      },
+      "SVZbHuBt": {
+        "name": "Blinded, 1d4 rounds",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Blinded (Stigmata of Storm)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1d4",
+              "end": "initiative"
+            },
+            "conditions": [
+              "blind"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Stigmata_of_Storm",
+      "attackOptions": {
+        "FnTWLg8a": {
+          "always": true,
+          "any": true,
+          "label": "Sonic",
+          "dice": {
+            "count": "5",
+            "size": "6"
+          },
+          "damageTypes": [
+            "sonic"
+          ]
+        },
+        "77OG8ehJ": {
+          "always": true,
+          "any": true,
+          "label": "Electricity",
+          "dice": {
+            "count": "5",
+            "size": "6"
+          },
+          "damageTypes": [
+            "electric"
+          ],
+          "quiet": true
+        }
+      }
+    }
+  }
+}

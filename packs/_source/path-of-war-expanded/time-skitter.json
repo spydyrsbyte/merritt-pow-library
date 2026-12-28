@@ -1,0 +1,153 @@
+{
+  "_id": "ZckET7ovzOf5HTV1",
+  "_key": "!items!ZckET7ovzOf5HTV1",
+  "name": "Time Skitter",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "uhzMCCIjgOj0H18D",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "riven-hourglass",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Riven Hourglass (Boost)</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> One Riven Hourglass maneuver</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> See text</p>\n<hr>\n<p>By accelerating your personal time-stream, you speed up your movements and accelerate your blows for a few moments. After initiating this boost, you gain the benefits of a <em>haste</em> spell for a number of rounds equal to your initiation modifier (+1 to attack rolls, AC, and Reflex saves, a +30-foot enhancement bonus to movement speeds, and one extra attack when making a full attack).</p>",
+      "summary": "You gain the benefits of a haste spell for a number of rounds equal to your initiation modifier."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "145",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "nYiNUMW1OSYfKTfB": {
+        "_id": "nYiNUMW1OSYfKTfB",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "seeText"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "WHVLGSG0": {
+        "name": "Time Skitter, rounds",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Time Skitter",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiation",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>As the haste spell.</p>"
+            },
+            "changes": {
+              "5BIhZemG": {
+                "_id": "5BIhZemG",
+                "formula": "1",
+                "target": "attack",
+                "type": "untyped"
+              },
+              "k9jg24HK": {
+                "_id": "k9jg24HK",
+                "formula": "1",
+                "target": "ac",
+                "type": "dodge"
+              },
+              "z2Ynq9rH": {
+                "_id": "z2Ynq9rH",
+                "formula": "1",
+                "target": "ref",
+                "type": "dodge"
+              },
+              "eVlk8jBU": {
+                "_id": "eVlk8jBU",
+                "formula": "30",
+                "target": "landSpeed",
+                "type": "enh"
+              }
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "0laePfiS": {
+                  "weaponOnly": true,
+                  "always": true,
+                  "attacks": "(@fullAttack)",
+                  "label": "Time Skitter"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Time_Skitter"
+    }
+  }
+}

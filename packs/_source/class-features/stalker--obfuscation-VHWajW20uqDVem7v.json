@@ -1,0 +1,109 @@
+{
+  "_id": "VHWajW20uqDVem7v",
+  "_key": "!items!VHWajW20uqDVem7v",
+  "name": "Obfuscation",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "F74dANMyfMAOHfjW",
+  "sort": 6024000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "VUv2apiHMuWGgNT4": {
+        "_id": "VUv2apiHMuWGgNT4",
+        "name": "Obfuscation",
+        "sort": 0,
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "actionType": "save",
+        "save": {
+          "type": "will",
+          "dc": "15 + @abilities.wis.mod",
+          "description": "Will negates (cloud mind)"
+        },
+        "duration": {
+          "value": "max(1, @abilities.wis.mod)",
+          "units": "minute"
+        }
+      }
+    },
+    "scriptCalls": {
+      "7HZNEVHY": {
+        "_id": "7HZNEVHY",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The stalker knows how to maintain a quiet, innocuous attitude as if he were nothing more than a part of the scenery. The stalker spends a point of <em>ki</em> as a full round action to activate his obfuscation, and as long as he remains in a non- threatening posture (by carrying no weapons in hand moving at half his base speed) the stalker radiates a psychic field that causes others to ignore his presence for a number of minutes equal to his stalker initiation modifier. Subjects who normally would react to the stalker's presence in a way that would stop or harm him must make a Will save (DC 15 + his stalker initiation modifier) or be under the influence of the cloud mind psionic power. For every 2 additional points of <em>ki</em> he spends on this art, the saving throw DC increases by +1 to a maximum of his stalker initiation modifier. Minimum stalker level 7th.</p>"
+    },
+    "tag": "obfuscation",
+    "tags": [
+      "Stalker Art"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "VUv2apiHMuWGgNT4": {
+          "amount": {
+            "max": "1 + 2 * max(0, @initiation)",
+            "label": "ki"
+          },
+          "spend": {
+            "tag": "kiPool",
+            "cost": "@amount"
+          },
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.HzZnWP3yGO80kbI8",
+              "duration": "@initiation"
+            }
+          ],
+          "note": "Each 2 ki after the first raise the save DC by 1."
+        }
+      }
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 7,
+        "repeat": false,
+        "requires": [],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

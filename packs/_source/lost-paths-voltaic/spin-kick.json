@@ -1,0 +1,92 @@
+{
+  "_id": "RNgfiWfg6pOumJ6E",
+  "_key": "!items!RNgfiWfg6pOumJ6E",
+  "name": "Spin Kick",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "wbzsktBCZItAZ9aH",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "spark-of-battle",
+    "level": 4,
+    "prerequisite": 0,
+    "descriptors": [
+      "Sonic"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Spark of Battle (Strike) [Sonic]</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>Chaining fluid movements together, the initiator follows up his successful weapon attack with a thunderous roundhouse kick. The initiator makes a single melee attack that deals his normal weapon damage plus an additional 3d8 sonic damage. If successful, he may attempt an unarmed strike at the same attack bonus that deals his full unarmed strike damage plus an additional 2d8 sonic damage. Unarmed strikes made as part of this maneuver never provoke an attack of opportunity.</p>\n<p><strong>Special: </strong>If the initiator has the Spark of Inspiration feat, they may spend an additional stamina point when activating this maneuver to increase the damage die of the sonic damage dealt by this attack from d8s to d10s.</p>",
+      "summary": "You follow up your weapon attack with a powerful kick."
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "17-18",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "(3-@attackCount)d8",
+      "damageTypes": [
+        "sonic"
+      ],
+      "activation": "standard",
+      "attacks": "2",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "GTW91giQ": {
+        "text": "The second attack is an unarmed strike, made if the first hits.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Spin_Kick",
+      "attackOptions": {
+        "7jko2Od4": {
+          "any": true,
+          "label": "Stamina",
+          "dice": {
+            "count": "",
+            "size": "",
+            "bonus": "2"
+          },
+          "damageTypes": [
+            "sonic"
+          ],
+          "note": "d10s in place of d8s"
+        }
+      }
+    }
+  }
+}

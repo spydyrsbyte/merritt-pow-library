@@ -1,0 +1,75 @@
+{
+  "_id": "zDqhZV9LZQyU1ckK",
+  "_key": "!items!zDqhZV9LZQyU1ckK",
+  "name": "Raging Flux",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "LQ3e0BGYAyYJO70w",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "elemental-flux",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Elemental Flux (Strike)</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> One Elemental Flux maneuver</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee or ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>You know how to strike with such eldritch force that it drives your foes backwards. Make an attack. If it hits, it deals weapon damage as normal plus an additional 4d6 points of damage of your active element's associated energy type. For every 10 points of damage you deal, the target of this attack is pushed 5 feet away from you in any direction. If this movement causes the target to collide with a solid object (such as a tree or a wall), it takes an additional 1d6 points of bludgeoning damage from striking the surface.</p>\n<p><strong>Animus augmentation:</strong> You may spend one point of animus to push the target an additional 5 feet.</p>",
+      "summary": "Your melee attack deals +4d6 energy damage and pushes the target back 5 feet for every 10 points of damage dealt."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "118",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "4d6",
+      "damageTypes": [
+        "activeElement"
+      ],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "1",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "nnrolwWO": {
+        "text": "Pushed 5 ft. for every 10 points of damage dealt; @Damage[1d6;types=bludgeoning]{1d6 damage} on a collision.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Raging_Flux"
+    }
+  }
+}

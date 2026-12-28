@@ -1,0 +1,43 @@
+{
+  "_id": "DAcrL0umllkBvTaj",
+  "_key": "!items!DAcrL0umllkBvTaj",
+  "name": "Demonic Bulk",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5038000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p>One size category larger, as <em>enlarge person</em>.</p>"
+    },
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "HD5Kxiiz": {
+        "_id": "HD5Kxiiz",
+        "formula": "1",
+        "target": "size",
+        "type": "untyped"
+      },
+      "HK727S2H": {
+        "_id": "HK727S2H",
+        "formula": "2",
+        "target": "str",
+        "type": "size"
+      },
+      "YBkT7a96": {
+        "_id": "YBkT7a96",
+        "formula": "-2",
+        "target": "dex",
+        "type": "size"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

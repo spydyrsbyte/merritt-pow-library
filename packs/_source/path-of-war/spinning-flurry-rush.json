@@ -1,0 +1,75 @@
+{
+  "_id": "r8UsEEPpklkUCx1H",
+  "_key": "!items!r8UsEEPpklkUCx1H",
+  "name": "Spinning Flurry Rush",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "kWPKj6e88jo0cqTB",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "broken-blade",
+    "level": 7,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Broken Blade (Strike)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Two Broken Blade maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> All adjacent enemies</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>The disciple of the Broken Blade takes a deep breath when he finds himself surrounded by opponents and hopes that they've made peace with the gods, for they will be seeing them soon. The initiator makes two attacks at full base attack bonus per opponent within his reach, and each attack inflicts an additional 4d6 points of damage.</p>",
+      "summary": "Make two unarmed attacks at full base attack bonus against all targets within reach, inflicting an additional 4d6 points of damage per successful attack."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "62",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "4d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "2",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Spinning_Flurry_Rush",
+      "attackOptions": {
+        "Zs6u9BPa": {
+          "any": true,
+          "label": "Further foes in reach",
+          "amount": "8",
+          "attacks": "2*@amount"
+        }
+      }
+    }
+  }
+}

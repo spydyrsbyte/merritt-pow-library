@@ -1,0 +1,48 @@
+{
+  "_id": "vD5IKARl3pJMd548",
+  "_key": "!items!vD5IKARl3pJMd548",
+  "name": "Destined Strike",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5089000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p>Insight bonus on one melee attack.</p>"
+    },
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "scriptCalls": {
+      "Y7QuFt6j": {
+        "_id": "Y7QuFt6j",
+        "name": "Insight bonus",
+        "value": "if (![\"mwak\", \"msak\"].includes(actionUse.action.actionType) || rollData.attackCount > 0) return;\nconst bonus = Math.max(1, Math.floor((item.system.level ?? 0) / 2));\nchanges.push(new pf1.models.components.MetaChange({ formula: String(bonus), operator: \"add\", target: \"attack\", type: \"insight\", value: bonus, flavor: item.name }));",
+        "category": "merritt-qol-attack"
+      },
+      "uEiB5H34": {
+        "_id": "uEiB5H34",
+        "name": "Spent on the attack",
+        "value": "const [{ item: used, action }] = args;\nif (used !== item && [\"mwak\", \"msak\"].includes(action?.actionType)) await item.delete();",
+        "category": "merritt-qol-custom"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "scriptHooks": {
+        "uEiB5H34": {
+          "hook": "pf1.action.finished",
+          "runOn": "user"
+        }
+      }
+    }
+  }
+}

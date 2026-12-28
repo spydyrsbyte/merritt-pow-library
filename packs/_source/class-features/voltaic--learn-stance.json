@@ -1,0 +1,45 @@
+{
+  "_id": "J23G43qsvM3mfFAg",
+  "_key": "!items!J23G43qsvM3mfFAg",
+  "name": "Learn Stance",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "aVhWdL31PvHeZAtR",
+  "sort": 202000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>At 2nd level, a voltaic gains Learn Stance as a bonus feat. They gains Learn Stance again as an additional bonus feat at 5th, 9th, 13th, and 17th level, choosing a new stance each time. Whenever the voltaic gains Learn Stance as a bonus feat, they may immediately retrain any earlier instances of the feat to gain access to a new stance they qualify for. A voltaic cannot retrain a stance that was used as a prerequisite for another feat, maneuver, prestige class, or other ability.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Voltaic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "4-6",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "changes": {
+      "xEUn0Sfy": {
+        "_id": "xEUn0Sfy",
+        "formula": "1 + gte(@class.unlevel, 5) + gte(@class.unlevel, 9) + gte(@class.unlevel, 13) + gte(@class.unlevel, 17)",
+        "target": "bonusFeats",
+        "type": "untyped"
+      }
+    },
+    "tag": "learnStance"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Voltaic"
+    }
+  }
+}

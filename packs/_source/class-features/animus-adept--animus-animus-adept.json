@@ -1,0 +1,37 @@
+{
+  "_id": "2wNfm4yjOwqEHN9Q",
+  "_key": "!items!2wNfm4yjOwqEHN9Q",
+  "name": "Animus (Animus Adept)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "7DcpxXI1BsH1NCwk",
+  "sort": 102000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 1st level, an animus adept gains an animus pool similar to a mystic’s. Outside combat, an animus adept has no animus to spend. When the animus adept enters combat, he gains an animus pool equal to 1 + his highest initiation modifier (minimum 1) at the start of his first turn, and adds one point of animus to her animus pool at the start of each of his turns thereafter. His animus pool persists for one minute after the last enemy combatant is defeated or the encounter otherwise ends. At the end of any round in which the animus adept initiates a maneuver, he adds an additional point of animus to her pool. Certain abilities, such as some class features, maneuvers, and feats, require the animus adept to expend points of animus to use.</p>\n<p>If the animus adept previously had levels in the mystic class or another class that grants an animus pool, he instead adds his animus adept level to his levels in that class to determine its strength, potentially gaining more powerful maneuver augments or increasing the amount he can spend on such augments. If the animus adept possesses the Tap Animus feat, it is exchanged for the Extra Animus feat as normal.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Animus Adept"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "64-67",
+        "publisher": "Dreamscarred Press"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Animus_Adept"
+    }
+  }
+}

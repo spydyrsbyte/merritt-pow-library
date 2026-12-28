@@ -1,0 +1,43 @@
+{
+  "_id": "pH0Qm36GwD97vhDr",
+  "_key": "!items!pH0Qm36GwD97vhDr",
+  "name": "Alien Form (Fey)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "X96OD09ELoWLiaVp",
+  "sort": 6046005,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "description": {
+      "value": "<p>The parasite is treated as the fey type instead of its original type whenever that would be beneficial.</p>"
+    },
+    "tag": "alienFormFey",
+    "tags": [
+      "Alien Form"
+    ],
+    "contextNotes": {
+      "WU807TqARozM9yvD": {
+        "target": "effect",
+        "text": "Treated as the fey type whenever beneficial (Alien Form)."
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,103 @@
+{
+  "_id": "u9tcYEkT9dDAhMBN",
+  "_key": "!items!u9tcYEkT9dDAhMBN",
+  "name": "Burn Recovery",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "VQr0PZe01RNKsgvJ",
+  "sort": 607000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 6th level, a kipchak's essence harmonizes with their martial prowess. Whenever they recover one or more maneuvers, they may also recover one burned essence as part of their maneuver recovery.</p>\n<p>Alternately, the character may burn a point of essence as a free action to recover an expended maneuver. If they have a veil or maneuver that was shattered to initiate a maneuver, they may unshatter it when recovering an expended maneuver via this ability.</p>\n<p>A kipchak may only use this ability one time in a given round.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Kipchak"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Apocryphal Disciplines — Intoxicating Petal",
+        "pages": "15-17",
+        "publisher": "Studio M—"
+      }
+    ],
+    "actions": {
+      "rboMsEBPxmsIAF3u": {
+        "_id": "rboMsEBPxmsIAF3u",
+        "name": "Recover a Maneuver",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "1",
+            "per": "round"
+          }
+        }
+      },
+      "JqX7o9258BGv0qNm": {
+        "_id": "JqX7o9258BGv0qNm",
+        "name": "Recover Burned Essence",
+        "sort": 100000,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "1",
+            "per": "round"
+          }
+        }
+      }
+    },
+    "scriptCalls": {
+      "eFMsvkvv": {
+        "_id": "eFMsvkvv",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "burnRecovery",
+    "showInCombat": true
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Kipchak",
+      "use": {
+        "rboMsEBPxmsIAF3u": {
+          "recover": 1,
+          "recoverOnly": true,
+          "note": "Burn 1 point of essence."
+        }
+      }
+    }
+  }
+}

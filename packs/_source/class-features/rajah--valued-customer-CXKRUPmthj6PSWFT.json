@@ -1,0 +1,56 @@
+{
+  "_id": "CXKRUPmthj6PSWFT",
+  "_key": "!items!CXKRUPmthj6PSWFT",
+  "name": "Valued Customer",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FXUBousSM7NHrdJF",
+  "sort": 6025000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "Xx7liPF2G3QiF3Dx": {
+        "_id": "Xx7liPF2G3QiF3Dx",
+        "name": "Call the Outsider",
+        "sort": 0,
+        "activation": {
+          "type": "minute"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>You gain the ability to attract the attention of a specific outsider (such as a mercane, a witchwyrd, or a devil) who buy and sells goods of all types. Getting the outsider's attention is done by performing a simple one minute ritual, and a response is received after 1d6 minutes. The outsider appears with a small selection of goods, always with common adventuring items (such as potions, wands and scrolls) and a 25% chance of bearing an item with a market price up to than 1,000 gp per rajah level you possess. The outsider will not appear in inherently dangerous situations, and, if attacked, vanishes immediately. When performing this ritual, you may, instead of summoning the outsider, specify any number of items for them to bring when next summoned. Uncommon items each require 1d6 hours to find, while rare or exotic items can each take anywhere from 1d6 days to 1d6 months to find, depending on how strange the item in question is. You receive a mental notification when the requested item is in stock</p>"
+    },
+    "tag": "valuedCustomer",
+    "tags": [
+      "Heraldry"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

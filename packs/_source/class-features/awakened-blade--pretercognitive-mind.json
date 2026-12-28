@@ -1,0 +1,93 @@
+{
+  "_id": "kMXciVulYHgWin1w",
+  "_key": "!items!kMXciVulYHgWin1w",
+  "name": "Pretercognitive Mind",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "uKZ4B2u7gVOYTfUl",
+  "sort": 1011000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>At 10th level, the awakened blade's reactive capabilities are so intense that his subconscious mind must manage them for him as they otherwise would never give him a moment's rest. While psionically focused, the character is considered to have the benefits of the Stance of the Inner Eye without needing to initiate the stance. He may continue to gain these benefits while he adopts any other martial stance that he knows and gain the benefits of both stances.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Awakened Blade"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "137-139",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "D5oBQFqA": {
+        "_id": "D5oBQFqA",
+        "formula": "max(1, floor(@initiator / 3)) * min(1, @dFlags.psionicFocus.focused)",
+        "target": "ac",
+        "type": "insight"
+      },
+      "JVenEuPA": {
+        "_id": "JVenEuPA",
+        "formula": "max(1, floor(@initiator / 3)) * min(1, @dFlags.psionicFocus.focused)",
+        "target": "attack",
+        "type": "insight"
+      },
+      "9NR2FDAS": {
+        "_id": "9NR2FDAS",
+        "formula": "max(1, floor(@initiator / 3)) * min(1, @dFlags.psionicFocus.focused)",
+        "target": "damage",
+        "type": "insight"
+      },
+      "rRHwFtw2": {
+        "_id": "rRHwFtw2",
+        "formula": "max(1, floor(@initiator / 3)) * min(1, @dFlags.psionicFocus.focused)",
+        "target": "cmb",
+        "type": "insight"
+      },
+      "JeD87B6s": {
+        "_id": "JeD87B6s",
+        "formula": "max(1, floor(@initiator / 3)) * min(1, @dFlags.psionicFocus.focused)",
+        "target": "allSavingThrows",
+        "type": "insight"
+      }
+    },
+    "tag": "pretercognitiveMind"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Awakened_Blade",
+      "attackOptions": {
+        "precision": {
+          "always": true,
+          "quiet": true,
+          "types": [
+            "mwak",
+            "rwak"
+          ],
+          "needs": "psionicFocus",
+          "when": "eq(@dFlags.innerEye.initiator, 0)",
+          "dice": {
+            "count": "1 + gte(@classLevel, 7)",
+            "size": "6"
+          },
+          "damageTypes": [
+            "precision"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "_id": "SwcyE2LgaiMIHiDi",
+  "_key": "!items!SwcyE2LgaiMIHiDi",
+  "name": "Utter Commitment",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "MqX9J6X0ARzAkfTU",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "fools-errand",
+    "level": 7,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Fool's Errand (Strike)</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Two Fool's Errand maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature (see text)</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>Your dedication to your training and determination to exceed has brought you past the normal limits. By committing everything to one punch, you can destroy any enemy. Make an unarmed strike attack. If it hits, it deals weapon damage as normal plus additional points of damage equal to 7 times your initiator level. Regardless of whether or not your attack hits, your attack also affects a 30-foot cone through the target (see the Cones sidebar). Use the result of the initial attack roll and compare it to the AC of each creature caught within the area to determine if an affected creature is hit. Creatures hit by the cone take half the damage of the initial attack, and neither you nor the initial target of your attack is affected by the cone. If you use this strike with an ability that turns the attack into an area of effect (such as a zealot's destruction augment), it makes only one cone, originating from the closest affected creature.</p>",
+      "summary": "Make a single attack for massive damage."
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Fool's Errand",
+        "pages": "11",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "7*@initiator.level",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "lEAVs6dh": {
+        "text": "30-ft. cone behind the target: compare the attack roll, half damage.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Utter_Commitment"
+    }
+  }
+}

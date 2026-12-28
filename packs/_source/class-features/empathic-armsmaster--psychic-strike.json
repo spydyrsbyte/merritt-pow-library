@@ -1,0 +1,70 @@
+{
+  "_id": "RvXyB17HDy0ffhTo",
+  "_key": "!items!RvXyB17HDy0ffhTo",
+  "name": "Psychic Strike",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "oyU2WgfDQXl2ACED",
+  "sort": 509000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 5th level, the empathic armsmaster gains the ability to fluidly blend psychic spellcasting into martial techniques. When he initiates a martial strike, he may cast a spell of equal level or lower as a swift action.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Empathic Armsmaster"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Adepts of the Inward Eye",
+        "pages": "5-8",
+        "publisher": "Total Party Kill Games"
+      }
+    ],
+    "actions": {
+      "H62TJzB5EC4b52XM": {
+        "_id": "H62TJzB5EC4b52XM",
+        "name": "Cast a Psychic Spell",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "unlimited"
+        },
+        "target": {
+          "value": ""
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "RGfQ0rLd": {
+        "_id": "RGfQ0rLd",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "psychicStrike"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Empathic_Armsmaster",
+      "use": {
+        "H62TJzB5EC4b52XM": {
+          "note": "The spell's level cannot be higher than the strike's level."
+        }
+      }
+    }
+  }
+}

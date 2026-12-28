@@ -1,0 +1,127 @@
+{
+  "_id": "mkhtsTejoBKODExI",
+  "_key": "!items!mkhtsTejoBKODExI",
+  "name": "Rotting Axe Style",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "eVTOhEgrbvD6VYpE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "unquiet-grave",
+    "level": 4,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Unquiet Grave (Boost)</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Prerequisites</strong> 1 Unquiet Grave maneuver</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> 1 round</p>\n<hr>\n<p>You draw upon the destructive entropy of the negative energy plane, infusing it into your strikes. When you initiate this boost, your melee attacks ignore hardness and overcome an amount of damage reduction equal to your initiator level for 1 round.</p>\n<p><strong>Grave Call:</strong> Attacks by undead creatures initiating this boost overcome damage reduction entirely for the duration of this boost.</p>",
+      "summary": "Your melee attacks ignore hardness and some damage reduction until the beginning of your next turn."
+    },
+    "sources": [
+      {
+        "title": "Lords of the Night",
+        "pages": "44",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "jWAinsFD9UqzKIA6": {
+        "_id": "jWAinsFD9UqzKIA6",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "b7UzUzrr": {
+        "name": "Rotting Axe Style, 1 round",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Rotting Axe Style",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            }
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "L9mNAA7v": {
+                  "always": true,
+                  "types": [
+                    "mwak"
+                  ],
+                  "note": "ignores hardness and [[@initiator]] points of damage reduction",
+                  "label": "Rotting Axe Style"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Rotting_Axe_Style"
+    }
+  }
+}

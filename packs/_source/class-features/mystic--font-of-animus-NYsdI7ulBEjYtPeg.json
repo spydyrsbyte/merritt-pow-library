@@ -1,0 +1,34 @@
+{
+  "_id": "NYsdI7ulBEjYtPeg",
+  "_key": "!items!NYsdI7ulBEjYtPeg",
+  "name": "Font of Animus",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 4009000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "tag": "fontOfAnimusPool",
+    "description": {
+      "value": "<p>The animus drawn in outside combat lasts for one minute.</p>"
+    },
+    "duration": {
+      "units": "minute",
+      "value": "1",
+      "end": "initiative"
+    },
+    "scriptCalls": {
+      "HAbIZAL5": {
+        "_id": "HAbIZAL5",
+        "name": "Animus fades",
+        "value": "if (state || !actor || actor.inCombat) return;\nawait game.modules.get(\"merritt-pow\").api.setAnimusPoints(actor, 0);",
+        "category": "toggle"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

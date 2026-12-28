@@ -1,0 +1,52 @@
+{
+  "_id": "n4iHaPHguAWkRouN",
+  "_key": "!items!n4iHaPHguAWkRouN",
+  "name": "Batal Crossroads",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "IRXHamNRxa3bfOGG",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "batalCrossroads",
+    "description": {
+      "value": "<p>At 1st level, the batal chooses one of the following benefits. Once this choice is made, it cannot later be changed.</p><p>Additionally each batal level, the batal gains 2 additional hit points. If she chose batal as her very first character level, she instead gains 4 additional hit points for that level.</p><p><em>This ability alters the crossroads class feature.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "picks": [
+        {
+          "id": "5mehC3ckRGckRYdU",
+          "level": 1,
+          "name": "Batal Crossroad",
+          "filters": {
+            "tag": [
+              "Batal Crossroads"
+            ],
+            "class": [
+              "Rajah"
+            ],
+            "pack": []
+          }
+        }
+      ]
+    }
+  }
+}

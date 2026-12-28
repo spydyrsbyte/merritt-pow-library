@@ -1,0 +1,79 @@
+{
+  "_id": "j2C3BvqvDm40PT0e",
+  "_key": "!items!j2C3BvqvDm40PT0e",
+  "name": "Retributive Ki",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U9qxHGiBL6aGnHAq",
+  "sort": 2010000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 20th level, the stalker's mystical <em>ki</em> power allows for him to generate a powerful burst of energy to gain retribution on those who would injure him. When the stalker is harmed by an attack, spell, or ability of an enemy, as an immediate action he may spend two <em>ki</em> points to initiate a martial strike that he has readied (with an initiation action of one standard action) in retaliation against that attack. He uses the range of the attacker's ability as the range of his strike, creating a phantom echo of himself with his <em>ki</em> (as with the phantom reach art) that rushes out and strikes his attacker if they are outside of the stalker's normal reach. Use of this ability expends his strike as normal, and the strike functions as normal otherwise.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "HX8feDgoS66B4boZ": {
+        "_id": "HX8feDgoS66B4boZ",
+        "name": "Retributive Ki",
+        "sort": 0,
+        "activation": {
+          "type": "immediate"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "eNelzBho": {
+        "_id": "eNelzBho",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "retributiveKi"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Stalker",
+      "use": {
+        "HX8feDgoS66B4boZ": {
+          "spend": {
+            "tag": "kiPool",
+            "cost": 2
+          },
+          "initiate": {
+            "types": [
+              "strike"
+            ],
+            "standard": true
+          }
+        }
+      }
+    }
+  }
+}

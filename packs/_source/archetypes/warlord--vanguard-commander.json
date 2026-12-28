@@ -1,0 +1,187 @@
+{
+  "_id": "9Xdq7RujK47qLm5f",
+  "_key": "!items!9Xdq7RujK47qLm5f",
+  "name": "Vanguard Commander",
+  "type": "merritt-qol.archetype",
+  "img": "icons/sundries/books/book-worn-brown-grey.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": {
+      "value": "<h4>Commander</h4><p>Leading the front of the assault, some warlords opt for heavier armor and the protection of a shield to lead their troops to battle. These warlords are often referred to as vanguards due to their bravery in the theater of war, marching in first and waving the flag to victory.</p><p>Weapon and Armor Proficiencies: The vanguard commander is proficient with all simple and martial weapons, all armor and shields (except tower shields).</p><p>This replaces the warlord's standard weapon and armor proficiencies.</p><p>Disciplines: The vanguard commander gains access to Iron Tortoise and loses access to Solar Wind. Perception is no longer a class skill, Bluff is now a class skill.</p><p>Improved Shield Bash: The vanguard commander gains the Improved Shield Bash feat as a bonus feat at 1st level.</p><p>This replaces the bonus feat gained at 1st level, and bonus feats resume as normal at 6th level and on.</p><p>Warlord's Gambit (Ex): The vanguard commander gains access to a new gambit, the Guardian's Gambit, and gains this as one of his two initial gambits known.</p><h4>Guardian's Gambit</h4><p>Risk: The warlord attempts a successful charging shield bash attack against an opponent.</p><p>Reward: If the shield bash attempt is successful, the warlord and all allies within 30-ft. may make a free 5-ft. step, even if they have already made one this turn.</p><p>Daring Defense (Ex): The vanguard commander rushes the enemy lines, heedless of personal danger, with bold charges and bolder personality. This headstrong determination gives rise to vanguard commanders having an almost uncanny luck at avoiding dangers. The vanguard commander may add his Charisma modifier to his Dexterity modifier to determine his Reflex save bonus. If the character is ever able to add his Charisma modifier to his Reflex save through use of another ability (for example. the paladin's divine grace) he may only add his Charisma modifier once to his Reflex save.</p><p>This replaces force of personality.</p><p>Defensive Prowess (Ex): The vanguard commander lives to inspire his troops, and by training diligently to best defend himself in the midst of heavy combat he has developed techniques for higher survivability. While in a Golden Lion or Iron Tortoise stance, the vanguard commander reduces his armor check penalty by 1, gains a +1 competence bonus to his existing shield bonus to his Armor Class, and adds a +1 competence bonus to his CMD. This improves by +1 at 12th level, and again at 19th level.</p><p>This replaces the battle prowess class feature.</p><p>Heightened Defenses (Ex): The vanguard commander is a capable warrior who can blend both defense and offense together with precision. The character gains an additional immediate action to be used for the purposes of initiating a counter on a round that he initiates a boost. He can use this additional immediate action a number of times per day equal to 1 + his Charisma modifier (minimum of 1).</p><p>This replaces the dual boost class feature.</p><p>Vanguard's Shield (Ex): The vanguard commander is lightning fast with his shield for both defense and offense. Whenever the vanguard initiates a melee strike or uses a counter to defend against an attack from an adjacent foe, he may make a shield bash attempt as free action at his full base attack bonus against that creature.</p><p>This replaces the tactical assistance class feature.</p>"
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "class": "warlord",
+    "classSource": {
+      "uuid": "Compendium.merritt-pow-library.classes.Item.9mzty1unJLLSaaAN",
+      "name": "Warlord"
+    },
+    "classSkills": [
+      "bluff"
+    ],
+    "armorProf": [
+      "hvy"
+    ],
+    "features": [
+      {
+        "id": "k4AIDqjNUhSASZB0",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.7SVvVR5rlVFF1ULW",
+          "name": "Disciplines"
+        }
+      },
+      {
+        "id": "ElphQXFoMGLlpbHr",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.3zsZA6Odx6Mto05l",
+          "name": "Improved Shield Bash"
+        }
+      },
+      {
+        "id": "ri5JOObxHiQGY0JV",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.pf1.feats.Item.qYv70Ch9RQfi1LQQ",
+          "name": "Improved Shield Bash"
+        }
+      },
+      {
+        "id": "8gEzAM8SOe6ga7Lw",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.chomMkFNXVHrorZ5",
+          "name": "Warlord's Gambit (Vanguard Commander)"
+        }
+      },
+      {
+        "id": "kNaAfZnyM9Z0bGhF",
+        "level": 1,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.r8AsMJBKTygvDn6X",
+          "name": "Bonus Feat (Warlord)",
+          "level": 1
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.74bBYBo8CezjYEvA",
+          "name": "Bonus Feat (Vanguard Commander)"
+        }
+      },
+      {
+        "id": "3na0RvgZSNc2JoiL",
+        "level": 3,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.yt0RHzscyNy0zKZR",
+          "name": "Force of Personality",
+          "level": 3
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.l2PqA64IeFVuO7Pv",
+          "name": "Daring Defense"
+        }
+      },
+      {
+        "id": "GKhuxmgaUFe2LFRi",
+        "level": 5,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.61Mam12oMVmUJvED",
+          "name": "Battle Prowess",
+          "level": 5
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.bESw5vxckfeYiIeR",
+          "name": "Defensive Prowess"
+        }
+      },
+      {
+        "id": "IRlRbhBW7DMO6fNN",
+        "level": 6,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.HfkzjW44GGWpK0Sd",
+          "name": "Dual Boost",
+          "level": 6
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.WmPUNzYeNfLZKz2B",
+          "name": "Heightened Defenses"
+        }
+      },
+      {
+        "id": "vbTXg7LG3OIhS3CP",
+        "level": 8,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.mBq0Cit9EjyWzke5",
+          "name": "Tactical Assistance",
+          "level": 8
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.50xfju7N5p1YlH3L",
+          "name": "Vanguard's Shield"
+        }
+      }
+    ],
+    "statistics": {
+      "removed": {
+        "classSkills": [],
+        "weaponProf": [],
+        "armorProf": []
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "sourcebook": "merritt-pow.path-of-war",
+      "initiator": {
+        "disciplines": {
+          "added": [
+            "iron-tortoise"
+          ],
+          "removed": [
+            "solar-wind"
+          ]
+        }
+      }
+    }
+  }
+}

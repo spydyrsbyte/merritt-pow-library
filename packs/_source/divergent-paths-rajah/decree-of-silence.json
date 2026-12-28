@@ -1,0 +1,96 @@
+{
+  "_id": "wiqrFmfAUNB8Dv6f",
+  "_key": "!items!wiqrFmfAUNB8Dv6f",
+  "name": "Decree of Silence",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "dpmL6rIAEca3V1xs",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "radiant-dawn",
+    "level": 4,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Radiant Dawn (Counter)</p>\n<p><strong>Level</strong> 4</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Close (25 ft. + 5 ft./2 levels)</p>\n<p><strong>Target</strong> One casting or manifesting creature within range</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>Your presence demands silence. Only those who you allow to speak may do so. You may initiate this counter in response to a creature within close range (25 feet + 5 feet per 2 initiator levels) manifesting a power, casting a spell, or using a spell-like or psi-like ability. Roll damage as if you’d made a successful attack with a weapon you’re wielding; you don’t deal this damage, but the target of this counter must succeed at a concentration check (DC 10 + damage that would be dealt by this attack + the level of the spell being cast or power being manifested) or lose the power, psi-like ability, spell, or spell-like ability as if it had been disrupted.</p>\n<p><strong>Essence:</strong> Each point of essence invested into this counter increases the DC of the concentration check by 1.</p>",
+      "summary": "Force a caster to make a concentration check as if they had taken damage."
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "26",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "4z4GnuBc43flGNqw": {
+        "_id": "4z4GnuBc43flGNqw",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "One casting or manifesting creature within range"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "Kr3O9953": {
+        "text": "Concentration DC [[10+@initiator.level*0]] + weapon damage + level of the spell or power.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Decree_of_Silence"
+    }
+  }
+}

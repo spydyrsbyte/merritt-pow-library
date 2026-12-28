@@ -1,0 +1,68 @@
+{
+  "_id": "PoxQ7E3F2uqlTMcT",
+  "_key": "!items!PoxQ7E3F2uqlTMcT",
+  "name": "Hit the Floor",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "SKAGDEZxVx53lWIP",
+  "sort": 6007000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Harbinger"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "5-9",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "3Xet14FZogyX9CEZ": {
+        "_id": "3Xet14FZogyX9CEZ",
+        "name": "Hit the Floor",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "actionType": "save",
+        "save": {
+          "type": "will",
+          "dc": "10 + floor(@class.unlevel / 2) + @abilities.int.mod",
+          "description": "negates"
+        }
+      }
+    },
+    "tag": "hitTheFloor",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 11th level, an edge lord solidifies his mastery of teleportation. Whenever he confirms a critical hit against a creature, that creature must succeed at a Will save (DC 10 + 1/2 the edge lord’s class level + the edge lord’s initiation modifier) or be teleported to an unoccupied space within 30 feet of the edge lord’s choosing. He need not teleport the target to a location that can support them; he can teleport them into the air, into difficult terrain, or into dangerous situations as he sees fit.</p><p><em>This ability replaces black omen.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

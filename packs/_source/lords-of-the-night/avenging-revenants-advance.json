@@ -1,0 +1,90 @@
+{
+  "_id": "5Ds2Pm2tIpcbFMu7",
+  "_key": "!items!5Ds2Pm2tIpcbFMu7",
+  "name": "Avenging Revenant's Advance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "eVTOhEgrbvD6VYpE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "unquiet-grave",
+    "level": 3,
+    "prerequisite": 1,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Unquiet Grave (Stance)</p>\n<p><strong>Level</strong> 3</p>\n<p><strong>Prerequisites</strong> 1 Unquiet Grave maneuver</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>When you assume this stance, your skin pales and your breath fogs with the chill of the grave. While you maintain this stance, you are healed by negative energy and harmed by positive energy, just as an undead creature is (you gain no other benefit or drawback of being undead). Additionally, the unstoppable vengeance of revenants drives you: your movement speeds may not be reduced to less than 1/2 their normal value while you maintain this stance.</p>\n<p><strong>Grave Call:</strong> An undead creature maintaining this stance is healed by cold damage in the same manner that it is healed by negative energy damage instead of the normal effects of this stance. Its movement speeds still cannot be reduced to less than ½ their normal value while it maintains this stance.</p>",
+      "summary": "You are healed by negative energy and harmed by positive energy, and your movement speeds may not be reduced below 1/2 their normal values."
+    },
+    "sources": [
+      {
+        "title": "Lords of the Night",
+        "pages": "43",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "V9PIxWM2ydv5404s": {
+        "_id": "V9PIxWM2ydv5404s",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Avenging_Revenant's_Advance"
+    }
+  }
+}

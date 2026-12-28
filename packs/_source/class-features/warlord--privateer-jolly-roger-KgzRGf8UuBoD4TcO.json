@@ -1,0 +1,66 @@
+{
+  "_id": "KgzRGf8UuBoD4TcO",
+  "_key": "!items!KgzRGf8UuBoD4TcO",
+  "name": "Jolly Roger",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "vHWKBSjla4qeG7Jq",
+  "sort": 6004000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "contextNotes": {
+      "PjWaygKHHHXr834x": {
+        "target": "skill.intimidate",
+        "text": "+[[2 + max(0, floor((@class.unlevel - 5) / 5))]] morale while the flag is in view"
+      },
+      "lOCWpcb65Ajd6n0E": {
+        "target": "skill.profession",
+        "text": "+[[2 + max(0, floor((@class.unlevel - 5) / 5))]] morale on Profession (Sailor) while the flag is in view"
+      },
+      "6puDTOFZHTq9plz6": {
+        "target": "skill.swim",
+        "text": "+[[2 + max(0, floor((@class.unlevel - 5) / 5))]] morale while the flag is in view"
+      },
+      "L7TrYyXzFMgD3Cjp": {
+        "target": "allSavingThrows",
+        "text": "+[[2 + max(0, floor((@class.unlevel - 5) / 5))]] morale against fear while the flag is in view"
+      },
+      "S5seV8ufkEcV9vZp": {
+        "target": "attack",
+        "text": "+[[1 + max(0, floor((@class.unlevel - 5) / 5))]] morale while the flag is in view"
+      }
+    },
+    "tag": "jollyRoger",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 5th level, a privateer gains a specialized flag which represents his ship and his crew. As long as the privateer and his crew are on a ship displaying his flag or otherwise able to see the flag (regardless of whether the flag is on the ship or not), they gain a +2 morale bonus on Intimidate, Profession (sailor), and Swim checks, a +2 morale bonus on saving throws against fear effects, and a +1 morale bonus on attack rolls. At 10th level and every five levels thereafter, these bonuses increase by +1.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

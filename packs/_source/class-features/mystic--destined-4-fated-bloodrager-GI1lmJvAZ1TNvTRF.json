@@ -1,0 +1,66 @@
+{
+  "_id": "GI1lmJvAZ1TNvTRF",
+  "_key": "!items!GI1lmJvAZ1TNvTRF",
+  "name": "Fated Bloodrager",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5091000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "description": {
+      "value": "<p>At 4th level, you gain a +1 luck bonus to AC and on saving throws.</p>\n<p>At 8th level and every 4 levels thereafter, this bonus increases by 1 (to a maximum of +5 at 20th level).</p>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "disabled": true,
+    "changes": {
+      "BGOFJqqr": {
+        "_id": "BGOFJqqr",
+        "formula": "floor(@class.unlevel / 4)",
+        "target": "ac",
+        "type": "luck"
+      },
+      "3lMNl98P": {
+        "_id": "3lMNl98P",
+        "formula": "floor(@class.unlevel / 4)",
+        "target": "allSavingThrows",
+        "type": "luck"
+      }
+    },
+    "tags": [
+      "4th-level bloodline power"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "whileAnimus": 3
+    },
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [],
+        "any": [
+          "Compendium.merritt-pow-library.class-features.Item.RBruZa7DS0NEUnbG"
+        ],
+        "not": []
+      }
+    }
+  }
+}

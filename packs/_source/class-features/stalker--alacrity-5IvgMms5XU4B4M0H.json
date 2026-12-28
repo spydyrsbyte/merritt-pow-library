@@ -1,0 +1,98 @@
+{
+  "_id": "5IvgMms5XU4B4M0H",
+  "_key": "!items!5IvgMms5XU4B4M0H",
+  "name": "Alacrity",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "F74dANMyfMAOHfjW",
+  "sort": 6010000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "jFYXY2yv": {
+        "_id": "jFYXY2yv",
+        "formula": "10 * lte(@armor.type, 1) * eq(@shield.type, 0) * eq(@attributes.encumbrance.level, 0)",
+        "target": "landSpeed",
+        "type": "enh"
+      },
+      "fgocPzCz": {
+        "_id": "fgocPzCz",
+        "formula": "max(0, @abilities.wis.mod) * lte(@armor.type, 1) * eq(@shield.type, 0) * eq(@attributes.encumbrance.level, 0)",
+        "target": "skill.acrobatics",
+        "type": "untyped"
+      }
+    },
+    "actions": {
+      "LQQvRBpvmg0DvLem": {
+        "_id": "LQQvRBpvmg0DvLem",
+        "name": "Speed Burst",
+        "sort": 0,
+        "activation": {
+          "type": "swift"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute"
+        }
+      }
+    },
+    "scriptCalls": {
+      "yVCM8oBd": {
+        "_id": "yVCM8oBd",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>A stalker's land speed is faster than the norm for his race, gaining a +10-ft. enhancement bonus to his base speed and he may add his stalker initiation modifier to Acrobatics checks, due to his nimble and finely honed body. The stalker enjoys this benefit only when he is wearing no armor or light armor, not using a shield, and not carrying a medium or heavy load. As a swift action, the character may spend a point of <em>ki</em> to pour extra speed to his step to increase this bonus from 10-ft. to an additional 30-ft. for one minute, but he is fatigued afterward for 1d4 minutes as he catches his breath.</p>"
+    },
+    "tag": "alacrity",
+    "tags": [
+      "Stalker Art"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "LQQvRBpvmg0DvLem": {
+          "spend": {
+            "tag": "kiPool",
+            "cost": 1
+          },
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.28oNG5LDiVwMUiOZ"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

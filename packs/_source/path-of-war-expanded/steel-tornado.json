@@ -1,0 +1,97 @@
+{
+  "_id": "RCEWHrUDEDoLEo0m",
+  "_key": "!items!RCEWHrUDEDoLEo0m",
+  "name": "Steel Tornado",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "HYkyFgZDaSH4qPdy",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "tempest-gale",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Tempest Gale (Strike)</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Tempest Gale maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Ranged attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>Your masterful shot spins your enemy around with incredible force, causing them to lose their grip and their balance. Make a ranged attack. If it hits, it deals weapon damage as normal plus an additional 10d6 points of damage, and you can make a trip attempt against the target as a free action. In addition, you can make a disarm attempt against the creature for each item it is holding or wielding. These combat maneuver attempts use a Sleight of Hand check in place of your combat maneuver check, and do not provoke attacks of opportunity.</p>",
+      "summary": "Your ranged attack deals +10d6 damage and allows you to make a ranged trip attempt using Sleight of Hand in place of your CMB. In addition, you can make a ranged disarm attempt against them for each item they are holding."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "170",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "ranged",
+      "attackBonus": "",
+      "damage": "10d6",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "vQTh3h3K": {
+        "name": "Prone",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Prone (Steel Tornado)",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "conditions": [
+              "prone"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    },
+    "notes": {
+      "JcH3Gn1Z": {
+        "text": "Free trip and one disarm per held item: @Skill[soh] against the CMD.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Steel_Tornado"
+    }
+  }
+}

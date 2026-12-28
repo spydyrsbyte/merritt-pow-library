@@ -1,0 +1,44 @@
+{
+  "_id": "Vos7FCbwkTABEsGB",
+  "_key": "!items!Vos7FCbwkTABEsGB",
+  "name": "Poison Knowledge",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Bomn9sVYLyAfMMtV",
+  "sort": 4013000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "tag": "poisonKnowledge",
+    "tags": [
+      "Medic's Expertise"
+    ],
+    "description": {
+      "value": "<p>The medic never risks poisoning herself when applying or crafting poisons. In addition, she may delay the effects of one poison affecting the target of her triage ability for 1 hour as the spell <em>delay poison</em>.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Medic",
+        "pages": "5-6",
+        "publisher": "Dreamscarred Press"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "expertise": "poisonKnowledge",
+      "triageOption": {
+        "scope": "target",
+        "note": "one poison is delayed for 1 hour (@UUID[Compendium.pf1.spells.Item.l7e01shgg8c44zfg]{Delay Poison})."
+      }
+    }
+  }
+}

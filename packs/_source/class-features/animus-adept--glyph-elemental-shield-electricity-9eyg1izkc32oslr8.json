@@ -1,0 +1,34 @@
+{
+  "_id": "9eyg1izkc32oslr8",
+  "_key": "!items!9eyg1izkc32oslr8",
+  "name": "Glyph: Elemental Shield (Electricity)",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "7DcpxXI1BsH1NCwk",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "eres": [
+      {
+        "formula": "@item.level",
+        "types": [
+          "electric"
+        ]
+      }
+    ],
+    "tag": "glyphElementalShieldElectricity",
+    "description": {
+      "value": "<p>Energy resistance equal to the animus adept's initiator level.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

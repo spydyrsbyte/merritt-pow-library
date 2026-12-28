@@ -1,0 +1,50 @@
+{
+  "_id": "5Mprj0ucjbyqJKal",
+  "_key": "!items!5Mprj0ucjbyqJKal",
+  "name": "Maneuvers (Mage Hunter)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "sIksUoPKsmq6r5br",
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>At every even level, a mage hunter gains new maneuvers known from the Scarlet Throne, Shattered Mirror, Steel Serpent, Solar Wind, and Veiled Moon disciplines. He must meet a maneuver’s prerequisites to learn it. He adds his full mage hunter levels to his initiator level to determine his total initiator level and his highest-level maneuvers known.</p>\n<p>At levels 3rd, 6th and 9th levels, he gains an additional maneuver readied per day.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Mage Hunter"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "146-149",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Mage_Hunter",
+      "disciplines": {
+        "list": [
+          "scarlet-throne",
+          "shattered-mirror",
+          "steel-serpent",
+          "solar-wind",
+          "veiled-moon"
+        ]
+      }
+    }
+  }
+}

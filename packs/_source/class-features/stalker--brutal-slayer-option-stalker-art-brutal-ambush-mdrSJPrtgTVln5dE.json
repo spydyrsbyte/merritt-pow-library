@@ -1,0 +1,49 @@
+{
+  "_id": "mdrSJPrtgTVln5dE",
+  "_key": "!items!mdrSJPrtgTVln5dE",
+  "name": "Brutal Ambush",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "leAKKl0854ktMsQu",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "brutalAmbush",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>Whenever the brutal slayer attacks a flat-footed opponent, he increases his Strength while making that attack as if he had activated his brutal strikes ability. This benefit ends after his attack resolves.</p>"
+    },
+    "tags": [
+      "Stalker Art"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.archetypes.Item.uHxWkAfjFvoijm52"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

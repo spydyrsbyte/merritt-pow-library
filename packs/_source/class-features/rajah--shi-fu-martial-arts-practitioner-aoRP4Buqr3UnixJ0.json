@@ -1,0 +1,33 @@
+{
+  "_id": "aoRP4Buqr3UnixJ0",
+  "_key": "!items!aoRP4Buqr3UnixJ0",
+  "name": "Martial Arts Practitioner",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "IM0bC0f0wr19RIwJ",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "martialArtsPractitioner",
+    "description": {
+      "value": "<p>Whenever one of the Shi Fu's class features refers to their initiation modifier, the Shi Fu uses their Wisdom modifier instead.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

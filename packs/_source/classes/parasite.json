@@ -1,0 +1,319 @@
+{
+  "_id": "qPsaGIlQnzvmqgQm",
+  "_key": "!items!qPsaGIlQnzvmqgQm",
+  "name": "Parasite",
+  "type": "class",
+  "img": "icons/skills/melee/weapons-crossed-swords-black-gray.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "base",
+    "tag": "parasite",
+    "hd": 8,
+    "bab": "med",
+    "skillsPerLevel": 6,
+    "savingThrows": {
+      "fort": {
+        "value": "high"
+      },
+      "ref": {
+        "value": "high"
+      },
+      "will": {
+        "value": "low"
+      }
+    },
+    "classSkills": [
+      "acrobatics",
+      "bluff",
+      "craft",
+      "disguise",
+      "fly",
+      "heal",
+      "intimidate",
+      "knowledge.arcana",
+      "knowledge.dungeoneering",
+      "knowledge.engineering",
+      "knowledge.geography",
+      "knowledge.history",
+      "knowledge.local",
+      "knowledge.nature",
+      "knowledge.nobility",
+      "knowledge.planes",
+      "knowledge.religion",
+      "perception",
+      "profession",
+      "senseMotive",
+      "spellcraft",
+      "stealth",
+      "survival",
+      "useMagicDevice"
+    ],
+    "wealth": "4d6 * 10",
+    "description": {
+      "value": "<p>Warfare constantly evolves, and so too must those who practice it. The most dangerous soldiers are often the ones who indulge in the constant escalation of battle, altering themselves in body and mind to accommodate the shifting tides of misery so that they may champion it. Thriving off the misery of others, these beings known as parasites immerse themselves in carnage and disarray in order to emerge from the crucible like steel from the forge.</p>\n<p><strong>Adventures: </strong>The life of an adventurer is violent by nature, and many Parasites aim to take advantage of this by seeking out and understanding powerful opponents. Every parasite's fighting style is distinct, and as beings of conflict each parasite feels that their approach to combat is an integral part of their personality. For that reason, parasites are likely to define themselves by their accomplishments.</p>\n<p><strong>Characteristics: </strong>Parasites tend to be curious and observant, seeking out new opportunities to grow in strength. Their pursuit of superiority may tend to make them rather self-centered and condescending. Nonetheless, parasites usually have a great respect for excellence, if just because they seek to emulate it.</p>\n<p><strong>Alignment: </strong>Any. The avaricious and destructive nature of their abilities leads to many Parasites becoming evil, but a mastery over bloodshed does not necessarily require indulgence in it. Many good and neutral parasites exist who wish to understand suffering in a more academic light, seek to transform their physical states, or who desire to take the work of violence upon themselves as a way to spare others its burden.</p>\n<p><strong>Religion: </strong>Parasites tend to worship gods of battle, change, growth, and death, as all of these forces play into their central philosophy of achieving enlightenment through a mastery of violence.</p>\n<p><strong>Background: </strong>Parasites draw much of their inspiration from suffering, and are all in some way familiar with the more violent aspects of the multiverse.</p>\n<p>Perhaps they have witnessed powerful violence against others or have been the target of extreme violence themselves. Another commonality among parasites is a desire to grow stronger, indicating that most of them have felt weak or ineffectual at some point and wish to remedy this.</p>\n<p><strong>Species: </strong>Parasites come from all types of creatures, peoples, and credos; but tend to emerge more frequently among ambitious or violent cultures. Human and Half-orc parasites are the most common, as they are often the most acclimated to violence and opportunism. Goblins, kobolds, and tieflings also frequently become parasites, learning to harness the conflict that is often drawn to them.</p>\n<p><strong>Other Classes: </strong>Parasites get along well with others who appreciate the catharsis of conflict, especially barbarians. Bards and wizards often get along well with Parasites, bards because of the fascinating pathos behind the parasite's abilities and wizards due to a shared desire for self-improvement. Paladins and warders tend to chafe more with parasites, viewing their fascination with violence as antithetical to the causes of stopping harm.</p>\n<p>A Parasite is a potent offensive presence in combat, ruthlessly assaulting their opponents while inhibiting their means of fighting back. Depending on their mutations and maneuvers, parasites may also prove useful in defense, support, reconnaissance, and battlefield control.</p>\n<p><strong>Starting Age: </strong>Intuitive</p>\n<p><strong>Abilities: </strong>Charisma is the ability that powers many of the parasite's class features, as a strong sense of self is required to wholly embrace the recesses of conflict and emerge more powerful. Strength or Dexterity is of course required to ensure the parasite's fighting ability, and constitution is important to the parasite's survival.</p>\n<p><strong>Starting Wealth: </strong>4d6 × 10 gp (average 140 gp.) In addition, each character begins play with an outfit worth 10 gp or less.</p>\n<p><strong>Hit Die:</strong> d8</p>\n<p><strong>Class Skills: </strong>The Parasite's class skills are Acrobatics (Dex), Autohypnosis (Wis), Bluff (Cha), Craft (Int), Disguise (Cha), Fly (Dex), Heal (Wis), Intimidate (Cha), Knowledge (all) (Int), Perception (Wis), Profession (Wis), Sense Motive (Wis), Spellcraft (Int), Stealth (Dex), Survival (Wis), and Use Magical Device (Cha).</p>\n<p><strong>Skill Ranks per Level:</strong> 6 + Int modifier.</p>\n<p>The following are the class features of the parasite.</p><h3>Weapon and Armor Proficiency</h3><p>A parasite is proficient with all simple and martial weapons, with light armor, and with shields (except tower shields).</p>"
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "links": {
+      "supplements": [
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.3fha1lD070EgOUFe"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.OORVttue9vI4fs8Z"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.3HmSvF1rjpbJTPHG"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.wylHu9PVhaj0PEYH"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.ZQ10nFJ9rJIcuSft"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.17p4pgYzqzAyAnnN"
+        },
+        {
+          "level": 2,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.WUpCJEj9vT0en7M2"
+        },
+        {
+          "level": 3,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.k7wVwVOcE1NPyKSx"
+        },
+        {
+          "level": 11,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.l3w3gyg4vgI0uZtC"
+        },
+        {
+          "level": 16,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.Kz42YsWLEAUAXaal"
+        },
+        {
+          "level": 20,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.vQI9HWcCMvkaJiCb"
+        },
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.udWiwBO2vMGTLAln",
+          "level": 4
+        },
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.NztauQLAphRLeh3w",
+          "level": 5
+        }
+      ]
+    },
+    "weaponProf": [
+      "simple",
+      "martial"
+    ],
+    "armorProf": [
+      "lgt",
+      "shl"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Parasite",
+      "sourcebook": "merritt-pow.codex-of-blood-parasites-paragons",
+      "initiator": {
+        "level": {
+          "delta": {
+            "1": {
+              "maneuvers": {
+                "known": 7,
+                "readied": 5,
+                "stances": 1,
+                "granted": {
+                  "initial": 2,
+                  "total": 2
+                }
+              }
+            },
+            "2": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 1
+              }
+            },
+            "3": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 0,
+                "granted": {
+                  "initial": 0,
+                  "total": 1
+                }
+              }
+            },
+            "4": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "5": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 1
+              }
+            },
+            "6": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 0,
+                "granted": {
+                  "initial": 0,
+                  "total": 1
+                }
+              }
+            },
+            "7": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "8": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "9": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 1,
+                "granted": {
+                  "initial": 0,
+                  "total": 1
+                }
+              }
+            },
+            "10": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "11": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 1
+              }
+            },
+            "12": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 0,
+                "granted": {
+                  "initial": 0,
+                  "total": 1
+                }
+              }
+            },
+            "13": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "14": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "15": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 1,
+                "granted": {
+                  "initial": 0,
+                  "total": 1
+                }
+              }
+            },
+            "16": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "17": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "18": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 1,
+                "granted": {
+                  "initial": 0,
+                  "total": 1
+                }
+              }
+            },
+            "19": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "20": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 0,
+                "granted": {
+                  "initial": 0,
+                  "total": 1
+                }
+              }
+            }
+          }
+        },
+        "modifier": "cha",
+        "access": "granted",
+        "animus": "mystic"
+      }
+    }
+  }
+}

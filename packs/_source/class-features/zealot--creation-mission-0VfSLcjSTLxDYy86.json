@@ -1,0 +1,56 @@
+{
+  "_id": "0VfSLcjSTLxDYy86",
+  "_key": "!items!0VfSLcjSTLxDYy86",
+  "name": "Creation Mission",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "nstySrj5J6Qd9QHH",
+  "sort": 6036000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "creationMission",
+    "description": {
+      "value": "<p>The zealot's mission. It gives Eternal Rebirth at 4th level and Impossible Epiphany at 8th level.</p>"
+    },
+    "tags": [
+      "Mission",
+      "Mission (Zealot)"
+    ],
+    "links": {
+      "supplements": [
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.aAqQxz3UFZJ0BIt9",
+          "level": 4,
+          "name": "Eternal Rebirth"
+        },
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.6JG0nGBOoT6ufQnJ",
+          "level": 8,
+          "name": "Impossible Epiphany"
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

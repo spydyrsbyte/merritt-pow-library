@@ -1,0 +1,44 @@
+{
+  "_id": "S2WDrigO4R3s8Te3",
+  "_key": "!items!S2WDrigO4R3s8Te3",
+  "name": "Gladiator's Presence",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "U0EWqhojOpVLboqG",
+  "sort": 6054000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "perm"
+    },
+    "changes": {
+      "9OpQNtWk": {
+        "_id": "9OpQNtWk",
+        "formula": "@item.level",
+        "target": "cmb",
+        "type": "morale"
+      },
+      "ge6nLfy8": {
+        "_id": "ge6nLfy8",
+        "formula": "@item.level",
+        "target": "cmd",
+        "type": "morale"
+      }
+    },
+    "contextNotes": {
+      "jK5yL8dI6Ii4p0q4": {
+        "target": "cmb",
+        "text": "Combat maneuvers do not provoke attacks of opportunity."
+      }
+    },
+    "tag": "gladiatorsPresenceAllyBuff",
+    "description": {
+      "value": "<p>Given by a warlord within 30 feet.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

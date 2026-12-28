@@ -1,0 +1,34 @@
+{
+  "_id": "5c80we4TvjPRmoRt",
+  "_key": "!items!5c80we4TvjPRmoRt",
+  "name": "Royal Mandate (Armor Class)",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Zyiy3QcxumEX7dNr",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "turnStart"
+    },
+    "changes": {
+      "HxQZOOpC": {
+        "_id": "HxQZOOpC",
+        "formula": "@item.dFlags.bonus",
+        "target": "ac",
+        "type": "morale"
+      }
+    },
+    "tag": "royalMandateArmorClassBuff",
+    "description": {
+      "value": "<p>Bolstered by a rajah's command: morale bonus to Armor Class.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

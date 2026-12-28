@@ -1,0 +1,138 @@
+{
+  "_id": "h8dCyHNcRDUAh1b1",
+  "_key": "!items!h8dCyHNcRDUAh1b1",
+  "name": "Energy Shield",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "FqozexpMaXYlMZUD",
+  "sort": 6020000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Bladecaster"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "141-144",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "I3LCZpd0UD2Xxs1o": {
+        "_id": "I3LCZpd0UD2Xxs1o",
+        "name": "Energy Shield",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "duration": {
+          "value": "1 + gte(@class.unlevel, 5) + gte(@class.unlevel, 9)",
+          "units": "round"
+        }
+      }
+    },
+    "scriptCalls": {
+      "4IItVGMG": {
+        "_id": "4IItVGMG",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "abilityType": "su",
+    "description": {
+      "value": "<p>The bladecaster gains resistance to acid, cold, electricity, fire, or sonic equal to 5 × the spell's level.</p>"
+    },
+    "tag": "energyShield"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "I3LCZpd0UD2Xxs1o": {
+          "slot": {
+            "kinds": [
+              "arcane"
+            ]
+          },
+          "needs": {
+            "tag": "arcaneSteelStance",
+            "name": "Stance of Arcane Steel"
+          },
+          "choose": [
+            {
+              "name": "Acid",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.mSiLJJpfiYuXLEn1",
+                  "level": "@slot",
+                  "duration": "1 + gte(@classLevel, 5) + gte(@classLevel, 9)"
+                }
+              ]
+            },
+            {
+              "name": "Cold",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.FGTTAfxK8r1pYM9F",
+                  "level": "@slot",
+                  "duration": "1 + gte(@classLevel, 5) + gte(@classLevel, 9)"
+                }
+              ]
+            },
+            {
+              "name": "Electricity",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.3PyvcqsBkt5UeXhA",
+                  "level": "@slot",
+                  "duration": "1 + gte(@classLevel, 5) + gte(@classLevel, 9)"
+                }
+              ]
+            },
+            {
+              "name": "Fire",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.Rtz669IxS5DywIYi",
+                  "level": "@slot",
+                  "duration": "1 + gte(@classLevel, 5) + gte(@classLevel, 9)"
+                }
+              ]
+            },
+            {
+              "name": "Sonic",
+              "buffs": [
+                {
+                  "uuid": "Compendium.merritt-pow-library.class-features.Item.E4YD9Qx12CMjikgF",
+                  "level": "@slot",
+                  "duration": "1 + gte(@classLevel, 5) + gte(@classLevel, 9)"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

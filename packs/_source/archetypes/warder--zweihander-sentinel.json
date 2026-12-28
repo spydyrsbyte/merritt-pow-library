@@ -1,0 +1,138 @@
+{
+  "_id": "sPhXDVeabv5tXvOj",
+  "_key": "!items!sPhXDVeabv5tXvOj",
+  "name": "Zweihander Sentinel",
+  "type": "merritt-qol.archetype",
+  "img": "icons/sundries/books/book-worn-brown-grey.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": {
+      "value": "<p>Some warders recognize a powerful offense is the best defense he can bring. Instead, they eschew shields and focus on utilizing a single two-handed weapon for both offense and defense.</p><p>Weapon and Armor Proficiencies: The zweihander sentinel loses proficiency with shields and tower shields.</p><p>Zweihander Training: At 1st level, when wielding a two-handed weapon or a one-handed weapon in both hands, the warder gains a shield bonus to his armor class equal to his aegis class feature bonus.</p><p>Zweihander Expertise (Ex): A zweihander sentinel loses access to the Broken Blade discipline and adds Scarlet Throne to her list of available disciplines. She gains Sense Motive as a class skill.</p><p>This ability does not cause zweihander sentinel archetype to be incompatible with other archetypes that alter the maneuvers class feature or her available disciplines, so long as she can still give up Broken Blade.</p><p>Armament Shield (Ex): When wielding a one-handed weapon in two hands or a two-handed weapon, the weapon is treated as a light shield for the purposes of performing a shield bash attack on an opponent. The warder smashes with the butt of a spear-haft, the pommel of a greatsword, or the broadside of her axe. All are essentially the same and are treated as light shields for the purposes of shield bash attacks or martial maneuvers to be used with a weapon of this type (such as Iron Tortoise maneuvers that require a shield to function).</p><p>The zweihander sentinel may always use her armament shield as an off-hand weapon, even if she has already attacked with her weapon in both hands.</p><p>Defensive Reach (Ex): At 6th level, the warder has supreme control over his environment and the use of his weapon to defend himself and his allies. When wielding a non-reach two-handed weapon, the warder increases his reach by five feet for use with attacks of opportunity and counters. When wielding a two-handed reach weapon the warder threatens adjacent enemies and may attack them as though he was not wielding a reach weapon.</p><p>This ability replaces the aegis class feature's range increase at 6th level.</p><p>Punishing Defenses (Ex): At 12th level, the warder has gained a great deal of skill in using offense as his best defense. When making an attack of opportunity or when making an attack against a foe as part of a counter, he inflicts an additional 2d6 points of damage. This damage is not multiplied if the character scores a successful critical hit.</p><p>This ability replaces the aegis class feature's range increase at 12th level.</p>"
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "class": "warder",
+    "classSource": {
+      "uuid": "Compendium.merritt-pow-library.classes.Item.TxBFkq6F2wtdtYH7",
+      "name": "Warder"
+    },
+    "classSkills": [
+      "senseMotive"
+    ],
+    "features": [
+      {
+        "id": "8hGEMbDp9uMJqmRy",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.mZYuo7UJ8ePichF8",
+          "name": "Zweihander Training"
+        }
+      },
+      {
+        "id": "ndpcB73vnWSobJLO",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.sDQ6LTB2WDliHQRy",
+          "name": "Zweihander Expertise"
+        }
+      },
+      {
+        "id": "8KdMhyDPSxgkJx7h",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.NOG4YVqwMtCPyT3q",
+          "name": "Armament Shield"
+        }
+      },
+      {
+        "id": "sc8H5NpD1AB4Pikp",
+        "level": 1,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.pMvt0sIkEBinhwVq",
+          "name": "Aegis",
+          "level": 1
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.Pk3iJAEx6E5oTiUE",
+          "name": "Aegis (Zweihander Sentinel)"
+        }
+      },
+      {
+        "id": "Fg6eAPZB4rSud7TE",
+        "level": 6,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.n7oAAqhIDGRoulqe",
+          "name": "Defensive Reach"
+        }
+      },
+      {
+        "id": "eMPSbT4eUZPGUsKN",
+        "level": 12,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.2CpCHEUn2wmN9zQV",
+          "name": "Punishing Defenses"
+        }
+      }
+    ],
+    "statistics": {
+      "removed": {
+        "classSkills": [],
+        "weaponProf": [],
+        "armorProf": [
+          "shl",
+          "twr"
+        ]
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "sourcebook": "merritt-pow.path-of-war",
+      "initiator": {
+        "disciplines": {
+          "added": [
+            "scarlet-throne"
+          ],
+          "removed": [
+            "broken-blade"
+          ]
+        }
+      }
+    }
+  }
+}

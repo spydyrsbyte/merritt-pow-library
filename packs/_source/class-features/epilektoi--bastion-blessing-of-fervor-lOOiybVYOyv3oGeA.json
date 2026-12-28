@@ -1,0 +1,59 @@
+{
+  "_id": "lOOiybVYOyv3oGeA",
+  "_key": "!items!lOOiybVYOyv3oGeA",
+  "name": "Blessing of Fervor",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "I2ttZGIrZyECDNp7",
+  "sort": 6008000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "actions": {
+      "ClBTpaOMwbidnI2m": {
+        "_id": "ClBTpaOMwbidnI2m",
+        "name": "Blessing of Fervor",
+        "sort": 0,
+        "activation": {
+          "type": "immediate"
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "cost": "0",
+          "self": {
+            "value": 1,
+            "maxFormula": "1",
+            "per": "round"
+          }
+        }
+      }
+    },
+    "tag": "blessingOfFervor",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>Starting at 3rd level, when a bastion uses their surge of devotion ability they gain an additional effect based on their emotional attunement for a number of rounds equal to the surge intensity of their surge of devotion. If a bastion is overcome by psychic enervation following this surge of devotion, they do not gain the effects of blessing of fervor. The effects are based on the bastion's emotional attunement as listed below:</p><ul><li>Anger: At 3rd level, the bastion gains a morale bonus equal to their surge intensity on attack rolls, intimidate checks, and Fortitude saving throws.</li><li>At 8th level, whenever the bastion reduces a target to 0 hp, they may make an Intimidate check to demoralize a target within 30 ft. that can see and hear them.</li><li>At 13th level, the bastion gains the skill unlocks for the Intimidate skill, treating their class level as their ranks in that skill.</li><li>At 19th level, the bastion ignores any fear immunity his enemy possesses.</li><li>Compassion: At 3rd level, the bastion gains a morale bonus to CMB checks, CMD, and Will saves equal to their surge intensity.</li><li>At 8th level, the bastion may choose to inflict nonlethal damage with any of their abilities that inflict hit point damage. Once per round when the bastion would benefit from an ability that would recover hit points, they may choose to grant up to twice their surge intensity of that healing to an ally within their reach.</li><li>At 13th level, once per blessing of fervor the bastion may redirect an attack made against an ally within their reach to themselves as an immediate action. They then apply the attack roll and effects as if they were the original target.</li><li>At 19th level, once per round when the bastion would benefit from an ability that would recover their hit points, they may choose to grant up to four times their surge intensity of that healing to any number of allies within 30ft, divided up as they wish.</li><li>Fear: At 3rd level, the bastion gains a bonus to their base movement speed equal to 10ft x their surge intensity, and adds their surge intensity as a dodge bonus to their Armor Class and as a morale bonus to Reflex saves.</li><li>At 8th level, the bastion ignores all difficult terrain when moving and reduces any fall damage by the number of feet added to his base speed from this surge.</li><li>At 13th level, once per blessing of fervor the bastion may move up to the bonus speed granted by this ability as a Swift action.</li><li>At 19th level, the bastion gains a 10% x their surge intensity in miss chance vs attacks made against them that does not stack with any other form of miss chance or concealment.</li><li>Greed: At 3rd level, once per round the bastion may ignore a target's concealment when targeting them with an effect if it is anything less than total concealment.</li><li>At 8th level, once per round when the bastion successfully initiates a martial strike that inflicts damage on a target creature they gain a number of temporary hit points equal to twice the level of the strike used. These temporary hit points last until used or until the blessing of fervor effect ends and do not stack.</li><li>At 13th level, the bastion's greedy emotions radiate around him in a 30-ft. aura; abilities used that cause a target to regain hit points also restores a number of hit points to the bastion equal to ½ the bastion's class level or the amount of hit points restored by the original restoration ability, whichever is lowest.</li><li>At 19th level, the bastion gains immunity to bleed damage and once per blessing of fervor if they are reduced to 0 or fewer hit points, they automatically stabilize at 0 hit points and their hit points cannot be reduced below 0 for the rest of the round. If the blessing of fervor effect ends before they regain enough hit points to put them to 1 hit point or higher, they resume taking damage as normal and may die from hit point loss as normal.</li><li>Hatred: At 3rd level, the bastion may ignore a portion of either their foe's damage reduction (if any) or an object's hardness equal to their surge intensity.</li><li>At 8th level, each round the bastion may make an additional attack on a full attack action at their full base attack bonus by taking an amount of damage equal to twice their surge intensity. This damage cannot be prevented or delayed and ignores any damage reduction. All attacks made by the bastion that round suffer a -2 penalty to hit.</li><li>At 13th level, the bastion may ignore a portion of either their foe's damage reduction (if any) or an object's hardness equal to twice their surge intensity.</li><li>At 19th level, once per blessing of fervor the bastion can initiate a martial strike as an attack of opportunity, treating the strike as a counter. This does not prevent them from initiating a counter as normal using an immediate action. After initiating the strike the bastion takes damage equal to their initiator level + their surge intensity that cannot be prevented or delayed and ignores DR. All attacks made by the bastion that round suffer a -4 penalty to hit.</li><li>Hope: At 3rd level, the bastion gains immunity to fear effects (magical or otherwise).</li><li>At 8th level, the bastion gains immunity to poisons and diseases (magical or otherwise). If the bastion were previously infected by a poison or disease, these effects would continue as normal; this only prevents the bastion from being affected by new poisons or diseases.</li><li>At 13th level, the bastion gains a fly speed equal to 10ft x their surge intensity with good maneuverability, cannot be tripped, and a morale bonus equal to twice their surge intensity on checks and saves against effects that would limit their movement</li><li>At 19th level, the bastion gains immunity to pain effects and a bonus equal to twice their surge intensity on saves vs. mind-affecting spells and abilities.</li><li>Joy: At 3rd level, the bastion's joyful state grants an increase to their natural armor bonus to AC equal to their surge intensity.</li><li>At 8th level, the bastion reduces damage taken from magical, psionic, or supernatural effects by an amount equal to their surge intensity.</li><li>At 13th level, the bastion increases their energy resistance to all energy types by twice their surge intensity.</li><li>At 19th level, the bastion gains spell resistance equal to 5 + their class level against hostile effects.</li><li>Tranquility: At 3rd level, the bastion gains a morale bonus to saving throws and skill checks equal to their surge intensity, and fast healing equal to twice their surge intensity.</li><li>At 8th level, the morale bonuses to saves are doubled against emotion or pain effects.</li><li>At 13th level, once per blessing of fervor the bastion may redirect an attack made against them towards another valid target within their reach (including the attacker themselves) as an immediate action. This attack resolves using the same attack roll result but with any bonuses the bastion could add to their own attacks. The new target takes damage from the effect as normal, plus any additional passive effects or bonuses the bastion might add to their melee attacks.</li><li>At 19th level, the bastion treats the fast healing granted as regeneration that is overcome by energy damage matching their current active energy type.</li></ul><p><em>This replaces the Will of the Gods class feature.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

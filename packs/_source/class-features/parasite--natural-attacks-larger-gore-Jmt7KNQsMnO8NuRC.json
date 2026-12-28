@@ -1,0 +1,54 @@
+{
+  "_id": "Jmt7KNQsMnO8NuRC",
+  "_key": "!items!Jmt7KNQsMnO8NuRC",
+  "name": "Natural Attacks (Larger Gore)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "X96OD09ELoWLiaVp",
+  "sort": 6127000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Parasite"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Codex of Blood: Parasites & Paragons",
+        "pages": "4-12",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "tag": "largerGore",
+    "abilityType": "ex",
+    "flags": {
+      "dictionary": {
+        "step": 1
+      }
+    },
+    "description": {
+      "value": "<p>The parasite chooses one of the following natural attacks: 1 claw or slam for every hand they possess, 1 bite, 2 wing buffets, 1 gore, 1 sting, 2 tentacles, or a tail slap. The parasite gains the chosen attack or attacks as natural weaponry which deals damage as appropriate for the parasite's size (1d6 for bite, gore, and tail slap. 1d4 for others). One of these types of natural attacks is considered a primary natural weapon, with all other natural weapons obtained through this ability being secondary. Each time you select this mutation, you may change which weapon is considered primary. The parasite grows any features necessary to use these natural weapons, although wings, tails, and other features granted this way grant no special abilities. As a free action, the parasite can disguise any of these natural weapons by having them retract into their body. This mutation can be selected multiple times, each time granting a new type of natural attack (exception: tentacles can be selected any number of times) or increasing the damage dice of one type of natural attack by 1 step.</p>"
+    },
+    "tags": [
+      "Mutation"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-qol": {
+      "needs": {
+        "level": 0,
+        "repeat": false,
+        "requires": [
+          "Compendium.merritt-pow-library.class-features.Item.Lr6cM8eH2xvtW8XU"
+        ],
+        "any": [],
+        "not": []
+      }
+    }
+  }
+}

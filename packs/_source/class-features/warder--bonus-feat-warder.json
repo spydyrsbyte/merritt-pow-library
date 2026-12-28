@@ -1,0 +1,45 @@
+{
+  "_id": "O4idvgoPABkCumLO",
+  "_key": "!items!O4idvgoPABkCumLO",
+  "name": "Bonus Feat (Warder)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "RxdDO0s67G2kHPu4",
+  "sort": 306000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>At 3rd level and every 5th level thereafter, a warder receives a bonus Combat or Teamwork feat. She must meet all prerequisites for these feats.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Warder"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "10-13",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "m6cZNDhz": {
+        "_id": "m6cZNDhz",
+        "formula": "max(0, floor((@class.unlevel + 2) / 5))",
+        "target": "bonusFeats",
+        "type": "untyped"
+      }
+    },
+    "tag": "bonusFeat"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Warder"
+    }
+  }
+}

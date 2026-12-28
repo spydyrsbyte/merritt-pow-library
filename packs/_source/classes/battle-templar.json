@@ -1,0 +1,201 @@
+{
+  "_id": "ILR7XOWgAiPUA6K3",
+  "_key": "!items!ILR7XOWgAiPUA6K3",
+  "name": "Battle Templar",
+  "type": "class",
+  "img": "icons/skills/melee/weapons-crossed-swords-black-gray.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "prestige",
+    "tag": "battleTemplar",
+    "hd": 8,
+    "bab": "med",
+    "skillsPerLevel": 4,
+    "savingThrows": {
+      "fort": {
+        "value": "high"
+      },
+      "ref": {
+        "value": "low"
+      },
+      "will": {
+        "value": "low"
+      }
+    },
+    "classSkills": [
+      "craft",
+      "diplomacy",
+      "heal",
+      "intimidate",
+      "knowledge.religion",
+      "spellcraft"
+    ],
+    "description": {
+      "value": "<p>Battle templars serve the role of both divine agent and warrior in times when the state of their religion or church is in danger. Humble priests lay down their peaceful ways and take up the arms and armor of the warrior to defend their flock with sword, shield, and faith. Battle templars come from many religions, but they always come from religions in which the virtues of living a good life are taught, and they rise up to protect their people in times of crisis. Some churches actively recruit members of their faith to serve as protectors and heroes, showing these former priests and priestesses to be pinnacles of their faith and providing something for the youngest to admire and aspire to.</p>\n<p>Most battle templar hail from the cleric class, as it has a strong focus in matters of faith. Some are multiclass warder/clerics or single class clerics and paladins.</p>\n<p><strong>Hit Die: </strong>d8</p>\n<p><strong>Requirements:</strong></p>\n<ul><li><strong>Skills</strong>: Knowledge (martial) 2 ranks, Knowledge (religion) 2 ranks, Spellcraft 5 ranks</li><li><strong>Feats</strong>: Discipline Focus (Golden Lion or Iron Tortoise), Martial Power</li><li><strong>Spells</strong>: Ability to cast 2nd level divine spells.</li><li><strong>Maneuvers</strong>: Ability to use maneuvers from the Golden Lion or Iron Tortoise discipline, including at least one strike and one stance.</li></ul>\n<p><strong>Class Skills: </strong>The battle templar's class skills (and the key ability for each skill) are Craft (Int), Diplomacy (Cha), Heal (Wis), Intimidate (Cha), Knowledge (martial) (Int), Knowledge (religion) (Int), and Spellcraft (Int).</p>\n<p><strong>Skill Points per Level:</strong> 4 + Intelligence modifier</p>\n<p>All of the  following are class features of the battle templar.</p><h3>Weapon and Armor Proficiency</h3><p>The battle templar gains no new weapon proficiencies, and gains proficiency in heavy armor and with shields (except tower shields).</p>"
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "139-141",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "links": {
+      "supplements": [
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.3TorYQmkOV37HaiO"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.G7jGvbIm0pMTifPU"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.VbDdWgUdGTzxbtjO"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.kmLNjtnvcVu5VbPD"
+        },
+        {
+          "level": 2,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.MyEYuOc1PpTqM2PK"
+        },
+        {
+          "level": 3,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.VA9CJXx4cDhASsIZ"
+        },
+        {
+          "level": 4,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.KDsR9gVd5D0xUffz"
+        },
+        {
+          "level": 5,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.tDmKKEHvRgbP1utL"
+        },
+        {
+          "level": 6,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.8xSkpzSCJjW73Yiv"
+        },
+        {
+          "level": 7,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.4cR3reNt8R8kxFHo"
+        },
+        {
+          "level": 8,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.M3vEHQwXlguUThsp"
+        },
+        {
+          "level": 9,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.7PXbYXDvaaaqMDB5"
+        },
+        {
+          "level": 10,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.S580SuQkZ1oR031i"
+        }
+      ]
+    },
+    "armorProf": [
+      "hvy",
+      "shl"
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Battle_Templar",
+      "sourcebook": "merritt-pow.path-of-war",
+      "initiator": {
+        "level": {
+          "delta": {
+            "1": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "2": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "3": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 0
+              }
+            },
+            "4": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 1
+              }
+            },
+            "5": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "6": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 1
+              }
+            },
+            "7": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "8": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "9": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 0
+              }
+            },
+            "10": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

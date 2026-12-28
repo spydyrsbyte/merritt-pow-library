@@ -1,0 +1,87 @@
+{
+  "_id": "n3pOkw9PChBgjGf5",
+  "_key": "!items!n3pOkw9PChBgjGf5",
+  "name": "Ki Pool (Judge)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "05R8EDIqOFxgdOdw",
+  "sort": 6002000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "h1gRjXcYLLBtq7du": {
+        "_id": "h1gRjXcYLLBtq7du",
+        "name": "Ki Pool",
+        "sort": 0,
+        "activation": {
+          "type": "immediate"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "duration": {
+          "value": "max(1, floor(@class.unlevel / 2))",
+          "units": "round"
+        }
+      }
+    },
+    "scriptCalls": {
+      "7TCNPXOu": {
+        "_id": "7TCNPXOu",
+        "name": "Use the feature",
+        "value": "await game.modules.get(\"merritt-pow\").api.useFeature({ item, actor, action, token, shared });",
+        "category": "use"
+      }
+    },
+    "tag": "kiPool",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 1st level, a judge gains a pool of ki points, supernatural energy he can use to accomplish amazing feats. The number of points in the judge's ki pool is equal to 1/2 his stalker level + his Wisdom modifier (minimum of 1). Unless listed here, a judge's ki pool abilities are the same as a normal stalker.</p><p>At 1st level, the judge's ki attunes him to the vibrations of falsehood and truths that are uttered by those around him, gaining a +4 insight bonus to Bluff or Sense Motive checks.</p><p>At 5th level, the judge may spend 1 point of ki and attune himself to morality of those around him, gaining the benefits of the see alignment spell for one round per two class levels.</p><p>At 7th level, the judge may spend 1 point from his ki pool to gain a +4 insight bonus on a saving throw as an immediate action.</p><p>At 9th level, the judge can delve into his subconscious in battle and remember key lessons from his training. The judge envisions potential scenarios where martial abilities he has not readied come into play and gains a momentary burst of martial insight. A number of times per day equal to his Wisdom modifier, the character spends one ki point as a swift action to trade an unexpended readied maneuver for a maneuver known of the same level or lower and have it immediately readied and accessible for his use. The character may initiate this maneuver and recover it as if he had prepared at the beginning of the day (or whenever the stalker readied his maneuvers last).</p><p>This augments the stalker ki pool class feature.</p>"
+    },
+    "uses": {
+      "per": "day",
+      "value": 3,
+      "maxFormula": "max(1, floor(@class.unlevel / 2) + @abilities.wis.mod)"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "use": {
+        "h1gRjXcYLLBtq7du": {
+          "spend": {
+            "tag": "kiPool",
+            "cost": 1
+          },
+          "buffs": [
+            {
+              "uuid": "Compendium.merritt-pow-library.class-features.Item.fmAIS5SqN6mzfMr0",
+              "duration": "max(1, floor(@classLevel / 2))"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

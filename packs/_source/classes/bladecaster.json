@@ -1,0 +1,209 @@
+{
+  "_id": "E0ifBpoTfDxthLFq",
+  "_key": "!items!E0ifBpoTfDxthLFq",
+  "name": "Bladecaster",
+  "type": "class",
+  "img": "icons/skills/melee/weapons-crossed-swords-black-gray.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "prestige",
+    "tag": "bladecaster",
+    "hd": 10,
+    "bab": "high",
+    "skillsPerLevel": 4,
+    "savingThrows": {
+      "fort": {
+        "value": "high"
+      },
+      "ref": {
+        "value": "low"
+      },
+      "will": {
+        "value": "low"
+      }
+    },
+    "classSkills": [
+      "acrobatics",
+      "craft",
+      "knowledge.arcana",
+      "perception",
+      "senseMotive",
+      "spellcraft",
+      "stealth"
+    ],
+    "description": {
+      "value": "<p>For some, the technique of blending both the skills of the warrior with the arts of the magic-user is an impossible task, the mind or the body lacking in the strengths needed for such an arduous undertaking. Those rare few who are both strong of arm and quick of mind have to the potential to blend these two differing schools and create a new whole. Using techniques gained from the champions of the fey worlds and taken from their pupils, the elves, the techniques of the bladecaster have spread amongst the races.</p>\n<p>By fortifying the body with arcane might, the bladecaster can force his magic to augment his physical abilities and increase his martial capabilities to supernatural levels. These practices have been mastered by many races, and each race has added something new to the pursuit of martial and arcane supremacy, and the bladecaster in the world today uses techniques that have spread for hundreds of years amongst all civilized races. In the modern day, one can find bladecasters where their talents are most desired: on battlefields and in hot spots where great armies clash. Bladecasters stride as lords of war, arcane energies rippling about them as they sunder the strength of their foes. Most bladecasters are warder/wizards, warder/magus, or warlord/ sorcerers, though some warder/witches are known who traffic with the fey realms.</p>\n<p>Most bladecaster are warder/wizards, warder/ magus, or warlord/sorcerers, though some warder/witches are known who traffic with the fey realms. Few stalkers pursue this route, and those that do often are multiclassed with magus.</p>\n<p><strong>Hit Die:</strong> d10</p>\n<p><strong>Requirements:</strong></p>\n<p><strong>Class Skills:</strong> The bladecaster's class skills (and the key ability for each skill) are Acrobatics (Dex), Craft (Int), Knowledge (arcana) (Int), Knowledge (martial) (Int), Perception (Wis), Sense Motive (Wis), Spellcraft (Int), and Stealth (Dex).</p>\n<p><strong>Skill-Points per level:</strong> 4 + Intelligence modifier</p>\n<p>All of the following are class features of the bladecaster.</p><h3>Weapon and Armor Proficiency</h3><p>The bladecaster gains no new weapon or armor proficiencies</p>"
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "141-144",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "94",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "links": {
+      "supplements": [
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.jmrGXXHnFHxvBi7C"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.8fNpKinKAHn9Qjpy"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.4JE1Ljc9xgonI51y"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.9kTSCUSJsZnqVkQs"
+        },
+        {
+          "level": 1,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.ecFmQzibfAvQ8JpT"
+        },
+        {
+          "level": 2,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.1FFfCKfXc9xVSPXp"
+        },
+        {
+          "level": 3,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.w2uRHxN4LFXDL4vE"
+        },
+        {
+          "level": 4,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.zEOVhCQBWbKqVcUR"
+        },
+        {
+          "level": 5,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.DFhJGCsAgEb3DbVA"
+        },
+        {
+          "level": 7,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.FRryzAeVqVBG1zeg"
+        },
+        {
+          "level": 9,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.O6unGX9MzLuAjbK6"
+        },
+        {
+          "level": 10,
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.oMwhczUQERvQrLCe"
+        },
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.Feds1Ha8muYY7K8u",
+          "level": 1
+        },
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.qFHn8DTodMS0laOD",
+          "level": 1
+        },
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.4oQpSgAEOckoJku5",
+          "level": 1
+        },
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.zHycMChxvvZyyg4O",
+          "level": 1
+        },
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.h8dCyHNcRDUAh1b1",
+          "level": 1
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Bladecaster",
+      "sourcebook": "merritt-pow.path-of-war",
+      "initiator": {
+        "level": {
+          "delta": {
+            "1": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "2": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "3": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 0
+              }
+            },
+            "4": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 1
+              }
+            },
+            "5": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "6": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 1,
+                "stances": 1
+              }
+            },
+            "7": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "8": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 0
+              }
+            },
+            "9": {
+              "maneuvers": {
+                "known": 0,
+                "readied": 1,
+                "stances": 0
+              }
+            },
+            "10": {
+              "maneuvers": {
+                "known": 1,
+                "readied": 0,
+                "stances": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

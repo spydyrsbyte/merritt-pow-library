@@ -1,0 +1,118 @@
+{
+  "_id": "Z4au2J61A1lEZLgy",
+  "_key": "!items!Z4au2J61A1lEZLgy",
+  "name": "Maneuvers (Bastion)",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "I2ttZGIrZyECDNp7",
+  "sort": 6013000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "actions": {
+      "hoBrdjsTch1YTX45": {
+        "_id": "hoBrdjsTch1YTX45",
+        "name": "Choose",
+        "sort": 0,
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "scriptCalls": {
+      "JKvnfdY2": {
+        "_id": "JKvnfdY2",
+        "name": "Choose",
+        "value": "if (action.name !== \"Choose\") return;\nshared.reject = true;\ngame.modules.get(\"merritt-pow\").api.openChoices(item);",
+        "category": "use"
+      }
+    },
+    "tag": "maneuvers",
+    "description": {
+      "value": "<p>A bastion begins their career with knowledge of six martial maneuvers. They automatically learn the Sleeping Goddess discipline and get a choice of two disciplines out of the following list based on their alignments:</p><ul><li>Good bastions may learn Radiant Dawn or Silver Crane</li><li>Evil bastions may learn Black Seraph or Cursed Razor</li><li>Neutral bastions may learn Eternal Guardian or Veiled Moon</li><li>Lawful bastions may learn Golden Lion or Scarlet Throne</li><li>Chaotic bastions may learn Fool's Errand or Primal Fury</li></ul><p>Finally, a bastion may choose one additional discipline of their choice. This discipline cannot be from one that is listed in an opposing alignment axis (Good vs Evil, Law vs Chaos) to the bastion's alignment. If any of these disciplines' associated skills is not on their list of class skills, they gain them as class skills.</p><p>For example: a lawful evil bastion could take either Golden Lion or Scarlet Throne for being lawful and either Black Seraph or Cursed Razor for being evil, and then choose Steel Serpent as their final discipline.</p><p><em>This ability alters Maneuvers.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "disciplines": {
+        "list": [
+          "sleeping-goddess"
+        ],
+        "choice": [
+          {
+            "count": 1,
+            "options": [
+              "radiant-dawn",
+              "silver-crane"
+            ],
+            "alignment": "good"
+          },
+          {
+            "count": 1,
+            "options": [
+              "black-seraph",
+              "cursed-razor"
+            ],
+            "alignment": "evil"
+          },
+          {
+            "count": 1,
+            "options": [
+              "eternal-guardian",
+              "veiled-moon"
+            ],
+            "alignment": "neutralGoodEvil"
+          },
+          {
+            "count": 1,
+            "options": [
+              "golden-lion",
+              "scarlet-throne"
+            ],
+            "alignment": "lawful"
+          },
+          {
+            "count": 1,
+            "options": [
+              "fools-errand",
+              "primal-fury"
+            ],
+            "alignment": "chaotic"
+          },
+          {
+            "count": 1,
+            "options": [],
+            "alignment": ""
+          }
+        ]
+      }
+    }
+  }
+}

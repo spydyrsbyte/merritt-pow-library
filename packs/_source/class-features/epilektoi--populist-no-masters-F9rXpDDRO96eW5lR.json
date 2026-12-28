@@ -1,0 +1,33 @@
+{
+  "_id": "F9rXpDDRO96eW5lR",
+  "_key": "!items!F9rXpDDRO96eW5lR",
+  "name": "No Masters",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "fMg2I5jnlya7ViFW",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "tag": "noMasters",
+    "description": {
+      "value": "<p>The populist's initiation modifier is Charisma. If a blood bonded ally is granted the ability to use the populist's maneuvers or stances, use the higher of the ally's initiator level and initiation modifier or half the populist's initiator level and their initiation modifier when determining their effects. These maneuvers and stances count as being Roaring Mouse in addition to their actual disciplines.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

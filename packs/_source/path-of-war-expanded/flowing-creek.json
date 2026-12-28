@@ -1,0 +1,90 @@
+{
+  "_id": "mVYkPm1zbchCwMCE",
+  "_key": "!items!mVYkPm1zbchCwMCE",
+  "name": "Flowing Creek",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "folder": "KWjzt4OBa1xazN1X",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "counter",
+    "discipline": "mithral-current",
+    "level": 1,
+    "prerequisite": 0,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Mithral Current (Counter)</p>\n<p><strong>Level</strong> 1</p>\n<p><strong>Initiation Action</strong> 1 immediate action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>Like the flowing water that inspired your art, you sidestep and work around foes instead of fighting them directly. You can initiate this counter in response to a melee or ranged attack (including touch or ranged touch spell attacks) being made against you. Make a Perform (dance) check, using your opponent's attack roll as the DC. If you succeed, the attack is negated and you may take a 5-foot step as a free action, even if you have already taken one this round.</p>",
+      "summary": "Make a Perform (dance) check to negate an incoming attack. If you succeed, you can take a 5-foot step."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "129",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "immediate",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "98tgqA1TOcIFoDUO": {
+        "_id": "98tgqA1TOcIFoDUO",
+        "name": "Initiate",
+        "activation": {
+          "type": "immediate",
+          "cost": 1,
+          "unchained": {
+            "type": "immediate",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "perform",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Flowing_Creek"
+    }
+  }
+}

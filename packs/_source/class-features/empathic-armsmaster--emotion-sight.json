@@ -1,0 +1,44 @@
+{
+  "_id": "KZjwnDJ1UbiRXF9b",
+  "_key": "!items!KZjwnDJ1UbiRXF9b",
+  "name": "Emotion Sight",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "oyU2WgfDQXl2ACED",
+  "sort": 408000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>At 4th level, an empathic armsmaster gains the ability to immediately pick up on the presence and activity of creatures whose emotions he understands. He gains blindsight out to 30 feet which only perceives creatures he has read the emotions of within the last minute.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Empathic Armsmaster"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Adepts of the Inward Eye",
+        "pages": "5-8",
+        "publisher": "Total Party Kill Games"
+      }
+    ],
+    "contextNotes": {
+      "zFYBFMCRbwzkv7Y4": {
+        "target": "skill.perception",
+        "text": "Blindsight 30 feet, only for creatures whose emotions you have read."
+      }
+    },
+    "tag": "emotionSight"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Empathic_Armsmaster"
+    }
+  }
+}

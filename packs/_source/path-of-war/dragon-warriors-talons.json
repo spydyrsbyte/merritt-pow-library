@@ -1,0 +1,128 @@
+{
+  "_id": "2YPUXXcSpCv5PWKZ",
+  "_key": "!items!2YPUXXcSpCv5PWKZ",
+  "name": "Dragon Warrior's Talons",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "CxgX2S63C5iu5kxU",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "thrashing-dragon",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Thrashing Dragon (Stance)</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> 3 Thrashing Dragon maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>With mastery of the Thrashing Dragon's dance comes supremacy in effectiveness and efficiency with the arms that emulate the weapons of the dragon race. His mien is that of a ferocious, implacable dragon and his blades, hands and feet represent the deadly weapons of the wyrms that inspired the style in their deadly prowess. When wielding two weapons in this stance, all melee attacks and unarmed strikes made ignore a target's damage reduction and inflict bleeding wounds on foes, inflicting 2d4 points of bleed damage per round. A successful DC 20 Heal check or the application of any effect that cures hit point damage will stop the bleeding.</p>",
+      "summary": "When two- weapon fighting in this stance, all attacks made ignore damage reduction and inflict bleeding arterial wounds."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "115",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "tbJgs3n6mA42bsVe": {
+        "_id": "tbJgs3n6mA42bsVe",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "tCjk3vOR": {
+        "name": "Bleed 2d4",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Bleed 2d4",
+          "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "perm"
+            },
+            "description": {
+              "value": "<p>Bleeds 2d4 points of damage each round. DC 20 Heal ends it.</p>"
+            },
+            "conditions": [
+              "bleed"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Dragon_Warrior's_Talons",
+      "attackOptions": {
+        "UFxkhq10": {
+          "label": "Two-weapon fighting",
+          "attack": "0",
+          "types": [
+            "mwak"
+          ],
+          "checked": true,
+          "note": "ignores damage reduction"
+        }
+      }
+    }
+  }
+}

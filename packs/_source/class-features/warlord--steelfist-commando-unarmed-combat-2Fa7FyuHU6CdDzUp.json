@@ -1,0 +1,44 @@
+{
+  "_id": "2Fa7FyuHU6CdDzUp",
+  "_key": "!items!2Fa7FyuHU6CdDzUp",
+  "name": "Unarmed Combat",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "F3XnHZ0KXO7BcKLq",
+  "sort": 6003000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Warlord"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "14-18",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Expanded",
+        "pages": "91",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "2-3",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "unarmedCombat",
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 1st level, the steelfist commando learns to use his body as the best weapon he can bring to any confrontation, He gains Improved Unarmed Strike as a bonus feat. At 3rd level, he gains Greater Unarmed Strike as a bonus feat. A steelfist commando's unarmed strike is treated as both a manufactured weapon and a natural weapon for the purpose of spells and effects that enhance or improve either manufactured weapons or natural weapons.</p><p><em>This ability replaces the bonus feat gained at 1st level.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

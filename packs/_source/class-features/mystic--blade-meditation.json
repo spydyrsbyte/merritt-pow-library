@@ -1,0 +1,120 @@
+{
+  "_id": "uS9TDsj4yFoDeKsi",
+  "_key": "!items!uS9TDsj4yFoDeKsi",
+  "name": "Blade Meditation",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "HV5pgeTyEjWugJ6n",
+  "sort": 105000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>When a mystic finds that her martial power is beginning to wane or that few options remain available for use, she can pause in battle, drawing on her inner well of animus to reinvigorate her body and mind. As a full-round action, a mystic can spend one point of animus to grant herself all her remaining withheld maneuvers, then immediately expend them in a raging cadence of arcane power. As there are no remaining maneuvers to be granted, a new set of maneuvers is granted to the mystic at the end of her turn, as normal.</p>\n<p>In addition, until the start of her next turn, creatures that target the mystic with melee attacks are engulfed in the explosion of energy, taking 1d6 points of damage of her active element's associated energy type, plus an additional 1d6 points of damage for every two points of animus remaining in the mystic's animus pool.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "9-15",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "bladeMeditation",
+    "showInCombat": true,
+    "actions": {
+      "7oAlO1nuCG4FUp1i": {
+        "_id": "7oAlO1nuCG4FUp1i",
+        "sort": 0,
+        "name": "Blade Meditation",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      },
+      "48LLEHwC1GjE1cWY": {
+        "_id": "48LLEHwC1GjE1cWY",
+        "sort": 100000,
+        "name": "Engulf Attacker",
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "range": {
+          "units": "spec"
+        },
+        "target": {
+          "value": "creature making a melee attack against you"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "actionType": "other",
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d6",
+              "types": [
+                "untyped"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "scriptCalls": {
+      "M5G6BsH0": {
+        "_id": "M5G6BsH0",
+        "name": "Blade Meditation",
+        "value": "const { animusPoints, setAnimusPoints, applyAid } = game.modules.get(\"merritt-pow\").api;\nconst text = (key, data = {}) => game.i18n.format(`MERRITT_POW.Mystic.${key}`, data);\nconst stop = (message) => {\n  ui.notifications.warn(message);\n  shared.reject = true;\n};\nif (item.getFlag(\"merritt-pow\", \"requests\")?.[action.id]?.burst) {\n  if (!actor.itemTypes.buff.some((buff) => buff.isActive && buff.system.tag === \"bladeMeditationActive\")) stop(text(\"MeditationEnded\"));\n  return;\n}\nconst initiator = item.$meta.initiator;\nif (!initiator) return stop(text(\"NoInitiator\"));\nconst points = animusPoints(actor);\nif (points < 1) return stop(game.i18n.format(\"MERRITT_POW.Animus.TooFew\", { cost: 1, points }));\nif (initiator.system.usesGranted) {\n  if (!initiator.system.inEncounter) return stop(text(\"Combat\"));\n  const { readied, expended, granted } = initiator._source.system.maneuvers;\n  const withheld = readied.filter((id) => !granted.current.includes(id));\n  await initiator.update({\n    \"system.maneuvers.expended\": [...new Set([...expended, ...withheld])],\n    \"system.maneuvers.granted.current\": [...new Set([...granted.current, ...withheld])]\n  });\n}\nawait setAnimusPoints(actor, points - 1);\nawait applyAid({ source: item, target: actor, aid: { buffs: [{ buff: item.getFlag(\"merritt-pow\", \"buffs\").active }] } });",
+        "category": "use"
+      },
+      "bl10Hlwk": {
+        "_id": "bl10Hlwk",
+        "name": "Engulf damage",
+        "value": "if (usedItem !== item) return;\nconst { animusPoints, elementEnergy } = game.modules.get(\"merritt-pow\").api;\nconst energy = elementEnergy[item.$meta.initiator?.system.maneuvers.activeElement];\nparts[0].base = `${1 + Math.floor(animusPoints(actor) / 2)}d6`;\nif (energy) parts[0].damageType = [energy];",
+        "category": "merritt-qol-damage"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Mystic",
+      "requests": {
+        "48LLEHwC1GjE1cWY": {
+          "burst": true
+        }
+      },
+      "buffs": {
+        "active": "Compendium.merritt-pow-library.class-features.Item.3XoXCjF13UeVgXcb"
+      }
+    }
+  }
+}

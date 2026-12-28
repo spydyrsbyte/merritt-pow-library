@@ -1,0 +1,33 @@
+{
+  "_id": "5xk8CMQRoccvMIKb",
+  "_key": "!items!5xk8CMQRoccvMIKb",
+  "name": "Divinity",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Vke3t8aBofE2Fw4h",
+  "sort": 6009000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "tag": "divinity",
+    "description": {
+      "value": "<p>At 10th level, the divine powers the acharya channels infuse them with a spark of divinity, fortifying their mind and their spirit. They gain immunity to fear effects, and the essence capacity of all of their veils and class feature essence receptacles increases by one (This does not affect akashic items, or other non-listed receptacles).</p><p>The acharya may invest essence in this ability, granting them a sacred bonus (or profane) to their AC equal to the essence invested, and increasing the healing and damage dealt by their spells, spell-like abilities, and class features that utilize positive or negative energy by 2 per point of essence invested.</p><p><em>This replaces the rajah's regality class feature.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

@@ -1,0 +1,97 @@
+{
+  "_id": "TY8SRmHflgVpwLwa",
+  "_key": "!items!TY8SRmHflgVpwLwa",
+  "name": "Traitor's Roar",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "d19tJnpWcrM9RzC3",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "cursed-razor",
+    "level": 7,
+    "prerequisite": 3,
+    "descriptors": [
+      "Compulsion",
+      "Curse",
+      "Mind-affecting"
+    ],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Cursed Razor (Strike) [Compulsion, Curse, Mind-affecting]</p>\n<p><strong>Level</strong> 7</p>\n<p><strong>Prerequisites</strong> Three Cursed Razor maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> Instantaneous (see text)</p>\n<hr>\n<p>Channeling dark energies through your blade, you poison the loyalty of those you strike. Make a melee attack. If it hits, it deals weapon damage as normal, and the target must succeed at a Will save (DC 17 + your initiation modifier) or be overwhelmed with feelings of hatred for its allies. A target that fails its save immediately takes a standard action (even if it isn't its turn) to harm or hinder its allies in some way. The victim acts as though possessed of true hatred for its allies, utilizing whatever it perceives as the most harmful ability possible, and targets them as if it were their foe.</p>\n<p>Once the harmful action is taken, the creature becomes Cursed for a number of rounds equal to your initiation modifier and resumes its normal attitude towards its allies. This maneuver does not change the creature's feelings about its enemies; for example, it might use its action to cast a fireball spell that includes both its allies and enemies within its area.</p>",
+      "summary": "Your attack curses the target and causes them to violently betray their allies unless they succeed at a Will save."
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "113",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "melee",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "will",
+        "dc": "",
+        "description": "or takes a standard action against its allies"
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "mQv9rzzV": {
+        "name": "Cursed",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Cursed",
+          "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "@initiation",
+              "end": "initiative"
+            },
+            "description": {
+              "value": "<p>Cursed.</p>"
+            }
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Traitor's_Roar"
+    }
+  }
+}

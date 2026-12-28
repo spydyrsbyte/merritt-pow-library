@@ -1,0 +1,47 @@
+{
+  "_id": "4OGFZybh6XH4jjHm",
+  "_key": "!items!4OGFZybh6XH4jjHm",
+  "name": "Bloodseeker",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "F74dANMyfMAOHfjW",
+  "sort": 6028000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Stalker"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "4-9",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "changes": {
+      "xEpXX7SP": {
+        "_id": "xEpXX7SP",
+        "formula": "max(30, @traits.senses.sc.total)",
+        "target": "sensesc",
+        "type": "untyped",
+        "operator": "set",
+        "priority": -1
+      }
+    },
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The stalker gains the scent special ability.</p>"
+    },
+    "tag": "bloodseeker",
+    "tags": [
+      "Stalker Art"
+    ]
+  },
+  "effects": [],
+  "flags": {}
+}

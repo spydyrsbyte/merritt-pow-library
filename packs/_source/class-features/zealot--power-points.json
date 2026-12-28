@@ -1,0 +1,47 @@
+{
+  "_id": "kp7c24iDsMADC6fC",
+  "_key": "!items!kp7c24iDsMADC6fC",
+  "name": "Power Points",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "0QoyAFa4DkfkzCm7",
+  "sort": 103000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "description": {
+      "value": "<p>A zealot's ability to augment some of his abilities is limited by the power points he has available. His base daily allotment of power points is given on Table: Zealot. In addition, he receives bonus power points per day if he has a high Charisma score (see Table: Ability Modifiers and Bonus Power Points), treating his class level as his effective manifester level for the purposes of bonus power points. His race may also provide bonus power points per day, as may certain feats and items. This effective manifester level does not make a zealot eligible for feats and prestige classes requiring a manifester level.</p>"
+    },
+    "associations": {
+      "classes": [
+        "Zealot"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Path of War Expanded",
+        "pages": "15-21",
+        "publisher": "Dreamscarred Press"
+      },
+      {
+        "title": "Path of War Errata",
+        "pages": "10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "uses": {
+      "per": "day",
+      "value": 1,
+      "maxFormula": "lookup(@class.unlevel, 0, 1, 2, 3, 5, 7, 9, 11, 14, 17, 20, 24, 28, 32, 37, 42, 47, 52, 58, 64, 70) + max(0, floor(@abilities.cha.mod * @class.unlevel / 2))"
+    },
+    "tag": "powerPoints"
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Zealot"
+    }
+  }
+}

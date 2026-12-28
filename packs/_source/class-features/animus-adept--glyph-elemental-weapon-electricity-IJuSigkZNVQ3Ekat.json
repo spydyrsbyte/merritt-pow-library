@@ -1,0 +1,46 @@
+{
+  "_id": "IJuSigkZNVQ3Ekat",
+  "_key": "!items!IJuSigkZNVQ3Ekat",
+  "name": "Glyph: Elemental Weapon (Electricity)",
+  "type": "buff",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "7DcpxXI1BsH1NCwk",
+  "sort": 6008000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "temp",
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "end": "initiative"
+    },
+    "tag": "glyphElementalWeaponElectricity",
+    "description": {
+      "value": "<p>Attacks deal extra energy damage.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "attackOptions": {
+        "weapon": {
+          "always": true,
+          "quiet": true,
+          "types": [
+            "mwak",
+            "rwak"
+          ],
+          "dice": {
+            "count": "min(3, floor(@item.level / 6))",
+            "size": "6"
+          },
+          "damageTypes": [
+            "electric"
+          ]
+        }
+      }
+    }
+  }
+}

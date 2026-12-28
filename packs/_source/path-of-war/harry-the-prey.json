@@ -1,0 +1,73 @@
+{
+  "_id": "rXE7zu79g7a7iCY0",
+  "_key": "!items!rXE7zu79g7a7iCY0",
+  "name": "Harry the Prey",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "folder": "1EVrH0JljGO6tpWJ",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "strike",
+    "discipline": "golden-lion",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Golden Lion (Strike)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> 2 Golden Lion maneuvers</p>\n<p><strong>Initiation Action</strong> 1 standard action</p>\n<p><strong>Range</strong> Any attack 30-ft.</p>\n<p><strong>Target</strong> Allies (except the initiator)</p>\n<p><strong>Duration</strong> Instant</p>\n<hr>\n<p>Through coordinated tactics, the comrades at a Golden Lion disciple's side may act as one. The initiator makes an attack against a foe, and all allies within 30-ft. may make an immediate attack against any one foe that they can reach with their attacks (melee or ranged within the first range increment) at their full attack bonus.</p>",
+      "summary": "Make an attack, all allies within 30 ft. may make an immediate attack against any foe they are capable of attacking."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "67-68",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "any",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "standard",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {},
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {},
+    "notes": {
+      "ty27U00X": {
+        "text": "All allies within 30 ft. may make an immediate attack.",
+        "type": "footer"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Harry_the_Prey"
+    }
+  }
+}

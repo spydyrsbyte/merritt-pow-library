@@ -1,0 +1,57 @@
+{
+  "_id": "8bORpkTdLuiLVmxl",
+  "_key": "!items!8bORpkTdLuiLVmxl",
+  "name": "Whispered Prayer",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "I2ttZGIrZyECDNp7",
+  "sort": 6005000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Epilektoi"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Path of Enlightenment",
+        "pages": "1-6",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "actions": {
+      "8JDvCRpXea8udjLY": {
+        "_id": "8JDvCRpXea8udjLY",
+        "name": "Whispered Prayer",
+        "sort": 0,
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "cost": "0"
+        }
+      }
+    },
+    "tag": "whisperedPrayer",
+    "abilityType": "su",
+    "description": {
+      "value": "<p>When a bastion uses a full-round action to grant themself all of their remaining withheld maneuvers and then immediately expends them in order to gain a new set of granted maneuvers, their defenses are bolstered by their faith in the sleeping goddess.</p><p>Until the start of their next turn, the bastion gains DR/- and energy resistance to the element(s) of their emotional attunement equal to twice their surge intensity.</p><p>At 9th level this increases to three times their surge intensity.</p><p><em>This ability alters Battle Prayer.</em></p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

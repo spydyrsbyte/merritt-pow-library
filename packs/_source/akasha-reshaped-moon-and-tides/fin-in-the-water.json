@@ -1,0 +1,142 @@
+{
+  "_id": "K2KwVrLiRIljiAdZ",
+  "_key": "!items!K2KwVrLiRIljiAdZ",
+  "name": "Fin in the Water",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "Qu0StDAIZmUkOrPW",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "surging-shark",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Surging Shark (Boost)</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Surging Shark maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> 60 ft</p>\n<p><strong>Target</strong> All enemies within 60 ft</p>\n<p><strong>Duration</strong> Instantaneous</p>\n<hr>\n<p>You know how to move with the terrifying grace of a shark, raising its fin out of the water to inflict fear upon those who see their inevitable doom coming towards them. When initiating this boost you may move up to twice your speed and make a Swim check. Treat this Swim check as a demoralize attempt against every enemy creature in range. If successful, the creatures are panicked instead of shaken.</p>\n<p><strong>Call of the Deep:</strong> The concealment of the water aids you in inflicting absolute horror upon those you intend to hunt and kill. While in the water your targets are frozen in terror and gain the cowering condition instead of panicked.</p>",
+      "summary": "Move up to twice your move speed and make a Swim check that demoralizes all foes within 60 feet."
+    },
+    "sources": [
+      {
+        "title": "Akasha Reshaped: Moon and Tides",
+        "pages": "10",
+        "publisher": "Moonhand Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "vRKjTAUhFM3Hkzzl": {
+        "_id": "vRKjTAUhFM3Hkzzl",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "ft",
+          "value": "60"
+        },
+        "target": {
+          "value": "All enemies within 60 ft"
+        },
+        "duration": {
+          "units": "inst"
+        }
+      }
+    },
+    "check": {
+      "skill": "swim",
+      "bonus": ""
+    },
+    "effects": {
+      "ztEkNpHN": {
+        "name": "Panicked, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Panicked (Fin in the Water)",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "panicked"
+            ]
+          },
+          "flags": {}
+        }
+      },
+      "kII7zgHf": {
+        "name": "Cowering, 1 round",
+        "to": "target",
+        "feet": "",
+        "auto": false,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Cowering (Fin in the Water)",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "cowering"
+            ]
+          },
+          "flags": {}
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Fin_in_the_Water"
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "_id": "p0QTRVjVDFubqIYQ",
+  "_key": "!items!p0QTRVjVDFubqIYQ",
+  "name": "Spheres Voltaic",
+  "type": "merritt-qol.archetype",
+  "img": "icons/sundries/books/book-worn-brown-grey.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": {
+      "value": "<p>Proficiencies: Spheres voltaics are proficient with simple weapons, as well as light armor and bucklers. In addition, if this is this character's first level in any class, they may select a Martial Tradition of their choice.</p><p>This alters weapon and armor proficiencies.</p><p>Trade Tradition: If this is this character's first level in any class, the voltaic may select a Trade Tradition of their choice, and have a competent trade rank.</p><p>This replaces the voltaic's normal class skills.</p><p>Divergent Sparks: At 1st level, the spheres voltaic selects between the spark of battle and the spark of wonder, each granting different benefits.</p><p>Spark of Battle: The spheres voltaic gains Combat Stamina as a bonus feat and must select the Card Stamina variant. The spheres voltaic gains Sparking Printer as a bonus feat, applying the feat to their Card Stamina.</p><p>Spark of Wonder: The spheres voltaic gains Basic Magic Training and Sparking Printer as bonus feats. The spheres voltaic also gains the effects of the Card Casting drawback but does not gain additional spell points or other benefits for having the drawback (although they may gain benefits from other drawbacks taken in conjunction with Card Casting such as Cooldown).</p><p>This replaces spark of inspiration.</p><p>Expansive Study: At every spheres voltaic level, the spheres voltaic gains a bonus feat selected from Advanced Magic Training, Extra Combat Talent, Extra Magic Talent, Extra Skill Talent, Extra Spell Points, Utilitarian Dilettante, or any Deck feat. The spheres voltaic must meet the prerequisites for these feats and may select the same feat multiple times.</p><p>This replaces learn stance.</p><p>Path of the Storm: In addition to the normal paths of the storm, a spheres voltaic may select the following path.</p><h4>Path of Sudden Phenomena (requires Spark of Wonder)</h4><p>At 4th level, the spheres voltaic is considered a low-caster and gains a pool of spell points equal to their level + their casting ability modifier (minimum 1). This pool replenishes once per day after roughly 8 hours of rest.</p><p>At 8th level, the spheres voltaic may use martial flexibility to select the Extra Magic Talent feat as if it were a combat feat.</p><p>At 12th level, whenever the spheres voltaic uses a magic sphere effect which includes at least temporary magic talent or feat, the effect gains a +2 bonus to its caster level. This improves to +5 at 20th level.</p><p>At 16th level, the spheres voltaic may use martial flexibility to select metamagic feats as if they were combat feats. The spheres voltaic may create new spell cards which use these metamagic feats as if they were temporary talents.</p><h4>Archetype List</h4>"
+    },
+    "sources": [
+      {
+        "title": "Lost Paths: Voltaic",
+        "pages": "4-6",
+        "publisher": "Lost Spheres Publishing"
+      }
+    ],
+    "class": "voltaic",
+    "classSource": {
+      "uuid": "Compendium.merritt-pow-library.classes.Item.PhzOyc3FL9EjcBPB",
+      "name": "Voltaic"
+    },
+    "features": [
+      {
+        "id": "fdlFJEbyAa1NHOQm",
+        "level": 1,
+        "lost": {
+          "uuid": "",
+          "name": "",
+          "level": null
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.3tWWGWB3DQqtf7iF",
+          "name": "Trade Tradition"
+        }
+      },
+      {
+        "id": "XXAtAZOKFsXNQVfH",
+        "level": 1,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.GCymb6vD56nvacIv",
+          "name": "Spark of Inspiration",
+          "level": 1
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.iMvJTJOMZIScpgbg",
+          "name": "Divergent Sparks"
+        }
+      },
+      {
+        "id": "axKMOwURSDH7fCWj",
+        "level": 2,
+        "lost": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.J23G43qsvM3mfFAg",
+          "name": "Learn Stance",
+          "level": 2
+        },
+        "gained": {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.ThIAnfv0LurwoLRw",
+          "name": "Expansive Study"
+        }
+      }
+    ],
+    "statistics": {
+      "removed": {
+        "classSkills": [],
+        "weaponProf": [
+          "martial"
+        ],
+        "armorProf": [
+          "med",
+          "hvy",
+          "shl",
+          "twr"
+        ]
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "sourcebook": "merritt-pow.lost-paths-voltaic"
+    }
+  }
+}

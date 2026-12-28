@@ -1,0 +1,58 @@
+{
+  "_id": "4gzI6vP0LTIhEMSh",
+  "_key": "!items!4gzI6vP0LTIhEMSh",
+  "name": "Akashic Strike",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "wdDSsSQFB9vEaCYz",
+  "sort": 6008000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Rajah"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Divergent Paths: Rajah",
+        "pages": "3-10",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "actions": {
+      "1pVww4whCWDeKvdL": {
+        "_id": "1pVww4whCWDeKvdL",
+        "name": "Akashic Strike",
+        "sort": 0,
+        "activation": {
+          "type": "free"
+        },
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "ally"
+        },
+        "uses": {
+          "cost": "0"
+        },
+        "actionType": "rsak",
+        "touch": true,
+        "ability": {
+          "attack": "dex",
+          "critMult": 2
+        }
+      }
+    },
+    "tag": "akashicStrike",
+    "description": {
+      "value": "<p>At 2nd level, whenever the abhyasi casts a spell that can be delivered by a melee or ranged touch attack through one of their entitled allies using their arcane vassalage ability, they can choose to allow that ally to deliver the spell with a weapon attack. Instead of the normal attack allowed by the abhyasi as a free action, they instead grant that ally the ability to make an attack with one of their weapons as a free action (even if it isn't their turn).</p><p>If the spell is delivered with a melee touch attack, the attack must be made with a melee weapon. If the spell is delivered using a ranged touch attack, the attack must be made with a ranged weapon. If the attack hits a creature, it deals its normal damage as well as the effects of the spell. This attack uses the weapon's critical range (20, 19–20, or 18–20 and modified by the keen weapon property or similar effects), but the spell effect only deals x2 damage on a successful critical hit, while the weapon damage uses its own critical modifier.</p><p>Spells that grant multiple attacks, such as scorching ray, can only have one of their attacks delivered by a weapon using this ability, the abhyasi makes any additional attacks normally through that entitled ally. If they cast a spell that grants multiple charges of melee or ranged touch spells, such as chill touch, on following rounds they can spend a standard action to allow their ally to make a weapon attack to deliver a charge.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

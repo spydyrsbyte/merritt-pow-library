@@ -1,0 +1,50 @@
+{
+  "_id": "iTkQBvvymCzZeyCR",
+  "_key": "!items!iTkQBvvymCzZeyCR",
+  "name": "Shapechanger Bloodline",
+  "type": "feat",
+  "img": "icons/sundries/books/book-embossed-gold-green.webp",
+  "folder": "Gaa7qVr2Wi7m6Skv",
+  "sort": 5206000,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Mystic"
+      ]
+    },
+    "tag": "bloodstainedBloodline",
+    "description": {
+      "value": "<p><em>The blood of doppelgangers, faceless stalkers, lycanthropes, or other shapechangers courses through your veins.</em></p><p><b>Bonus Feats:</b></p>\n<ul>\n<li>@UUID[Compendium.pf1.feats.JreaiTHdyWFNj3Tb]{Dodge}</li>\n<li>@UUID[Compendium.pf1.feats.BkKYCzEGNTzZRiTz]{Fleet}</li>\n<li>@UUID[Compendium.pf1.feats.Uuiu3p982omhMEPj]{Improved Initiative}</li>\n<li>@UUID[Compendium.pf1.feats.2aTFNMs3pW6nUBlr]{Improved Unarmed Strike}</li>\n<li>@UUID[Compendium.pf1.feats.0bZf3SDkvVOe2ujH]{Lightning Reflexes}</li>\n<li>@UUID[Compendium.pf1.feats.FUW5mIXHNBBIQ1Sq]{Power Attack}</li>\n<li>@UUID[Compendium.pf1.feats.n250dFlbykAIAg5Z]{Weapon Focus}</li>\n</ul>\n<p><b>Bonus Spells:</b> </p>\n<ul>\n<li>@UUID[Compendium.pf1.spells.jnlr9cuepka1l26e]{Enlarge Person} (7th), </li>\n<li>@UUID[Compendium.pf1.spells.kouqz0pm1xl8xilm]{Alter Self} (10th), </li>\n<li>@UUID[Compendium.pf1.spells.7d6sv5ecvi7kho3m]{Fly} (13th), </li>\n<li>@UUID[Compendium.pf1.spells.knyako6zopc1chrv]{Stoneskin} (16th)</li>\n</ul>"
+    },
+    "sources": [
+      {
+        "title": "Arcforge Campaign Setting: Far-Flung Frontiers",
+        "pages": "33",
+        "publisher": "Legendary Games"
+      }
+    ],
+    "tags": [
+      "Bloodline (Bloodstained Scion)"
+    ],
+    "links": {
+      "supplements": [
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.BwsN3j6BW1T5TrvJ",
+          "level": 2,
+          "name": "Shifting Aspect"
+        },
+        {
+          "uuid": "Compendium.merritt-pow-library.class-features.Item.h4DF58xUUa1kEGqu",
+          "level": 20,
+          "name": "True Shapechanger"
+        }
+      ]
+    }
+  },
+  "effects": [],
+  "flags": {}
+}

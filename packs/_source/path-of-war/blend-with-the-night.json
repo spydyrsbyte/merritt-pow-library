@@ -1,0 +1,134 @@
+{
+  "_id": "DWUcRwgN7GJDPAeB",
+  "_key": "!items!DWUcRwgN7GJDPAeB",
+  "name": "Blend with the Night",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+  "folder": "k5IZFUDCtGhbNcQK",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "boost",
+    "discipline": "steel-serpent",
+    "level": 6,
+    "prerequisite": 2,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Steel Serpent (Boost)</p>\n<p><strong>Level</strong> 6</p>\n<p><strong>Prerequisites</strong> Two Steel Serpent Maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> One melee attack</p>\n<p><strong>Target</strong> One creature</p>\n<p><strong>Duration</strong> One round</p>\n<hr>\n<p>Practitioners of the Steel Serpent discipline are known for their ability to disappear while in plain sight and reappear moments later, unleashing their devastating skill upon a subject. The disciple who initiates this maneuvers gains the benefits of being under the effects of a greater invisibility spell for one round, and during that round, he gains 2d6 points of sneak attack damage per attack he makes that round (as per the rogue class feature). This is a supernatural ability.</p>",
+      "summary": "Causes the disciple to disappear into the shadows make him act under greater invisibility for one round, grants +2d6 points of sneak attack damage."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "106",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "huUJRbfvhx4QLIu9": {
+        "_id": "huUJRbfvhx4QLIu9",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "melee"
+        },
+        "target": {
+          "value": "One creature"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {
+      "1rodkUuA": {
+        "name": "Invisible, 1 round",
+        "to": "self",
+        "feet": "",
+        "auto": true,
+        "healing": "",
+        "temporary": "",
+        "buff": {
+          "name": "Invisible (Blend with the Night)",
+          "img": "icons/skills/melee/maneuver-greatsword-yellow.webp",
+          "type": "buff",
+          "system": {
+            "subType": "temp",
+            "duration": {
+              "units": "round",
+              "value": "1",
+              "end": "initiative"
+            },
+            "conditions": [
+              "invisible"
+            ]
+          },
+          "flags": {
+            "merritt-pow": {
+              "attackOptions": {
+                "RrQyGawR": {
+                  "weaponOnly": true,
+                  "label": "Sneak attack",
+                  "dice": {
+                    "count": "2",
+                    "size": "6"
+                  },
+                  "damageTypes": [
+                    "precision"
+                  ],
+                  "checked": true
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Blend_with_the_Night"
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "_id": "FAwjuVcb2e2UNEga",
+  "_key": "!items!FAwjuVcb2e2UNEga",
+  "name": "Solar Hailstorm Stance",
+  "type": "merritt-pow.maneuver",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "folder": "O59Ch05sdgm30CsX",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "subType": "stance",
+    "discipline": "solar-wind",
+    "level": 8,
+    "prerequisite": 3,
+    "descriptors": [],
+    "description": {
+      "value": "<p><strong>Discipline</strong> Solar Wind (Stance)</p>\n<p><strong>Level</strong> 8</p>\n<p><strong>Prerequisites</strong> Three Solar Wind maneuvers</p>\n<p><strong>Initiation Action</strong> 1 swift action</p>\n<p><strong>Range</strong> Personal</p>\n<p><strong>Target</strong> You</p>\n<p><strong>Duration</strong> Stance</p>\n<hr>\n<p>A master of the Solar Wind, the disciple may attack with the speed of the sun's rays. While in this stance and making a full attack, he may make two additional ranged weapon attacks using his full base attack bonus and he may add his initiation modifier to damage on these attacks. This is a supernatural ability.</p>",
+      "summary": "Gain 2 extra attacks on any full round attack with a ranged weapon and add initiator attribute modifier to damage rolls."
+    },
+    "sources": [
+      {
+        "title": "Path of War",
+        "pages": "101-102",
+        "publisher": "Dreamscarred Press"
+      }
+    ],
+    "strike": {
+      "weapon": "",
+      "attackBonus": "",
+      "damage": "",
+      "damageTypes": [],
+      "activation": "swift",
+      "attacks": "",
+      "fullAttack": false,
+      "sameBonus": false,
+      "multiplier": "",
+      "replacesDamage": false,
+      "touch": false,
+      "skill": "",
+      "save": {
+        "type": "",
+        "dc": "",
+        "description": ""
+      }
+    },
+    "animus": {
+      "minPoints": 1,
+      "maxPoints": "",
+      "damage": "",
+      "dc": ""
+    },
+    "actions": {
+      "SOxYmNijkMfunoB7": {
+        "_id": "SOxYmNijkMfunoB7",
+        "name": "Initiate",
+        "activation": {
+          "type": "swift",
+          "cost": 1,
+          "unchained": {
+            "type": "swift",
+            "cost": 1
+          }
+        },
+        "actionType": "other",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "You"
+        },
+        "duration": {
+          "units": "spec"
+        }
+      }
+    },
+    "check": {
+      "skill": "",
+      "bonus": ""
+    },
+    "effects": {}
+  },
+  "effects": [],
+  "flags": {
+    "merritt-pow": {
+      "source": "https://metzo.miraheze.org/wiki/Solar_Hailstorm_Stance",
+      "attackOptions": {
+        "hPPbZfet": {
+          "label": "Full attack: two additional attacks",
+          "attacks": "2",
+          "types": [
+            "rwak",
+            "twak"
+          ],
+          "note": "add [[@initiation]] damage to these attacks"
+        }
+      }
+    }
+  }
+}
