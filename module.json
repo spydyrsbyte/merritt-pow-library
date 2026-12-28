@@ -3,6 +3,9 @@
   "title": "Merritt POW Library",
   "description": "<p>Path of War classes, archetypes, class features and maneuvers for Merritt POW.</p>",
   "version": "0.1.0",
+  "url": "https://github.com/spydyrsbyte/merritt-pow-library",
+  "manifest": "https://github.com/spydyrsbyte/merritt-pow-library/releases/latest/download/module.json",
+  "download": "https://github.com/spydyrsbyte/merritt-pow-library/releases/download/v0.1.0/merritt-pow-library.zip",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
@@ -17,7 +20,8 @@
     "requires": [
       {
         "id": "merritt-pow",
-        "type": "module"
+        "type": "module",
+        "manifest": "https://github.com/spydyrsbyte/merritt-pow/releases/latest/download/module.json"
       }
     ]
   },
