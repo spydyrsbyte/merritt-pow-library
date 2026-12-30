@@ -152,7 +152,7 @@
   "flags": {
     "merritt-pow": {
       "source": "https://metzo.miraheze.org/wiki/Stalker",
-      "sourcebook": "merritt-pow.path-of-war",
+      "sourcebook": "merritt-pow-library.path-of-war",
       "initiator": {
         "level": {
           "delta": {

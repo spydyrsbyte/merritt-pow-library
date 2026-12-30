@@ -84,7 +84,7 @@
   "effects": [],
   "flags": {
     "merritt-pow": {
-      "sourcebook": "merritt-pow.lost-paths-voltaic"
+      "sourcebook": "merritt-pow-library.lost-paths-voltaic"
     }
   }
 }

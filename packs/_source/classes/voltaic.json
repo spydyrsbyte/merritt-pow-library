@@ -100,7 +100,7 @@
   "flags": {
     "merritt-pow": {
       "source": "https://metzo.miraheze.org/wiki/Voltaic",
-      "sourcebook": "merritt-pow.lost-paths-voltaic",
+      "sourcebook": "merritt-pow-library.lost-paths-voltaic",
       "initiator": {
         "level": {
           "delta": {

@@ -150,7 +150,7 @@
   "flags": {
     "merritt-pow": {
       "source": "https://metzo.miraheze.org/wiki/Zealot",
-      "sourcebook": "merritt-pow.path-of-war-expanded",
+      "sourcebook": "merritt-pow-library.path-of-war-expanded",
       "initiator": {
         "level": {
           "delta": {

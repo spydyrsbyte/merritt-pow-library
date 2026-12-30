@@ -158,7 +158,7 @@
   "effects": [],
   "flags": {
     "merritt-pow": {
-      "sourcebook": "merritt-pow.path-of-war",
+      "sourcebook": "merritt-pow-library.path-of-war",
       "initiator": {
         "disciplines": {
           "added": [

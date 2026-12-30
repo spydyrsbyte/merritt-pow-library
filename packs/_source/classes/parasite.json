@@ -132,7 +132,7 @@
   "flags": {
     "merritt-pow": {
       "source": "https://metzo.miraheze.org/wiki/Parasite",
-      "sourcebook": "merritt-pow.codex-of-blood-parasites-paragons",
+      "sourcebook": "merritt-pow-library.codex-of-blood-parasites-paragons",
       "initiator": {
         "level": {
           "delta": {

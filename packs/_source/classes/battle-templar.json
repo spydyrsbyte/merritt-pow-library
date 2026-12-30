@@ -119,7 +119,7 @@
   "flags": {
     "merritt-pow": {
       "source": "https://metzo.miraheze.org/wiki/Battle_Templar",
-      "sourcebook": "merritt-pow.path-of-war",
+      "sourcebook": "merritt-pow-library.path-of-war",
       "initiator": {
         "level": {
           "delta": {
